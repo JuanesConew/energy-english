@@ -1,6 +1,795 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "articles": [
+  {
+   "id": "2026-11-29-tech",
+   "date": "2026-11-29",
+   "theme": "tech",
+   "group": "Technology trends",
+   "kind": "news",
+   "title": "Who Will Profit From the Artificial Intelligence Boom?",
+   "paras": [
+    "Artificial intelligence is creating a new group of very wealthy leaders, such as the founders of Anthropic. While these modern technology leaders are not yet as rich as older billionaires from retail or software, their sudden success shows how new digital tools will change global wealth. Experts worry that this technological shift could increase financial inequality by replacing many skilled jobs and giving most of the income to the owners of capital, rather than regular workers.",
+    "Despite high excitement, businesses are adopting this technology rather slowly. Government and international surveys show that only a small percentage of companies use artificial intelligence intensively enough to significantly improve their productivity. Some economists suggest that the technology might not deliver massive economic growth unless global financial and business institutions are completely redesigned. Furthermore, historical tech bubbles remind us that spending huge amounts of money does not guarantee high profits.",
+    "It remains uncertain who will ultimately collect the financial rewards of this digital revolution. If the market becomes intensely competitive, the technology might become a cheap tool for ordinary businesses, reducing profits for the creators of the systems while helping other companies. Alternatively, if a few major technology corporations control the market, wealth and power will concentrate heavily in the hands of a small group of technologists and investors.",
+    "This summary article is based on a news report published by Bloomberg."
+   ],
+   "vocab": [
+    {
+     "w": "wealth",
+     "d": "a large amount of money and valuable possessions",
+     "es": "riqueza"
+    },
+    {
+     "w": "inequality",
+     "d": "an unfair situation where some people have more than others",
+     "es": "desigualdad"
+    },
+    {
+     "w": "workers",
+     "d": "people who are paid to work for a company",
+     "es": "trabajadores"
+    },
+    {
+     "w": "productivity",
+     "d": "the rate at which goods or services are produced",
+     "es": "productividad"
+    },
+    {
+     "w": "economists",
+     "d": "experts who study how money and goods are produced and used",
+     "es": "economistas"
+    },
+    {
+     "w": "investors",
+     "d": "people who put money into a business to make a profit",
+     "es": "inversores"
+    },
+    {
+     "w": "profits",
+     "d": "financial gain or money made in a business",
+     "es": "ganancias"
+    },
+    {
+     "w": "market",
+     "d": "an area of trade where things are bought and sold",
+     "es": "mercado"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is one main concern about artificial intelligence mentioned in the text?",
+     "o": [
+      "It will increase financial inequality",
+      "It will make every worker a millionaire",
+      "It will stop all technological progress"
+     ],
+     "a": 0,
+     "why": "The text states that the technological shift could increase financial inequality by taking over skilled jobs."
+    },
+    {
+     "q": "How quickly are businesses adopting artificial intelligence according to surveys?",
+     "o": [
+      "Extremely fast across all companies",
+      "Rather slowly",
+      "Not at all"
+     ],
+     "a": 1,
+     "why": "Surveys show that businesses are adopting the technology rather slowly."
+    },
+    {
+     "q": "What do historical tech bubbles remind us of?",
+     "o": [
+      "Spending huge amounts of money guarantees high profits",
+      "Technology never changes the world",
+      "Spending a lot does not guarantee profits"
+     ],
+     "a": 2,
+     "why": "Historical bubbles remind us that spending huge amounts of money does not guarantee high profits."
+    },
+    {
+     "q": "What might happen if the market becomes intensely competitive?",
+     "o": [
+      "The technology could become a cheap tool for ordinary businesses",
+      "Only one company will control all wealth",
+      "All technology creators will become billionaires"
+     ],
+     "a": 0,
+     "why": "The text notes that in a competitive market, the technology might become a cheap tool for ordinary businesses."
+    },
+    {
+     "q": "Which publisher is the original news article from?",
+     "o": [
+      "Bloomberg",
+      "Reuters",
+      "BBC"
+     ],
+     "a": 0,
+     "why": "The final paragraph explicitly states the article is based on a report by Bloomberg."
+    },
+    {
+     "q": "In the sentence 'Experts worry that this technological shift could increase financial inequality...', what is the grammatical function of the word 'that'?",
+     "o": [
+      "Relative pronoun referring to shift",
+      "Demonstrative adjective",
+      "Conjunction introducing a nominal clause",
+      "Preposition"
+     ],
+     "a": 2,
+     "why": "Here, 'that' acts as a conjunction introducing the noun clause that serves as the object of the verb 'worry'.",
+     "t": "grammar"
+    },
+    {
+     "q": "Look at the phrase '...giving most of the income to the owners of capital...'. What is the grammatical form and function of the word 'giving'?",
+     "o": [
+      "Present participle functioning as part of a reduced relative clause indicating a result",
+      "Finite verb in the present continuous tense",
+      "Gerund acting as the subject of the sentence",
+      "Adjective describing capital"
+     ],
+     "a": 0,
+     "why": "'Giving' is a present participle in a participle clause showing the consequence or result of the action in the main clause.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "artificial": "artificial",
+    "intelligence": "inteligencia",
+    "creating": "creando",
+    "new": "nuevo",
+    "group": "grupo",
+    "very": "muy",
+    "wealthy": "adinerado",
+    "leaders": "líderes",
+    "such": "como",
+    "founders": "fundadores",
+    "anthropic": "anthropic",
+    "while": "mientras",
+    "these": "estos",
+    "modern": "modernos",
+    "technology": "tecnología",
+    "not": "no",
+    "yet": "aún",
+    "as": "tan",
+    "rich": "ricos",
+    "older": "mayores",
+    "billionaires": "milmillonarios",
+    "from": "de",
+    "retail": "comercio minorista",
+    "or": "o",
+    "software": "software",
+    "sudden": "repentino",
+    "success": "éxito",
+    "shows": "muestra",
+    "how": "cómo",
+    "digital": "digitales",
+    "tools": "herramientas",
+    "will": "van a",
+    "change": "cambiar",
+    "global": "global",
+    "wealth": "riqueza",
+    "experts": "expertos",
+    "worry": "se preocupan",
+    "that": "que",
+    "this": "este",
+    "technological": "tecnológico",
+    "shift": "cambio",
+    "could": "podría",
+    "increase": "aumentar",
+    "financial": "financiera",
+    "inequality": "desigualdad",
+    "by": "mediante",
+    "replacing": "reemplazando",
+    "many": "muchos",
+    "skilled": "cualificados",
+    "jobs": "empleos",
+    "giving": "dando",
+    "most": "la mayor parte",
+    "income": "ingresos",
+    "owners": "propietarios",
+    "capital": "capital",
+    "rather": "bastante",
+    "than": "que",
+    "regular": "regulares",
+    "workers": "trabajadores",
+    "despite": "a pesar de",
+    "high": "alta",
+    "excitement": "entusiasmo",
+    "businesses": "empresas",
+    "adopting": "adoptando",
+    "slowly": "lentamente",
+    "government": "gubernamentales",
+    "international": "internacionales",
+    "surveys": "encuestas",
+    "show": "muestran",
+    "only": "solo",
+    "small": "pequeño",
+    "percentage": "porcentaje",
+    "companies": "empresas",
+    "use": "usan",
+    "intensively": "intensivamente",
+    "enough": "suficiente",
+    "significantly": "significativamente",
+    "improve": "mejorar",
+    "productivity": "productividad",
+    "some": "algunos",
+    "economists": "economistas",
+    "suggest": "sugieren",
+    "might": "podría",
+    "deliver": "ofrecer",
+    "massive": "masivo",
+    "economic": "económico",
+    "growth": "crecimiento",
+    "unless": "a menos que",
+    "institutions": "instituciones",
+    "completely": "completamente",
+    "redesigned": "rediseñadas",
+    "furthermore": "además",
+    "historical": "históricas",
+    "bubbles": "burbujas",
+    "remind": "recuerdan",
+    "us": "nos",
+    "spending": "gastar",
+    "huge": "enormes",
+    "amounts": "cantidades",
+    "money": "dinero",
+    "guarantees": "garantiza",
+    "profits": "ganancias",
+    "remains": "permanece",
+    "uncertain": "incierto",
+    "who": "quién",
+    "ultimately": "en última instancia",
+    "collect": "recoger",
+    "rewards": "recompensas",
+    "revolution": "revolución",
+    "market": "mercado",
+    "becomes": "se vuelve",
+    "intensely": "intensamente",
+    "competitive": "competitivo",
+    "cheap": "barata",
+    "tool": "herramienta",
+    "ordinary": "ordinarias",
+    "reducing": "reduciendo",
+    "creators": "creadores",
+    "systems": "sistemas",
+    "helping": "ayudando",
+    "other": "otras",
+    "alternatively": "alternativamente",
+    "few": "pocos",
+    "major": "principales",
+    "corporations": "corporaciones",
+    "control": "controlan",
+    "concentrate": "concentrar",
+    "heavily": "fuertemente",
+    "hands": "manos",
+    "technologists": "tecnólogos",
+    "investors": "inversores",
+    "summary": "resumen",
+    "article": "artículo",
+    "based": "basado",
+    "report": "informe",
+    "published": "publicado",
+    "bloomberg": "bloomberg"
+   },
+   "sources": [
+    {
+     "title": "Who will reap the riches of the AI Gilded Age?",
+     "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+     "publisher": "The Guardian",
+     "date": "2026-11-29"
+    }
+   ],
+   "audio": "audio/2026-11-29-tech.mp3"
+  },
+  {
+   "id": "2026-11-29-energy",
+   "date": "2026-11-29",
+   "theme": "energy",
+   "group": "Energy markets and renewables",
+   "kind": "paper",
+   "title": "Machine Learning and Risk Management in Renewable Energy Markets",
+   "paras": [
+    "The growth of renewable energy creates big changes in power prices. Because wind and solar depend on the weather, electricity markets face high price volatility. This means prices go up and down very quickly. Energy companies and traders need better tools to predict these changes and protect their money from unexpected losses.",
+    "This research introduces a new system that uses machine learning and data science. Machine learning means computer programs that learn from past data to make smart predictions. The framework combines advanced forecasting models with special risk assessment methods. It uses statistical tools called Value at Risk and Conditional Value at Risk to measure potential financial danger.",
+    "The study tested this new approach using three years of hourly market data. The results show great success. The system improves prediction accuracy by a large margin and reduces errors. It also provides better financial protection against severe market drops than older methods used in the industry today.",
+    "This short text summarizes the main ideas from a scientific abstract published by Elsevier, which describes how modern technology helps manage financial risks in modern energy markets."
+   ],
+   "vocab": [
+    {
+     "w": "volatility",
+     "d": "frequent and rapid changes in price",
+     "es": "volatilidad"
+    },
+    {
+     "w": "forecasting",
+     "d": "predicting future events based on data",
+     "es": "pronostico"
+    },
+    {
+     "w": "framework",
+     "d": "a basic structure underlying a system",
+     "es": "marco de trabajo"
+    },
+    {
+     "w": "assessment",
+     "d": "the evaluation or estimation of something",
+     "es": "evaluacion"
+    },
+    {
+     "w": "hedging",
+     "d": "protecting an investment against loss",
+     "es": "cobertura"
+    },
+    {
+     "w": "empirical",
+     "d": "based on observation or experience",
+     "es": "empirico"
+    },
+    {
+     "w": "accuracy",
+     "d": "the quality of being correct and precise",
+     "es": "precision"
+    },
+    {
+     "w": "stakeholders",
+     "d": "people or groups with an interest in a business",
+     "es": "partes interesadas"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What causes high price volatility in renewable energy markets?",
+     "o": [
+      "Stable weather conditions",
+      "The growth of renewable energy sources",
+      "Fixed electricity prices"
+     ],
+     "a": 1,
+     "why": "The text states that the rising share of renewable energy amplifies price volatility."
+    },
+    {
+     "q": "What is the main purpose of the new system introduced in the study?",
+     "o": [
+      "To produce more electricity",
+      "To predict price changes and manage financial risk",
+      "To replace weather forecasting"
+     ],
+     "a": 1,
+     "why": "The system combines machine learning forecasting with risk assessment to protect money."
+    },
+    {
+     "q": "Which statistical tools does the framework use to measure potential danger?",
+     "o": [
+      "Value at Risk and Conditional Value at Risk",
+      "Random Forest and XGBoost",
+      "Hourly data and error rates"
+     ],
+     "a": 0,
+     "why": "The text mentions that Value at Risk and Conditional Value at Risk measure financial danger."
+    },
+    {
+     "q": "How long was the data used for the empirical tests?",
+     "o": [
+      "One year",
+      "Two years",
+      "Three years"
+     ],
+     "a": 2,
+     "why": "The research tested the approach using three years of hourly data."
+    },
+    {
+     "q": "Which publisher released the research paper abstract?",
+     "o": [
+      "Elsevier",
+      "Springer",
+      "Nature"
+     ],
+     "a": 0,
+     "why": "The final paragraph states the abstract was published by Elsevier."
+    },
+    {
+     "q": "In the sentence 'The growth of renewable energy creates big changes in power prices.', what grammatical role does 'creates' play?",
+     "o": [
+      "It is a main verb in the simple present tense",
+      "It is a modal verb expressing possibility",
+      "It is a past participle used passively",
+      "It is a gerund acting as a subject"
+     ],
+     "a": 0,
+     "why": "Creates is the main verb of the sentence, conjugated in the simple present tense for a singular third-person subject.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the phrase 'Because wind and solar depend on the weather...', what is the function of 'Because'?",
+     "o": [
+      "It introduces a relative clause describing weather",
+      "It is a coordinating conjunction linking two nouns",
+      "It introduces a subordinate clause of cause",
+      "It functions as a preposition indicating time"
+     ],
+     "a": 2,
+     "why": "Because is a subordinating conjunction used here to introduce a clause that explains the reason why prices face volatility.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "growth": "crecimiento",
+    "renewable": "renovable",
+    "energy": "energia",
+    "creates": "crea",
+    "big": "grandes",
+    "changes": "cambios",
+    "power": "electrica",
+    "prices": "precios",
+    "because": "porque",
+    "wind": "viento",
+    "solar": "solar",
+    "depend": "dependen",
+    "weather": "clima",
+    "markets": "mercados",
+    "face": "enfrentan",
+    "high": "alta",
+    "volatility": "volatilidad",
+    "this": "esto",
+    "means": "significa",
+    "go": "van",
+    "down": "abajo",
+    "very": "muy",
+    "quickly": "rapidamente",
+    "companies": "empresas",
+    "traders": "comerciantes",
+    "need": "necesitan",
+    "better": "mejores",
+    "tools": "herramientas",
+    "predict": "predecir",
+    "protect": "proteger",
+    "money": "dinero",
+    "unexpected": "inesperados",
+    "losses": "perdidas",
+    "research": "investigacion",
+    "introduces": "introduce",
+    "new": "nuevo",
+    "system": "sistema",
+    "uses": "usa",
+    "machine": "maquina",
+    "learning": "aprendizaje",
+    "data": "datos",
+    "science": "ciencia",
+    "computer": "computadora",
+    "programs": "programas",
+    "learn": "aprenden",
+    "past": "pasado",
+    "make": "hacer",
+    "smart": "inteligentes",
+    "predictions": "predicciones",
+    "framework": "marco",
+    "combines": "combina",
+    "advanced": "avanzados",
+    "forecasting": "pronostico",
+    "models": "modelos",
+    "special": "especiales",
+    "risk": "riesgo",
+    "assessment": "evaluacion",
+    "methods": "metodos",
+    "statistical": "estadisticas",
+    "called": "llamadas",
+    "value": "valor",
+    "conditional": "condicional",
+    "measure": "medir",
+    "potential": "potencial",
+    "financial": "financiero",
+    "danger": "peligro",
+    "study": "estudio",
+    "tested": "probo",
+    "approach": "enfoque",
+    "using": "usando",
+    "three": "tres",
+    "years": "anos",
+    "hourly": "por hora",
+    "results": "resultados",
+    "show": "muestran",
+    "great": "gran",
+    "success": "exito",
+    "improves": "mejora",
+    "accuracy": "precision",
+    "large": "grande",
+    "margin": "margen",
+    "reduces": "reduce",
+    "errors": "errores",
+    "also": "tambien",
+    "provides": "proporciona",
+    "severe": "severas",
+    "drops": "caidas",
+    "older": "antiguos",
+    "industry": "industria",
+    "today": "hoy",
+    "short": "corto",
+    "text": "texto",
+    "summarizes": "resume",
+    "main": "principales",
+    "ideas": "ideas",
+    "scientific": "cientifico",
+    "abstract": "resumen",
+    "published": "publicado",
+    "elsevier": "elsevier",
+    "describes": "describe",
+    "how": "como",
+    "modern": "moderna",
+    "technology": "tecnologia",
+    "helps": "ayuda",
+    "manage": "gestionar"
+   },
+   "sources": [
+    {
+     "title": "Machine learning-based price forecasting and risk management in renewable energy markets",
+     "url": "https://doi.org/10.1186/s40807-025-00234-3",
+     "publisher": "Sustainable Energy Research",
+     "date": "2026-04-01"
+    }
+   ],
+   "audio": "audio/2026-11-29-energy.mp3"
+  },
+  {
+   "id": "2026-11-29-soft",
+   "date": "2026-11-29",
+   "theme": "soft",
+   "group": "Interpersonal skills",
+   "kind": "paper",
+   "title": "Redefining Professionalism Through Communication and Soft Skills",
+   "paras": [
+    "Today, professional success requires much more than traditional degrees or technical abilities. The modern work environment places a high value on interpersonal abilities, such as how workers speak, listen, and cooperate with each other. This text examines how communication and social talents are changing our understanding of a true professional.",
+    "Important qualities now include empathy, flexibility, and emotional intelligence. These traits allow team members to collaborate successfully and manage difficult situations calmly. Because many groups are diverse and communicate through digital screens, professional behavior must go beyond formal rules. It requires deep human understanding, emotional control, and strong personal connections.",
+    "Furthermore, schools and companies share the responsibility of developing these human traits. They can achieve this goal by providing authentic experiences and supportive atmospheres. As personal and professional values connect more closely, modern work standards become firmly based on mutual trust, respect, and honesty.",
+    "Ultimately, this new definition of professional identity focuses on rediscovering empathy and heart to make individuals and teams truly effective. This summary article is based on a research paper abstract published in Evolved Professionalism: Communication and Soft Skills in the Modern Workplace."
+   ],
+   "vocab": [
+    {
+     "w": "success",
+     "d": "the achievement of desired goals",
+     "es": "exito"
+    },
+    {
+     "w": "environment",
+     "d": "the surroundings where someone works or lives",
+     "es": "entorno"
+    },
+    {
+     "w": "talents",
+     "d": "natural abilities or skills",
+     "es": "talentos"
+    },
+    {
+     "w": "flexibility",
+     "d": "the ability to adapt to new conditions",
+     "es": "flexibilidad"
+    },
+    {
+     "w": "atmosphere",
+     "d": "the general mood or feeling of a place",
+     "es": "ambiente"
+    },
+    {
+     "w": "honesty",
+     "d": "the quality of being truthful",
+     "es": "honestidad"
+    },
+    {
+     "w": "identity",
+     "d": "who someone is",
+     "es": "identidad"
+    },
+    {
+     "w": "summary",
+     "d": "a brief statement of main points",
+     "es": "resumen"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does modern professional success require besides technical abilities?",
+     "o": [
+      "Traditional degrees",
+      "Interpersonal abilities",
+      "Strict formal rules"
+     ],
+     "a": 1,
+     "why": "The text states that modern work places high value on interpersonal abilities."
+    },
+    {
+     "q": "Which of the following is mentioned as an important quality today?",
+     "o": [
+      "Empathy",
+      "Financial wealth",
+      "Speed"
+     ],
+     "a": 0,
+     "why": "Empathy is explicitly listed alongside flexibility and emotional intelligence."
+    },
+    {
+     "q": "How do many diverse groups often communicate in the modern workplace?",
+     "o": [
+      "Through digital screens",
+      "Only in large meetings",
+      "Exclusively by mail"
+     ],
+     "a": 0,
+     "why": "The article mentions that work often happens across screens."
+    },
+    {
+     "q": "Who shares the responsibility of developing these human traits?",
+     "o": [
+      "Government leaders",
+      "Schools and companies",
+      "Family members"
+     ],
+     "a": 1,
+     "why": "Paragraph three states that schools and companies share this responsibility."
+    },
+    {
+     "q": "What are modern work standards based on?",
+     "o": [
+      "Trust, respect, and honesty",
+      "Competition and strict limits",
+      "Titles and degrees"
+     ],
+     "a": 0,
+     "why": "The text notes standards become firmly based on mutual trust, respect, and honesty."
+    },
+    {
+     "q": "In the sentence 'The modern work environment places a high value on interpersonal abilities...', what is the grammatical function of 'places'?",
+     "o": [
+      "Main verb in the present simple tense for a singular subject",
+      "Past participle used as an adjective",
+      "Gerund acting as the subject of the clause",
+      "Modal verb expressing obligation"
+     ],
+     "a": 0,
+     "why": "'Places' is the third-person singular present simple verb agreeing with the singular subject 'environment'.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the phrase 'Because many groups are diverse and communicate through digital screens...', what type of dependent clause is 'Because many groups are diverse...'?",
+     "o": [
+      "Relative clause modifying a noun",
+      "Adverbial clause of cause or reason",
+      "Noun clause acting as an object",
+      "Conditional clause expressing a hypothetical"
+     ],
+     "a": 1,
+     "why": "The subordinating conjunction 'because' introduces an adverbial clause that explains the cause or reason for the main clause.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "today": "hoy",
+    "professional": "profesional",
+    "success": "exito",
+    "requires": "requiere",
+    "much": "mucho",
+    "more": "mas",
+    "than": "que",
+    "traditional": "tradicionales",
+    "degrees": "titulos",
+    "or": "o",
+    "technical": "tecnicas",
+    "abilities": "habilidades",
+    "modern": "moderno",
+    "work": "trabajo",
+    "environment": "entorno",
+    "places": "situa",
+    "high": "alto",
+    "value": "valor",
+    "interpersonal": "interpersonales",
+    "such": "tales",
+    "as": "como",
+    "how": "como",
+    "workers": "trabajadores",
+    "speak": "hablan",
+    "listen": "escuchan",
+    "cooperate": "cooperan",
+    "each": "cada",
+    "other": "otro",
+    "text": "texto",
+    "examines": "examina",
+    "communication": "comunicacion",
+    "social": "sociales",
+    "talents": "talentos",
+    "changing": "cambiando",
+    "our": "nuestra",
+    "understanding": "comprension",
+    "true": "verdadero",
+    "important": "importantes",
+    "qualities": "cualidades",
+    "include": "incluyen",
+    "empathy": "empatia",
+    "flexibility": "flexibilidad",
+    "emotional": "emocional",
+    "intelligence": "inteligencia",
+    "traits": "rasgos",
+    "allow": "permiten",
+    "team": "equipo",
+    "members": "miembros",
+    "collaborate": "colaborar",
+    "successfully": "exitosamente",
+    "manage": "manejar",
+    "difficult": "dificiles",
+    "situations": "situaciones",
+    "calmly": "calmamente",
+    "because": "porque",
+    "many": "muchos",
+    "groups": "grupos",
+    "are": "son",
+    "diverse": "diversos",
+    "communicate": "comunican",
+    "through": "a traves",
+    "digital": "digitales",
+    "screens": "pantallas",
+    "behavior": "comportamiento",
+    "must": "debe",
+    "go": "ir",
+    "beyond": "mas alla",
+    "formal": "formales",
+    "rules": "reglas",
+    "it": "ello",
+    "deep": "profunda",
+    "human": "humana",
+    "control": "control",
+    "strong": "fuertes",
+    "personal": "personales",
+    "connections": "conexiones",
+    "furthermore": "ademas",
+    "schools": "escuelas",
+    "companies": "empresas",
+    "share": "comparten",
+    "responsibility": "responsabilidad",
+    "developing": "desarrollar",
+    "they": "ellas",
+    "can": "pueden",
+    "achieve": "lograr",
+    "goal": "meta",
+    "by": "mediante",
+    "providing": "proporcionar",
+    "authentic": "autenticas",
+    "experiences": "experiencias",
+    "supportive": "apoyo",
+    "atmospheres": "atmósferas",
+    "values": "valores",
+    "connect": "conectan",
+    "closely": "cercanamente",
+    "standards": "estandares",
+    "become": "se vuelven",
+    "firmly": "firmemente",
+    "based": "basados",
+    "mutual": "mutua",
+    "trust": "confianza",
+    "respect": "respeto",
+    "honesty": "honestidad",
+    "ultimately": "en ultima instancia",
+    "new": "nueva",
+    "definition": "definicion",
+    "identity": "identidad",
+    "focuses": "se enfoca",
+    "rediscovering": "redescubrir",
+    "heart": "corazon",
+    "make": "hacer",
+    "individuals": "individuos",
+    "teams": "equipos",
+    "truly": "verdaderamente",
+    "effective": "efectivos",
+    "summary": "resumen",
+    "article": "articulo",
+    "published": "publicado"
+   },
+   "sources": [
+    {
+     "title": "Evolved Professionalism: Communication and Soft Skills in the Modern Workplace",
+     "url": "https://doi.org/10.36948/ijfmr.2026.v08i01.64873",
+     "publisher": "International Journal For Multidisciplinary Research",
+     "date": "2026-01-07"
+    }
+   ],
+   "audio": "audio/2026-11-29-soft.mp3"
+  },
   {
    "id": "2026-11-28-logistics",
    "date": "2026-11-28",

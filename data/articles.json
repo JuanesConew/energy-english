@@ -1,6 +1,735 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "articles": [
+  {
+   "id": "2026-11-30-finance",
+   "date": "2026-11-30",
+   "theme": "finance",
+   "group": "Corporate finance",
+   "kind": "news",
+   "title": "US Home Sales Fall to 16-Year Low",
+   "paras": [
+    "Purchasing a house in the United States became much harder recently. Data shows that sales of previously built properties reached their lowest point in sixteen years during October. Fewer people bought homes because borrowing costs increased significantly. High inflation and geopolitical conflicts also made the financial situation worse for everyday buyers.",
+    "Property prices remained high despite the drop in transactions. The typical cost for a home increased a little bit. Different regions experienced various changes, with most areas seeing fewer purchases while one region stayed stable. Experts noted that signed contracts for future purchases also fell to record lows recently.",
+    "Higher borrowing costs are closely linked to decisions made by financial authorities. The central bank raised interest rates to fight rising inflation, which directly affected home loans. Additionally, political events and economic uncertainty created difficult conditions for the housing market just as it entered a slower season.",
+    "This summary of the housing market situation is based on a news report published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "purchasing",
+     "d": "buying something",
+     "es": "comprando"
+    },
+    {
+     "w": "previously",
+     "d": "before now or before a specific time",
+     "es": "previamente"
+    },
+    {
+     "w": "borrowing",
+     "d": "taking and using money that you must repay",
+     "es": "préstamo"
+    },
+    {
+     "w": "costs",
+     "d": "amounts of money needed to pay for something",
+     "es": "costos"
+    },
+    {
+     "w": "conflicts",
+     "d": "serious disagreements or wars",
+     "es": "conflictos"
+    },
+    {
+     "w": "typical",
+     "d": "usual or normal",
+     "es": "típico"
+    },
+    {
+     "w": "stable",
+     "d": "steady and not changing much",
+     "es": "estable"
+    },
+    {
+     "w": "authorities",
+     "d": "people or organizations with official power",
+     "es": "autoridades"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What happened to US home sales in October?",
+     "o": [
+      "They reached a sixteen-year low.",
+      "They increased dramatically.",
+      "They remained completely unchanged."
+     ],
+     "a": 0,
+     "why": "The text states that sales of previously built properties reached their lowest point in sixteen years."
+    },
+    {
+     "q": "Why did fewer people buy homes?",
+     "o": [
+      "Borrowing costs increased significantly.",
+      "There were no houses available.",
+      "The government stopped all sales."
+     ],
+     "a": 0,
+     "why": "The article explains that fewer people bought homes because borrowing costs increased."
+    },
+    {
+     "q": "What happened to property prices despite fewer sales?",
+     "o": [
+      "They dropped to zero.",
+      "They remained high.",
+      "They became unknown."
+     ],
+     "a": 1,
+     "why": "The text mentions that property prices remained high despite the drop in transactions."
+    },
+    {
+     "q": "Why did financial authorities raise interest rates?",
+     "o": [
+      "To fight rising inflation",
+      "To help home buyers",
+      "To stop the elections"
+     ],
+     "a": 0,
+     "why": "The article notes that the central bank raised interest rates to fight rising inflation."
+    },
+    {
+     "q": "Which publisher is the source of the original article?",
+     "o": [
+      "The Guardian",
+      "The New York Times",
+      "BBC News"
+     ],
+     "a": 0,
+     "why": "The last paragraph states that the article is based on a report published by The Guardian."
+    },
+    {
+     "q": "Identify the grammar structure in the sentence: \"Purchasing a house in the United States became much harder recently.\"",
+     "o": [
+      "Passive voice",
+      "Gerund as the subject",
+      "First conditional",
+      "Relative clause"
+     ],
+     "a": 1,
+     "why": "The word 'Purchasing' is a gerund acting as the subject of the sentence.",
+     "t": "grammar"
+    },
+    {
+     "q": "Identify the grammar structure in the phrase: \"properties reached their lowest point\"",
+     "o": [
+      "Comparative adjective",
+      "Superlative adjective",
+      "Modal verb",
+      "Past continuous"
+     ],
+     "a": 1,
+     "why": "The phrase uses 'lowest', which is the superlative form of the adjective 'low'.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "purchasing": "comprando",
+    "house": "casa",
+    "united": "unidos",
+    "states": "estados",
+    "became": "se volvió",
+    "much": "más",
+    "harder": "difícil",
+    "recently": "recientemente",
+    "data": "datos",
+    "shows": "muestra",
+    "sales": "ventas",
+    "previously": "previamente",
+    "built": "construidas",
+    "properties": "propiedades",
+    "reached": "alcanzaron",
+    "lowest": "más bajo",
+    "point": "punto",
+    "sixteen": "dieciséis",
+    "years": "años",
+    "during": "durante",
+    "october": "octubre",
+    "fewer": "menos",
+    "people": "personas",
+    "bought": "compraron",
+    "homes": "hogares",
+    "because": "porque",
+    "borrowing": "préstamo",
+    "costs": "costos",
+    "increased": "aumentaron",
+    "significantly": "significativamente",
+    "high": "alta",
+    "inflation": "inflación",
+    "geopolitical": "geopolíticos",
+    "conflicts": "conflictos",
+    "also": "también",
+    "made": "tomadas",
+    "financial": "financiera",
+    "situation": "situación",
+    "worse": "peor",
+    "everyday": "cotidianos",
+    "buyers": "compradores",
+    "property": "propiedad",
+    "prices": "precios",
+    "remained": "permanecieron",
+    "despite": "a pesar de",
+    "drop": "caída",
+    "transactions": "transacciones",
+    "typical": "típico",
+    "cost": "costo",
+    "home": "vivienda",
+    "little": "poco",
+    "bit": "poco",
+    "different": "diferentes",
+    "regions": "regiones",
+    "experienced": "experimentaron",
+    "various": "varios",
+    "changes": "cambios",
+    "most": "la mayoría",
+    "areas": "áreas",
+    "seeing": "viendo",
+    "purchases": "compras",
+    "while": "mientras",
+    "one": "una",
+    "region": "región",
+    "stayed": "se mantuvo",
+    "stable": "estable",
+    "experts": "expertos",
+    "noted": "señalaron",
+    "signed": "firmados",
+    "contracts": "contratos",
+    "future": "futuras",
+    "fell": "cayeron",
+    "record": "récord",
+    "lows": "mínimos",
+    "higher": "más altos",
+    "closely": "estrechamente",
+    "linked": "vinculados",
+    "decisions": "decisiones",
+    "authorities": "autoridades",
+    "central": "central",
+    "bank": "banco",
+    "raised": "subió",
+    "interest": "interés",
+    "rates": "tasas",
+    "fight": "combatir",
+    "rising": "creciente",
+    "directly": "directamente",
+    "affected": "afectó",
+    "loans": "préstamos",
+    "additionally": "además",
+    "political": "políticos",
+    "events": "eventos",
+    "economic": "económica",
+    "uncertainty": "incertidumbre",
+    "created": "crearon",
+    "difficult": "difíciles",
+    "conditions": "condiciones",
+    "market": "mercado",
+    "just": "justo",
+    "entered": "entró",
+    "slower": "más lento",
+    "season": "temporada",
+    "summary": "resumen",
+    "housing": "vivienda",
+    "based": "basado",
+    "news": "noticias",
+    "report": "informe",
+    "published": "publicado",
+    "guardian": "guardian"
+   },
+   "sources": [
+    {
+     "title": "US home sales hit 16-year low in October amid soaring mortgage rates",
+     "url": "https://www.theguardian.com/business/2026/nov/12/home-sales-october-low",
+     "publisher": "The Guardian",
+     "date": "2026-11-13"
+    }
+   ],
+   "audio": "audio/2026-11-30-finance.mp3"
+  },
+  {
+   "id": "2026-11-30-logistics",
+   "date": "2026-11-30",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "news",
+   "title": "European Gas Prices Rise Rapidly Ahead Of Cold Winter",
+   "paras": [
+    "Gas prices across Europe increased sharply on Monday. This sudden price jump happened because weather forecasts predicted a cold period soon. People are worried about low gas reserves and expensive energy bills for families during the winter months.",
+    "The region faces several supply challenges. Storage tanks are only about sixty-nine percent full, which is much lower than the normal eighty percent average. This shortage is caused by fewer exports from Qatar because of the conflict in the Middle East, plus high energy use for air conditioning during the summer heatwave.",
+    "In the United Kingdom, officials warn that households will face extremely high costs. Regulators might raise the price limit by twenty-six percent, increasing annual bills significantly. Charities report that many families have no money left after years of financial crises and need emergency help urgently.",
+    "This summary text is based on a news article originally published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "surge",
+     "d": "to increase very quickly",
+     "es": "subir rapidamente"
+    },
+    {
+     "w": "forecast",
+     "d": "a prediction about future weather",
+     "es": "pronostico"
+    },
+    {
+     "w": "depleted",
+     "d": "reduced or almost empty",
+     "es": "agotado"
+    },
+    {
+     "w": "benchmark",
+     "d": "a standard used for comparison",
+     "es": "referencia"
+    },
+    {
+     "w": "demand",
+     "d": "the desire of consumers for a product",
+     "es": "demanda"
+    },
+    {
+     "w": "regulator",
+     "d": "an official organization that controls an industry",
+     "es": "regulador"
+    },
+    {
+     "w": "crisis",
+     "d": "a difficult or dangerous situation",
+     "es": "crisis"
+    },
+    {
+     "w": "lifeline",
+     "d": "something vital that saves someone in difficulty",
+     "es": "salvavidas"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why did European gas prices increase on Monday?",
+     "o": [
+      "A warm summer started",
+      "A cold snap was forecast",
+      "New taxes were introduced"
+     ],
+     "a": 1,
+     "why": "The text states that a forecast cold snap fed supply fears."
+    },
+    {
+     "q": "What is the current state of gas storage in Europe?",
+     "o": [
+      "It is completely full",
+      "It is at eighty percent",
+      "It is below the seasonal average"
+     ],
+     "a": 2,
+     "why": "Storage levels are about sixty-nine percent, which is well below the typical eighty percent level."
+    },
+    {
+     "q": "What caused a slowdown in gas exports from Qatar?",
+     "o": [
+      "The war in the Middle East",
+      "A severe storm at sea",
+      "New trade laws"
+     ],
+     "a": 0,
+     "why": "The text mentions a slowdown in exports due to the war in the Middle East."
+    },
+    {
+     "q": "What change might UK regulators announce this week?",
+     "o": [
+      "A price reduction",
+      "A price cap rise of twenty-six percent",
+      "Free energy for everyone"
+     ],
+     "a": 1,
+     "why": "The energy regulator Ofgem is expected to announce a 26 percent rise in its quarterly price cap."
+    },
+    {
+     "q": "Which organization is mentioned as providing emergency help?",
+     "o": [
+      "British Gas",
+      "Citizens Advice",
+      "The BBC"
+     ],
+     "a": 1,
+     "why": "The charity Citizens Advice expects a wave of people seeking emergency help."
+    },
+    {
+     "q": "Which of the following describes the phrase \"Gas prices across Europe increased sharply on Monday\"?",
+     "o": [
+      "It uses the passive voice",
+      "It uses the past simple tense",
+      "It uses the present continuous tense",
+      "It uses a modal verb"
+     ],
+     "a": 1,
+     "why": "The verbs 'increased' and 'happened' are in the past simple tense to describe completed past actions.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence \"Regulators might raise the price limit by twenty-six percent\", what is the function of the modal verb \"might\"?",
+     "o": [
+      "To show obligation",
+      "To express certainty",
+      "To express possibility",
+      "To give permission"
+     ],
+     "a": 2,
+     "why": "The modal verb 'might' expresses that something is possible in the future.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "gas": "gas",
+    "prices": "precios",
+    "across": "en",
+    "europe": "Europa",
+    "increased": "aumentaron",
+    "sharply": "bruscamente",
+    "monday": "el lunes",
+    "sudden": "repentino",
+    "price": "precio",
+    "jump": "salto",
+    "happened": "ocurrio",
+    "because": "porque",
+    "weather": "meteorologico",
+    "forecasts": "pronosticos",
+    "predicted": "predijeron",
+    "cold": "frio",
+    "period": "periodo",
+    "soon": "pronto",
+    "people": "la gente",
+    "worried": "preocupada",
+    "low": "bajos",
+    "reserves": "reservas",
+    "expensive": "caras",
+    "energy": "energia",
+    "bills": "facturas",
+    "families": "familias",
+    "during": "durante",
+    "winter": "invierno",
+    "months": "meses",
+    "region": "region",
+    "faces": "enfrenta",
+    "several": "varios",
+    "supply": "suministro",
+    "challenges": "retos",
+    "storage": "almacenamiento",
+    "tanks": "tanques",
+    "only": "solo",
+    "about": "aproximadamente",
+    "sixty-nine": "sesenta y nueve",
+    "percent": "por ciento",
+    "full": "llenos",
+    "much": "mucho",
+    "lower": "mas bajos",
+    "than": "que",
+    "normal": "normal",
+    "eighty": "ochenta",
+    "average": "promedio",
+    "shortage": "escasez",
+    "caused": "causado",
+    "fewer": "menos",
+    "exports": "exportaciones",
+    "from": "de",
+    "qatar": "Catar",
+    "conflict": "conflicto",
+    "middle": "Medio",
+    "east": "Oriente",
+    "plus": "ademas de",
+    "high": "alto",
+    "use": "uso",
+    "air": "aire",
+    "conditioning": "acondicionado",
+    "summer": "verano",
+    "heatwave": "ola de calor",
+    "united": "Unido",
+    "kingdom": "Reino",
+    "officials": "funcionarios",
+    "warn": "advierten",
+    "households": "hogares",
+    "face": "enfrentaran",
+    "extremely": "extremadamente",
+    "costs": "costes",
+    "regulators": "reguladores",
+    "might": "podrian",
+    "raise": "subir",
+    "limit": "limite",
+    "increasing": "aumentando",
+    "annual": "anuales",
+    "significantly": "significativamente",
+    "charities": "organizaciones beneficas",
+    "report": "informan",
+    "no": "ningun",
+    "money": "dinero",
+    "left": "restante",
+    "after": "despues de",
+    "years": "anos",
+    "financial": "financieras",
+    "crises": "crisis",
+    "need": "necesitan",
+    "emergency": "de emergencia",
+    "help": "ayuda",
+    "urgently": "urgentemente",
+    "summary": "resumen",
+    "text": "texto",
+    "based": "basado",
+    "news": "noticias",
+    "article": "articulo",
+    "originally": "originalmente",
+    "published": "publicado",
+    "guardian": "The Guardian"
+   },
+   "sources": [
+    {
+     "title": "Gas prices in Europe surge as forecast cold snap feeds supply shortage fears",
+     "url": "https://www.theguardian.com/business/2026/nov/23/gas-prices-in-europe-surge-as-forecast-cold-snap-feeds-supply-shortage-fears",
+     "publisher": "The Guardian",
+     "date": "2026-11-23"
+    }
+   ],
+   "audio": "audio/2026-11-30-logistics.mp3"
+  },
+  {
+   "id": "2026-11-30-energy",
+   "date": "2026-11-30",
+   "theme": "energy",
+   "group": "Energy markets and renewables",
+   "kind": "paper",
+   "title": "Renewable Energy Growth Causes Zero Prices in Europe",
+   "paras": [
+    "Renewable energy sources are changing how power systems work in the European Union. When green energy enters the power grid, it interacts with daily pricing systems. This interaction creates unusual and unexpected results in the electricity market. Researchers study these events to understand future energy trends across the continent.",
+    "A specific problem involves electricity prices staying near zero for long periods in south-western Europe. This region uses a mix of power sources similar to future European goals. While cheap energy sounds good, very low prices can threaten electrical stability. Traditional backup power plants reduce their output when prices stay too low, leaving fewer reserves available.",
+    "The study also shows that energy storage systems may not solve this low-price challenge completely. Researchers look at the situation in Spain to guess what might happen next. However, studying the entire power market is very difficult because many different factors influence prices at the same time. Market rules must balance reliable power supplies with lower fossil fuel use and fewer carbon emissions.",
+    "This article is based on a research paper abstract published by EU Energy Markets and Renewable Energy Sources."
+   ],
+   "vocab": [
+    {
+     "w": "grid",
+     "d": "a network for distributing power",
+     "es": "red electrica"
+    },
+    {
+     "w": "green",
+     "d": "friendly to the natural environment",
+     "es": "ecologico"
+    },
+    {
+     "w": "grid",
+     "d": "a network for distributing power",
+     "es": "red"
+    },
+    {
+     "w": "reserve",
+     "d": "an extra supply kept for use",
+     "es": "reserva"
+    },
+    {
+     "w": "storage",
+     "d": "keeping things for future use",
+     "es": "almacenamiento"
+    },
+    {
+     "w": "emission",
+     "d": "releasing gas into the air",
+     "es": "emision"
+    },
+    {
+     "w": "stable",
+     "d": "firm and steady",
+     "es": "estable"
+    },
+    {
+     "w": "trend",
+     "d": "a general direction of change",
+     "es": "tendencia"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What happens when green energy enters the power grid?",
+     "o": [
+      "It creates unexpected market results.",
+      "It immediately stops all carbon emissions.",
+      "It doubles the cost of electricity."
+     ],
+     "a": 0,
+     "why": "The text states that renewable energy creates unexpected and paradoxical consequences in the market."
+    },
+    {
+     "q": "What unusual pricing problem happens in south-western Europe?",
+     "o": [
+      "Prices stay near zero for long periods.",
+      "Prices change every single minute.",
+      "Prices are too high for normal people."
+     ],
+     "a": 0,
+     "why": "The article mentions the long-term maintenance of prices around zero."
+    },
+    {
+     "q": "Why are very low energy prices a potential problem?",
+     "o": [
+      "They threaten electrical stability.",
+      "They make people use too much oil.",
+      "They close down all renewable plants."
+     ],
+     "a": 0,
+     "why": "Low prices reduce disposable power sources used as reserves."
+    },
+    {
+     "q": "Does the study say energy storage is a complete solution?",
+     "o": [
+      "No, it refutes that idea.",
+      "Yes, it solves everything.",
+      "It does not mention storage."
+     ],
+     "a": 0,
+     "why": "The work refutes the most frequently proposed solution based on energy storage."
+    },
+    {
+     "q": "What must the European Union balance?",
+     "o": [
+      "Reliable power with lower fossil fuel use",
+      "Only the cost of daily coal",
+      "Just the needs of factories"
+     ],
+     "a": 0,
+     "why": "The text explains the need for constant electricity supply while reducing fossil fuels."
+    },
+    {
+     "q": "Which sentence structure is used in the phrase 'prices staying near zero'?",
+     "o": [
+      "Present participle clause",
+      "Conditional clause",
+      "Passive voice",
+      "Infinitive phrase"
+     ],
+     "a": 0,
+     "why": "The phrase uses a present participle (-ing) to describe an ongoing state.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence 'Researchers study these events to understand future energy trends', what is the grammatical role of 'to understand'?",
+     "o": [
+      "Infinitive of purpose",
+      "Direct object",
+      "Adjective modifier",
+      "Gerund subject"
+     ],
+     "a": 0,
+     "why": "An infinitive with 'to' expresses the purpose of the action.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "renewable": "renovable",
+    "energy": "energia",
+    "sources": "fuentes",
+    "changing": "cambiando",
+    "power": "energia",
+    "systems": "sistemas",
+    "work": "trabajar",
+    "european": "europeo",
+    "union": "union",
+    "green": "ecologico",
+    "enters": "entra",
+    "grid": "red",
+    "interacts": "interactua",
+    "daily": "diario",
+    "pricing": "precios",
+    "creates": "crea",
+    "inual": "inusual",
+    "unexpected": "inesperado",
+    "results": "resultados",
+    "electricity": "electricidad",
+    "market": "mercado",
+    "researchers": "investigadores",
+    "study": "estudio",
+    "events": "eventos",
+    "understand": "entender",
+    "future": "futuro",
+    "trends": "tendencias",
+    "continent": "continente",
+    "specific": "especifico",
+    "problem": "problema",
+    "involves": "implica",
+    "prices": "precios",
+    "staying": "mantenerse",
+    "near": "cerca",
+    "zero": "cero",
+    "long": "largo",
+    "periods": "periodos",
+    "south-western": "suroccidental",
+    "region": "region",
+    "uses": "utiliza",
+    "mix": "mezcla",
+    "similar": "similar",
+    "goals": "objetivos",
+    "cheap": "barato",
+    "sounds": "suena",
+    "good": "bueno",
+    "threaten": "amenazar",
+    "electrical": "electrico",
+    "stability": "estabilidad",
+    "traditional": "tradicional",
+    "backup": "respaldo",
+    "plants": "centrales",
+    "reduce": "reducen",
+    "output": "produccion",
+    "leaving": "dejando",
+    "fewer": "menos",
+    "reserves": "reservas",
+    "available": "disponibles",
+    "storage": "almacenamiento",
+    "solve": "resolver",
+    "challenge": "desafio",
+    "completely": "completamente",
+    "situation": "situacion",
+    "spain": "espana",
+    "guess": "adivinar",
+    "happen": "suceder",
+    "next": "proximo",
+    "however": "sin embargo",
+    "entire": "entero",
+    "difficult": "dificial",
+    "many": "muchos",
+    "different": "diferentes",
+    "factors": "factores",
+    "influence": "influyen",
+    "same": "mismo",
+    "time": "tiempo",
+    "rules": "reglas",
+    "balance": "equilibrar",
+    "reliable": "confiable",
+    "supplies": "suministros",
+    "lower": "mas bajo",
+    "fossil": "fosil",
+    "fuel": "combustible",
+    "use": "uso",
+    "carbon": "carbono",
+    "emissions": "emisiones",
+    "article": "articulo",
+    "based": "basado",
+    "research": "investigacion",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado"
+   },
+   "sources": [
+    {
+     "title": "EU Energy Markets and Renewable Energy Sources—Are We Waiting for a Crisis?",
+     "url": "https://doi.org/10.3390/en18154201",
+     "publisher": "Energies",
+     "date": "2025-08-07"
+    }
+   ],
+   "audio": "audio/2026-11-30-energy.mp3"
+  },
   {
    "id": "2026-11-29-tech",
    "date": "2026-11-29",

@@ -1,6 +1,786 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "articles": [
+  {
+   "id": "2026-12-03-logistics",
+   "date": "2026-12-03",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "news",
+   "title": "UK Gas Storage Faces Growing Security Risks",
+   "paras": [
+    "The British government recently celebrated the start of production at the Jackdaw gasfield off Scotland. Officials stated that this domestic output will boost energy security during the national transition toward greener energy. However, experts question why the approval process took so long. While long-term plans focus on renewable energy and heat pumps, gas remains vital for electricity generation and home heating during cold winter weather.",
+    "Despite these domestic efforts, experts warn about ongoing risks to national gas supplies. A report from the National Energy System Operator indicates that the country could face supply shortages during cold snaps by the year 2030 if major infrastructure fails. Because the United Kingdom will continue relying on foreign imports, solutions must include better import terminals, continental pipes, or reliable domestic gas storage facilities.",
+    "Meanwhile, major energy companies are planning to close important gas storage sites. Centrica and SSE intend to shut down their major facilities because current market economics no longer guarantee profits. Although the government acknowledges these growing risks and promises to explore commercial support, critics argue that officials are reacting too slowly and risk losing critical infrastructure.",
+    "This summary article is based on a news report published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "transition",
+     "d": "the process of changing from one state to another",
+     "es": "transición"
+    },
+    {
+     "w": "demand",
+     "d": "the desire of consumers for a particular good or service",
+     "es": "demanda"
+    },
+    {
+     "w": "shortages",
+     "d": "a state or situation in which something needed cannot be obtained in enough quantity",
+     "es": "escasez"
+    },
+    {
+     "w": "relying",
+     "d": "depending with full trust or confidence",
+     "es": "dependiendo"
+    },
+    {
+     "w": "facilities",
+     "d": "places or buildings provided for a particular purpose",
+     "es": "instalaciones"
+    },
+    {
+     "w": "profits",
+     "d": "financial gain",
+     "es": "beneficios"
+    },
+    {
+     "w": "acknowledges",
+     "d": "accepts or admits the existence or truth of something",
+     "es": "reconoce"
+    },
+    {
+     "w": "officials",
+     "d": "people holding public office or administrative duties",
+     "es": "funcionarios"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What project recently started production off the coast of Scotland?",
+     "o": [
+      "The Jackdaw gasfield",
+      "The Atwick storage cavern",
+      "The Rough facility"
+     ],
+     "a": 0,
+     "why": "The text mentions the start of production at the Jackdaw gasfield off Scotland."
+    },
+    {
+     "q": "Why do energy companies want to close their storage sites?",
+     "o": [
+      "The government ordered them to close",
+      "Market economics no longer guarantee profits",
+      "They found new oil reserves"
+     ],
+     "a": 1,
+     "why": "The article states that current market economics no longer guarantee profit margins for these firms."
+    },
+    {
+     "q": "By what year does the report warn of potential supply shortages during cold snaps?",
+     "o": [
+      "2025",
+      "2030",
+      "2050"
+     ],
+     "a": 1,
+     "why": "The text warns of shortages during cold snaps by the year 2030."
+    },
+    {
+     "q": "What remains vital for heating and electricity during cold weather?",
+     "o": [
+      "Coal",
+      "Gas",
+      "Nuclear energy"
+     ],
+     "a": 1,
+     "why": "The article notes that gas remains vital for electricity generation and home heating."
+    },
+    {
+     "q": "According to the last paragraph, which publisher published the original article?",
+     "o": [
+      "The Guardian",
+      "BBC News",
+      "Reuters"
+     ],
+     "a": 0,
+     "why": "The final paragraph explicitly states the article is based on a report by The Guardian."
+    },
+    {
+     "q": "In the sentence 'Officials stated that this domestic output will boost energy security...', what is the grammatical function of the clause 'that this domestic output will boost energy security'?",
+     "o": [
+      "Relative clause describing output",
+      "Noun clause acting as the direct object of the verb stated",
+      "Conditional clause showing cause and effect",
+      "Adverbial clause of time"
+     ],
+     "a": 1,
+     "why": "The 'that'-clause acts as a noun clause functioning as the direct object of the reporting verb 'stated'.",
+     "t": "grammar"
+    },
+    {
+     "q": "Consider the phrase 'experts warn about ongoing risks'. What type of verb tense and voice is used here?",
+     "o": [
+      "Present simple tense, active voice",
+      "Present continuous tense, passive voice",
+      "Past simple tense, active voice",
+      "Present perfect tense, passive voice"
+     ],
+     "a": 0,
+     "why": "'Warn' is in the present simple tense, and the subject 'experts' performs the action directly, making it active voice.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "british": "británica",
+    "government": "gobierno",
+    "recently": "recientemente",
+    "celebrated": "celebró",
+    "start": "inicio",
+    "production": "producción",
+    "jackdaw": "jackdaw",
+    "gasfield": "yacimiento de gas",
+    "off": "frente a",
+    "scotland": "escocia",
+    "officials": "funcionarios",
+    "stated": "afirmaron",
+    "domestic": "nacional",
+    "output": "producción",
+    "boost": "impulsar",
+    "energy": "energética",
+    "security": "seguridad",
+    "during": "durante",
+    "national": "nacional",
+    "transition": "transición",
+    "toward": "hacia",
+    "greener": "más ecológica",
+    "however": "sin embargo",
+    "experts": "expertos",
+    "question": "cuestionan",
+    "approval": "aprobación",
+    "process": "proceso",
+    "took": "tardó",
+    "long": "tanto tiempo",
+    "while": "mientras",
+    "long-term": "a largo plazo",
+    "plans": "planes",
+    "focus": "se centran",
+    "renewable": "renovable",
+    "heat": "calor",
+    "pumps": "bombas de",
+    "remains": "sigue siendo",
+    "vital": "vital",
+    "electricity": "electricidad",
+    "generation": "generación",
+    "home": "hogares",
+    "heating": "calefacción",
+    "cold": "frío",
+    "winter": "invierno",
+    "weather": "clima",
+    "despite": "a pesar de",
+    "these": "estos",
+    "efforts": "esfuerzos",
+    "warn": "advierten",
+    "ongoing": "continuos",
+    "risks": "riesgos",
+    "supplies": "suministros",
+    "report": "informe",
+    "system": "sistema",
+    "operator": "operador",
+    "indicates": "indica",
+    "country": "país",
+    "face": "enfrentar",
+    "supply": "de suministro",
+    "shortages": "escasez",
+    "snaps": "olas",
+    "year": "año",
+    "2030": "2030",
+    "major": "importante",
+    "infrastructure": "infraestructura",
+    "fails": "falla",
+    "because": "porque",
+    "united": "unido",
+    "kingdom": "reino",
+    "continue": "continuará",
+    "relying": "dependiendo",
+    "foreign": "extranjeras",
+    "imports": "importaciones",
+    "solutions": "soluciones",
+    "must": "deben",
+    "include": "incluir",
+    "better": "mejores",
+    "terminals": "terminales",
+    "continental": "continentales",
+    "pipes": "tuberías",
+    "reliable": "fiables",
+    "storage": "almacenamiento",
+    "facilities": "instalaciones",
+    "meanwhile": "mientras tanto",
+    "companies": "empresas",
+    "planning": "planean",
+    "close": "cerrar",
+    "important": "importantes",
+    "sites": "sitios",
+    "centrica": "centrica",
+    "sse": "sse",
+    "intend": "pretenden",
+    "shut": "cerrar",
+    "down": "abajo",
+    "their": "sus",
+    "current": "actuales",
+    "market": "mercado",
+    "economics": "condiciones económicas",
+    "no": "ya no",
+    "longer": "más",
+    "guarantee": "garantizan",
+    "profits": "beneficios",
+    "although": "aunque",
+    "acknowledges": "reconoce",
+    "growing": "crecientes",
+    "promises": "promete",
+    "explore": "explorar",
+    "commercial": "comercial",
+    "support": "apoyo",
+    "critics": "críticos",
+    "argue": "argumentan",
+    "reacting": "reaccionando",
+    "slowly": "lentamente",
+    "risk": "arriesgan",
+    "losing": "perder",
+    "critical": "crítica",
+    "summary": "resumen",
+    "article": "artículo",
+    "based": "se basa",
+    "news": "noticia",
+    "published": "publicada",
+    "guardian": "the guardian"
+   },
+   "sources": [
+    {
+     "title": "More gas storage is at risk. What’s the government plan for secure supplies?",
+     "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/nov/18/more-gas-storage-is-at-risk-whats-the-government-plan-for-secure-supplies",
+     "publisher": "The Guardian",
+     "date": "2026-11-18"
+    }
+   ],
+   "audio": "audio/2026-12-03-logistics.mp3"
+  },
+  {
+   "id": "2026-12-03-tech",
+   "date": "2026-12-03",
+   "theme": "tech",
+   "group": "Technology trends",
+   "kind": "paper",
+   "title": "New Technologies and Their Impact on Society",
+   "paras": [
+    "A recent academic paper explores new technologies that are changing our world. These tools include artificial intelligence, which means computer systems that can think and learn like humans, and the Internet of Things, referring to everyday objects connected to the internet. Other major innovations are quantum computing, blockchain, and extended reality.",
+    "The study looks at how these modern systems integrate into important sectors like healthcare, education, and industry. In schools and universities, special tools help students learn better through adaptive systems that adjust to individual needs and immersive tools that create realistic digital environments.",
+    "However, this technological progress brings serious challenges. Experts must deal with moral questions in ethics, protect private data through security measures, and make sure that everyone can use these tools, known as accessibility. The paper ends with advice on how society should adopt technology in a sustainable and human-focused way.",
+    "This short article is based on a research paper abstract about new technologies published by Springer."
+   ],
+   "vocab": [
+    {
+     "w": "academic",
+     "d": "relating to education and study",
+     "es": "académico"
+    },
+    {
+     "w": "innovations",
+     "d": "new ideas or methods",
+     "es": "innovaciones"
+    },
+    {
+     "w": "sector",
+     "d": "an area of activity or industry",
+     "es": "sector"
+    },
+    {
+     "w": "adaptive",
+     "d": "able to change for different situations",
+     "es": "adaptativo"
+    },
+    {
+     "w": "immersive",
+     "d": "surrounding the user in a digital world",
+     "es": "inmersivo"
+    },
+    {
+     "w": "progress",
+     "d": "movement forward or improvement",
+     "es": "progreso"
+    },
+    {
+     "w": "accessibility",
+     "d": "the quality of being easy to reach or use",
+     "es": "accesibilidad"
+    },
+    {
+     "w": "sustainable",
+     "d": "causing little or no damage to the environment",
+     "es": "sostenible"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does artificial intelligence mean in the article?",
+     "o": [
+      "Computer systems that can think and learn",
+      "Everyday objects connected to the internet",
+      "Digital environments for schools"
+     ],
+     "a": 0,
+     "why": "The text defines artificial intelligence as computer systems that can think and learn like humans."
+    },
+    {
+     "q": "Which sector specifically uses adaptive systems to help students?",
+     "o": [
+      "Healthcare",
+      "Education",
+      "Industry"
+     ],
+     "a": 1,
+     "why": "The article states that in schools and universities, special tools help students learn better."
+    },
+    {
+     "q": "What is one of the challenges mentioned regarding new technology?",
+     "o": [
+      "High cost of electricity",
+      "Lack of interest from students",
+      "Moral questions in ethics"
+     ],
+     "a": 2,
+     "why": "The third paragraph notes that experts must deal with moral questions in ethics."
+    },
+    {
+     "q": "How does the paper suggest society should adopt technology?",
+     "o": [
+      "As fast as possible",
+      "In a sustainable and human-focused way",
+      "Only for industrial use"
+     ],
+     "a": 1,
+     "why": "The text concludes with advice on adopting technology in a sustainable and human-focused way."
+    },
+    {
+     "q": "Who published the research paper abstract?",
+     "o": [
+      "Springer",
+      "Oxford",
+      "Cambridge"
+     ],
+     "a": 0,
+     "why": "The final paragraph names Springer as the publisher."
+    },
+    {
+     "t": "grammar",
+     "q": "In the phrase \"computer systems that can think and learn\", what is the grammatical function of the clause \"that can think and learn\"?",
+     "o": [
+      "Adverbial clause of manner",
+      "Defining relative clause",
+      "Noun clause functioning as an object",
+      "Conditional clause"
+     ],
+     "a": 1,
+     "why": "\"That can think and learn\" is a defining relative clause modifying the noun phrase \"computer systems\"."
+    },
+    {
+     "t": "grammar",
+     "q": "In the sentence \"Experts must deal with moral questions\", what is the function of the modal verb \"must\"?",
+     "o": [
+      "To express a strong obligation or necessity",
+      "To talk about a past ability",
+      "To show a polite request",
+      "To describe a future possibility"
+     ],
+     "a": 0,
+     "why": "\"Must\" is a modal verb used to express necessity or strong obligation in the present."
+    }
+   ],
+   "gloss": {
+    "recent": "reciente",
+    "academic": "académico",
+    "paper": "artículo",
+    "explores": "explora",
+    "new": "nuevas",
+    "technologies": "tecnologías",
+    "changing": "cambiando",
+    "world": "mundo",
+    "tools": "herramientas",
+    "include": "incluyen",
+    "artificial": "artificial",
+    "intelligence": "inteligencia",
+    "means": "significa",
+    "computer": "informáticos",
+    "systems": "sistemas",
+    "think": "piensan",
+    "learn": "aprenden",
+    "humans": "humanos",
+    "internet": "internet",
+    "things": "cosas",
+    "referring": "refiriéndose",
+    "everyday": "cotidianos",
+    "objects": "objetos",
+    "connected": "conectados",
+    "major": "principales",
+    "innovations": "innovaciones",
+    "quantum": "cuántica",
+    "computing": "computación",
+    "blockchain": "cadena de bloques",
+    "extended": "extendida",
+    "reality": "realidad",
+    "study": "estudio",
+    "looks": "analiza",
+    "modern": "modernos",
+    "integrate": "se integran",
+    "important": "importantes",
+    "sectors": "sectores",
+    "healthcare": "salud",
+    "education": "educación",
+    "industry": "industria",
+    "schools": "escuelas",
+    "universities": "universidades",
+    "special": "especiales",
+    "help": "ayudan",
+    "students": "estudiantes",
+    "better": "mejor",
+    "through": "a través",
+    "adaptive": "adaptativos",
+    "adjust": "se ajustan",
+    "individual": "individuales",
+    "needs": "necesidades",
+    "immersive": "inmersivos",
+    "create": "crean",
+    "realistic": "realistas",
+    "digital": "digitales",
+    "environments": "entornos",
+    "however": "sin embargo",
+    "technological": "tecnológico",
+    "progress": "progreso",
+    "brings": "trae",
+    "serious": "serios",
+    "challenges": "desafíos",
+    "experts": "expertos",
+    "must": "deben",
+    "deal": "lidiar",
+    "moral": "morales",
+    "questions": "cuestiones",
+    "ethics": "ética",
+    "protect": "proteger",
+    "private": "privados",
+    "data": "datos",
+    "measures": "medidas",
+    "sure": "asegurarse",
+    "everyone": "todos",
+    "use": "usar",
+    "known": "conocida",
+    "accessibility": "accesibilidad",
+    "ends": "termina",
+    "advice": "consejos",
+    "society": "sociedad",
+    "adopt": "adoptar",
+    "sustainable": "sostenible",
+    "human": "humano",
+    "focused": "enfocada",
+    "way": "forma",
+    "short": "corto",
+    "article": "artículo",
+    "based": "basado",
+    "research": "investigación",
+    "abstract": "resumen",
+    "published": "publicado",
+    "springer": "Springer"
+   },
+   "sources": [
+    {
+     "title": "New technologies: emerging trends and societal impact",
+     "url": "https://cyberleninka.ru/article/n/new-technologies-emerging-trends-and-societal-impact",
+     "publisher": "IN SITU",
+     "date": "2026-01-01"
+    }
+   ],
+   "audio": "audio/2026-12-03-tech.mp3"
+  },
+  {
+   "id": "2026-12-03-soft",
+   "date": "2026-12-03",
+   "theme": "soft",
+   "group": "Interpersonal skills",
+   "kind": "paper",
+   "title": "How Organized Sports Help Teenagers Develop Social Skills",
+   "paras": [
+    "Adolescence is a critical life stage where teenagers learn important social abilities and teamwork. These skills help young people build good friendships, do better at school, and enjoy long-term mental wellbeing. Many people believe that organized sports provide a natural environment for youth to practice these behaviors. However, experts note that the real benefits might depend on the specific type of sport, how often teenagers participate, and the quality of their coaches and teammates.",
+    "To understand this connection better, researchers recently studied two hundred forty teenagers between twelve and eighteen years old from various schools and clubs. The study included teenagers who played team sports, teenagers who practiced individual sports, and teenagers who did not play any organized sports at all. The participants answered detailed surveys about their personal sport habits, communication abilities, empathy, conflict management, and leadership qualities.",
+    "The findings revealed that teenagers who played sports scored much higher in social skills than non-participants. Specifically, youth involved in team sports achieved the highest scores, followed by those in individual sports, and finally those who did not play sports. Furthermore, playing sports more frequently, staying in a sport longer, and having supportive coaches and peers strongly predicted better social skills and teamwork.",
+    "In conclusion, participating in organized sports, particularly team-based activities in positive environments, is clearly linked to stronger social skills among adolescents. Improving access to quality sport programs can greatly help young people grow and develop. This article is based on a research paper abstract published in a scientific journal."
+   ],
+   "vocab": [
+    {
+     "w": "adolescence",
+     "d": "the period between childhood and adulthood",
+     "es": "la adolescencia"
+    },
+    {
+     "w": "wellbeing",
+     "d": "the state of being comfortable, healthy, or happy",
+     "es": "el bienestar"
+    },
+    {
+     "w": "environment",
+     "d": "the surroundings or conditions in which a person lives or operates",
+     "es": "el entorno"
+    },
+    {
+     "w": "participants",
+     "d": "people who take part in something",
+     "es": "los participantes"
+    },
+    {
+     "w": "surveys",
+     "d": "questionnaires used to gather information",
+     "es": "las encuestas"
+    },
+    {
+     "w": "empathy",
+     "d": "the ability to understand and share the feelings of others",
+     "es": "la empatia"
+    },
+    {
+     "w": "leadership",
+     "d": "the action of leading a group of people",
+     "es": "el liderazgo"
+    },
+    {
+     "w": "frequently",
+     "d": "regularly or habitually; often",
+     "es": "con frecuencia"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is adolescence described as in the article?",
+     "o": [
+      "A time to learn social abilities and teamwork",
+      "A period focused only on school grades",
+      "An unimportant stage for mental health"
+     ],
+     "a": 0,
+     "why": "The text states that adolescence is a critical life stage where teenagers learn important social abilities."
+    },
+    {
+     "q": "How many teenagers participated in the study?",
+     "o": [
+      "One hundred ten",
+      "Two hundred forty",
+      "Three hundred"
+     ],
+     "a": 1,
+     "why": "The study included 240 teenagers between 12 and 18 years old."
+    },
+    {
+     "q": "Which group achieved the highest scores in social skills?",
+     "o": [
+      "Non-participants",
+      "Individual-sport athletes",
+      "Team-sport athletes"
+     ],
+     "a": 2,
+     "why": "Youth involved in team sports demonstrated the highest outcomes."
+    },
+    {
+     "q": "What factor besides sport type helped predict better social skills?",
+     "o": [
+      "Expensive equipment",
+      "Supportive coaches and peers",
+      "Living in a large city"
+     ],
+     "a": 1,
+     "why": "Having supportive coaches and peers strongly predicted better social skills and teamwork."
+    },
+    {
+     "q": "What does the article suggest about access to sport programs?",
+     "o": [
+      "It should be reduced",
+      "It has no effect on youth",
+      "It can greatly help young people grow"
+     ],
+     "a": 2,
+     "why": "Improving access to quality sport programs can greatly help young people grow and develop."
+    },
+    {
+     "q": "In the sentence 'Adolescence is a critical life stage where teenagers learn important social abilities', what is the grammatical function of 'where'?",
+     "o": [
+      "A relative adverb introducing a clause that describes the place or situation",
+      "A conjunction showing contrast",
+      "A direct object noun",
+      "An auxiliary verb for past tense"
+     ],
+     "a": 0,
+     "why": "'Where' functions as a relative adverb here to modify the noun phrase 'life stage' and introduce a relative clause.",
+     "t": "grammar"
+    },
+    {
+     "q": "Look at the phrase 'participating in organized sports'. What grammatical form is 'participating'?",
+     "o": [
+      "A past participle acting as an adjective",
+      "A gerund acting as the subject of the clause",
+      "A finite verb in the present tense",
+      "An infinitive verb with 'to'"
+     ],
+     "a": 1,
+     "why": "'Participating' is a gerund (an -ing verb form) acting as the head of the subject noun phrase.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "adolescence": "la adolescencia",
+    "critical": "critica",
+    "life": "vida",
+    "stage": "etapa",
+    "where": "donde",
+    "teenagers": "los adolescentes",
+    "learn": "aprenden",
+    "important": "importantes",
+    "social": "sociales",
+    "abilities": "habilidades",
+    "teamwork": "trabajo en equipo",
+    "skills": "habilidades",
+    "help": "ayudan",
+    "young": "jovenes",
+    "people": "personas",
+    "build": "construir",
+    "good": "buenas",
+    "friendships": "amistades",
+    "do": "hacer",
+    "better": "mejor",
+    "school": "escuela",
+    "enjoy": "disfrutar",
+    "long-term": "a largo plazo",
+    "mental": "mental",
+    "wellbeing": "bienestar",
+    "many": "muchas",
+    "believe": "creen",
+    "that": "que",
+    "organized": "organizados",
+    "sports": "deportes",
+    "provide": "proporcionan",
+    "natural": "natural",
+    "environment": "entorno",
+    "youth": "jovenes",
+    "practice": "practicar",
+    "these": "estas",
+    "behaviors": "conductas",
+    "however": "sin embargo",
+    "experts": "expertos",
+    "note": "notan",
+    "real": "reales",
+    "benefits": "beneficios",
+    "might": "podrian",
+    "depend": "depender",
+    "specific": "especifico",
+    "type": "tipo",
+    "sport": "deporte",
+    "how": "como",
+    "often": "a menudo",
+    "participate": "participan",
+    "quality": "calidad",
+    "coaches": "entrenadores",
+    "teammates": "companeros de equipo",
+    "understand": "entender",
+    "connection": "conexion",
+    "recently": "recientemente",
+    "studied": "estudiaron",
+    "two": "dos",
+    "hundred": "ciento",
+    "forty": "cuarenta",
+    "between": "entre",
+    "twelve": "doce",
+    "eighteen": "dieciocho",
+    "years": "anos",
+    "old": "de edad",
+    "various": "varias",
+    "schools": "escuelas",
+    "clubs": "clubes",
+    "study": "estudio",
+    "included": "incluyo",
+    "played": "jugaron",
+    "team": "equipo",
+    "practiced": "practicaron",
+    "individual": "individuales",
+    "did": "hicieron",
+    "not": "no",
+    "play": "jugar",
+    "all": "todo",
+    "participants": "participantes",
+    "answered": "respondieron",
+    "detailed": "detalladas",
+    "surveys": "encuestas",
+    "about": "sobre",
+    "personal": "personales",
+    "habits": "habitos",
+    "communication": "comunicacion",
+    "empathy": "empatia",
+    "conflict": "conflicto",
+    "management": "gestion",
+    "leadership": "liderazgo",
+    "qualities": "cualidades",
+    "findings": "hallazgos",
+    "revealed": "revelaron",
+    "scored": "obtuvieron",
+    "much": "mucho",
+    "higher": "mas altas",
+    "non-participants": "no participantes",
+    "specifically": "especificamente",
+    "involved": "involucrados",
+    "achieved": "lograron",
+    "scores": "puntuaciones",
+    "followed": "seguidos",
+    "those": "aquellos",
+    "finally": "finalmente",
+    "furthermore": "ademas",
+    "frequently": "frecuentemente",
+    "staying": "permaneciendo",
+    "longer": "mas tiempo",
+    "having": "tener",
+    "supportive": "apoyo",
+    "peers": "pares",
+    "strongly": "fuertemente",
+    "predicted": "predijeron",
+    "conclusion": "conclusion",
+    "participating": "participar",
+    "particularly": "particularmente",
+    "team-based": "basados en equipo",
+    "activities": "actividades",
+    "positive": "positivos",
+    "environments": "ambientes",
+    "clearly": "claramente",
+    "linked": "vinculada",
+    "stronger": "mas fuertes",
+    "improving": "mejorar",
+    "access": "acceso",
+    "programmes": "programas",
+    "greatly": "gran medida",
+    "grow": "crecer",
+    "develop": "desarrollarse",
+    "article": "articulo",
+    "based": "basado",
+    "research": "investigacion",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado",
+    "scientific": "cientifica",
+    "journal": "revista"
+   },
+   "sources": [
+    {
+     "title": "The role of sports in building social skills and teamwork among youth",
+     "url": "https://doi.org/10.22271/journalofsport.2025.v10.i2e.3114",
+     "publisher": "International Journal of Physiology Nutrition and Physical Education",
+     "date": "2025-07-01"
+    }
+   ],
+   "audio": "audio/2026-12-03-soft.mp3"
+  },
   {
    "id": "2026-12-02-finance",
    "date": "2026-12-02",

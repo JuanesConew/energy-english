@@ -1,6 +1,726 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "articles": [
+  {
+   "id": "2026-12-04-finance",
+   "date": "2026-12-04",
+   "theme": "finance",
+   "group": "Corporate finance",
+   "kind": "paper",
+   "title": "Corporate Finance in the Digital Economy",
+   "paras": [
+    "Digital technology has greatly changed how businesses handle their money and make financial choices. Modern tools like financial technology, artificial intelligence, big data, and blockchain now affect traditional corporate finance areas. These areas include how companies structure their capital, evaluate investments, manage cash flow, and control risks.",
+    "A recent review looks at eighteen research studies released between 2015 and 2024. This review explores how the digital world impacts corporate finance and overall financial management. By studying these works, the paper points out several important weaknesses in current academic research.",
+    "The review shows that past studies focus too much on financial institutions rather than normal companies. Furthermore, there is little data from developing countries and not enough long-term study on governance and risk. Overall, research remains scattered despite fast technological growth.",
+    "This article is based on this research paper abstract and the publisher or journal information provided in the source study.",
+    "This article is based on this research paper abstract and the publisher or journal."
+   ],
+   "vocab": [
+    {
+     "w": "digital",
+     "d": "relating to computers and the internet",
+     "es": "digital"
+    },
+    {
+     "w": "firms",
+     "d": "business companies",
+     "es": "empresas"
+    },
+    {
+     "w": "financial",
+     "d": "relating to money",
+     "es": "financiero"
+    },
+    {
+     "w": "technology",
+     "d": "advanced scientific tools",
+     "es": "tecnología"
+    },
+    {
+     "w": "review",
+     "d": "a careful examination of studies",
+     "es": "revisión"
+    },
+    {
+     "w": "research",
+     "d": "detailed study of a subject",
+     "es": "investigación"
+    },
+    {
+     "w": "governance",
+     "d": "the way a company is managed",
+     "es": "gobierno corporativo"
+    },
+    {
+     "w": "fragmented",
+     "d": "broken into separate parts",
+     "es": "fragmentado"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What has greatly changed how businesses handle money?",
+     "o": [
+      "Digital technology",
+      "Old banking methods",
+      "Government laws"
+     ],
+     "a": 0,
+     "why": "The text states that digital technology has significantly transformed money management."
+    },
+    {
+     "q": "Which modern tool is mentioned in the article?",
+     "o": [
+      "Typewriters",
+      "Artificial intelligence",
+      "Paper ledgers"
+     ],
+     "a": 1,
+     "why": "Artificial intelligence is listed among the modern digital tools."
+    },
+    {
+     "q": "How many studies did the literature review examine?",
+     "o": [
+      "Eight",
+      "Eighteen",
+      "Eighty"
+     ],
+     "a": 1,
+     "why": "The review analyzed eighteen research studies."
+    },
+    {
+     "q": "What is a major gap found in existing literature?",
+     "o": [
+      "Too much focus on non-financial firms",
+      "Excessive focus on financial institutions",
+      "Too many long-term studies"
+     ],
+     "a": 1,
+     "why": "The text notes an excessive focus on financial institutions."
+    },
+    {
+     "q": "What does the study conclude about current research?",
+     "o": [
+      "It is complete and unified",
+      "It remains fragmented",
+      "It has no future opportunities"
+     ],
+     "a": 1,
+     "why": "The study concludes that research remains fragmented."
+    },
+    {
+     "q": "In the sentence 'Digital technology has greatly changed how businesses handle their money...', what is the grammatical function of 'has changed'?",
+     "o": [
+      "Present simple",
+      "Present perfect",
+      "Past simple",
+      "Future tense"
+     ],
+     "a": 1,
+     "why": "Have/has plus a past participle forms the present perfect tense.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence 'A recent review looks at eighteen research studies...', what type of word is 'recent'?",
+     "o": [
+      "Adverb",
+      "Verb",
+      "Adjective",
+      "Noun"
+     ],
+     "a": 2,
+     "why": "Recent describes the noun review, making it an adjective.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "digital": "digital",
+    "technology": "tecnología",
+    "has": "ha",
+    "greatly": "en gran medida",
+    "changed": "cambiado",
+    "how": "cómo",
+    "businesses": "empresas",
+    "handle": "manejan",
+    "their": "su",
+    "money": "dinero",
+    "make": "toman",
+    "financial": "financieras",
+    "choices": "decisiones",
+    "modern": "modernas",
+    "tools": "herramientas",
+    "like": "como",
+    "artificial": "artificial",
+    "intelligence": "inteligencia",
+    "big": "grandes",
+    "data": "datos",
+    "blockchain": "cadena de bloques",
+    "now": "ahora",
+    "affect": "afectan",
+    "traditional": "tradicionales",
+    "corporate": "corporativas",
+    "areas": "áreas",
+    "include": "incluyen",
+    "companies": "compañías",
+    "structure": "estructuran",
+    "capital": "capital",
+    "evaluate": "evalúan",
+    "investments": "inversiones",
+    "manage": "administran",
+    "cash": "efectivo",
+    "flow": "flujo",
+    "control": "controlan",
+    "risks": "riesgos",
+    "recent": "reciente",
+    "review": "revisión",
+    "looks": "examina",
+    "eighteen": "dieciocho",
+    "research": "investigación",
+    "studies": "estudios",
+    "released": "publicados",
+    "between": "entre",
+    "explores": "explora",
+    "world": "mundo",
+    "impacts": "impacta",
+    "overall": "en general",
+    "management": "gestión",
+    "studying": "estudiando",
+    "these": "estos",
+    "works": "trabajos",
+    "paper": "documento",
+    "points": "señala",
+    "several": "varias",
+    "important": "importantes",
+    "weaknesses": "debilidades",
+    "current": "actual",
+    "academic": "académica",
+    "shows": "muestra",
+    "past": "pasados",
+    "focus": "se centran",
+    "too": "demasiado",
+    "institutions": "instituciones",
+    "rather": "en lugar",
+    "than": "que",
+    "normal": "normales",
+    "furthermore": "además",
+    "little": "poco",
+    "developing": "en desarrollo",
+    "countries": "países",
+    "enough": "suficiente",
+    "long-term": "a largo plazo",
+    "study": "estudio",
+    "governance": "gobierno",
+    "remains": "permanece",
+    "scattered": "dispersa",
+    "despite": "a pesar de",
+    "fast": "rápido",
+    "growth": "crecimiento",
+    "article": "artículo",
+    "based": "basado",
+    "abstract": "resumen",
+    "publisher": "editor",
+    "journal": "revista",
+    "information": "información",
+    "provided": "proporcionada",
+    "source": "fuente"
+   },
+   "sources": [
+    {
+     "title": "Corporate Finance in the Digital Economy",
+     "url": "https://doi.org/10.5281/zenodo.19509347",
+     "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+     "date": "2026-02-28"
+    }
+   ],
+   "audio": "audio/2026-12-04-finance.mp3"
+  },
+  {
+   "id": "2026-12-04-logistics",
+   "date": "2026-12-04",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "paper",
+   "title": "Comparing Indonesian and European Logistics Competency Frameworks",
+   "paras": [
+    "Logistics and supply chain management are changing quickly today. New digital tools, environmental demands, and complex global networks mean that logistics workers need new abilities. This research compares what the Indonesian logistics sector expects with two standards: the national Indonesian framework and the European Logistics Association Qualifications Framework. The goal is to see how well local rules match international needs.",
+    "By studying recent reports from recent years, the findings show big gaps between the standards. Five main skill areas are compared: digital, managerial, technical, social, and green abilities. Modern companies want workers who understand integrated digital systems, data analysis, flexible management, and environmental care. However, the current Indonesian national framework still focuses mostly on traditional manual tasks and basic daily operations.",
+    "To fix these gaps, the study suggests a new combined framework. This model shows how these five skill areas improve worker readiness and employment chances for future digital and green changes. Updating training programs and national rules is very important for improving workforce competitiveness and matching global trends. Later studies should test this model in real workplaces like warehouses and transport services.",
+    "This informative article is based on a research paper abstract about supply chain competencies, published by the journal or research source examining logistics frameworks."
+   ],
+   "vocab": [
+    {
+     "w": "competency",
+     "d": "ability to do something successfully",
+     "es": "competencia"
+    },
+    {
+     "w": "framework",
+     "d": "a basic structure underlying a system",
+     "es": "marco"
+    },
+    {
+     "w": "benchmark",
+     "d": "evaluate something by comparison",
+     "es": "comparar"
+    },
+    {
+     "w": "discrepancy",
+     "d": "a difference between things",
+     "es": "discrepancia"
+    },
+    {
+     "w": "proficiency",
+     "d": "high skill or expertise",
+     "es": "competencia"
+    },
+    {
+     "w": "employability",
+     "d": "having skills needed to get a job",
+     "es": "empleabilidad"
+    },
+    {
+     "w": "agility",
+     "d": "ability to move or function quickly",
+     "es": "agilidad"
+    },
+    {
+     "w": "competitiveness",
+     "d": "ability to compete successfully",
+     "es": "competitividad"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main topic of the research?",
+     "o": [
+      "Comparing logistics competency frameworks",
+      "Building new warehouses in Europe",
+      "Managing global transport services"
+     ],
+     "a": 0,
+     "why": "The text compares Indonesian and European logistics competency frameworks."
+    },
+    {
+     "q": "Which areas show significant discrepancies?",
+     "o": [
+      "Five critical skill domains",
+      "Only financial management",
+      "Warehouse building sizes"
+     ],
+     "a": 0,
+     "why": "The findings reveal big gaps across five critical skill domains."
+    },
+    {
+     "q": "How does the current Indonesian framework (SKKNI) remain?",
+     "o": [
+      "Highly digital and green",
+      "Largely procedural and manual",
+      "Completely outdated and abandoned"
+     ],
+     "a": 1,
+     "why": "The text states that SKKNI remains largely procedural, emphasizing manual tasks."
+    },
+    {
+     "q": "What does the study propose to address the gaps?",
+     "o": [
+      "An Integrated Transversal Skills Framework",
+      "Closing all logistics companies",
+      "Lowering educational standards"
+     ],
+     "a": 0,
+     "why": "The study proposes an Integrated Transversal Skills Framework."
+    },
+    {
+     "q": "What should future research focus on?",
+     "o": [
+      "Empirical validation of the proposed model",
+      "Creating new computer games",
+      "Manufacturing electric cars"
+     ],
+     "a": 0,
+     "why": "Future research should focus on empirical validation of the proposed model."
+    },
+    {
+     "q": "Which grammar structure is used in the phrase 'are changing quickly today'?",
+     "o": [
+      "Present continuous tense",
+      "Simple past tense",
+      "Future perfect tense",
+      "Zero conditional"
+     ],
+     "a": 0,
+     "why": "'Are changing' uses the present continuous tense to describe ongoing trends.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the phrase 'To fix these gaps, the study suggests...', what grammatical role does 'To fix these gaps' play?",
+     "o": [
+      "An infinitive phrase expressing purpose",
+      "A relative clause modifying gaps",
+      "A passive subject",
+      "A comparative adjective"
+     ],
+     "a": 0,
+     "why": "An infinitive phrase starting with 'to' often explains the purpose of an action.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "logistics": "logística",
+    "supply": "cadena",
+    "chain": "suministro",
+    "management": "gestión",
+    "changing": "cambiando",
+    "quickly": "rápidamente",
+    "today": "hoy",
+    "new": "nuevas",
+    "digital": "digitales",
+    "tools": "herramientas",
+    "environmental": "ambiental",
+    "demands": "exigencias",
+    "complex": "complejas",
+    "global": "globales",
+    "networks": "redes",
+    "workers": "trabajadores",
+    "need": "necesitan",
+    "abilities": "habilidades",
+    "research": "estudio",
+    "compares": "compara",
+    "indonesian": "indonesia",
+    "sector": "sector",
+    "expects": "espera",
+    "two": "dos",
+    "standards": "estándares",
+    "national": "nacional",
+    "framework": "marco",
+    "european": "europeo",
+    "association": "asociación",
+    "qualifications": "cualificaciones",
+    "goal": "objetivo",
+    "see": "ver",
+    "well": "bien",
+    "local": "locales",
+    "rules": "reglas",
+    "match": "coinciden",
+    "international": "internacionales",
+    "needs": "necesidades",
+    "studying": "estudiando",
+    "recent": "recientes",
+    "reports": "informes",
+    "years": "años",
+    "findings": "hallazgos",
+    "show": "muestran",
+    "big": "grandes",
+    "gaps": "brechas",
+    "five": "cinco",
+    "main": "principales",
+    "skill": "habilidad",
+    "areas": "áreas",
+    "compared": "comparadas",
+    "modern": "modernas",
+    "companies": "empresas",
+    "want": "quieren",
+    "understand": "entiendan",
+    "integrated": "integrados",
+    "systems": "sistemas",
+    "data": "datos",
+    "analysis": "análisis",
+    "flexible": "flexible",
+    "care": "cuidado",
+    "however": "sin embargo",
+    "current": "actual",
+    "still": "todavía",
+    "focuses": "se enfoca",
+    "mostly": "principalmente",
+    "traditional": "tradicionales",
+    "manual": "manuales",
+    "tasks": "tareas",
+    "basic": "básicas",
+    "daily": "diarias",
+    "operations": "operaciones",
+    "fix": "solucionar",
+    "suggests": "sugiere",
+    "combined": "combinado",
+    "model": "modelo",
+    "shows": "muestra",
+    "improve": "mejoran",
+    "worker": "trabajador",
+    "readiness": "preparación",
+    "employment": "empleo",
+    "chances": "oportunidades",
+    "future": "futuras",
+    "changes": "cambios",
+    "updating": "actualizar",
+    "training": "entrenamiento",
+    "programs": "programas",
+    "very": "muy",
+    "important": "importante",
+    "improving": "mejorar",
+    "workforce": "fuerza laboral",
+    "competitiveness": "competitividad",
+    "matching": "igualar",
+    "trends": "tendencias",
+    "later": "posteriores",
+    "studies": "estudios",
+    "test": "probar",
+    "real": "reales",
+    "workplaces": "lugares de trabajo",
+    "warehouses": "almacenes",
+    "transport": "transporte",
+    "services": "servicios",
+    "informative": "informativo",
+    "article": "artículo",
+    "based": "basado",
+    "paper": "documento",
+    "abstract": "resumen",
+    "competencies": "competencias",
+    "published": "publicado",
+    "journal": "revista",
+    "source": "fuente",
+    "examining": "examinando"
+   },
+   "sources": [
+    {
+     "title": "Comparison of Indonesian and European Logistics Competency Frameworks in Supply Chain",
+     "url": "https://doi.org/10.47198/jnaker.v21i1.703",
+     "publisher": "Jurnal Ketenagakerjaan",
+     "date": "2026-05-05"
+    }
+   ],
+   "audio": "audio/2026-12-04-logistics.mp3"
+  },
+  {
+   "id": "2026-12-04-energy",
+   "date": "2026-12-04",
+   "theme": "energy",
+   "group": "Energy markets and renewables",
+   "kind": "paper",
+   "title": "Studying Ideology and Facts in Global Renewable Energy",
+   "paras": [
+    "This article explores how ideas and real data connect when studying global renewable energy markets. Researchers look at different views on what ideology means and how it affects scientific work. Ideology means a set of beliefs or political goals that shape how people see the world.",
+    "The author explains that every researcher must accept their own goals are influenced by beliefs. This is seen clearly in Europe, where green energy policies and climate stories drive market growth. Economic science now mixes closely with these ideological topics through specific energy transition models.",
+    "To study these markets well, experts suggest using an interdisciplinary approach. This means combining methods that look at both hard facts and underlying beliefs together. By doing this, scientists can create better tools to solve complex problems and test their ideas accurately.",
+    "This short article is based on a research paper abstract published by Atlantis Press."
+   ],
+   "vocab": [
+    {
+     "w": "ideology",
+     "d": "a system of ideas and ideals",
+     "es": "ideología"
+    },
+    {
+     "w": "factual",
+     "d": "based on facts",
+     "es": "basado en hechos"
+    },
+    {
+     "w": "market",
+     "d": "an area for buying and selling goods",
+     "es": "mercado"
+    },
+    {
+     "w": "researcher",
+     "d": "someone who studies a subject carefully",
+     "es": "investigador"
+    },
+    {
+     "w": "transition",
+     "d": "the process of changing from one state to another",
+     "es": "transición"
+    },
+    {
+     "w": "interdisciplinary",
+     "d": "combining different subjects of study",
+     "es": "interdisciplinario"
+    },
+    {
+     "w": "approach",
+     "d": "a way of dealing with a situation",
+     "es": "enfoque"
+    },
+    {
+     "w": "hypothesis",
+     "d": "a proposed explanation made on limited evidence",
+     "es": "hipótesis"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does the article examine?",
+     "o": [
+      "Only renewable energy prices",
+      "The connection between ideology and facts in energy research",
+      "The history of European politics"
+     ],
+     "a": 1,
+     "why": "The text states the study explores how ideas and real data connect in energy markets."
+    },
+    {
+     "q": "What role does the researcher have according to the text?",
+     "o": [
+      "To ignore personal goals",
+      "To accept that beliefs influence goal-setting",
+      "To avoid studying European markets"
+     ],
+     "a": 1,
+     "why": "Researchers must accept that their goals are influenced by beliefs."
+    },
+    {
+     "q": "Where are green energy policies driving market growth strongly?",
+     "o": [
+      "In Asia",
+      "In America",
+      "In Europe"
+     ],
+     "a": 2,
+     "why": "The text mentions this is seen clearly in Europe."
+    },
+    {
+     "q": "What kind of approach does the author suggest for studying these markets?",
+     "o": [
+      "An interdisciplinary approach combining facts and beliefs",
+      "A purely financial approach",
+      "A strictly historical method"
+     ],
+     "a": 0,
+     "why": "Experts suggest an interdisciplinary approach combining facts and beliefs."
+    },
+    {
+     "q": "Who published the original research paper abstract?",
+     "o": [
+      "Elsevier",
+      "Atlantis Press",
+      "Springer"
+     ],
+     "a": 1,
+     "why": "The final paragraph states the publisher is Atlantis Press."
+    },
+    {
+     "q": "In the sentence 'Researchers look at different views on what ideology means and how it affects scientific work,' what is the grammatical function of the underlined phrase 'how it affects scientific work'?",
+     "o": [
+      "Adjective clause modifying views",
+      "Noun clause acting as the object of a preposition",
+      "Relative clause modifying ideology",
+      "Adverbial clause of time"
+     ],
+     "a": 1,
+     "why": "The phrase follows the preposition 'on' and acts as a noun clause functioning as its object.",
+     "t": "grammar"
+    },
+    {
+     "q": "Consider the sentence: 'To study these markets well, experts suggest using an interdisciplinary approach.' What is the grammatical role of 'using'?",
+     "o": [
+      "A present participle acting as an adjective",
+      "A gerund acting as the direct object of suggest",
+      "An infinitive marker",
+      "An adverb modifying suggest"
+     ],
+     "a": 1,
+     "why": "The verb 'suggest' is followed by a gerund ('using') as its direct object.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "article": "artículo",
+    "explores": "explora",
+    "ideas": "ideas",
+    "real": "real",
+    "data": "datos",
+    "connect": "conectan",
+    "global": "global",
+    "renewable": "renovable",
+    "energy": "energía",
+    "markets": "mercados",
+    "researchers": "investigadores",
+    "look": "miran",
+    "different": "diferentes",
+    "views": "puntos de vista",
+    "ideology": "ideología",
+    "means": "significa",
+    "affects": "afecta",
+    "scientific": "científico",
+    "work": "trabajo",
+    "set": "conjunto",
+    "beliefs": "creencias",
+    "political": "políticos",
+    "goals": "objetivos",
+    "shape": "forman",
+    "people": "gente",
+    "see": "ven",
+    "world": "mundo",
+    "author": "autor",
+    "explains": "explica",
+    "every": "cada",
+    "must": "debe",
+    "accept": "aceptar",
+    "own": "propios",
+    "influenced": "influenciados",
+    "seen": "visto",
+    "clearly": "claramente",
+    "europe": "Europa",
+    "green": "verde",
+    "policies": "políticas",
+    "climate": "climático",
+    "stories": "historias",
+    "drive": "impulsan",
+    "market": "mercado",
+    "growth": "crecimiento",
+    "economic": "económico",
+    "science": "ciencia",
+    "now": "ahora",
+    "mixes": "se mezcla",
+    "closely": "estrechamente",
+    "these": "estos",
+    "ideological": "ideológicos",
+    "topics": "temas",
+    "through": "a través de",
+    "specific": "específicos",
+    "transition": "transición",
+    "models": "modelos",
+    "study": "estudiar",
+    "well": "bien",
+    "experts": "expertos",
+    "suggest": "sugieren",
+    "using": "usar",
+    "interdisciplinary": "interdisciplinario",
+    "approach": "enfoque",
+    "combining": "combinar",
+    "methods": "métodos",
+    "hard": "duros",
+    "facts": "hechos",
+    "underlying": "subyacentes",
+    "together": "juntos",
+    "doing": "haciendo",
+    "this": "esto",
+    "scientists": "científicos",
+    "can": "pueden",
+    "create": "crear",
+    "better": "mejores",
+    "tools": "herramientas",
+    "solve": "resolver",
+    "complex": "complejos",
+    "problems": "problemas",
+    "test": "probar",
+    "accurately": "con precisión",
+    "short": "corto",
+    "based": "basado",
+    "research": "investigación",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado",
+    "atlantis": "Atlantis",
+    "press": "Press"
+   },
+   "sources": [
+    {
+     "title": "IDEOLOGY AND FACTS IN THE METHODOLOGY OF RESEARCHING THE PROBLEMS OF DEVELOPMENT OF GLOBAL RENEWABLE ENERGY MARKETS",
+     "url": "https://doi.org/10.36871/ek.up.p.r.2026.07.07.010",
+     "publisher": "EKONOMIKA I UPRAVLENIE PROBLEMY RESHENIYA",
+     "date": "2026-01-01"
+    }
+   ],
+   "audio": "audio/2026-12-04-energy.mp3"
+  },
   {
    "id": "2026-12-03-logistics",
    "date": "2026-12-03",
@@ -10271,357 +10991,6 @@
     }
    ],
    "audio": "audio/2026-11-21-energy.mp3"
-  },
-  {
-   "id": "2026-11-20-soft",
-   "date": "2026-11-20",
-   "theme": "soft",
-   "group": "Interpersonal skills",
-   "kind": "paper",
-   "title": "Learning Communication Skills in Technical English",
-   "paras": [
-    "Modern engineering and technical jobs require more than just technical knowledge. Workers must also communicate very well. Technical English education helps professionals build these important skills for today's workplaces.",
-    "This study looks at what workers need to communicate well. This includes writing professional emails, creating clear reports, giving presentations, and using the right technical words. It also explores teaching methods like project-based learning to connect school lessons with real job duties.",
-    "The research shows that real-world tasks and teamwork help students improve their problem-solving and language abilities. Schools should match their classes with actual job practices so students are ready for employment.",
-    "This short learning article is based on a research paper abstract about technical English education. The original text discusses how to develop workplace communication skills."
-   ],
-   "vocab": [
-    {
-     "w": "skills",
-     "d": "abilities to do something well",
-     "es": "habilidades"
-    },
-    {
-     "w": "workplace",
-     "d": "the place where people work",
-     "es": "lugar de trabajo"
-    },
-    {
-     "w": "reports",
-     "d": "written documents with information",
-     "es": "informes"
-    },
-    {
-     "w": "presentations",
-     "d": "talks given to an audience",
-     "es": "presentaciones"
-    },
-    {
-     "w": "tasks",
-     "d": "pieces of work to do",
-     "es": "tareas"
-    },
-    {
-     "w": "teamwork",
-     "d": "working together with others",
-     "es": "trabajo en equipo"
-    },
-    {
-     "w": "curricula",
-     "d": "the subjects comprising a course of study",
-     "es": "planes de estudio"
-    },
-    {
-     "w": "employment",
-     "d": "having a paid job",
-     "es": "empleo"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What do modern technical jobs require besides technical knowledge?",
-     "o": [
-      "Good communication skills",
-      "Advanced computer programming",
-      "Financial management"
-     ],
-     "a": 0,
-     "why": "The text states that technical knowledge alone is not enough and workers need effective communication skills."
-    },
-    {
-     "q": "Which of the following is part of workplace communication requirements?",
-     "o": [
-      "Creative fiction writing",
-      "Professional emails and reports",
-      "Historical research"
-     ],
-     "a": 1,
-     "why": "The article mentions professional emails, reports, and presentations as communication needs."
-    },
-    {
-     "q": "How does project-based learning help students?",
-     "o": [
-      "It connects school lessons with real job duties.",
-      "It helps them pass history exams.",
-      "It teaches them foreign languages."
-     ],
-     "a": 0,
-     "why": "The text notes that project-based learning connects classroom learning with professional requirements."
-    },
-    {
-     "q": "What do authentic technical tasks help strengthen?",
-     "o": [
-      "Only grammar rules",
-      "Problem-solving and teamwork",
-      "Physical strength"
-     ],
-     "a": 1,
-     "why": "The research indicates that real tasks strengthen professional communication, problem-solving, and teamwork."
-    },
-    {
-     "q": "What should schools align their curricula with?",
-     "o": [
-      "Actual workplace practices",
-      "Old historical methods",
-      "Popular movie themes"
-     ],
-     "a": 0,
-     "why": "The text highlights the importance of aligning curricula with actual workplace communication practices."
-    }
-   ],
-   "sources": [
-    {
-     "title": "Developing Workplace Communication Skills Through Technical English Education",
-     "url": "https://doi.org/10.69968/ijisem.2026v5i1260-265",
-     "publisher": "International Journal of Innovations in Science Engineering and Management.",
-     "date": "2026-03-12"
-    }
-   ],
-   "audio": "audio/2026-11-20-soft.mp3"
-  },
-  {
-   "id": "2026-11-20-energy",
-   "date": "2026-11-20",
-   "theme": "energy",
-   "group": "Energy markets and renewables",
-   "kind": "paper",
-   "title": "Fiscal Regulation and Renewable Energy in Ukraine",
-   "paras": [
-    "The global energy sector is changing rapidly. Countries are moving toward sustainable development models. Because of this shift, renewable energy sources play a major role in modern energy systems. Government policy is very important for this process. Fiscal regulation, which involves taxes and public spending, serves as a key tool for governments to influence the market.",
-    "Ukraine faces severe wartime challenges and damaged energy infrastructure. These problems increase risks for the country. Therefore, developing alternative energy is vital for national energy security. However, the success of the renewable energy market depends heavily on effective state support and financial rules. Researchers studied how fiscal regulation helps form this market and how to improve government policies during difficult economic times.",
-    "Experts analyzed market trends between 2018 and 2021. During these years, Ukraine saw fast growth in renewable energy capacity. This growth happened mainly because of helpful government tools, especially a special payment system called a feed-in tariff. Other important tools include tax breaks, budget support, auctions, and green finance. These incentives improve the investment environment and encourage economic activity in the clean energy sector.",
-    "In conclusion, proper financial rules are essential for building a strong renewable energy market and attracting investors in Ukraine. To improve future policies, the government must combine various tax, budget, and financial tools. This article is based on a research paper abstract published in the study titled The role of fiscal regulation in the transformation of the renewable energy market in Ukraine."
-   ],
-   "vocab": [
-    {
-     "w": "fiscal",
-     "d": "relating to government revenue, taxes, and public money",
-     "es": "fiscal"
-    },
-    {
-     "w": "renewable",
-     "d": "energy that comes from natural sources that do not run out",
-     "es": "renovable"
-    },
-    {
-     "w": "infrastructure",
-     "d": "basic physical systems of a country like roads and power grids",
-     "es": "infraestructura"
-    },
-    {
-     "w": "security",
-     "d": "the state of being safe from danger or threats",
-     "es": "seguridad"
-    },
-    {
-     "w": "tariff",
-     "d": "a fixed rate or price established for a service",
-     "es": "tarifa"
-    },
-    {
-     "w": "incentive",
-     "d": "something that encourages a person to do something",
-     "es": "incentivo"
-    },
-    {
-     "w": "investment",
-     "d": "putting money into financial schemes or property to make a profit",
-     "es": "inversion"
-    },
-    {
-     "w": "sustainable",
-     "d": "causing little or no damage to the environment and able to continue for a long time",
-     "es": "sostenible"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is the main topic of the article?",
-     "o": [
-      "Agricultural growth in Ukraine",
-      "Fiscal regulation and renewable energy in Ukraine",
-      "Traditional coal mining methods"
-     ],
-     "a": 1,
-     "why": "The text explains how government financial rules help shape the renewable energy market in Ukraine."
-    },
-    {
-     "q": "Why is alternative energy important for Ukraine right now?",
-     "o": [
-      "To reduce traffic",
-      "To strengthen national energy security during wartime",
-      "To lower the cost of imported food"
-     ],
-     "a": 1,
-     "why": "The text states that alternative energy helps secure the country against wartime challenges and damaged infrastructure."
-    },
-    {
-     "q": "Which tool helped renewable energy capacity grow rapidly between 2018 and 2021?",
-     "o": [
-      "The feed-in tariff mechanism",
-      "Mandatory military service",
-      "Free public transport"
-     ],
-     "a": 0,
-     "why": "The research notes that growth was largely due to stimulating fiscal instruments like the feed-in tariff."
-    },
-    {
-     "q": "What do fiscal instruments include according to the text?",
-     "o": [
-      "Tax incentives and budgetary support",
-      "Only foreign military aid",
-      "Strict daily electricity limits"
-     ],
-     "a": 0,
-     "why": "The text mentions tax incentives, budgetary support, auctions, and green financing."
-    },
-    {
-     "q": "What must the government combine to improve future policy?",
-     "o": [
-      "Tax, budgetary, and financial instruments",
-      "Only private loans and donations",
-      "Foreign laws and local traditions"
-     ],
-     "a": 0,
-     "why": "The conclusion states that policy improvement requires a comprehensive combination of tax, budgetary, and financial instruments."
-    }
-   ],
-   "sources": [
-    {
-     "title": "The role of fiscal regulation in the transformation of the renewable energy market in Ukraine",
-     "url": "https://doi.org/10.33763/finukr2026.03.007",
-     "publisher": "Fìnansi Ukraïni",
-     "date": "2026-03-31"
-    }
-   ],
-   "audio": "audio/2026-11-20-energy.mp3"
-  },
-  {
-   "id": "2026-11-20-finance",
-   "date": "2026-11-20",
-   "theme": "finance",
-   "group": "Corporate finance",
-   "kind": "news",
-   "title": "Public Debate on Government Investment and Reader Letters",
-   "paras": [
-    "A reader recently suggested that the government should buy company shares instead of giving financial support to a major jet project. This investment approach could help the public receive a portion of future earnings and eventually lead to reduced taxes for citizens.",
-    "Other published letters discussed different topics from recent news reports. One person joked about unconventional measurements for large land areas, while another mentioned historical medical research regarding iron deficiency signs visible in human eyes.",
-    "Additional readers shared humorous or critical views on public transportation fines, train announcements, and political advertisements delivered to private homes as printed newspapers.",
-    "Finally, this reading practice text is based on a news article from the Guardian newspaper letters section, which allows readers to share opinions on daily news."
-   ],
-   "vocab": [
-    {
-     "w": "subsidy",
-     "d": "money given by the government to help an industry",
-     "es": "subsidio"
-    },
-    {
-     "w": "taxpayer",
-     "d": "a person who pays taxes to the government",
-     "es": "contribuyente"
-    },
-    {
-     "w": "profit",
-     "d": "financial gain or money made in business",
-     "es": "ganancia"
-    },
-    {
-     "w": "estate",
-     "d": "a large area of land owned by someone",
-     "es": "finca"
-    },
-    {
-     "w": "deficiency",
-     "d": "a lack of something necessary",
-     "es": "deficiencia"
-    },
-    {
-     "w": "fine",
-     "d": "money paid as a punishment for a rule violation",
-     "es": "multa"
-    },
-    {
-     "w": "announcement",
-     "d": "a public or official statement",
-     "es": "anuncio"
-    },
-    {
-     "w": "publisher",
-     "d": "a company that prepares and issues news or books",
-     "es": "editorial"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What did a reader suggest the government should do with a large sum of money?",
-     "o": [
-      "Give it as a subsidy to Rolls-Royce",
-      "Invest in shares of the company",
-      "Spend it all on public transport fines"
-     ],
-     "a": 1,
-     "why": "The text states the reader suggested investing in shares to get a share of prospective profits."
-    },
-    {
-     "q": "What potential benefit did the writer mention for taxpayers?",
-     "o": [
-      "Free airplane tickets",
-      "Lower taxes in the long run",
-      "Better public transportation"
-     ],
-     "a": 1,
-     "why": "Investing in shares could lead to paying lower taxes in the long run."
-    },
-    {
-     "q": "What medical topic did one of the letters discuss?",
-     "o": [
-      "Iron deficiency signs",
-      "New treatments for eye diseases",
-      "The history of medical journals"
-     ],
-     "a": 0,
-     "why": "A letter mentioned classic research on iron deficiency and features seen in the eyes."
-    },
-    {
-     "q": "What did readers complain about regarding public transport?",
-     "o": [
-      "High ticket prices",
-      "Announcements and music",
-      "Delayed trains"
-     ],
-     "a": 1,
-     "why": "Readers discussed fines for playing music and irritating train announcements."
-    },
-    {
-     "q": "Which publisher is this article based on?",
-     "o": [
-      "The Guardian",
-      "The Lancet",
-      "BBC News"
-     ],
-     "a": 0,
-     "why": "The text states it is based on a news article from the Guardian."
-    }
-   ],
-   "sources": [
-    {
-     "title": "Give us all a share of  Rolls-Royce’s profits | Brief letters",
-     "url": "https://www.theguardian.com/business/2026/nov/03/give-us-all-a-share-of-rolls-royce-profits",
-     "publisher": "The Guardian",
-     "date": "2026-11-03"
-    }
-   ],
-   "audio": "audio/2026-11-20-finance.mp3"
   }
  ]
 }

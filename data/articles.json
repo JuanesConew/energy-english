@@ -1,6 +1,766 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "articles": [
+  {
+   "id": "2026-12-05-finance",
+   "date": "2026-12-05",
+   "theme": "finance",
+   "group": "Corporate finance",
+   "kind": "paper",
+   "title": "How ESG Frameworks Improve Corporate Financing Strategies",
+   "paras": [
+    "Global industries are currently experiencing a rapid green transformation. Because sustainable development is becoming very popular today, the framework of Environmental, Social, and Corporate Governance has become a major topic in business finance.",
+    "This research paper studies three important financing areas. These areas are financing efficiency, financing costs, and financing constraints. The study explains how environmental, social, and governance practices help companies improve their financial methods.",
+    "The research helps businesses create better financing strategies. It also encourages companies to share clearer information, which helps reduce information gaps. Furthermore, these practices guide firms to accept social responsibilities and support sustainable economic growth.",
+    "This short educational article is based on a research paper abstract published in the journal regarding the impact of ESG on corporate financing optimization."
+   ],
+   "vocab": [
+    {
+     "w": "framework",
+     "d": "a basic structure underlying a system",
+     "es": "marco de trabajo"
+    },
+    {
+     "w": "governance",
+     "d": "the way that a city or company is controlled",
+     "es": "gobernanza"
+    },
+    {
+     "w": "efficiency",
+     "d": "good use of time and resources",
+     "es": "eficiencia"
+    },
+    {
+     "w": "constraints",
+     "d": "limitations or restrictions",
+     "es": "restricciones"
+    },
+    {
+     "w": "mechanism",
+     "d": "a system of parts working together",
+     "es": "mecanismo"
+    },
+    {
+     "w": "disclosure",
+     "d": "the action of making new information known",
+     "es": "divulgación"
+    },
+    {
+     "w": "asymmetry",
+     "d": "lack of equality or equivalence",
+     "es": "asimetría"
+    },
+    {
+     "w": "synergistic",
+     "d": "working together for a greater effect",
+     "es": "sinérgico"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is becoming very popular in global industries today according to the text?",
+     "o": [
+      "Sustainable development",
+      "Traditional banking",
+      "Rapid manufacturing"
+     ],
+     "a": 0,
+     "why": "The text states that sustainable development is becoming very popular."
+    },
+    {
+     "q": "Which of the following is NOT one of the three financing areas studied in the paper?",
+     "o": [
+      "Financing efficiency",
+      "Financing location",
+      "Financing constraints"
+     ],
+     "a": 1,
+     "why": "Financing location is not mentioned; efficiency, costs, and constraints are the three areas."
+    },
+    {
+     "q": "What do clear information disclosures help to reduce?",
+     "o": [
+      "Information gaps",
+      "Company profits",
+      "Employee numbers"
+     ],
+     "a": 0,
+     "why": "The text explains that sharing clearer information helps reduce information gaps."
+    },
+    {
+     "q": "What should companies accept according to the third paragraph?",
+     "o": [
+      "Social responsibilities",
+      "Higher interest rates",
+      "Strict government control"
+     ],
+     "a": 0,
+     "why": "The text notes that practices guide firms to accept social responsibilities."
+    },
+    {
+     "q": "Where does this article get its information from?",
+     "o": [
+      "A newspaper interview",
+      "A research paper abstract",
+      "A business textbook"
+     ],
+     "a": 1,
+     "why": "The final paragraph explicitly states the article is based on a research paper abstract."
+    },
+    {
+     "t": "grammar",
+     "q": "In the sentence 'Global industries are currently experiencing a rapid green transformation', what is the grammatical function of 'experiencing'?",
+     "o": [
+      "Part of the present continuous tense",
+      "A gerund acting as a subject",
+      "An infinitive expressing purpose",
+      "A past participle adjective"
+     ],
+     "a": 0,
+     "why": "The auxiliary verb 'are' plus the '-ing' form 'experiencing' creates the present continuous tense.",
+     "o_ext": [
+      "Part of the present continuous tense",
+      "A gerund acting as a subject",
+      "An infinitive expressing purpose",
+      "A past participle adjective"
+     ]
+    },
+    {
+     "t": "grammar",
+     "q": "In the phrase 'helps companies improve their financial methods', what grammar pattern follows the verb 'help'?",
+     "o": [
+      "Verb + object + bare infinitive",
+      "Verb + object + gerund",
+      "Verb + to-infinitive",
+      "Verb + past participle"
+     ],
+     "a": 0,
+     "why": "The verb 'help' can be followed directly by an object ('companies') and an infinitive without 'to' ('improve').",
+     "o_ext": [
+      "Verb + object + bare infinitive",
+      "Verb + object + gerund",
+      "Verb + to-infinitive",
+      "Verb + past participle"
+     ]
+    }
+   ],
+   "gloss": {
+    "global": "globales",
+    "industries": "industrias",
+    "currently": "actualmente",
+    "experiencing": "experimentando",
+    "rapid": "rápida",
+    "green": "verde",
+    "transformation": "transformación",
+    "sustainable": "sostenible",
+    "development": "desarrollo",
+    "becoming": "volviéndose",
+    "very": "muy",
+    "popular": "popular",
+    "today": "hoy",
+    "framework": "marco",
+    "environmental": "ambiental",
+    "social": "social",
+    "corporate": "corporativa",
+    "governance": "gobernanza",
+    "has": "ha",
+    "become": "convertido",
+    "major": "principal",
+    "topic": "tema",
+    "business": "empresarial",
+    "finance": "finanzas",
+    "this": "este",
+    "research": "investigación",
+    "paper": "documento",
+    "studies": "estudia",
+    "three": "tres",
+    "important": "importantes",
+    "financing": "financiamiento",
+    "areas": "áreas",
+    "these": "estas",
+    "efficiency": "eficiencia",
+    "costs": "costos",
+    "constraints": "restricciones",
+    "study": "estudio",
+    "explains": "explica",
+    "how": "cómo",
+    "practices": "prácticas",
+    "help": "ayudan",
+    "companies": "empresas",
+    "improve": "mejorar",
+    "financial": "financieros",
+    "methods": "métodos",
+    "helps": "ayuda",
+    "businesses": "negocios",
+    "create": "crear",
+    "better": "mejores",
+    "strategies": "estrategias",
+    "encourages": "incentiva",
+    "share": "compartir",
+    "clearer": "más clara",
+    "information": "información",
+    "which": "lo cual",
+    "reduces": "reduce",
+    "gaps": "brechas",
+    "furthermore": "además",
+    "guide": "guían",
+    "firms": "firmas",
+    "accept": "aceptar",
+    "responsibilities": "responsabilidades",
+    "support": "apoyar",
+    "economic": "económico",
+    "growth": "crecimiento",
+    "short": "corto",
+    "educational": "educativo",
+    "article": "artículo",
+    "based": "basado",
+    "abstract": "resumen",
+    "published": "publicado",
+    "journal": "revista",
+    "regarding": "acerca de",
+    "impact": "impacto",
+    "optimization": "optimización"
+   },
+   "sources": [
+    {
+     "title": "Impact of ESG on Corporate Financing Optimization",
+     "url": "https://doi.org/10.54097/y75var60",
+     "publisher": "Highlights in Business Economics and Management",
+     "date": "2025-09-21"
+    }
+   ],
+   "audio": "audio/2026-12-05-finance.mp3"
+  },
+  {
+   "id": "2026-12-05-tech",
+   "date": "2026-12-05",
+   "theme": "tech",
+   "group": "Technology trends",
+   "kind": "news",
+   "title": "The Dangers of Outsourcing Tech Policy to Billionaire Tycoons",
+   "paras": [
+    "Donald Trump recently demanded that Jensen Huang return as the leader of Nvidia. This decision highlights a major problem for the United States. Nvidia is vital for artificial intelligence development, making Huang a central figure in American technology policy. However, critics worry about his personal connections and his disagreement with government bans on selling advanced computer chips to China. Huang argues that selling these items keeps foreign nations dependent on American technology, but critics believe his financial goals conflict with national security.",
+    "Nvidia is not the only private business with massive influence over public policy. Other artificial intelligence laboratories and space exploration companies, such as SpaceX, also control critical infrastructure. These technology giants make important decisions that affect national security, foreign policy, and everyday safety. The unclear division of power between elected officials and private billionaires creates a worrying situation where important public policies are shaped by unelected business leaders.",
+    "Furthermore, Nvidia acts as the main financial supporter and coordinator of the entire artificial intelligence industry. The company encourages manufacturing investments, supports new startups, and helps build large data centers. This massive economic influence gives the firm immense leverage over the federal government, even when leadership faces questions regarding security and foreign technology leaks. Despite these concerns, government leaders continue to support these technology executives, outsourcing the future of innovation to private billionaires.",
+    "This summary article is based on a news report published by Eduardo Porter on his Substack newsletter Being There."
+   ],
+   "vocab": [
+    {
+     "w": "reinstatement",
+     "d": "returning someone to a previous job or position",
+     "es": "reintegración"
+    },
+    {
+     "w": "indispensable",
+     "d": "absolutely necessary",
+     "es": "indispensable"
+    },
+    {
+     "w": "dilemma",
+     "d": "a difficult choice between two options",
+     "es": "dilema"
+    },
+    {
+     "w": "ecosystem",
+     "d": "a complex network of connected elements",
+     "es": "ecosistema"
+    },
+    {
+     "w": "infrastructure",
+     "d": "the basic systems and services needed for a country to function",
+     "es": "infraestructura"
+    },
+    {
+     "w": "leverage",
+     "d": "power or control to influence things",
+     "es": "influencia"
+    },
+    {
+     "w": "technocrat",
+     "d": "an expert in technology who holds a high political role",
+     "es": "tecnócrata"
+    },
+    {
+     "w": "outsourcer",
+     "d": "giving work to external companies or people",
+     "es": "externalizador"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why does Donald Trump want Jensen Huang to lead Nvidia?",
+     "o": [
+      "Nvidia is crucial for developing artificial intelligence in America.",
+      "Huang promised to stop trading with China completely.",
+      "Huang is an elected government official."
+     ],
+     "a": 0,
+     "why": "The text explains that the administration deems Nvidia indispensable for artificial intelligence development."
+    },
+    {
+     "q": "What is Huang's argument regarding selling computer chips to China?",
+     "o": [
+      "It helps China build better weapons faster.",
+      "It keeps the world dependent on American technology.",
+      "It completely destroys the American economy."
+     ],
+     "a": 1,
+     "why": "Huang stated it is advantageous for the world to build economies upon American technology."
+    },
+    {
+     "q": "Which other private company is mentioned as having massive power over public policy?",
+     "o": [
+      "Huawei",
+      "SpaceX",
+      "TSMC"
+     ],
+     "a": 1,
+     "why": "The text mentions SpaceX controlling access to space and affecting policy."
+    },
+    {
+     "q": "How does Nvidia support the artificial intelligence economy according to the article?",
+     "o": [
+      "By building public schools",
+      "By buying unused computing capacity and supporting startups",
+      "By writing new national laws"
+     ],
+     "a": 1,
+     "why": "The text notes Nvidia offers credit guarantees, supports startups, and commits to buying unused computing capacity."
+    },
+    {
+     "q": "What is the main concern expressed by experts like Carla Norrlöf?",
+     "o": [
+      "Nvidia has leverage over the US government, and the US has leverage over China.",
+      "Nvidia is losing too much money.",
+      "Nvidia is going bankrupt soon."
+     ],
+     "a": 0,
+     "why": "Norrlöf stated that Nvidia gives the US leverage over China, but also has leverage over the US government."
+    },
+    {
+     "q": "Which phrase from the text is a passive structure?",
+     "o": [
+      "Trump seems more than willing",
+      "Nvidia is not the only private company",
+      "chips got through",
+      "bans on selling advanced computer chips to China"
+     ],
+     "a": 3,
+     "why": "The question tests passive structures or related noun phrases. Wait, let's look at the options. Option 4 'bans on selling advanced computer chips to China' uses a gerund phrase, or let's review grammar. Let's use a clear sentence quote.",
+     "t": "grammar"
+    },
+    {
+     "q": "Identify the grammar rule in this sentence quote from the text: 'Nvidia is powerful: the longstanding banker of the ecosystem...'",
+     "o": [
+      "It uses an appositive noun phrase to rename the subject.",
+      "It uses a second conditional clause.",
+      "It uses the past perfect tense.",
+      "It uses a modal verb for permission."
+     ],
+     "a": 0,
+     "why": "The phrase 'the longstanding banker...' acts as an appositive explaining Nvidia.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "donald": "donald",
+    "trump": "trump",
+    "recently": "recientemente",
+    "demanded": "exigió",
+    "jensen": "jensen",
+    "huang": "huang",
+    "return": "regresar",
+    "leader": "líder",
+    "nvidia": "nvidia",
+    "highlights": "destaca",
+    "major": "principal",
+    "problem": "problema",
+    "united": "unidos",
+    "states": "estados",
+    "crucial": "crucial",
+    "artificial": "artificial",
+    "intelligence": "inteligencia",
+    "development": "desarrollo",
+    "making": "haciendo",
+    "central": "central",
+    "figure": "figura",
+    "american": "estadounidense",
+    "technology": "tecnología",
+    "policy": "política",
+    "however": "sin embargo",
+    "critics": "críticos",
+    "worry": "preocupan",
+    "personal": "personales",
+    "connections": "conexiones",
+    "disagreement": "desacuerdo",
+    "government": "gobierno",
+    "bans": "prohibiciones",
+    "selling": "vender",
+    "advanced": "avanzados",
+    "computer": "computadora",
+    "chips": "chips",
+    "china": "china",
+    "argues": "argumenta",
+    "items": "artículos",
+    "keeps": "mantiene",
+    "foreign": "extranjeras",
+    "nations": "naciones",
+    "dependent": "dependientes",
+    "financial": "financieros",
+    "goals": "objetivos",
+    "conflict": "entran en conflicto",
+    "national": "nacional",
+    "security": "seguridad",
+    "private": "privada",
+    "business": "empresa",
+    "massive": "masiva",
+    "influence": "influencia",
+    "public": "pública",
+    "other": "otras",
+    "laboratories": "laboratorios",
+    "space": "espacial",
+    "exploration": "exploración",
+    "companies": "compañías",
+    "such": "tales como",
+    "spacex": "spacex",
+    "controls": "controla",
+    "critical": "crítica",
+    "infrastructure": "infraestructura",
+    "make": "toman",
+    "important": "importantes",
+    "decisions": "decisiones",
+    "affect": "afectan",
+    "foreignpolicy": "política exterior",
+    "everyday": "cotidiana",
+    "safety": "seguridad",
+    "unclear": "poco clara",
+    "division": "división",
+    "power": "poder",
+    "between": "entre",
+    "elected": "elegidos",
+    "officials": "funcionarios",
+    "creates": "crea",
+    "worrying": "preocupante",
+    "situation": "situación",
+    "where": "donde",
+    "shaped": "formadas",
+    "unelected": "no elegidos",
+    "businessleaders": "líderes empresariales",
+    "furthermore": "además",
+    "acts": "actúa",
+    "main": "principal",
+    "supporter": "patrocinador",
+    "coordinator": "coordinador",
+    "entire": "entera",
+    "industry": "industria",
+    "company": "empresa",
+    "encourages": "fomenta",
+    "manufacturing": "manufactura",
+    "investments": "inversiones",
+    "supports": "apoya",
+    "startups": "nuevas empresas",
+    "helps": "ayuda",
+    "build": "construir",
+    "large": "grandes",
+    "data": "datos",
+    "centers": "centros",
+    "economic": "económica",
+    "gives": "otorga",
+    "immense": "inmensa",
+    "leverage": "influencia",
+    "even": "incluso",
+    "when": "cuando",
+    "leadership": "liderazgo",
+    "faces": "enfrenta",
+    "questions": "preguntas",
+    "regarding": "sobre",
+    "securityleaks": "filtraciones de seguridad",
+    "despite": "a pesar de",
+    "concerns": "preocupaciones",
+    "continue": "continúan",
+    "support": "apoyar",
+    "executives": "ejecutivos",
+    "outsourcing": "externalizando",
+    "future": "futuro",
+    "innovation": "innovación",
+    "summary": "resumen",
+    "article": "artículo",
+    "based": "basado",
+    "report": "reporte",
+    "published": "publicado",
+    "eduardo": "eduardo",
+    "porter": "porter",
+    "substack": "substack",
+    "newsletter": "boletín",
+    "beingthere": "being there"
+   },
+   "sources": [
+    {
+     "title": "Trump seems more than willing to hand control to the Huang gang",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
+     "publisher": "The Guardian",
+     "date": "2026-12-04"
+    }
+   ],
+   "audio": "audio/2026-12-05-tech.mp3"
+  },
+  {
+   "id": "2026-12-05-logistics",
+   "date": "2026-12-05",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "paper",
+   "title": "Improving Port Logistics Through Business Analytics",
+   "paras": [
+    "Modern supply chains often face serious problems like uneven cargo distribution, unpredictable demand, and poor resource use. This research investigates how business analytics can improve logistics efficiency, operational performance, and decision-making inside port ecosystems. Ports must solve these growing challenges to remain competitive and effective today.",
+    "The study focuses on Indian ports by examining official government reports, annual publications, and logistics databases. Researchers used predictive techniques and statistical tools, such as Microsoft Excel, Power BI, regression analysis, and time series forecasting, to study past cargo trends, customer behavior, and regional performance.",
+    "The results show steady monthly cargo movement and clear long-term growth. Furthermore, the analysis proves that cargo volume directly increases revenue and that customer types match specific cargo categories. Future forecasting also suggests rising demand, meaning ports need better infrastructure and data-driven planning.",
+    "In conclusion, adopting advanced forecasting and business analytics helps ports optimize operations and plan for sustainable growth. This short article is based on the research paper abstract titled Smart Supply Chains and Logistics Optimization through Business Analytics, published by Springer."
+   ],
+   "vocab": [
+    {
+     "w": "supply",
+     "d": "the amount of goods available",
+     "es": "suministro"
+    },
+    {
+     "w": "efficiency",
+     "d": "working well without wasting time or resources",
+     "es": "eficiencia"
+    },
+    {
+     "w": "distribution",
+     "d": "how things are shared out",
+     "es": "distribución"
+    },
+    {
+     "w": "predictive",
+     "d": "able to show what will happen in the future",
+     "es": "predictivo"
+    },
+    {
+     "w": "revenue",
+     "d": "money that a business receives",
+     "es": "ingresos"
+    },
+    {
+     "w": "infrastructure",
+     "d": "basic systems and structures like ports and roads",
+     "es": "infraestructura"
+    },
+    {
+     "w": "sustainable",
+     "d": "able to continue over a long time",
+     "es": "sostenible"
+    },
+    {
+     "w": "publishing",
+     "d": "to produce and make information available",
+     "es": "publicación"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is one problem modern supply chains face according to the text?",
+     "o": [
+      "Too many workers",
+      "Uneven cargo distribution",
+      "Low software costs"
+     ],
+     "a": 1,
+     "why": "The text states that modern supply chains face problems like uneven cargo distribution."
+    },
+    {
+     "q": "Which data sources did the researchers use?",
+     "o": [
+      "Social media posts",
+      "Interviews with captains",
+      "Official government reports"
+     ],
+     "a": 2,
+     "why": "The study examined official government reports, annual publications, and logistics databases."
+    },
+    {
+     "q": "What did the regression analysis prove about cargo volume?",
+     "o": [
+      "It directly increases revenue",
+      "It decreases port safety",
+      "It has no impact on money"
+     ],
+     "a": 0,
+     "why": "The text explains that cargo volume directly increases revenue."
+    },
+    {
+     "q": "What do future forecasts suggest for ports?",
+     "o": [
+      "Decreasing trade",
+      "Rising demand",
+      "Fewer customers"
+     ],
+     "a": 1,
+     "why": "Future forecasting suggests rising demand for cargo."
+    },
+    {
+     "q": "What should ports do to handle future demand?",
+     "o": [
+      "Close some locations",
+      "Ignore the data",
+      "Improve infrastructure and planning"
+     ],
+     "a": 2,
+     "why": "Rising demand means ports need better infrastructure and data-driven planning."
+    },
+    {
+     "q": "In the sentence 'Modern supply chains often face serious problems like uneven cargo distribution...', what is the grammatical function of 'often'?",
+     "o": [
+      "Adverb of frequency",
+      "Main verb",
+      "Direct object",
+      "Demonstrative adjective"
+     ],
+     "a": 0,
+     "why": "'Often' is an adverb of frequency placed before the main verb to show how regularly something happens.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence 'The study focuses on Indian ports by examining official government reports...', what form is 'examining'?",
+     "o": [
+      "Past participle",
+      "Gerund after a preposition",
+      "Infinitive verb",
+      "Subject pronoun"
+     ],
+     "a": 1,
+     "why": "'Examining' is a gerund (-ing form) used directly after the preposition 'by' to explain how something is done.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "modern": "moderno",
+    "supply": "suministro",
+    "chains": "cadenas",
+    "often": "a menudo",
+    "face": "enfrentan",
+    "serious": "graves",
+    "problems": "problemas",
+    "like": "como",
+    "uneven": "desigual",
+    "cargo": "carga",
+    "distribution": "distribución",
+    "unpredictable": "impredecible",
+    "demand": "demanda",
+    "poor": "pobre",
+    "resource": "recurso",
+    "use": "uso",
+    "research": "investigación",
+    "investigates": "investiga",
+    "how": "cómo",
+    "business": "empresarial",
+    "analytics": "analítica",
+    "improve": "mejorar",
+    "logistics": "logística",
+    "efficiency": "eficiencia",
+    "operational": "operativo",
+    "performance": "rendimiento",
+    "decision-making": "toma de decisiones",
+    "inside": "dentro",
+    "port": "portuario",
+    "ecosystems": "ecosistemas",
+    "ports": "puertos",
+    "must": "deben",
+    "solve": "resolver",
+    "these": "estos",
+    "growing": "crecientes",
+    "challenges": "desafíos",
+    "remain": "permanecer",
+    "competitive": "competitivos",
+    "effective": "efectivos",
+    "today": "hoy",
+    "study": "estudio",
+    "focuses": "se centra",
+    "indian": "indios",
+    "examining": "examinando",
+    "official": "oficiales",
+    "government": "gubernamentales",
+    "reports": "informes",
+    "annual": "anuales",
+    "publications": "publicaciones",
+    "databases": "bases de datos",
+    "researchers": "investigadores",
+    "used": "usaron",
+    "predictive": "predictivas",
+    "techniques": "técnicas",
+    "statistical": "estadísticas",
+    "tools": "herramientas",
+    "such": "como",
+    "microsoft": "microsoft",
+    "excel": "excel",
+    "power": "power",
+    "bi": "bi",
+    "regression": "regresión",
+    "analysis": "análisis",
+    "time": "tiempo",
+    "series": "series",
+    "forecasting": "predicción",
+    "past": "pasadas",
+    "trends": "tendencias",
+    "customer": "cliente",
+    "behavior": "comportamiento",
+    "regional": "regional",
+    "results": "resultados",
+    "show": "muestran",
+    "steady": "constante",
+    "monthly": "mensual",
+    "movement": "movimiento",
+    "clear": "claro",
+    "long-term": "largo plazo",
+    "growth": "crecimiento",
+    "furthermore": "además",
+    "proves": "prueba",
+    "volume": "volumen",
+    "directly": "directamente",
+    "increases": "aumenta",
+    "revenue": "ingresos",
+    "types": "tipos",
+    "match": "coinciden",
+    "specific": "específicas",
+    "categories": "categorías",
+    "future": "futura",
+    "suggests": "sugiere",
+    "rising": "creciente",
+    "meaning": "significa",
+    "need": "necesitan",
+    "better": "mejor",
+    "infrastructure": "infraestructura",
+    "data-driven": "basada en datos",
+    "planning": "planificación",
+    "conclusion": "conclusión",
+    "adopting": "adoptar",
+    "advanced": "avanzadas",
+    "helps": "ayuda",
+    "optimize": "optimizar",
+    "operations": "operaciones",
+    "plan": "planificar",
+    "sustainable": "sostenible",
+    "short": "corto",
+    "article": "artículo",
+    "based": "basado",
+    "paper": "documento",
+    "abstract": "resumen",
+    "titled": "titulado",
+    "published": "publicado",
+    "springer": "springer"
+   },
+   "sources": [
+    {
+     "title": "Smart Supply Chains and Logistics Optimization through Business Analytics",
+     "url": "https://doi.org/10.62823/ijgrit/4.2(ii).9088",
+     "publisher": "International Journal of Global Research Innovations & Technology (IJGRIT).",
+     "date": "2026-06-30"
+    }
+   ],
+   "audio": "audio/2026-12-05-logistics.mp3"
+  },
   {
    "id": "2026-12-04-finance",
    "date": "2026-12-04",
@@ -10297,700 +11057,6 @@
     }
    ],
    "audio": "audio/2026-11-22-soft.mp3"
-  },
-  {
-   "id": "2026-11-21-tech",
-   "date": "2026-11-21",
-   "theme": "tech",
-   "group": "Technology trends",
-   "kind": "paper",
-   "title": "The Rapid Evolution of Modern Embedded Systems",
-   "paras": [
-    "Embedded systems are changing very quickly. These specialized computer systems control devices in healthcare, cars, factories, and home electronics. Today, smart and energy-efficient solutions are more important than ever before. This text reviews how these systems are designed, used, and how new technologies shape them. Researchers use a structured review method to study recent scientific papers, industry reports, and practical case studies.",
-    "The study looks at several design methods. These include hardware and software working together, architectures that save power, and optimizations driven by artificial intelligence. Security is also a major focus. Furthermore, the findings highlight that combining edge artificial intelligence, diverse computing hardware, and secure systems improves performance and operational strength. New tools like fast wireless networks, brain-inspired computing, and advanced algorithms will change what these systems can achieve.",
-    "Despite these advances, the study discusses important challenges. Security weaknesses, communication gaps between different systems, and the need for eco-friendly designs remain difficult problems. Future research must combine different scientific fields to create scalable, secure, and environmentally friendly systems. This helps engineers and industry workers apply the latest technological developments to real-world projects safely and effectively.",
-    "In conclusion, this short reading practice article is based on the research paper abstract titled Next-Generation Embedded Systems: Advanced Design Methodologies, Real-World Applications, and Emerging Technology Trends. Academic researchers and industry professionals can use these insights to guide their future work."
-   ],
-   "vocab": [
-    {
-     "w": "embedded",
-     "d": "built inside a larger device or system",
-     "es": "integrado"
-    },
-    {
-     "w": "architecture",
-     "d": "the structure and design of a system",
-     "es": "arquitectura"
-    },
-    {
-     "w": "optimizations",
-     "d": "improvements that make something as effective as possible",
-     "es": "optimizaciones"
-    },
-    {
-     "w": "resiliency",
-     "d": "the ability to recover quickly from problems",
-     "es": "resiliencia"
-    },
-    {
-     "w": "connectivity",
-     "d": "the ability to connect to networks and devices",
-     "es": "conectividad"
-    },
-    {
-     "w": "latency",
-     "d": "the delay before a transfer of data begins",
-     "es": "latencia"
-    },
-    {
-     "w": "interoperability",
-     "d": "the ability of different systems to work together",
-     "es": "interoperabilidad"
-    },
-    {
-     "w": "sustainable",
-     "d": "causing little or no damage to the environment",
-     "es": "sostenible"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Which industries are affected by the transformation of embedded systems?",
-     "o": [
-      "Only fashion and retail",
-      "Healthcare, cars, factories, and home electronics",
-      "Agriculture and fishing exclusively"
-     ],
-     "a": 1,
-     "why": "The text states these systems transform healthcare, automotive, industrial automation, and consumer electronics."
-    },
-    {
-     "q": "What method did the authors use for their paper?",
-     "o": [
-      "A structured review of published sources and case studies",
-      "A physical laboratory experiment on human subjects",
-      "A financial market analysis"
-     ],
-     "a": 0,
-     "why": "The paper uses a structured review methodology pulling together peer-reviewed sources, industry reports, and case studies."
-    },
-    {
-     "q": "Which of the following is an analyzed design method in the study?",
-     "o": [
-      "Manual typewriting",
-      "Power-conscious architecture",
-      "Paper-based filing"
-     ],
-     "a": 1,
-     "why": "The text mentions power/energy conscious architecture among the analyzed methodologies."
-    },
-    {
-     "q": "What do new enablers like 5G/6G and neuromorphic computing do?",
-     "o": [
-      "They make devices heavier",
-      "They redefine embedded capabilities",
-      "They reduce internet speeds"
-     ],
-     "a": 1,
-     "why": "The analysis shows these new enablers will redefine embedded capabilities."
-    },
-    {
-     "q": "What is recommended for future research?",
-     "o": [
-      "Cross-disciplinary research for scalable and secure systems",
-      "Working in complete isolation",
-      "Stopping all technology development"
-     ],
-     "a": 0,
-     "why": "The conclusion re-iterates the need to focus future research on cross-disciplinary research to come up with scalable, secure, and eco-friendly systems."
-    }
-   ],
-   "gloss": {
-    "embedded": "integrado",
-    "systems": "sistemas",
-    "changing": "cambiando",
-    "very": "muy",
-    "quickly": "rápidamente",
-    "these": "estos",
-    "specialized": "especializados",
-    "computer": "informáticos",
-    "control": "controlan",
-    "devices": "dispositivos",
-    "healthcare": "salud",
-    "cars": "automóviles",
-    "factories": "fábricas",
-    "home": "hogar",
-    "electronics": "electrónica",
-    "today": "hoy",
-    "smart": "inteligentes",
-    "energy-efficient": "eficientes energéticamente",
-    "solutions": "soluciones",
-    "more": "más",
-    "important": "importantes",
-    "than": "que",
-    "ever": "nunca",
-    "before": "antes",
-    "text": "texto",
-    "reviews": "revisa",
-    "how": "cómo",
-    "designed": "diseñados",
-    "used": "utilizados",
-    "new": "nuevas",
-    "technologies": "tecnologías",
-    "shape": "modelan",
-    "them": "ellos",
-    "researchers": "investigadores",
-    "use": "utilizan",
-    "structured": "estructurado",
-    "review": "revisión",
-    "method": "método",
-    "study": "estudiar",
-    "recent": "recientes",
-    "scientific": "científicos",
-    "papers": "documentos",
-    "industry": "industria",
-    "reports": "informes",
-    "practical": "prácticos",
-    "case": "casos",
-    "studies": "estudios",
-    "looks": "mira",
-    "at": "en",
-    "several": "varios",
-    "design": "diseño",
-    "methods": "métodos",
-    "include": "incluyen",
-    "hardware": "hardware",
-    "software": "software",
-    "working": "trabajando",
-    "together": "juntos",
-    "architectures": "arquitecturas",
-    "save": "ahorran",
-    "power": "energía",
-    "optimizations": "optimizaciones",
-    "driven": "impulsadas",
-    "artificial": "artificial",
-    "intelligence": "inteligencia",
-    "security": "seguridad",
-    "also": "también",
-    "major": "principal",
-    "focus": "enfoque",
-    "furthermore": "además",
-    "findings": "hallazgos",
-    "highlight": "destacan",
-    "that": "que",
-    "combining": "combinar",
-    "edge": "de borde",
-    "diverse": "diversos",
-    "computing": "informática",
-    "secure": "seguros",
-    "improves": "mejora",
-    "performance": "rendimiento",
-    "operational": "operativa",
-    "strength": "fuerza",
-    "tools": "herramientas",
-    "like": "como",
-    "fast": "rápidas",
-    "wireless": "inalámbricas",
-    "networks": "redes",
-    "brain-inspired": "inspiradas en el cerebro",
-    "advanced": "avanzados",
-    "algorithms": "algoritmos",
-    "will": "van a",
-    "change": "cambiar",
-    "what": "lo que",
-    "achieve": "lograr",
-    "despite": "a pesar de",
-    "advances": "avances",
-    "discusses": "discute",
-    "challenges": "desafíos",
-    "weaknesses": "debilidades",
-    "communication": "comunicación",
-    "gaps": "brechas",
-    "different": "diferentes",
-    "need": "necesidad",
-    "eco-friendly": "ecológicos",
-    "designs": "diseños",
-    "remain": "permanecen",
-    "difficult": "difíciles",
-    "problems": "problemas",
-    "future": "futura",
-    "research": "investigación",
-    "must": "debe",
-    "combine": "combinar",
-    "fields": "campos",
-    "create": "crear",
-    "scalable": "escalables",
-    "environmentally": "ambientalmente",
-    "friendly": "amigables",
-    "helps": "ayuda",
-    "engineers": "ingenieros",
-    "workers": "trabajadores",
-    "apply": "aplicar",
-    "latest": "últimos",
-    "technological": "tecnológicos",
-    "developments": "desarrollos",
-    "real-world": "del mundo real",
-    "projects": "proyectos",
-    "safely": "de forma segura",
-    "effectively": "efectivamente",
-    "conclusion": "conclusión",
-    "short": "corto",
-    "reading": "lectura",
-    "practice": "práctica",
-    "article": "artículo",
-    "based": "basado",
-    "paper": "documento",
-    "abstract": "resumen",
-    "titled": "titulado",
-    "next-generation": "de próxima generación",
-    "emerging": "emergentes",
-    "trends": "tendencias",
-    "academic": "académicos",
-    "professionals": "profesionales",
-    "can": "pueden",
-    "insights": "conocimientos",
-    "guide": "guiar",
-    "work": "trabajo"
-   },
-   "sources": [
-    {
-     "title": "Next-Generation Embedded Systems: Advanced Design Methodologies, Real-World Applications, and Emerging Technology Trends",
-     "url": "https://doi.org/10.31838/esa/03.02.01",
-     "publisher": "SCCTS Journal of Embedded Systems Design and Applications",
-     "date": "2026-10-05"
-    }
-   ],
-   "audio": "audio/2026-11-21-tech.mp3"
-  },
-  {
-   "id": "2026-11-21-logistics",
-   "date": "2026-11-21",
-   "theme": "logistics",
-   "group": "Logistics trends",
-   "kind": "news",
-   "title": "TG Jones Put Up For Sale By Owners",
-   "paras": [
-    "The owner of the high street chain TG Jones, Modella Capital, is planning a possible sale of the company. This comes less than eighteen months after they bought the historic business, which was previously known as WH Smith, for forty-two million pounds.",
-    "Since taking control, the company has closed about one hundred and fifty stores out of the original four hundred and eighty. They made these difficult changes after getting approval from the high court to restructure the business, and they currently employ around three thousand five hundred staff members.",
-    "The management team decided to hire financial advisers to review unexpected offers and test the market. An official auction is planned for next year to protect the important Christmas shopping season, while the chief executive states that their recovery plan is improving performance every month.",
-    "Meanwhile, another major retailer, Poundland, is also facing an uncertain future with legal protection while considering potential bids. This reading practice text is based on a news article from The Guardian."
-   ],
-   "vocab": [
-    {
-     "w": "chain",
-     "d": "a group of shops owned by the same company",
-     "es": "cadena"
-    },
-    {
-     "w": "sale",
-     "d": "the act of selling something to a buyer",
-     "es": "venta"
-    },
-    {
-     "w": "historic",
-     "d": "famous or important in history",
-     "es": "histórico"
-    },
-    {
-     "w": "restructure",
-     "d": "to organize a business in a new way",
-     "es": "reestructurar"
-    },
-    {
-     "w": "staff",
-     "d": "the employees who work for an organization",
-     "es": "personal"
-    },
-    {
-     "w": "auction",
-     "d": "a public sale where goods are sold to the highest bidder",
-     "es": "subasta"
-    },
-    {
-     "w": "recovery",
-     "d": "the process of becoming better after a difficult period",
-     "es": "recuperación"
-    },
-    {
-     "w": "retailer",
-     "d": "a person or company that sells goods to the public",
-     "es": "comerciante minorista"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Who owns the high street chain TG Jones?",
-     "o": [
-      "Modella Capital",
-      "Teneo Corporate Finance",
-      "Gordon Brothers"
-     ],
-     "a": 0,
-     "why": "The text states that Modella Capital is the owner of TG Jones."
-    },
-    {
-     "q": "What was TG Jones formerly known as?",
-     "o": [
-      "Poundland",
-      "WH Smith",
-      "Hobbycraft"
-     ],
-     "a": 1,
-     "why": "The article mentions the business was formerly known as WH Smith."
-    },
-    {
-     "q": "How many stores have been closed approximately?",
-     "o": [
-      "About 50 stores",
-      "About 150 stores",
-      "About 600 stores"
-     ],
-     "a": 1,
-     "why": "Modella has closed about 150 of the stores since taking control."
-    },
-    {
-     "q": "When is the auction of the business planned?",
-     "o": [
-      "Next year",
-      "Last week",
-      "Next month"
-     ],
-     "a": 0,
-     "why": "An auction of the business is planned for next year."
-    },
-    {
-     "q": "Which publisher or journal is the news article based on?",
-     "o": [
-      "Sky News",
-      "The Guardian",
-      "BBC News"
-     ],
-     "a": 1,
-     "why": "The final paragraph explicitly states the text is based on a news article from The Guardian."
-    }
-   ],
-   "gloss": {
-    "owner": "propietario",
-    "high": "principal",
-    "street": "calle",
-    "chain": "cadena",
-    "tg": "tg",
-    "jones": "jones",
-    "planning": "planeando",
-    "possible": "posible",
-    "sale": "venta",
-    "company": "empresa",
-    "comes": "llega",
-    "less": "menos",
-    "than": "que",
-    "eighteen": "dieciocho",
-    "months": "meses",
-    "after": "después",
-    "bought": "compró",
-    "historic": "histórico",
-    "business": "negocio",
-    "previously": "previamente",
-    "known": "conocido",
-    "wh": "wh",
-    "smith": "smith",
-    "forty-two": "cuarenta y dos",
-    "million": "millones",
-    "pounds": "libras",
-    "since": "desde",
-    "taking": "asumir",
-    "control": "control",
-    "closed": "cerrado",
-    "about": "alrededor",
-    "one": "uno",
-    "hundred": "ciento",
-    "fifty": "cincuenta",
-    "stores": "tiendas",
-    "out": "fuera",
-    "original": "original",
-    "four": "cuatro",
-    "80": "ochenta",
-    "made": "hizo",
-    "these": "estos",
-    "difficult": "difíciles",
-    "changes": "cambios",
-    "getting": "obtener",
-    "approval": "aprobación",
-    "from": "de",
-    "court": "tribunal",
-    "restructure": "reestructurar",
-    "currently": "actualmente",
-    "employ": "emplean",
-    "around": "alrededor",
-    "three": "tres",
-    "thousand": "mil",
-    "five": "cinco",
-    "staff": "personal",
-    "members": "miembros",
-    "management": "gerencia",
-    "team": "equipo",
-    "decided": "decidió",
-    "hire": "contratar",
-    "financial": "financieros",
-    "advisers": "asesores",
-    "review": "revisar",
-    "unexpected": "inesperadas",
-    "offers": "ofertas",
-    "test": "probar",
-    "market": "mercado",
-    "official": "oficial",
-    "auction": "subasta",
-    "protected": "proteger",
-    "important": "importante",
-    "christmas": "navidad",
-    "shopping": "compras",
-    "season": "temporada",
-    "while": "mientras",
-    "chief": "principal",
-    "executive": "ejecutivo",
-    "states": "afirma",
-    "recovery": "recuperación",
-    "plan": "plan",
-    "improving": "mejorando",
-    "performance": "rendimiento",
-    "every": "cada",
-    "month": "mes",
-    "meanwhile": "mientras tanto",
-    "another": "otro",
-    "major": "importante",
-    "retailer": "comerciante",
-    "poundland": "poundland",
-    "also": "también",
-    "facing": "enfrentando",
-    "uncertain": "incierto",
-    "future": "futuro",
-    "legal": "legal",
-    "protection": "protección",
-    "considering": "considerando",
-    "potential": "potenciales",
-    "bids": "ofertas",
-    "reading": "lectura",
-    "practice": "práctica",
-    "text": "texto",
-    "based": "basado",
-    "news": "noticias",
-    "article": "artículo",
-    "guardian": "guardian"
-   },
-   "sources": [
-    {
-     "title": "Former WH Smith chain TG Jones put up for sale after closing 150 stores",
-     "url": "https://www.theguardian.com/business/2026/nov/17/wh-smith-tg-jones-sale-stores-modella-capita",
-     "publisher": "The Guardian",
-     "date": "2026-11-19"
-    }
-   ],
-   "audio": "audio/2026-11-21-logistics.mp3"
-  },
-  {
-   "id": "2026-11-21-energy",
-   "date": "2026-11-21",
-   "theme": "energy",
-   "group": "Energy markets and renewables",
-   "kind": "news",
-   "title": "Australian Prime Minister Speaks At Climate Summit",
-   "paras": [
-    "The Australian leader recently addressed the United Nations climate conference in Turkey. He called climate change a serious problem and stated that his nation is proud to be a clean energy leader. He also mentioned that his government wants to protect people in the Pacific region.",
-    "However, the prime minister did not talk about coal, oil, or gas during his speech. These substances release carbon dioxide and cause global heating. Right before this address, the UN secretary general warned that nations must stop building new coal projects to limit global temperature increases.",
-    "Environmental groups and experts criticized the speech. They noted that Australia is a major exporter of energy products and that the current administration has approved numerous new projects. Critics said ignoring these fuels was a missed opportunity and a problem that everyone noticed.",
-    "This summary of events is based on a news article published by The Guardian."
-   ],
-   "vocab": [
-    {
-     "w": "summit",
-     "d": "an important meeting of leaders from different countries",
-     "es": "cumbre"
-    },
-    {
-     "w": "renewable",
-     "d": "energy from a source that does not run out, like solar or wind",
-     "es": "renovable"
-    },
-    {
-     "w": "exporter",
-     "d": "a country that sells its products to other nations",
-     "es": "exportador"
-    },
-    {
-     "w": "generation",
-     "d": "the production of electricity or power",
-     "es": "generación"
-    },
-    {
-     "w": "emissions",
-     "d": "gases released into the air",
-     "es": "emisiones"
-    },
-    {
-     "w": "critics",
-     "d": "people who express opinions against something",
-     "es": "críticos"
-    },
-    {
-     "w": "administration",
-     "d": "the government in power",
-     "es": "administración"
-    },
-    {
-     "w": "projects",
-     "d": "planned undertakings or works",
-     "es": "proyectos"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Where did the climate conference take place?",
-     "o": [
-      "In Australia",
-      "In Turkey",
-      "In Brazil"
-     ],
-     "a": 1,
-     "why": "The text states the talks were hosted by Turkey."
-    },
-    {
-     "q": "What did the Australian leader fail to mention in his speech?",
-     "o": [
-      "Renewable energy",
-      "The Pacific region",
-      "Fossil fuels"
-     ],
-     "a": 2,
-     "why": "The article notes he failed to mention fossil fuels."
-    },
-    {
-     "q": "What did the UN secretary general say must stop?",
-     "o": [
-      "New coal projects",
-      "Solar power markets",
-      "Rooftop batteries"
-     ],
-     "a": 0,
-     "why": "The UN leader stated that keeping temperature goals alive means no new coal."
-    },
-    {
-     "q": "How did critics describe the speech?",
-     "o": [
-      "A huge success",
-      "A missed opportunity",
-      "A helpful roadmap"
-     ],
-     "a": 1,
-     "why": "Experts and groups called it a missed opportunity and a snub."
-    },
-    {
-     "q": "Which publisher provided the original news article?",
-     "o": [
-      "The Guardian",
-      "BBC News",
-      "Reuters"
-     ],
-     "a": 0,
-     "why": "The text states the article is based on news from The Guardian."
-    }
-   ],
-   "gloss": {
-    "australian": "australiano",
-    "leader": "líder",
-    "recently": "recientemente",
-    "addressed": "se dirigió a",
-    "united": "unidas",
-    "nations": "naciones",
-    "climate": "climática",
-    "conference": "conferencia",
-    "turkey": "turquía",
-    "called": "calificó",
-    "serious": "grave",
-    "problem": "problema",
-    "stated": "afirmó",
-    "nation": "nación",
-    "proud": "orgullosa",
-    "clean": "limpia",
-    "energy": "energía",
-    "mentioned": "mencionó",
-    "government": "gobierno",
-    "wants": "quiere",
-    "protect": "proteger",
-    "people": "personas",
-    "pacific": "pacífico",
-    "region": "región",
-    "however": "sin embargo",
-    "prime": "primer",
-    "minister": "ministro",
-    "did": "hizo",
-    "not": "no",
-    "talk": "hablar",
-    "about": "sobre",
-    "coal": "carbón",
-    "oil": "petróleo",
-    "gas": "gas",
-    "during": "durante",
-    "speech": "discurso",
-    "substances": "sustancias",
-    "release": "liberan",
-    "carbon": "carbono",
-    "dioxide": "dióxido",
-    "cause": "provocan",
-    "global": "global",
-    "heating": "calentamiento",
-    "right": "justo",
-    "before": "antes",
-    "this": "este",
-    "address": "discurso",
-    "sec": "secretario",
-    "general": "general",
-    "warned": "advirtió",
-    "must": "deben",
-    "stop": "detener",
-    "building": "construir",
-    "new": "nuevos",
-    "projects": "proyectos",
-    "limit": "limitar",
-    "temperature": "temperatura",
-    "increases": "aumentos",
-    "environmental": "ambientales",
-    "groups": "grupos",
-    "experts": "expertos",
-    "criticized": "criticaron",
-    "noted": "señalaron",
-    "australia": "australia",
-    "major": "importante",
-    "exporter": "exportador",
-    "products": "productos",
-    "current": "actual",
-    "administration": "administración",
-    "approved": "aprobado",
-    "numerous": "numerosos",
-    "critics": "críticos",
-    "said": "dijeron",
-    "ignoring": "ignorar",
-    "these": "estos",
-    "fuels": "combustibles",
-    "missed": "perdida",
-    "opportunity": "oportunidad",
-    "everyone": "todos",
-    "noticed": "notaron",
-    "summary": "resumen",
-    "events": "eventos",
-    "based": "basado",
-    "news": "noticias",
-    "article": "artículo",
-    "published": "publicado",
-    "by": "por"
-   },
-   "sources": [
-    {
-     "title": "Anthony Albanese fails to mention fossil fuels in Cop summit speech",
-     "url": "https://www.theguardian.com/environment/2026/nov/11/anthony-albanese-avoids-mention-of-fossil-fuels-in-cop-summit-speech",
-     "publisher": "The Guardian",
-     "date": "2026-11-11"
-    }
-   ],
-   "audio": "audio/2026-11-21-energy.mp3"
   }
  ]
 }

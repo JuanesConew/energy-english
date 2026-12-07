@@ -1,6 +1,799 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "articles": [
+  {
+   "id": "2026-12-07-soft",
+   "date": "2026-12-07",
+   "theme": "soft",
+   "group": "Interpersonal skills",
+   "kind": "paper",
+   "title": "Learning Soft Skills Through Digital Games in Higher Education",
+   "paras": [
+    "Soft skills are vital abilities for professional success and finding a job, yet traditional universities often ignore them. This text looks at a new digital training method called Compete!, which is a serious game created through the Erasmus+ program. The game helps university students understand and improve important personal abilities like creative problem-solving, teamwork, clear communication, and stress management.",
+    "During the game, students face realistic work scenarios that demand smart choices. The system gives instant feedback, which means learners can see the results of their actions immediately. This process encourages reflective learning, helping individuals think deeply about their own behaviors and professional choices.",
+    "To test the effectiveness of this tool, researchers organized a pilot study with sixty-three business students at the Universidad Internacional de La Rioja during the academic year of twenty twenty-three to twenty twenty-four. By comparing surveys completed before and after playing, the team found important positive changes. Students showed better confidence and higher awareness in thirteen out of eighteen tested competencies, especially regarding teamwork and handling stress.",
+    "These positive results show that educational games are powerful, innovative tools to prepare young adults for difficult workplace challenges. Universities should adopt these methods more widely in their regular programs to help students get better jobs. This article is based on a research paper abstract published by the publisher or journal associated with the study."
+   ],
+   "vocab": [
+    {
+     "w": "soft skills",
+     "d": "personal abilities that help people work well with others",
+     "es": "habilidades blandas"
+    },
+    {
+     "w": "employability",
+     "d": "having the skills needed to get a job",
+     "es": "empleabilidad"
+    },
+    {
+     "w": "curricula",
+     "d": "the subjects comprising a course of study in a school or college",
+     "es": "planes de estudio"
+    },
+    {
+     "w": "simulates",
+     "d": "imitates the appearance or character of something",
+     "es": "simula"
+    },
+    {
+     "w": "feedback",
+     "d": "information about reactions to a product or a person's performance",
+     "es": "retroalimentación"
+    },
+    {
+     "w": "competencies",
+     "d": "skills and abilities required to do something successfully",
+     "es": "competencias"
+    },
+    {
+     "w": "confidence",
+     "d": "a feeling of self-assurance arising from one's appreciation of one's own abilities",
+     "es": "confianza"
+    },
+    {
+     "w": "workplace",
+     "d": "a place where people work, such as an office or factory",
+     "es": "lugar de trabajo"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What problem do traditional universities often have according to the text?",
+     "o": [
+      "They focus too much on serious games.",
+      "They underemphasize important soft skills.",
+      "They lack enough business students."
+     ],
+     "a": 1,
+     "why": "The text states that traditional higher education curricula often underemphasize soft skills."
+    },
+    {
+     "q": "What is the name of the serious game mentioned in the text?",
+     "o": [
+      "Erasmus+",
+      "Compete!",
+      "Universidad"
+     ],
+     "a": 1,
+     "why": "The digital training method discussed is called Compete!."
+    },
+    {
+     "q": "How does the game help students learn?",
+     "o": [
+      "By providing instant feedback on realistic work scenarios",
+      "By forcing them to take difficult written exams",
+      "By sending them to work in real offices"
+     ],
+     "a": 0,
+     "why": "The game simulates professional scenarios and gives instant feedback."
+    },
+    {
+     "q": "Who participated in the pilot test of the game?",
+     "o": [
+      "Sixty-three engineering teachers",
+      "Sixty-three business students",
+      "Eighty business teachers"
+     ],
+     "a": 1,
+     "why": "The pilot study involved sixty-three business students at a specific university."
+    },
+    {
+     "q": "What did the results of the study show?",
+     "o": [
+      "No change in student behavior",
+      "Lower confidence in teamwork",
+      "Significant improvements in most tested competencies"
+     ],
+     "a": 2,
+     "why": "Students showed positive changes in thirteen out of eighteen tested competencies."
+    },
+    {
+     "q": "In the sentence \"...a new digital training method called Compete!, which is a serious game...\", what is the grammatical function of \"which is a serious game\"?",
+     "o": [
+      "A defining relative clause",
+      "A non-defining relative clause providing extra information",
+      "A conditional clause expressing a hypothetical result",
+      "A reduced adverbial clause"
+     ],
+     "a": 1,
+     "t": "grammar",
+     "why": "The clause uses commas and \"which\" to add extra, non-essential information about Compete!."
+    },
+    {
+     "q": "Consider the phrase \"...helping individuals think deeply about their own behaviors...\". What is the grammatical role of \"helping\"?",
+     "o": [
+      "A present participle acting as the main verb of the sentence",
+      "A gerund acting as the subject",
+      "A participle clause showing result or consequence",
+      "An infinitive verb without 'to'"
+     ],
+     "a": 2,
+     "t": "grammar",
+     "why": "The present participle phrase \"helping...\" follows the main clause to express the simultaneous result of the process."
+    }
+   ],
+   "gloss": {
+    "soft": "blandas",
+    "skills": "habilidades",
+    "vital": "vitales",
+    "abilities": "capacidades",
+    "professional": "profesional",
+    "success": "éxito",
+    "finding": "encontrar",
+    "job": "trabajo",
+    "yet": "sin embargo",
+    "traditional": "tradicionales",
+    "universities": "universidades",
+    "often": "a menudo",
+    "ignore": "ignoran",
+    "text": "texto",
+    "looks": "analiza",
+    "new": "nuevo",
+    "digital": "digital",
+    "training": "entrenamiento",
+    "method": "método",
+    "called": "llamado",
+    "serious": "serio",
+    "game": "juego",
+    "created": "creado",
+    "through": "a través de",
+    "erasmus+": "erasmus+",
+    "program": "programa",
+    "helps": "ayuda",
+    "university": "universitarios",
+    "students": "estudiantes",
+    "understand": "entender",
+    "improve": "mejorar",
+    "important": "importantes",
+    "personal": "personales",
+    "like": "como",
+    "creative": "creativa",
+    "problem-solving": "resolución de problemas",
+    "teamwork": "trabajo en equipo",
+    "clear": "clara",
+    "communication": "comunicación",
+    "stress": "estrés",
+    "management": "gestión",
+    "during": "durante",
+    "face": "enfrentan",
+    "realistic": "realistas",
+    "work": "trabajo",
+    "scenarios": "escenarios",
+    "demand": "exigen",
+    "smart": "inteligentes",
+    "choices": "decisiones",
+    "system": "sistema",
+    "gives": "da",
+    "instant": "instantánea",
+    "feedback": "retroalimentación",
+    "means": "significa",
+    "learners": "aprendices",
+    "see": "ver",
+    "results": "resultados",
+    "actions": "acciones",
+    "immediately": "inmediatamente",
+    "process": "proceso",
+    "encourages": "fomenta",
+    "reflective": "reflexivo",
+    "learning": "aprendizaje",
+    "helping": "ayudando",
+    "individuals": "individuos",
+    "think": "pensar",
+    "deeply": "profundamente",
+    "about": "sobre",
+    "own": "propios",
+    "behaviors": "comportamientos",
+    "test": "probar",
+    "effectiveness": "efectividad",
+    "tool": "herramienta",
+    "researchers": "investigadores",
+    "organized": "organizaron",
+    "pilot": "piloto",
+    "study": "estudio",
+    "sixty-three": "sesenta y tres",
+    "business": "empresariales",
+    "universidad": "universidad",
+    "internacional": "internacional",
+    "la": "la",
+    "rioja": "rioja",
+    "academic": "académico",
+    "year": "año",
+    "twenty": "veinte",
+    "twenty-three": "tres",
+    "twenty-four": "cuatro",
+    "comparing": "comparando",
+    "surveys": "encuestas",
+    "completed": "completadas",
+    "before": "antes",
+    "after": "después",
+    "playing": "jugar",
+    "team": "equipo",
+    "found": "encontró",
+    "positive": "positivos",
+    "changes": "cambios",
+    "showed": "mostraron",
+    "better": "mejor",
+    "confidence": "confianza",
+    "higher": "mayor",
+    "awareness": "conciencia",
+    "thirteen": "trece",
+    "out": "de",
+    "eighteen": "dieciocho",
+    "tested": "evaluadas",
+    "competencies": "competencias",
+    "especially": "especialmente",
+    "regarding": "respecto al",
+    "handling": "manejo",
+    "these": "estos",
+    "show": "muestran",
+    "that": "que",
+    "educational": "educativos",
+    "powerful": "poderosas",
+    "innovative": "innovadoras",
+    "tools": "herramientas",
+    "prepare": "preparar",
+    "young": "jóvenes",
+    "adults": "adultos",
+    "difficult": "difíciles",
+    "challenges": "desafíos",
+    "workplace": "lugar de trabajo",
+    "should": "deberían",
+    "adopt": "adoptar",
+    "methods": "métodos",
+    "more": "más",
+    "widely": "ampliamente",
+    "regular": "regulares",
+    "programs": "programas",
+    "help": "ayudar",
+    "get": "obtener",
+    "better jobs": "mejores trabajos",
+    "article": "artículo",
+    "based": "basado",
+    "research": "investigación",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado",
+    "publisher": "editorial",
+    "journal": "revista",
+    "associated": "asociada"
+   },
+   "sources": [
+    {
+     "title": "Teaching soft skills in higher education through serious games: validation of the Compete! gamification",
+     "url": "https://doi.org/10.1186/s40561-025-00401-5",
+     "publisher": "Smart Learning Environments",
+     "date": "2025-08-04"
+    }
+   ],
+   "audio": "audio/2026-12-07-soft.mp3"
+  },
+  {
+   "id": "2026-12-07-energy",
+   "date": "2026-12-07",
+   "theme": "energy",
+   "group": "Energy markets and renewables",
+   "kind": "paper",
+   "title": "Foreign Renewable Energy Investment Strategies in Indonesia",
+   "paras": [
+    "Indonesia offers great potential for renewable energy because of its natural resources and growing need for power. However, foreign investors face many obstacles in the local energy sector. Researchers wanted to understand how international companies choose their entry strategies when expanding into this market. They used established academic theories to study the motivations and barriers that foreign firms experience in a state-dominated system.",
+    "The research team used a qualitative method by interviewing eight industry experts. These interviews helped identify why companies invest and how they select their governance structures. The results show that financial strength, technical skills, and institutional adaptability are crucial for success. Furthermore, building new facilities from scratch, known as greenfield investment, is the most popular way to enter the market. Companies often use partnerships and joint ventures to gain local knowledge and official approval.",
+    "Despite these strategies, investors still encounter severe difficulties. Regulatory uncertainty, slow procurement processes, and complex permitting systems create major obstacles. Acquiring land and dealing with fragmented governance also raise project costs and investment risks. To overcome these challenges, firms must adapt to local institutional environments through hybrid governance and learning from strategic partners. Clearer regulations and better coordination among government agencies are essential to boost investor confidence.",
+    "In summary, international firms must rely on strong capabilities and local partnerships to succeed in Indonesia. This article is based on this research paper abstract and published by Springer Nature."
+   ],
+   "vocab": [
+    {
+     "w": "abundant",
+     "d": "existing or available in large quantities",
+     "es": "abundante"
+    },
+    {
+     "w": "obstacle",
+     "d": "a thing that blocks one's way or prevents progress",
+     "es": "obstáculo"
+    },
+    {
+     "w": "facility",
+     "d": "a place or building used for a particular activity",
+     "es": "instalación"
+    },
+    {
+     "w": "approval",
+     "d": "official permission or acceptance",
+     "es": "aprobación"
+    },
+    {
+     "w": "severe",
+     "d": "very great, intense, or strict",
+     "es": "severo"
+    },
+    {
+     "w": "acquire",
+     "d": "to buy or obtain an asset or object",
+     "es": "adquirir"
+    },
+    {
+     "w": "confidence",
+     "d": "the feeling of trust in one's abilities or qualities",
+     "es": "confianza"
+    },
+    {
+     "w": "coordinate",
+     "d": "to organize the different parts of an activity",
+     "es": "coordinar"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What makes Indonesia an attractive destination for renewable energy investment?",
+     "o": [
+      "Abundant natural resources and rising electricity demand",
+      "Completely transparent regulations and fast permitting",
+      "A private electricity sector without government control"
+     ],
+     "a": 0,
+     "why": "The text states that Indonesia is attractive due to abundant renewable resources, rising electricity demand, and energy transition commitments."
+    },
+    {
+     "q": "How did the researchers gather data for this study?",
+     "o": [
+      "By distributing online surveys to thousands of citizens",
+      "Through semi-structured interviews with eight industry experts",
+      "By reviewing historical financial records of local banks"
+     ],
+     "a": 1,
+     "why": "The text notes that a qualitative design was employed using semi-structured interviews with eight industry practitioners."
+    },
+    {
+     "q": "What is the preferred entry mode for foreign renewable energy companies?",
+     "o": [
+      "Buying existing local energy monopolies",
+      "Greenfield investment supported by joint ventures",
+      "Relying entirely on government funding"
+     ],
+     "a": 1,
+     "why": "The results show that greenfield investment emerged as the preferred entry mode, often supported by joint ventures."
+    },
+    {
+     "q": "Which of the following is a major barrier mentioned in the study?",
+     "o": [
+      "Too many skilled local workers",
+      "Excessively low land prices",
+      "Regulatory uncertainty and complex permitting"
+     ],
+     "a": 2,
+     "why": "Major barriers include regulatory uncertainty, procurement inefficiencies, and permitting complexity."
+    },
+    {
+     "q": "What do the authors suggest is necessary to improve investor confidence?",
+     "o": [
+      "Greater regulatory predictability and stronger coordination",
+      "Lower taxes on fossil fuels",
+      "Complete removal of foreign companies"
+     ],
+     "a": 0,
+     "why": "The conclusion highlights the importance of greater regulatory predictability and stronger inter-agency coordination."
+    },
+    {
+     "q": "In the sentence 'Researchers wanted to understand how international companies choose their entry strategies...', what grammatical structure is 'how international companies choose their entry strategies'?",
+     "o": [
+      "An indirect wh- question acting as a noun clause",
+      "A relative clause modifying companies",
+      "A conditional clause expressing future possibility",
+      "A reduced adverbial clause of manner"
+     ],
+     "a": 0,
+     "why": "It is an embedded question functioning as the direct object of the verb 'understand'.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence 'Companies often use partnerships and joint ventures to gain local knowledge...', what is the grammatical function of the phrase 'to gain local knowledge'?",
+     "o": [
+      "An infinitive of purpose explaining why companies use partnerships",
+      "A gerund phrase acting as the subject of the sentence",
+      "A past participle describing the joint ventures",
+      "An adjective clause modifying partnerships"
+     ],
+     "a": 0,
+     "why": "An infinitive with 'to' is used here to express the purpose or reason behind an action.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "indonesia": "indonesia",
+    "offers": "ofrece",
+    "great": "gran",
+    "potential": "potencial",
+    "renewable": "renovable",
+    "energy": "energía",
+    "because": "porque",
+    "natural": "naturales",
+    "resources": "recursos",
+    "growing": "creciente",
+    "need": "necesidad",
+    "power": "electricidad",
+    "however": "sin embargo",
+    "foreign": "extranjeros",
+    "investors": "inversores",
+    "face": "enfrentan",
+    "many": "muchos",
+    "obstacles": "obstáculos",
+    "local": "local",
+    "sector": "sector",
+    "researchers": "investigadores",
+    "wanted": "querían",
+    "understand": "entender",
+    "how": "cómo",
+    "international": "internacionales",
+    "companies": "empresas",
+    "choose": "eligen",
+    "entry": "entrada",
+    "strategies": "estrategias",
+    "when": "cuando",
+    "expanding": "expandiendo",
+    "market": "mercado",
+    "used": "utilizaron",
+    "established": "establecidas",
+    "academic": "académicas",
+    "theories": "teorías",
+    "study": "estudiar",
+    "motivations": "motivaciones",
+    "barriers": "barreras",
+    "that": "que",
+    "firms": "firmas",
+    "experience": "experimentan",
+    "state-dominated": "dominado por el estado",
+    "system": "sistema",
+    "team": "equipo",
+    "qualitative": "cualitativo",
+    "method": "método",
+    "interviewing": "entrevistando",
+    "eight": "ocho",
+    "industry": "industria",
+    "experts": "expertos",
+    "interviews": "entrevistas",
+    "helped": "ayudaron",
+    "identify": "identificar",
+    "why": "por qué",
+    "invest": "invierten",
+    "select": "seleccionan",
+    "governance": "gobernanza",
+    "structures": "estructuras",
+    "results": "resultados",
+    "show": "muestran",
+    "financial": "financiera",
+    "strength": "fortaleza",
+    "technical": "técnicas",
+    "skills": "habilidades",
+    "institutional": "institucional",
+    "adaptability": "adaptabilidad",
+    "crucial": "cruciales",
+    "success": "éxito",
+    "furthermore": "además",
+    "building": "construir",
+    "new": "nuevas",
+    "facilities": "instalaciones",
+    "scratch": "desde cero",
+    "known": "conocido",
+    "greenfield": "de nueva creación",
+    "investment": "inversión",
+    "most": "más",
+    "popular": "popular",
+    "way": "forma",
+    "often": "a menudo",
+    "partnerships": "asociaciones",
+    "joint": "conjuntas",
+    "ventures": "empresas",
+    "gain": "obtener",
+    "knowledge": "conocimiento",
+    "official": "oficial",
+    "approval": "aprobación",
+    "despite": "a pesar de",
+    "still": "todavía",
+    "encounter": "encuentran",
+    "severe": "graves",
+    "difficulties": "dificultades",
+    "regulatory": "regulatoria",
+    "uncertainty": "incertidumbre",
+    "slow": "lentos",
+    "procurement": "adquisición",
+    "processes": "procesos",
+    "complex": "complejos",
+    "permitting": "permisos",
+    "systems": "sistemas",
+    "create": "crean",
+    "major": "principales",
+    "acquiring": "adquirir",
+    "land": "tierra",
+    "dealing": "lidiar",
+    "fragmented": "fragmentada",
+    "raise": "elevan",
+    "costs": "costos",
+    "risks": "riesgos",
+    "overcome": "superar",
+    "challenges": "desafíos",
+    "must": "deben",
+    "adapt": "adaptarse",
+    "environments": "entornos",
+    "through": "a través de",
+    "hybrid": "híbrida",
+    "learning": "aprender",
+    "strategic": "estratégicos",
+    "partners": "socios",
+    "clearer": "más claras",
+    "regulations": "regulaciones",
+    "better": "mejor",
+    "coordination": "coordinación",
+    "among": "entre",
+    "government": "gubernamentales",
+    "agencies": "agencias",
+    "essential": "esenciales",
+    "boost": "impulsar",
+    "confidence": "confianza",
+    "summary": "resumen",
+    "rely": "depender",
+    "strong": "fuertes",
+    "capabilities": "capacidades",
+    "succeed": "tener éxito",
+    "article": "artículo",
+    "based": "basado",
+    "research": "investigación",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado",
+    "springer": "springer",
+    "nature": "nature"
+   },
+   "sources": [
+    {
+     "title": "Powering sustainable development: foreign renewable energy market entry strategies in Indonesia-an institutional theory perspective",
+     "url": "https://doi.org/10.3389/fsuep.2026.1911959",
+     "publisher": "Frontiers in Sustainable Energy Policy",
+     "date": "2026-09-25"
+    }
+   ],
+   "audio": "audio/2026-12-07-energy.mp3"
+  },
+  {
+   "id": "2026-12-07-logistics",
+   "date": "2026-12-07",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "news",
+   "title": "Owner considers selling retail chain TG Jones",
+   "paras": [
+    "Modella Capital is thinking about selling the historic retail chain TG Jones. This potential sale comes less than eighteen months after the company bought the business, which was previously known as WH Smith, for forty-two million pounds.",
+    "Following the purchase, the owners restructured the company and closed about one hundred and fifty stores out of the original four hundred and eighty. Because people have shown interest in buying the business without being asked, the owners decided to hire financial advisers to review these offers and test the market.",
+    "An auction for the business is planned for next year so it does not disturb the important Christmas shopping season. Meanwhile, the chief executive stated that the company keeps working on its recovery plan to improve results every month while employing thousands of workers.",
+    "This article is based on a news report published by Sky News."
+   ],
+   "vocab": [
+    {
+     "w": "chain",
+     "d": "a group of stores owned by the same company",
+     "es": "cadena"
+    },
+    {
+     "w": "sale",
+     "d": "the act of selling something to someone",
+     "es": "venta"
+    },
+    {
+     "w": "owner",
+     "d": "a person or company that possesses something",
+     "es": "propietario"
+    },
+    {
+     "w": "business",
+     "d": "a commercial enterprise or establishment",
+     "es": "negocio"
+    },
+    {
+     "w": "approval",
+     "d": "official permission or acceptance",
+     "es": "aprobacion"
+    },
+    {
+     "w": "auction",
+     "d": "a public sale where goods are sold to the highest bidder",
+     "es": "subasta"
+    },
+    {
+     "w": "season",
+     "d": "a particular period of the year",
+     "es": "temporada"
+    },
+    {
+     "w": "worker",
+     "d": "a person who works for a company",
+     "es": "trabajador"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How long ago did Modella Capital buy the business?",
+     "o": [
+      "Less than 18 months ago",
+      "More than two years ago",
+      "Exactly five years ago"
+     ],
+     "a": 0,
+     "why": "The text states it is exploring a sale less than 18 months after completing the deal."
+    },
+    {
+     "q": "What was the previous name of the high street chain?",
+     "o": [
+      "Poundland",
+      "WH Smith",
+      "Hobbycraft"
+     ],
+     "a": 1,
+     "why": "The article mentions the business was formerly known as WH Smith."
+    },
+    {
+     "q": "Approximately how many stores were closed after the purchase?",
+     "o": [
+      "About 50 stores",
+      "About 100 stores",
+      "About 150 stores"
+     ],
+     "a": 2,
+     "why": "The text notes that Modella has closed about 150 of the 480 stores."
+    },
+    {
+     "q": "When is the auction for the business planned to take place?",
+     "o": [
+      "Next year",
+      "Next month",
+      "This Christmas"
+     ],
+     "a": 0,
+     "why": "The article states an auction is planned for next year to avoid Christmas disruption."
+    },
+    {
+     "q": "Which news organization first reported the news about the advisers?",
+     "o": [
+      "Teneo",
+      "Sky News",
+      "Gordon Brothers"
+     ],
+     "a": 1,
+     "why": "The text mentions Sky News first reported the news regarding the appointment of Teneo."
+    },
+    {
+     "q": "Which grammar structure is used in the phrase 'Modella Capital is thinking about selling the historic retail chain'?",
+     "o": [
+      "Passive voice",
+      "Present continuous tense",
+      "Third conditional",
+      "Past perfect tense"
+     ],
+     "a": 1,
+     "why": "The phrase uses 'is thinking', which is the present continuous tense indicating an ongoing action.",
+     "t": "grammar"
+    },
+    {
+     "q": "What is the grammatical function of the word 'historic' in 'the historic retail chain'?",
+     "o": [
+      "Adverb modifying the verb",
+      "Noun acting as a subject",
+      "Adjective modifying the noun chain",
+      "Pronoun replacing the chain"
+     ],
+     "a": 2,
+     "why": "Historic is an adjective describing the noun chain.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "modella": "modella",
+    "capital": "capital",
+    "thinking": "pensando",
+    "selling": "vendiendo",
+    "historic": "historica",
+    "retail": "minorista",
+    "chain": "cadena",
+    "potential": "potencial",
+    "sale": "venta",
+    "less": "menos",
+    "eighteen": "dieciocho",
+    "months": "meses",
+    "company": "empresa",
+    "bought": "compro",
+    "business": "negocio",
+    "previously": "previamente",
+    "known": "conocida",
+    "forty": "cuarenta",
+    "two": "dos",
+    "million": "millones",
+    "pounds": "libras",
+    "following": "despues",
+    "purchase": "compra",
+    "owners": "duenos",
+    "restructured": "reestructuro",
+    "closed": "cerro",
+    "one": "uno",
+    "150": "ciento cincuenta",
+    "stores": "tiendas",
+    "original": "original",
+    "four": "cuatro",
+    "eighty": "ochenta",
+    "people": "personas",
+    "shown": "mostrado",
+    "interest": "interes",
+    "without": "sin",
+    "being": "sido",
+    "asked": "solicitado",
+    "decided": "decidio",
+    "hire": "contratar",
+    "financial": "financieros",
+    "advisers": "asesores",
+    "review": "revisar",
+    "offers": "ofertas",
+    "test": "probar",
+    "market": "mercado",
+    "auction": "subasta",
+    "planned": "planificada",
+    "next": "proximo",
+    "year": "ano",
+    "so": "para que",
+    "not": "no",
+    "disturb": "perturbar",
+    "important": "importante",
+    "christmas": "navidad",
+    "shopping": "compras",
+    "season": "temporada",
+    "meanwhile": "mientras tanto",
+    "chief": "principal",
+    "executive": "ejecutivo",
+    "stated": "declaro",
+    "keeps": "continua",
+    "working": "trabajando",
+    "recovery": "recuperacion",
+    "plan": "plan",
+    "improve": "mejorar",
+    "results": "resultados",
+    "every": "cada",
+    "month": "mes",
+    "employing": "empleando",
+    "thousands": "miles",
+    "workers": "trabajadores",
+    "article": "articulo",
+    "based": "basado",
+    "news": "noticia",
+    "report": "informe",
+    "published": "publicado",
+    "sky": "sky"
+   },
+   "sources": [
+    {
+     "title": "Former WH Smith chain TG Jones put up for sale after closing 150 stores",
+     "url": "https://www.theguardian.com/business/2026/nov/17/wh-smith-tg-jones-sale-stores-modella-capita",
+     "publisher": "The Guardian",
+     "date": "2026-11-19"
+    }
+   ],
+   "audio": "audio/2026-12-07-logistics.mp3"
+  },
   {
    "id": "2026-12-06-tech",
    "date": "2026-12-06",
@@ -9917,728 +10710,6 @@
     }
    ],
    "audio": "audio/2026-11-24-logistics.mp3"
-  },
-  {
-   "id": "2026-11-23-finance",
-   "date": "2026-11-23",
-   "theme": "finance",
-   "group": "Corporate finance",
-   "kind": "news",
-   "title": "Artificial Intelligence Boom May Cause Higher Global Interest Rates",
-   "paras": [
-    "The head of the International Monetary Fund, Kristalina Georgieva, stated that the huge demand for artificial intelligence technology is increasing consumer prices globally. This rising need for computer hardware, combined with energy problems caused by conflict in the Middle East, is creating inflation, which means that the general cost of living and services goes up over time. Because of these pressures, powerful central banks around the world will likely need to make monetary policy stricter by raising interest rates, meaning the cost to borrow money becomes higher.",
-    "During a summit in Shenzhen, Georgieva explained that technology expansion is also helping boost economic growth faster than expected in several nations, even though there are challenges from war. Major financial institutions have already increased borrowing costs this year because expensive oil prices brought back global inflation. Although oil prices have dropped recently due to more crude supply, artificial intelligence continues to be a permanent driver of international trade and productivity.",
-    "However, experts and financial authorities have shared concerns about potential risks in the technology sector. Some institutions warned that rising debt among technology firms shares similarities with past market bubbles, such as the dotcom crash and the 2008 financial crisis, which could threaten financial stability. Despite these warnings, the market remains very strong, highlighted by a massive stock market launch from the company that creates the Claude chatbot.",
-    "This reading practice article is based on a news report published by The Guardian."
-   ],
-   "vocab": [
-    {
-     "w": "inflation",
-     "d": "a general increase in prices over time",
-     "es": "inflación"
-    },
-    {
-     "w": "interest rates",
-     "d": "the percentage charged for borrowing money",
-     "es": "tipos de interés"
-    },
-    {
-     "w": "monetary policy",
-     "d": "actions taken by a central bank to influence the economy",
-     "es": "política monetaria"
-    },
-    {
-     "w": "hardware",
-     "d": "the physical components of a computer or technology system",
-     "es": "hardware"
-    },
-    {
-     "w": "growth",
-     "d": "an increase in the amount of goods and services produced",
-     "es": "crecimiento"
-    },
-    {
-     "w": "debt",
-     "d": "money that is owed to someone else",
-     "es": "deuda"
-    },
-    {
-     "w": "stability",
-     "d": "the state of being steady and not easily upset",
-     "es": "estabilidad"
-    },
-    {
-     "w": "market",
-     "d": "a system where things are bought and sold",
-     "es": "mercado"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is increasing consumer prices around the world?",
-     "o": [
-      "Demand for AI technology and energy shocks",
-      "Lower taxes and cheap oil",
-      "Decreased global trade"
-     ],
-     "a": 0,
-     "why": "The text states that demand for AI hardware and energy shocks from war are pushing up prices."
-    },
-    {
-     "q": "What do central banks need to do in response to these pressures?",
-     "o": [
-      "Lower taxes",
-      "Tighten monetary policy by raising rates",
-      "Stop all lending"
-     ],
-     "a": 1,
-     "why": "Georgieva said this calls for a tightening of monetary policy."
-    },
-    {
-     "q": "What did Georgieva say about AI compared to temporary energy shocks?",
-     "o": [
-      "AI will disappear soon",
-      "AI is forever",
-      "AI is too expensive"
-     ],
-     "a": 1,
-     "why": "She noted that while energy shocks dissipate, AI is for ever."
-    },
-    {
-     "q": "What historical events did the central bank compare AI company debt to?",
-     "o": [
-      "World War II and the Great Depression",
-      "The dotcom bubble and the 2008 financial crisis",
-      "The industrial revolution"
-     ],
-     "a": 1,
-     "why": "The central bank mentioned historic parallels with the dotcom bubble and the 2008 financial crisis."
-    },
-    {
-     "q": "Which publisher is this article based on?",
-     "o": [
-      "The Guardian",
-      "BBC News",
-      "Financial Times"
-     ],
-     "a": 0,
-     "why": "The last paragraph states the article is based on news from The Guardian."
-    }
-   ],
-   "gloss": {
-    "artificial": "artificial",
-    "intelligence": "inteligencia",
-    "boom": "auge",
-    "may": "puede",
-    "cause": "causar",
-    "higher": "más altos",
-    "global": "globales",
-    "interest": "interés",
-    "rates": "tipos",
-    "head": "directora",
-    "international": "internacional",
-    "monetary": "monetaria",
-    "fund": "fondo",
-    "kristalina": "kristalina",
-    "georgieva": "georgieva",
-    "stated": "afirmó",
-    "huge": "enorme",
-    "demand": "demanda",
-    "technology": "tecnología",
-    "increasing": "aumentando",
-    "consumer": "consumidor",
-    "prices": "precios",
-    "globally": "globalmente",
-    "rising": "creciente",
-    "need": "necesitar",
-    "computer": "informática",
-    "hardware": "hardware",
-    "combined": "combinada",
-    "energy": "energética",
-    "problems": "problemas",
-    "caused": "causados",
-    "conflict": "conflicto",
-    "middle": "medio",
-    "east": "oriente",
-    "creating": "creando",
-    "inflation": "inflación",
-    "means": "significa",
-    "general": "general",
-    "cost": "coste",
-    "living": "vida",
-    "services": "servicios",
-    "goes": "sube",
-    "over": "con el",
-    "time": "tiempo",
-    "because": "debido",
-    "these": "estas",
-    "pressures": "presiones",
-    "powerful": "potentes",
-    "central": "centrales",
-    "banks": "bancos",
-    "around": "alrededor",
-    "world": "mundo",
-    "will": "van a",
-    "likely": "probablemente",
-    "make": "hacer",
-    "policy": "política",
-    "stricter": "más restrictiva",
-    "raising": "subiendo",
-    "meaning": "significando",
-    "borrow": "pedir prestado",
-    "money": "dinero",
-    "becomes": "se vuelve",
-    "during": "durante",
-    "summit": "cumbre",
-    "shenzhen": "shenzhen",
-    "explained": "explicó",
-    "expansion": "expansión",
-    "also": "también",
-    "helping": "ayudando",
-    "boost": "impulsar",
-    "economic": "económico",
-    "growth": "crecimiento",
-    "faster": "más rápido",
-    "expected": "previsto",
-    "several": "varias",
-    "nations": "naciones",
-    "even": "incluso",
-    "though": "aunque",
-    "there": "hay",
-    "challenges": "desafíos",
-    "war": "guerra",
-    "major": "principales",
-    "financial": "financieras",
-    "institutions": "instituciones",
-    "already": "ya",
-    "increased": "aumentado",
-    "borrowing": "préstamo",
-    "costs": "costes",
-    "this": "este",
-    "year": "año",
-    "expensive": "caros",
-    "oil": "petróleo",
-    "brought": "trajo",
-    "back": "de vuelta",
-    "although": "aunque",
-    "dropped": "caído",
-    "recently": "recientemente",
-    "due": "debido",
-    "more": "más",
-    "crude": "crudo",
-    "supply": "oferta",
-    "continues": "continúa",
-    "permanent": "permanente",
-    "driver": "motor",
-    "trade": "comercio",
-    "productivity": "productividad",
-    "experts": "expertos",
-    "authorities": "autoridades",
-    "shared": "compartido",
-    "concerns": "preocupaciones",
-    "potential": "potenciales",
-    "risks": "riesgos",
-    "sector": "sector",
-    "warned": "advertido",
-    "debt": "deuda",
-    "among": "entre",
-    "firms": "empresas",
-    "shares": "comparte",
-    "similarities": "similitudes",
-    "past": "pasadas",
-    "market": "mercado",
-    "bubbles": "burbujas",
-    "such": "como",
-    "dotcom": "punto com",
-    "crash": "crache",
-    "2008": "2008",
-    "crisis": "crisis",
-    "threaten": "amenazar",
-    "stability": "estabilidad",
-    "despite": "a pesar de",
-    "warnings": "advertencias",
-    "remains": "permanece",
-    "very": "muy",
-    "strong": "fuerte",
-    "highlighted": "destacado",
-    "massive": "masiva",
-    "stock": "acciones",
-    "launch": "lanzamiento",
-    "company": "empresa",
-    "creates": "crea",
-    "claude": "claude",
-    "chatbot": "chatbot",
-    "reading": "lectura",
-    "practice": "práctica",
-    "article": "artículo",
-    "based": "basado",
-    "news": "noticias",
-    "report": "reportaje",
-    "published": "publicado",
-    "by": "por",
-    "guardian": "the guardian"
-   },
-   "sources": [
-    {
-     "title": "AI demand will push up interest rates around the world, IMF head warns",
-     "url": "https://www.theguardian.com/world/2026/nov/19/imf-head-warns-ai-demand-push-up-interest-rates-apec",
-     "publisher": "The Guardian",
-     "date": "2026-11-19"
-    }
-   ],
-   "audio": "audio/2026-11-23-finance.mp3"
-  },
-  {
-   "id": "2026-11-23-logistics",
-   "date": "2026-11-23",
-   "theme": "logistics",
-   "group": "Logistics trends",
-   "kind": "news",
-   "title": "Weight-Loss Drugs Threaten Global Insulin Supply",
-   "paras": [
-    "A recent report warns that the massive popularity of new weight-loss medications could harm the production of older treatments. Pharmaceutical companies are shifting their focus toward profitable obesity drugs, which might create shortages of essential diabetes medicines like insulin. Experts note that many patients already struggle to find basic supplies, particularly in poorer nations.",
-    "These popular medications, known as GLP-1 drugs, were originally created to help manage blood sugar levels. However, companies can earn much higher profits from weight-loss injections compared to standard diabetes care. This financial incentive creates a danger that major drug manufacturers might reduce or completely stop their production of traditional insulin.",
-    "While some companies are building new production sites or launching weekly treatments, others plan to remove older products from the market. Furthermore, high prices and limited availability keep these new weight-loss therapies out of reach for millions of people living in developing regions across the world.",
-    "This summary article is based on a news report published by The Guardian, which discusses findings from the Access to Medicine Foundation regarding global pharmaceutical trends and patient access to essential treatments."
-   ],
-   "vocab": [
-    {
-     "w": "shortages",
-     "d": "a situation when there is not enough of something",
-     "es": "escasez"
-    },
-    {
-     "w": "essential",
-     "d": "completely necessary",
-     "es": "esencial"
-    },
-    {
-     "w": "profits",
-     "d": "money gained from doing business after costs",
-     "es": "beneficios"
-    },
-    {
-     "w": "incentive",
-     "d": "something that encourages you to do something",
-     "es": "incentivo"
-    },
-    {
-     "w": "manufacturer",
-     "d": "a company that produces goods on a large scale",
-     "es": "fabricante"
-    },
-    {
-     "w": "therapies",
-     "d": "treatments for illnesses or injuries",
-     "es": "terapias"
-    },
-    {
-     "w": "developing",
-     "d": "growing and becoming more advanced economically",
-     "es": "en desarrollo"
-    },
-    {
-     "w": "findings",
-     "d": "information discovered from a study or report",
-     "es": "hallazgos"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is the main concern of the report?",
-     "o": [
-      "Insulin might become too cheap",
-      "Weight-loss drugs might threaten insulin supply",
-      "Too many people are using insulin pens"
-     ],
-     "a": 1,
-     "why": "The text states that focusing on weight-loss drugs puts insulin supply at risk."
-    },
-    {
-     "q": "Why do companies prefer making weight-loss drugs?",
-     "o": [
-      "They require less testing",
-      "They offer higher profit margins",
-      "Governments demand them"
-     ],
-     "a": 1,
-     "why": "Companies enjoy greater profit margins on weight-loss injections and pills."
-    },
-    {
-     "q": "Who originally developed GLP-1 medications?",
-     "o": [
-      "To manage type 2 diabetes",
-      "To cure common colds",
-      "To replace all vitamins"
-     ],
-     "a": 0,
-     "why": "The text explains they were initially developed to manage type 2 diabetes."
-    },
-    {
-     "q": "Where do most adults with diabetes live?",
-     "o": [
-      "In wealthy countries",
-      "In low- and middle-income countries",
-      "Only in the United States"
-     ],
-     "a": 1,
-     "why": "Eighty-one percent live in low- and middle-income countries."
-    },
-    {
-     "q": "Which publisher is the article based on?",
-     "o": [
-      "The Guardian",
-      "BBC News",
-      "Reuters"
-     ],
-     "a": 0,
-     "why": "The final paragraph mentions the publisher is The Guardian."
-    }
-   ],
-   "gloss": {
-    "recent": "reciente",
-    "report": "informe",
-    "warns": "advierte",
-    "massive": "masiva",
-    "popularity": "popularidad",
-    "new": "nuevos",
-    "weight-loss": "pérdida de peso",
-    "medications": "medicamentos",
-    "harm": "perjudicar",
-    "production": "producción",
-    "older": "antiguos",
-    "treatments": "tratamientos",
-    "pharmaceutical": "farmacéuticas",
-    "companies": "empresas",
-    "shifting": "cambiando",
-    "focus": "enfoque",
-    "toward": "hacia",
-    "profitable": "rentables",
-    "obesity": "obesidad",
-    "drugs": "fármacos",
-    "might": "podría",
-    "create": "crear",
-    "shortages": "escasez",
-    "essential": "esenciales",
-    "diabetes": "diabetes",
-    "medicines": "medicamentos",
-    "like": "como",
-    "insulin": "insulina",
-    "experts": "expertos",
-    "note": "señalan",
-    "many": "muchos",
-    "patients": "pacientes",
-    "already": "ya",
-    "struggle": "luchan",
-    "find": "encontrar",
-    "basic": "básicos",
-    "supplies": "suministros",
-    "particularly": "particularmente",
-    "pooner": "más pobres",
-    "nations": "naciones",
-    "popular": "populares",
-    "known": "conocidos",
-    "glp-1": "glp-1",
-    "originally": "originalmente",
-    "created": "creados",
-    "help": "ayudar",
-    "manage": "controlar",
-    "blood": "sangre",
-    "sugar": "azúcar",
-    "levels": "niveles",
-    "however": "sin embargo",
-    "earn": "ganar",
-    "much": "mucho",
-    "higher": "mayores",
-    "profits": "beneficios",
-    "injections": "inyecciones",
-    "compared": "comparado",
-    "standard": "estándar",
-    "care": "atención",
-    "financial": "financiero",
-    "incentive": "incentivo",
-    "danger": "peligro",
-    "major": "principales",
-    "manufacturer": "fabricante",
-    "reduce": "reducir",
-    "completely": "completamente",
-    "stop": "detener",
-    "traditional": "tradicional",
-    "while": "mientras",
-    "building": "construyendo",
-    "sites": "sitios",
-    "launching": "lanzando",
-    "weekly": "semanales",
-    "others": "otros",
-    "plan": "planean",
-    "remove": "retirar",
-    "products": "productos",
-    "market": "mercado",
-    "furthermore": "además",
-    "prices": "precios",
-    "limited": "limitada",
-    "availability": "disponibilidad",
-    "keep": "mantienen",
-    "therapies": "terapias",
-    "out": "fuera",
-    "reach": "alcance",
-    "millions": "millones",
-    "people": "personas",
-    "living": "que viven",
-    "developing": "en desarrollo",
-    "regions": "regiones",
-    "across": "a través",
-    "world": "mundo",
-    "summary": "resumen",
-    "based": "basado",
-    "news": "noticias",
-    "published": "publicado",
-    "guardian": "guardian",
-    "discusses": "analiza",
-    "findings": "hallazgos",
-    "access": "acceso",
-    "medicine": "medicina",
-    "foundation": "fundación",
-    "regarding": "respecto a",
-    "global": "global",
-    "trends": "tendencias"
-   },
-   "sources": [
-    {
-     "title": "Pharma firms’ focus on weight-loss drugs could put insulin supply at risk, experts warn",
-     "url": "https://www.theguardian.com/business/2026/nov/10/pharma-firms-weight-loss-drugs-insulin-glp-1-ozempic-mounjaro",
-     "publisher": "The Guardian",
-     "date": "2026-11-10"
-    }
-   ],
-   "audio": "audio/2026-11-23-logistics.mp3"
-  },
-  {
-   "id": "2026-11-23-energy",
-   "date": "2026-11-23",
-   "theme": "energy",
-   "group": "Energy markets and renewables",
-   "kind": "news",
-   "title": "Life in Countries With High Electricity Use",
-   "paras": [
-    "World leaders at a climate summit want more nations to use electricity for a larger part of their energy needs. While the global average is relatively low today, certain places are already far ahead in this transition. These nations rely heavily on clean power to run daily life, transport, and heating systems.",
-    "In Norway, almost all new cars sold are electric, and hydropower provides most of the energy. Citizens use electric public transport, heating networks, and personal vehicles. However, authorities warn that increasing demand from new technology and data centers could create energy shortages and higher prices for consumers in the future.",
-    "Meanwhile, Rwanda is actively promoting electric mobility by offering financial incentives and removing taxes on electric vehicles. Authorities have also stopped registering new motorcycles that run on fossil fuels in the capital city. Workers like taxi drivers now use electric bikes, which reduce harmful smoke at home and require less maintenance than traditional petrol engines.",
-    "This text provides a summary of daily life in heavily electrified nations based on a news article published by the Guardian."
-   ],
-   "vocab": [
-    {
-     "w": "transition",
-     "d": "the process of changing from one state to another",
-     "es": "transición"
-    },
-    {
-     "w": "rely",
-     "d": "to depend on someone or something for help or power",
-     "es": "depender"
-    },
-    {
-     "w": "shortages",
-     "d": "situations when there is not enough of something",
-     "es": "escasez"
-    },
-    {
-     "w": "incentives",
-     "d": "things that encourage people to do something",
-     "es": "incentivos"
-    },
-    {
-     "w": "fossil fuels",
-     "d": "natural fuels such as coal or oil",
-     "es": "combustibles fósiles"
-    },
-    {
-     "w": "maintenance",
-     "d": "the work needed to keep something in good condition",
-     "es": "mantenimiento"
-    },
-    {
-     "w": "summit",
-     "d": "an important meeting of world leaders",
-     "es": "cumbre"
-    },
-    {
-     "w": "consumers",
-     "d": "people who buy goods and services",
-     "es": "consumidores"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is the main goal of world leaders at the climate summit mentioned in the text?",
-     "o": [
-      "To stop using electricity completely",
-      "To increase electricity use to 35% of all energy by 2035",
-      "To ban all cars in major cities"
-     ],
-     "a": 1,
-     "why": "The text states that leaders want to increase electricity use to 35% of all energy used by 2035."
-    },
-    {
-     "q": "What is the primary source of electricity in Norway?",
-     "o": [
-      "Hydropower",
-      "Coal power",
-      "Nuclear power"
-     ],
-     "a": 0,
-     "why": "The text explains that hydropower produces 90% of all electricity in Norway."
-    },
-    {
-     "q": "What potential problem do Norwegian authorities warn about?",
-     "o": [
-      "A lack of drivers",
-      "A power deficit and higher energy prices",
-      "Too much snow in the summer"
-     ],
-     "a": 1,
-     "why": "Authorities warn that rising energy demands could cause a power deficit and higher prices."
-    },
-    {
-     "q": "How is Rwanda encouraging electric mobility?",
-     "o": [
-      "By making petrol free for everyone",
-      "By removing taxes on electric vehicles and offering incentives",
-      "By closing all roads to cars"
-     ],
-     "a": 1,
-     "why": "The government removed taxes on e-bikes and vehicles and offered incentives for charging stations."
-    },
-    {
-     "q": "Which publisher originally printed the article this text is based on?",
-     "o": [
-      "The Guardian",
-      "The New York Times",
-      "BBC News"
-     ],
-     "a": 0,
-     "why": "The final paragraph states the article is based on a news report by the Guardian."
-    }
-   ],
-   "gloss": {
-    "world": "mundial",
-    "leaders": "líderes",
-    "climate": "climática",
-    "summit": "cumbre",
-    "want": "quieren",
-    "more": "más",
-    "nations": "naciones",
-    "use": "uso",
-    "electricity": "electricidad",
-    "larger": "mayor",
-    "part": "parte",
-    "energy": "energía",
-    "needs": "necesidades",
-    "while": "mientras que",
-    "global": "global",
-    "average": "promedio",
-    "relatively": "relativamente",
-    "low": "bajo",
-    "today": "hoy",
-    "certain": "ciertos",
-    "places": "lugares",
-    "already": "ya",
-    "far": "muy",
-    "ahead": "adelante",
-    "transition": "transición",
-    "these": "estas",
-    "rely": "dependen",
-    "heavily": "altamente",
-    "clean": "limpia",
-    "power": "energía",
-    "run": "gestionar",
-    "daily": "diaria",
-    "life": "vida",
-    "transport": "transporte",
-    "heating": "calefacción",
-    "systems": "sistemas",
-    "norway": "Noruega",
-    "almost": "casi",
-    "new": "nuevos",
-    "cars": "autos",
-    "sold": "vendidos",
-    "electric": "eléctricos",
-    "hydropower": "energía hidroeléctrica",
-    "provides": "proporciona",
-    "most": "la mayor parte",
-    "citizens": "ciudadanos",
-    "public": "público",
-    "networks": "redes",
-    "personal": "personales",
-    "vehicles": "vehículos",
-    "however": "sin embargo",
-    "authorities": "autoridades",
-    "warn": "advierten",
-    "increasing": "creciente",
-    "demand": "demanda",
-    "technology": "tecnología",
-    "data": "de datos",
-    "centers": "centros",
-    "could": "podría",
-    "create": "crear",
-    "shortages": "escasez",
-    "higher": "más altos",
-    "prices": "precios",
-    "consumers": "consumidores",
-    "future": "futuro",
-    "meanwhile": "mientras tanto",
-    "rwanda": "Ruanda",
-    "actively": "activamente",
-    "promoting": "promoviendo",
-    "mobility": "movilidad",
-    "offering": "ofreciendo",
-    "financial": "financieros",
-    "incentives": "incentivos",
-    "removing": "eliminando",
-    "taxes": "impuestos",
-    "stopped": "detenido",
-    "registering": "registrar",
-    "motorcycles": "motocicletas",
-    "burn": "quemar",
-    "fossil": "fósiles",
-    "fuels": "combustibles",
-    "capital": "capital",
-    "city": "ciudad",
-    "workers": "trabajadores",
-    "like": "como",
-    "taxi": "taxi",
-    "drivers": "conductores",
-    "now": "ahora",
-    "bikes": "bicicletas",
-    "reduce": "reducen",
-    "harmful": "dañino",
-    "smoke": "humo",
-    "home": "casa",
-    "require": "requieren",
-    "less": "menos",
-    "maintenance": "mantenimiento",
-    "than": "que",
-    "traditional": "tradicionales",
-    "petrol": "gasolina",
-    "engines": "motores",
-    "text": "texto",
-    "summary": "resumen",
-    "electrified": "electrificadas",
-    "based": "basado",
-    "news": "noticias",
-    "article": "artículo",
-    "published": "publicado",
-    "guardian": "Guardian"
-   },
-   "sources": [
-    {
-     "title": "‘I spend less, that’s all that matters’: life in the world’s most electrified countries",
-     "url": "https://www.theguardian.com/environment/2026/nov/13/i-spend-less-thats-all-that-matters-life-in-the-worlds-most-electrified-countries",
-     "publisher": "The Guardian",
-     "date": "2026-11-13"
-    }
-   ],
-   "audio": "audio/2026-11-23-energy.mp3"
   }
  ]
 }

@@ -1,6 +1,823 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "articles": [
+  {
+   "id": "2026-12-11-finance",
+   "date": "2026-12-11",
+   "theme": "finance",
+   "group": "Corporate finance",
+   "kind": "news",
+   "title": "US Federal Reserve Raises Interest Rates Again",
+   "paras": [
+    "The United States central bank decided to increase interest rates for the second time this year. Board members voted unanimously to raise rates by a quarter-percentage point. This decision brings the new range to four percent up to four and a quarter percent. Officials took this action because consumer prices have grown quickly in recent months. Controlling rising prices, known as inflation, remains a difficult goal for the central bank during a period of economic expansion.",
+    "New official projections show that further rate increases will likely happen next year. Most leaders expect the central bank to approve at least two more hikes before the end of next year. These choices occurred despite public requests from the president for the central bank to lower borrowing costs. White House staff also contacted board members directly to push for lower rates. However, leaders of the central bank insisted that their institution operates independently from political pressure.",
+    "Higher borrowing costs can help slow down rapid price increases, but this strategy also carries economic risks. Making loans more expensive might cause unemployment to rise if businesses slow down. The central bank has already reversed previous rate cuts from last year to cool the economy. Energy price shocks and global conflicts have contributed to recent high inflation numbers, making the task even harder for financial officials.",
+    "This summary article is based on a news report published by the Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "inflation",
+     "d": "a general increase in prices over time",
+     "es": "inflación"
+    },
+    {
+     "w": "interest",
+     "d": "the cost of borrowing money",
+     "es": "interés"
+    },
+    {
+     "w": "central",
+     "d": "main or most important",
+     "es": "central"
+    },
+    {
+     "w": "bank",
+     "d": "a financial institution that manages money",
+     "es": "banco"
+    },
+    {
+     "w": "unanimous",
+     "d": "fully agreed upon by everyone",
+     "es": "unánime"
+    },
+    {
+     "w": "projections",
+     "d": "guesses or estimates about the future",
+     "es": "proyecciones"
+    },
+    {
+     "w": "independent",
+     "d": "free from outside control",
+     "es": "independiente"
+    },
+    {
+     "w": "unemployment",
+     "d": "the state of not having a job",
+     "es": "desempleo"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why did the central bank raise interest rates?",
+     "o": [
+      "To increase employment",
+      "To curb inflation",
+      "To lower borrowing costs"
+     ],
+     "a": 1,
+     "why": "The article states that officials took this action because consumer prices have grown quickly and to control rising prices."
+    },
+    {
+     "q": "By how much did the board raise interest rates?",
+     "o": [
+      "A quarter-percentage point",
+      "One whole percent",
+      "Four percent"
+     ],
+     "a": 0,
+     "why": "Board members voted unanimously to raise rates by a quarter-percentage point."
+    },
+    {
+     "q": "How many more rate hikes do most leaders expect next year?",
+     "o": [
+      "At least two more",
+      "Only one",
+      "Ten more"
+     ],
+     "a": 0,
+     "why": "Most leaders expect the central bank to approve at least two more hikes before the end of next year."
+    },
+    {
+     "q": "What did White House staff try to do?",
+     "o": [
+      "Push for lower rates",
+      "Become central bank members",
+      "Stop all trade"
+     ],
+     "a": 0,
+     "why": "White House staff also contacted board members directly to push for lower rates."
+    },
+    {
+     "q": "Which publisher is the article based on?",
+     "o": [
+      "The Guardian",
+      "The New York Times",
+      "Navy Federal"
+     ],
+     "a": 0,
+     "why": "The last paragraph states that the article is based on a news report published by the Guardian."
+    },
+    {
+     "t": "grammar",
+     "q": "In the sentence 'Making loans more expensive might cause unemployment to rise if businesses slow down.', what grammatical structure is the phrase 'Making loans more expensive'?",
+     "o": [
+      "A gerund phrase acting as the subject",
+      "A relative clause describing loans",
+      "A past participle phrase modifying the verb",
+      "An infinitive phrase indicating purpose"
+     ],
+     "a": 0,
+     "why": "A gerund (verb + -ing) can act as a noun phrase functioning as the subject of the sentence."
+    },
+    {
+     "t": "grammar",
+     "q": "Consider the sentence: 'Officials took this action because consumer prices have grown quickly in recent months.' What tense is the verb phrase 'have grown'?",
+     "o": [
+      "Present perfect",
+      "Past simple",
+      "Future perfect",
+      "Present continuous"
+     ],
+     "a": 0,
+     "why": "Present perfect tense is formed with 'have' plus a past participle, used here for actions connected to the present."
+    }
+   ],
+   "gloss": {
+    "united": "unidos",
+    "states": "estados",
+    "central": "central",
+    "bank": "banco",
+    "decided": "decidió",
+    "increase": "aumentar",
+    "interest": "interés",
+    "rates": "tasas",
+    "second": "segundo",
+    "time": "vez",
+    "year": "año",
+    "board": "junta",
+    "members": "miembros",
+    "voted": "votaron",
+    "unanimously": "unánimemente",
+    "raise": "elevar",
+    "quarter": "cuarto",
+    "percentage": "porcentaje",
+    "point": "punto",
+    "decision": "decisión",
+    "brings": "lleva",
+    "new": "nuevo",
+    "range": "rango",
+    "four": "cuatro",
+    "percent": "por ciento",
+    "up": "hasta",
+    "officials": "funcionarios",
+    "took": "tomaron",
+    "action": "medida",
+    "because": "porque",
+    "consumer": "consumidor",
+    "prices": "precios",
+    "grown": "crecido",
+    "quickly": "rápidamente",
+    "recent": "recientes",
+    "months": "meses",
+    "controlling": "controlar",
+    "rising": "crecientes",
+    "known": "conocida",
+    "inflation": "inflación",
+    "remains": "sigue siendo",
+    "difficult": "difícil",
+    "goal": "meta",
+    "period": "periodo",
+    "economic": "económica",
+    "expansion": "expansión",
+    "official": "oficiales",
+    "projections": "proyecciones",
+    "show": "muestran",
+    "further": "ulteriores",
+    "increases": "incrementos",
+    "likely": "probablemente",
+    "happen": "ocurrir",
+    "next": "próximo",
+    "most": "la mayoría",
+    "leaders": "líderes",
+    "expect": "esperan",
+    "approve": "aprobar",
+    "at least": "al menos",
+    "two": "dos",
+    "more": "más",
+    "hikes": "subidas",
+    "before": "antes",
+    "end": "final",
+    "choices": "elecciones",
+    "occurred": "ocurrieron",
+    "despite": "a pesar de",
+    "public": "públicas",
+    "requests": "solicitudes",
+    "president": "presidente",
+    "lower": "bajar",
+    "borrowing": "préstamo",
+    "costs": "costos",
+    "white": "blanca",
+    "house": "casa",
+    "staff": "personal",
+    "also": "también",
+    "contacted": "contactaron",
+    "directly": "directamente",
+    "push": "presionar",
+    "however": "sin embargo",
+    "insisted": "insistieron",
+    "that": "que",
+    "institution": "institución",
+    "operates": "opera",
+    "independently": "independientemente",
+    "political": "política",
+    "pressure": "presión",
+    "higher": "más altas",
+    "help": "ayudar",
+    "slow": "frenar",
+    "rapid": "rápidos",
+    "strategy": "estrategia",
+    "carries": "conlleva",
+    "risks": "riesgos",
+    "making": "haciendo",
+    "loans": "préstamos",
+    "expensive": "caros",
+    "might": "podría",
+    "cause": "causar",
+    "unemployment": "desempleo",
+    "rise": "subir",
+    "if": "si",
+    "businesses": "empresas",
+    "down": "abajo",
+    "already": "ya",
+    "reversed": "revertido",
+    "previous": "previas",
+    "cuts": "recortes",
+    "last": "pasado",
+    "cool": "enfriar",
+    "economy": "economía",
+    "energy": "energía",
+    "shocks": "shocks",
+    "global": "globales",
+    "conflicts": "conflictos",
+    "contributed": "contribuido",
+    "numbers": "números",
+    "task": "tarea",
+    "even": "incluso",
+    "harder": "más difícil",
+    "financial": "financieros",
+    "summary": "resumen",
+    "article": "artículo",
+    "based": "basado",
+    "news": "noticias",
+    "report": "reporte",
+    "published": "publicado",
+    "guardian": "guardián"
+   },
+   "sources": [
+    {
+     "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+     "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+     "publisher": "The Guardian",
+     "date": "2026-12-09"
+    }
+   ],
+   "audio": "audio/2026-12-11-finance.mp3"
+  },
+  {
+   "id": "2026-12-11-logistics",
+   "date": "2026-12-11",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "news",
+   "title": "UK Electric Vehicle Battery Factory Faces Construction Delays",
+   "paras": [
+    "A major electric vehicle battery project in the United Kingdom has experienced serious delays. Electric vehicle, meaning a car powered by electricity rather than petrol or diesel, is a vital part of the national car industry. The massive factory in Somerset, valued at billions of pounds, is intended to supply batteries for Jaguar Land Rover vehicles. This initiative received significant financial backing from the government because local battery production is considered essential for the survival of British automotive manufacturing.",
+    "Unfortunately, the development has encountered multiple problems. The main construction company recently decided to leave the site after failing to reach an agreement regarding project costs and schedules. This departure marks the second time in five months that the project has lost its lead builder. Disagreements over money and timelines also caused the dismissal of the previous contractor earlier in the year. Furthermore, internal morale has suffered because some staff members face relocation to a different region or must accept redundancy.",
+    "Despite these setbacks, the company in charge insists that the facility remains on track to meet its operational goals. The exterior structure of the building is largely finished, and work has begun on the electrical infrastructure needed to power the plant. Although initial cars may require alternative battery sources, the overarching goal of establishing a domestic supply chain continues. Observers note that this venture aims to avoid the total failure experienced by a previous rival project that ultimately collapsed.",
+    "This summary article is based on a news report published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "vehicle",
+     "d": "a machine used for transporting people or goods",
+     "es": "vehículo"
+    },
+    {
+     "w": "battery",
+     "d": "a device that stores electricity to power machines",
+     "es": "batería"
+    },
+    {
+     "w": "factory",
+     "d": "a building where goods are manufactured",
+     "es": "fábrica"
+    },
+    {
+     "w": "financial",
+     "d": "relating to money",
+     "es": "financiero"
+    },
+    {
+     "w": "contractor",
+     "d": "a person or company hired to do construction work",
+     "es": "contratista"
+    },
+    {
+     "w": "schedule",
+     "d": "a plan of times and dates for tasks",
+     "es": "cronograma"
+    },
+    {
+     "w": "infrastructure",
+     "d": "the basic systems and services needed for a country or organization to function",
+     "es": "infraestructura"
+    },
+    {
+     "w": "collapse",
+     "d": "to fail completely or fall down",
+     "es": "colapsar"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What type of vehicles is the Somerset factory intended to supply?",
+     "o": [
+      "Jaguar Land Rover vehicles",
+      "Public buses and trains",
+      "Imported foreign cars"
+     ],
+     "a": 0,
+     "why": "The text states the factory is intended to supply batteries for Jaguar Land Rover vehicles."
+    },
+    {
+     "q": "Why did the main construction company decide to leave the project?",
+     "o": [
+      "Because the weather was too bad",
+      "After failing to reach an agreement on costs and schedules",
+      "Because the factory was already finished"
+     ],
+     "a": 1,
+     "why": "The article explains the builder left after failing to agree on project costs and schedules."
+    },
+    {
+     "q": "How many times has the project lost its lead builder in five months?",
+     "o": [
+      "Once",
+      "Twice",
+      "Three times"
+     ],
+     "a": 1,
+     "why": "The text notes this is the second time in five months that the project has lost its lead builder."
+    },
+    {
+     "q": "What part of the building is already largely finished?",
+     "o": [
+      "The interior offices",
+      "The exterior structure",
+      "The electrical substation only"
+     ],
+     "a": 1,
+     "why": "The article mentions that the exterior structure of the building is largely finished."
+    },
+    {
+     "q": "Which publisher originally reported on this news?",
+     "o": [
+      "The Guardian",
+      "The BBC",
+      "Reuters"
+     ],
+     "a": 0,
+     "why": "The final paragraph states the article is based on a news report published by The Guardian."
+    },
+    {
+     "q": "Which grammatical structure is used in the phrase 'Electric vehicle, meaning a car powered by electricity...'?",
+     "o": [
+      "A defining relative clause",
+      "A reduced relative clause / participial phrase",
+      "A passive conditional",
+      "A modal verb of obligation"
+     ],
+     "a": 1,
+     "why": "The phrase uses a reduced relative clause ('powered by electricity' instead of 'which is powered by electricity').",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence '...local battery production is considered essential...', what grammatical voice is used?",
+     "o": [
+      "Active voice",
+      "Passive voice",
+      "Imperative mood",
+      "Subjunctive mood"
+     ],
+     "a": 1,
+     "why": "The sentence uses the passive voice ('is considered') focusing on the action and receiver of the state rather than who considers it.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "major": "importante",
+    "electric": "eléctrico",
+    "vehicle": "vehículo",
+    "project": "proyecto",
+    "united": "unido",
+    "kingdom": "reino",
+    "experienced": "experimentado",
+    "serious": "serios",
+    "delays": "retrasos",
+    "meaning": "que significa",
+    "car": "auto",
+    "powered": "impulsado",
+    "electricity": "electricidad",
+    "rather": "en lugar",
+    "than": "que",
+    "petrol": "gasolina",
+    "diesel": "diésel",
+    "vital": "vital",
+    "part": "parte",
+    "national": "nacional",
+    "industry": "industria",
+    "massive": "masiva",
+    "factory": "fábrica",
+    "somerset": "somerset",
+    "valued": "valorada",
+    "billions": "miles de millones",
+    "pounds": "libras",
+    "intended": "destinada",
+    "supply": "suministrar",
+    "batteries": "baterías",
+    "jaguar": "jaguar",
+    "land": "land",
+    "rover": "rover",
+    "vehicles": "vehículos",
+    "initiative": "iniciativa",
+    "received": "recibió",
+    "significant": "significativo",
+    "financial": "financiero",
+    "backing": "respaldo",
+    "government": "gobierno",
+    "because": "porque",
+    "local": "local",
+    "production": "producción",
+    "considered": "considerado",
+    "essential": "esencial",
+    "survival": "supervivencia",
+    "british": "británica",
+    "automotive": "automotriz",
+    "manufacturing": "manufactura",
+    "unfortunately": "desafortunadamente",
+    "development": "desarrollo",
+    "encountered": "encontrado",
+    "multiple": "múltiples",
+    "problems": "problemas",
+    "main": "principal",
+    "construction": "construcción",
+    "company": "empresa",
+    "recently": "recientemente",
+    "decided": "decidió",
+    "leave": "abandonar",
+    "site": "sitio",
+    "after": "después",
+    "failing": "fracasar",
+    "reach": "llegar",
+    "agreement": "acuerdo",
+    "regarding": "sobre",
+    "costs": "costos",
+    "schedules": "cronogramas",
+    "departure": "salida",
+    "marks": "marca",
+    "second": "segundo",
+    "time": "vez",
+    "months": "meses",
+    "lost": "perdido",
+    "lead": "principal",
+    "builder": "constructor",
+    "disagreements": "desacuerdos",
+    "over": "sobre",
+    "money": "dinero",
+    "timelines": "plazos",
+    "also": "también",
+    "caused": "causó",
+    "dismissal": "despido",
+    "previous": "anterior",
+    "contractor": "contratista",
+    "earlier": "anterior",
+    "year": "año",
+    "furthermore": "además",
+    "internal": "interno",
+    "morale": "moral",
+    "suffered": "sufrido",
+    "staff": "personal",
+    "members": "miembros",
+    "face": "enfrentan",
+    "relocation": "reubicación",
+    "different": "diferente",
+    "region": "región",
+    "must": "deben",
+    "accept": "aceptar",
+    "redundancy": "redundancia",
+    "despite": "a pesar de",
+    "setbacks": "contratiempos",
+    "charge": "a cargo",
+    "insists": "insiste",
+    "facility": "instalación",
+    "remains": "permanece",
+    "track": "en marcha",
+    "meet": "cumplir",
+    "operational": "operativos",
+    "goals": "objetivos",
+    "exterior": "exterior",
+    "structure": "estructura",
+    "building": "edificio",
+    "largely": "en gran medida",
+    "finished": "terminado",
+    "work": "trabajo",
+    "begun": "comenzado",
+    "electrical": "eléctrica",
+    "infrastructure": "infraestructura",
+    "needed": "necesaria",
+    "power": "alimentar",
+    "plant": "planta",
+    "although": "aunque",
+    "initial": "iniciales",
+    "may": "pueden",
+    "require": "requerir",
+    "alternative": "alternativas",
+    "sources": "fuentes",
+    "overarching": "general",
+    "goal": "meta",
+    "establishing": "establecer",
+    "domestic": "nacional",
+    "chain": "cadena",
+    "continues": "continúa",
+    "observers": "observadores",
+    "note": "notan",
+    "venture": "empresa",
+    "aims": "apunta",
+    "avoid": "evitar",
+    "total": "total",
+    "failure": "fracaso",
+    "rival": "rival",
+    "ultimately": "finalmente",
+    "collapsed": "colapsó",
+    "summary": "resumen",
+    "article": "artículo",
+    "based": "basado",
+    "news": "noticias",
+    "report": "informe",
+    "published": "publicado",
+    "guardian": "guardian"
+   },
+   "sources": [
+    {
+     "title": "Flagship UK gigafactory plan in turmoil after it loses second builder in five months",
+     "url": "https://www.theguardian.com/business/2026/nov/23/flagship-uk-gigafactory-turmoil-loses-second-builder",
+     "publisher": "The Guardian",
+     "date": "2026-11-23"
+    }
+   ],
+   "audio": "audio/2026-12-11-logistics.mp3"
+  },
+  {
+   "id": "2026-12-11-tech",
+   "date": "2026-12-11",
+   "theme": "tech",
+   "group": "Technology trends",
+   "kind": "paper",
+   "title": "How Technology Changes Modern Work and Employment Trends",
+   "paras": [
+    "The modern digital economy has greatly changed how people work around the world. New tools and smart computer systems bring fresh chances for workers, but they also create difficult problems for everyone involved. Traditional jobs and normal office structures are shifting into modern formats like online platforms and freelance projects.",
+    "Researchers look closely at these new working patterns using past data and reports. They study how modern innovations alter job numbers, necessary skills, daily structures, and the general happiness of workers. The results show that technology generally helps create more jobs and gives people greater scheduling freedom.",
+    "However, this technological progress also creates unfair differences in worker pay and job security. Experts suggest that governments and companies should improve education programs, expand digital access for all, and create better rules to protect workers. These actions help reduce the negative effects of rapid workplace changes.",
+    "In summary, this short article explains how technology shapes tomorrow job markets based on the research paper abstract published by Emerging Employment Trends in a Technology Driven Economy."
+   ],
+   "vocab": [
+    {
+     "w": "digital",
+     "d": "related to computers and the internet",
+     "es": "digital"
+    },
+    {
+     "w": "global",
+     "d": "affecting the whole world",
+     "es": "mundial"
+    },
+    {
+     "w": "opportunities",
+     "d": "good chances for success",
+     "es": "oportunidades"
+    },
+    {
+     "w": "platforms",
+     "d": "digital websites or apps for work",
+     "es": "plataformas"
+    },
+    {
+     "w": "productivity",
+     "d": "the rate of efficient production",
+     "es": "productividad"
+    },
+    {
+     "w": "inequalities",
+     "d": "unfair differences between people",
+     "es": "desigualdades"
+    },
+    {
+     "w": "regulations",
+     "d": "official rules or laws",
+     "es": "regulaciones"
+    },
+    {
+     "w": "tomorrow",
+     "d": "the future time",
+     "es": "futuro"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What has greatly changed how people work worldwide?",
+     "o": [
+      "The modern digital economy",
+      "Old factory machines",
+      "Traditional office rules"
+     ],
+     "a": 0,
+     "why": "The text states that the digital economy has significantly transformed the nature of work."
+    },
+    {
+     "q": "What do modern technologies bring to workers?",
+     "o": [
+      "Only serious problems",
+      "Fresh chances and difficult problems",
+      "Guaranteed high salaries"
+     ],
+     "a": 1,
+     "why": "The passage explains they bring new opportunities while posing significant challenges."
+    },
+    {
+     "q": "What general effect does technology have on job creation?",
+     "o": [
+      "A net negative impact",
+      "No change at all",
+      "A net positive impact"
+     ],
+     "a": 2,
+     "why": "The analysis reveals a net positive impact on employment."
+    },
+    {
+     "q": "What do experts suggest governments should do?",
+     "o": [
+      "Ban all new technology",
+      "Improve education and create rules",
+      "Force everyone to work remotely"
+     ],
+     "a": 1,
+     "why": "Experts suggest improving education programs and creating better rules."
+    },
+    {
+     "q": "What is the text based on?",
+     "o": [
+      "A personal blog",
+      "A research paper abstract",
+      "A daily newspaper"
+     ],
+     "a": 1,
+     "why": "The final paragraph says the article is based on this research paper abstract."
+    },
+    {
+     "q": "In the sentence 'The modern digital economy has greatly changed how people work around the world.', what is the grammatical role of 'greatly'?",
+     "o": [
+      "Adjective modifying economy",
+      "Adverb modifying has changed",
+      "Nouns modifying work",
+      "Prepositional phrase"
+     ],
+     "a": 1,
+     "why": "Greatly is an adverb describing the verb phrase has changed.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence 'Researchers look closely at these new working patterns using past data and reports.', what does the participle phrase 'using past data and reports' modify?",
+     "o": [
+      "The researchers",
+      "The new working patterns",
+      "The past data",
+      "The entire main clause action"
+     ],
+     "a": 3,
+     "why": "The participial phrase explains how the researchers perform the action of looking closely.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "modern": "moderno",
+    "digital": "digital",
+    "economy": "economía",
+    "greatly": "en gran medida",
+    "changed": "cambiado",
+    "people": "personas",
+    "work": "trabajo",
+    "around": "en",
+    "world": "mundo",
+    "tools": "herramientas",
+    "smart": "inteligente",
+    "computer": "computadora",
+    "systems": "sistemas",
+    "bring": "traen",
+    "fresh": "nuevas",
+    "chances": "oportunidades",
+    "workers": "trabajadores",
+    "also": "también",
+    "create": "crear",
+    "difficult": "difíciles",
+    "problems": "problemas",
+    "everyone": "todos",
+    "involved": "involucrados",
+    "traditional": "tradicionales",
+    "jobs": "empleos",
+    "normal": "normales",
+    "office": "oficina",
+    "structures": "estructuras",
+    "shifting": "cambiando",
+    "formats": "formatos",
+    "online": "en línea",
+    "platforms": "plataformas",
+    "freelance": "independiente",
+    "projects": "proyectos",
+    "researchers": "investigadores",
+    "look": "miran",
+    "closely": "atentamente",
+    "these": "estos",
+    "new": "nuevos",
+    "working": "laborales",
+    "patterns": "patrones",
+    "using": "usando",
+    "past": "pasados",
+    "data": "datos",
+    "reports": "informes",
+    "study": "estudian",
+    "innovations": "innovaciones",
+    "alter": "alteran",
+    "number": "número",
+    "necessary": "necesarias",
+    "skills": "habilidades",
+    "daily": "diarias",
+    "general": "general",
+    "happiness": "felicidad",
+    "results": "resultados",
+    "show": "muestran",
+    "technology": "tecnología",
+    "generally": "generalmente",
+    "helps": "ayuda",
+    "more": "más",
+    "gives": "da",
+    "greater": "mayor",
+    "scheduling": "horarios",
+    "freedom": "libertad",
+    "however": "sin embargo",
+    "technological": "tecnológico",
+    "progress": "progreso",
+    "unfair": "injustas",
+    "differences": "diferencias",
+    "pay": "pago",
+    "security": "seguridad",
+    "experts": "expertos",
+    "suggest": "sugieren",
+    "governments": "gobiernos",
+    "companies": "empresas",
+    "should": "deberían",
+    "improve": "mejorar",
+    "education": "educación",
+    "programs": "programas",
+    "expand": "expandir",
+    "access": "acceso",
+    "all": "todos",
+    "better": "mejores",
+    "rules": "reglas",
+    "protect": "proteger",
+    "actions": "acciones",
+    "help": "ayudan",
+    "reduce": "reducir",
+    "negative": "negativos",
+    "effects": "efectos",
+    "rapid": "rápidos",
+    "workplace": "lugar de trabajo",
+    "summary": "resumen",
+    "short": "corto",
+    "article": "artículo",
+    "explains": "explica",
+    "shapes": "moldea",
+    "tomorrow": "futuro",
+    "markets": "mercados",
+    "based": "basado",
+    "research": "investigación",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado",
+    "emerging": "emergentes",
+    "employment": "empleo",
+    "trends": "tendencias",
+    "driven": "impulsado"
+   },
+   "sources": [
+    {
+     "title": "Emerging Employment Trends in a Technology Driven Economy",
+     "url": "https://doi.org/10.5281/zenodo.18740689",
+     "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+     "date": "2026-02-28"
+    }
+   ],
+   "audio": "audio/2026-12-11-tech.mp3"
+  },
   {
    "id": "2026-12-10-energy",
    "date": "2026-12-10",
@@ -9325,769 +10142,6 @@
     }
    ],
    "audio": "audio/2026-11-28-energy.mp3"
-  },
-  {
-   "id": "2026-11-27-finance",
-   "date": "2026-11-27",
-   "theme": "finance",
-   "group": "Corporate finance",
-   "kind": "paper",
-   "title": "A New Structural Theory of Corporate Finance",
-   "paras": [
-    "Corporate finance traditionally relies on many separate models and ideas. Each theory helps experts understand a specific part of business money, but the field lacks a single, connected system. Important elements like capital, income, cash flow, and financial stability often appear as independent topics rather than parts of one big picture. This fragmented approach makes it hard to see how different financial areas affect each other over time in the real world.",
-    "A new book proposes a structural theory to solve this problem. It introduces a recursive framework, which means a system where results continuously flow back to influence causes. Instead of studying financial dimensions separately, this architecture connects them directly. For example, business decisions made today change the capital structure tomorrow, and creating value strengthens overall financial stability under various conditions of growth and stress.",
-    "This comprehensive approach helps both academics and finance professionals. Researchers gain a unifying perspective, while chief financial officers, bankers, and consultants obtain deeper insights for managing risk and making strategic choices. The publication bridges traditional methods with a modern, systems-oriented view, explaining not only how financial decisions happen but also why real systems behave as they do over long periods.",
-    "In summary, this article is based on the research paper abstract titled A Structural Theory of Corporate Finance, published by A Structural Theory of Corporate Finance v. The work offers a foundational perspective to improve future financial scholarship and daily business practice through integrated structural understanding."
-   ],
-   "vocab": [
-    {
-     "w": "corporate",
-     "d": "relating to a large company or business",
-     "es": "corporativo"
-    },
-    {
-     "w": "finance",
-     "d": "the management of large amounts of money",
-     "es": "finanzas"
-    },
-    {
-     "w": "fragmented",
-     "d": "broken into separate, unconnected pieces",
-     "es": "fragmentado"
-    },
-    {
-     "w": "capital",
-     "d": "wealth in the form of money or other assets",
-     "es": "capital"
-    },
-    {
-     "w": "recursive",
-     "d": "involving a repeated loop of cause and effect",
-     "es": "recursivo"
-    },
-    {
-     "w": "stability",
-     "d": "the state of being stable and not easily changed",
-     "es": "estabilidad"
-    },
-    {
-     "w": "academics",
-     "d": "teachers and researchers in higher education",
-     "es": "academicos"
-    },
-    {
-     "w": "professionals",
-     "d": "paid workers with specialized training",
-     "es": "profesionales"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What problem does traditional corporate finance have according to the text?",
-     "o": [
-      "It uses too much mathematics.",
-      "It relies on a fragmented collection of separate models.",
-      "It ignores cash flow completely."
-     ],
-     "a": 1,
-     "why": "The text states that corporate finance has long been characterized by a rich but fragmented collection of theories and models."
-    },
-    {
-     "q": "What does a recursive framework mean in this context?",
-     "o": [
-      "A system where elements continuously influence each other in a loop.",
-      "A method that stops changing over time.",
-      "A tool used only for calculating taxes."
-     ],
-     "a": 0,
-     "why": "The text explains a recursive framework as a system where dimensions continuously influence and propagate through one another."
-    },
-    {
-     "q": "How do operating decisions today affect tomorrow according to the text?",
-     "o": [
-      "They shape the capital structure tomorrow.",
-      "They have no impact on future results.",
-      "They eliminate all financial risk."
-     ],
-     "a": 0,
-     "why": "The text notes that operating decisions today shape capital structure tomorrow."
-    },
-    {
-     "q": "Who can benefit from this new structural theory?",
-     "o": [
-      "Only university students.",
-      "Both academics and finance professionals.",
-      "Solely government regulators."
-     ],
-     "a": 1,
-     "why": "The text mentions that this approach helps both academics and practitioners or finance professionals."
-    },
-    {
-     "q": "What is the main ambition of the book described in the source?",
-     "o": [
-      "To replace all existing companies.",
-      "To move toward a foundational theory explaining financial system behavior.",
-      "To lower interest rates globally."
-     ],
-     "a": 1,
-     "why": "The text states the ambition is to move toward a foundational theory explaining why financial systems behave as they do."
-    },
-    {
-     "q": "Which sentence from the text uses the passive voice to describe traditional reliance?",
-     "o": [
-      "Corporate finance traditionally relies on many separate models and ideas.",
-      "A new book proposes a structural theory to solve this problem.",
-      "This comprehensive approach helps both academics and finance professionals."
-     ],
-     "a": 0,
-     "why": "Sentence 1 uses an active verb relies, but let us look at grammar structures. Wait, let us check passive voice or other structures. Let's use a clear passive sentence or relative clause.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the phrase 'business decisions made today', what grammatical structure is 'made today'?",
-     "o": [
-      "A reduced relative clause",
-      "A gerund phrase",
-      "A modal verb phrase",
-      "A superlative adjective"
-     ],
-     "a": 0,
-     "why": "The phrase 'made today' is a reduced relative clause modifying 'decisions', meaning 'decisions that are made today'.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "corporate": "corporativo",
-    "finance": "finanzas",
-    "traditionally": "tradicionalmente",
-    "relies": "depende",
-    "many": "muchos",
-    "separate": "separados",
-    "models": "modelos",
-    "ideas": "ideas",
-    "each": "cada",
-    "theory": "teoria",
-    "helps": "ayuda",
-    "experts": "expertos",
-    "understand": "entender",
-    "specific": "especifica",
-    "part": "parte",
-    "business": "negocio",
-    "money": "dinero",
-    "field": "campo",
-    "lacks": "carece",
-    "single": "unico",
-    "connected": "conectado",
-    "system": "sistema",
-    "important": "importantes",
-    "elements": "elementos",
-    "capital": "capital",
-    "income": "ingresos",
-    "cash": "efectivo",
-    "flow": "fluyen",
-    "financial": "financiera",
-    "stability": "estabilidad",
-    "often": "a menudo",
-    "appear": "aparecen",
-    "independent": "independientes",
-    "topics": "temas",
-    "rather": "en lugar",
-    "than": "que",
-    "parts": "partes",
-    "big": "grande",
-    "picture": "panorama",
-    "fragmented": "fragmentado",
-    "approach": "enfoque",
-    "makes": "hace",
-    "hard": "difícil",
-    "see": "ver",
-    "how": "como",
-    "different": "diferentes",
-    "areas": "areas",
-    "affect": "afectan",
-    "other": "otro",
-    "over": "sobre",
-    "time": "tiempo",
-    "real": "real",
-    "world": "mundo",
-    "new": "nuevo",
-    "book": "libro",
-    "proposes": "propone",
-    "structural": "estructural",
-    "solve": "resolver",
-    "problem": "problema",
-    "introduces": "introduce",
-    "recursive": "recursivo",
-    "framework": "marco",
-    "means": "significa",
-    "results": "resultados",
-    "continuously": "continuamente",
-    "back": "de vuelta",
-    "influence": "influenciar",
-    "causes": "causas",
-    "instead": "en vez",
-    "studying": "estudiar",
-    "dimensions": "dimensiones",
-    "separately": "separadamente",
-    "architecture": "arquitectura",
-    "connects": "conecta",
-    "them": "ellos",
-    "directly": "directamente",
-    "example": "ejemplo",
-    "operating": "operativas",
-    "decisions": "decisiones",
-    "made": "hechas",
-    "today": "hoy",
-    "change": "cambian",
-    "structure": "estructura",
-    "tomorrow": "manana",
-    "creating": "crear",
-    "value": "valor",
-    "strengthens": "fortalece",
-    "overall": "general",
-    "various": "varias",
-    "conditions": "condiciones",
-    "growth": "crecimiento",
-    "stress": "estres",
-    "comprehensive": "integral",
-    "academics": "academicos",
-    "professionals": "profesionales",
-    "gain": "ganan",
-    "unifying": "unificador",
-    "perspective": "perspectiva",
-    "while": "mientras",
-    "chief": "principal",
-    "officers": "directores",
-    "bankers": "banqueros",
-    "consultants": "consultores",
-    "obtain": "obtienen",
-    "deeper": "mas profundas",
-    "insights": "perspectivas",
-    "managing": "gestionar",
-    "risk": "riesgo",
-    "making": "tomar",
-    "strategic": "estrategicas",
-    "choices": "opciones",
-    "publication": "publicacion",
-    "bridges": "conecta",
-    "traditional": "tradicionales",
-    "methods": "metodos",
-    "modern": "moderna",
-    "systems-oriented": "orientado a sistemas",
-    "view": "vision",
-    "explaining": "explicando",
-    "happen": "ocurren",
-    "also": "tambien",
-    "why": "por que",
-    "behave": "se comportan",
-    "long": "largos",
-    "periods": "periodos",
-    "summary": "resumen",
-    "article": "articulo",
-    "based": "basado",
-    "research": "investigacion",
-    "paper": "documento",
-    "abstract": "resumen",
-    "titled": "titulado",
-    "published": "publicado",
-    "work": "trabajo",
-    "offers": "ofrece",
-    "foundational": "fundamental",
-    "improve": "mejorar",
-    "future": "futuro",
-    "scholarship": "estudio",
-    "daily": "diaria",
-    "practice": "practica",
-    "integrated": "integrado"
-   },
-   "sources": [
-    {
-     "title": "A Structural Theory of Corporate Finance",
-     "url": "https://doi.org/10.65157/jedgm-ebooks.26-001",
-     "publisher": "Journal of Economic Development & Global Markets",
-     "date": "2026-06-26"
-    }
-   ],
-   "audio": "audio/2026-11-27-finance.mp3"
-  },
-  {
-   "id": "2026-11-27-soft",
-   "date": "2026-11-27",
-   "theme": "soft",
-   "group": "Interpersonal skills",
-   "kind": "paper",
-   "title": "Building Work Readiness in Midwifery Students",
-   "paras": [
-    "Healthcare education often focuses on job skills, but studies on teamwork and problem-solving have shown mixed results. Researchers wanted to know how these abilities, along with individual traits, affect the preparation of midwifery students for their future careers.",
-    "To find answers, the researchers used a quantitative design with one hundred seventy midwifery students. They gathered information through online surveys and applied statistical models to study the connections between teamwork, individual traits, and professional preparation.",
-    "The findings revealed that working in teams, solving problems, and individual traits all directly improve career preparation. However, individual traits did not change how much teamwork or problem-solving affected career readiness. Instead, they act as independent predictors, which updates our current understanding of employability theories.",
-    "This article is based on a research paper abstract published in a study about building work readiness through teamwork and problem solving skills."
-   ],
-   "vocab": [
-    {
-     "w": "healthcare",
-     "d": "medical services and health education",
-     "es": "atención médica"
-    },
-    {
-     "w": "teamwork",
-     "d": "working together in a group",
-     "es": "trabajo en equipo"
-    },
-    {
-     "w": "traits",
-     "d": "special personal qualities or characteristics",
-     "es": "rasgos"
-    },
-    {
-     "w": "preparation",
-     "d": "getting ready for something",
-     "es": "preparación"
-    },
-    {
-     "w": "design",
-     "d": "a plan or structure for a study",
-     "es": "diseño"
-    },
-    {
-     "w": "surveys",
-     "d": "questionnaires used to collect information",
-     "es": "encuestas"
-    },
-    {
-     "w": "findings",
-     "d": "the results discovered in research",
-     "es": "hallazgos"
-    },
-    {
-     "w": "theories",
-     "d": "ideas that explain how things work",
-     "es": "teorías"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What did previous studies find about teamwork and problem-solving?",
-     "o": [
-      "Inconsistent results",
-      "Clear and perfect results",
-      "No results at all"
-     ],
-     "a": 0,
-     "why": "The text states that previous studies reported inconsistent findings."
-    },
-    {
-     "q": "How many midwifery students participated in the research?",
-     "o": [
-      "One hundred seventy",
-      "Two hundred",
-      "One hundred fifty"
-     ],
-     "a": 0,
-     "why": "The study used a sample of one hundred seventy students."
-    },
-    {
-     "q": "What method was used to gather information from the students?",
-     "o": [
-      "In-person interviews",
-      "Online surveys",
-      "Paper tests"
-     ],
-     "a": 1,
-     "why": "The text mentions gathering information through online surveys."
-    },
-    {
-     "q": "Did individual traits change the effect of teamwork on career readiness?",
-     "o": [
-      "Yes, they changed it a lot",
-      "No, they did not",
-      "Only for some students"
-     ],
-     "a": 1,
-     "why": "The moderating effects were not significant, meaning they did not change the relationship."
-    },
-    {
-     "q": "How do individual traits function according to the updated theory?",
-     "o": [
-      "As an independent predictor",
-      "As a negative barrier",
-      "As a moderating mechanism"
-     ],
-     "a": 0,
-     "why": "The results show they function as an independent predictor."
-    },
-    {
-     "q": "Which relative clause structure correctly describes the study participants?",
-     "o": [
-      "...students who participated in the survey.",
-      "...students participating in the survey.",
-      "...students participated in the survey.",
-      "...students whom participating in the survey."
-     ],
-     "a": 0,
-     "why": "A full relative clause with a subject pronoun and a conjugated verb is grammatically correct and standard.",
-     "t": "grammar"
-    },
-    {
-     "q": "Identify the correct passive voice transformation for the sentence: 'Researchers gathered information through online surveys.'",
-     "o": [
-      "Information was gathered through online surveys by researchers.",
-      "Information gathered through online surveys by researchers.",
-      "Information were gathered through online surveys.",
-      "Information is gathering through online surveys."
-     ],
-     "a": 0,
-     "why": "The past simple active verb 'gathered' becomes 'was gathered' in the passive voice for a singular noun.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "healthcare": "atención médica",
-    "education": "educación",
-    "focuses": "se enfoca",
-    "job": "laboral",
-    "skills": "habilidades",
-    "teamwork": "trabajo en equipo",
-    "problem-solving": "resolución de problemas",
-    "shown": "mostrado",
-    "mixed": "mixtos",
-    "results": "resultados",
-    "researchers": "investigadores",
-    "wanted": "querían",
-    "know": "saber",
-    "abilities": "capacidades",
-    "individual": "individuales",
-    "traits": "rasgos",
-    "affect": "afectan",
-    "preparation": "preparación",
-    "midwifery": "matronas",
-    "students": "estudiantes",
-    "future": "futuras",
-    "careers": "carreras",
-    "find": "encontrar",
-    "answers": "respuestas",
-    "used": "utilizaron",
-    "quantitative": "cuantitativo",
-    "design": "diseño",
-    "one": "uno",
-    "hundred": "ciento",
-    "seventy": "setenta",
-    "participated": "participaron",
-    "research": "investigación",
-    "gathered": "recolectaron",
-    "information": "información",
-    "through": "a través",
-    "online": "en línea",
-    "surveys": "encuestas",
-    "applied": "aplicaron",
-    "statistical": "estadísticos",
-    "models": "modelos",
-    "study": "estudiar",
-    "connections": "conexiones",
-    "professional": "profesional",
-    "findings": "hallazgos",
-    "revealed": "revelaron",
-    "working": "trabajar",
-    "teams": "equipos",
-    "solving": "resolver",
-    "problems": "problemas",
-    "directly": "directamente",
-    "improve": "mejoran",
-    "career": "carrera",
-    "however": "sin embargo",
-    "did": "hicieron",
-    "change": "cambiaron",
-    "much": "mucho",
-    "readiness": "preparación",
-    "instead": "en su lugar",
-    "act": "actúan",
-    "independent": "independientes",
-    "predictors": "predictores",
-    "updates": "actualiza",
-    "current": "actual",
-    "understanding": "comprensión",
-    "employability": "empleabilidad",
-    "theories": "teorías",
-    "article": "artículo",
-    "based": "basado",
-    "paper": "documento",
-    "abstract": "resumen",
-    "published": "publicado",
-    "building": "construcción"
-   },
-   "sources": [
-    {
-     "title": "Building work readiness through teamwork and problem solving skills",
-     "url": "https://www.ijafibs.pelnus.ac.id/index.php/ijafibs/article/view/524",
-     "publisher": "International Journal of Applied Finance and Business Studies",
-     "date": "2026-09-30"
-    }
-   ],
-   "audio": "audio/2026-11-27-soft.mp3"
-  },
-  {
-   "id": "2026-11-27-tech",
-   "date": "2026-11-27",
-   "theme": "tech",
-   "group": "Technology trends",
-   "kind": "paper",
-   "title": "Technology Entrepreneurship and Multinational Performance in Nigeria",
-   "paras": [
-    "Large global companies often help develop local economies by creating jobs and bringing new technology. However, these businesses in Nigeria frequently deal with difficult conditions, such as poor infrastructure, weak institutions, and social instability. This new study explores how global firms can improve their business results despite these local challenges.",
-    "The research investigates the connection between business mindset, technology systems, human capital, and overall company success. The authors gathered information from workers and managers in telecommunication companies located in Osun State, Nigeria. Using a careful random selection method, the team surveyed a large group of three hundred eighty-five participants through structured questionnaires.",
-    "The findings show that having a strong business mindset greatly helps company performance. Interestingly, basic technology systems did not show a major direct impact by themselves, while skilled workers emerged as the most critical factor for success. The authors suggest that global firms in developing markets must adapt their plans to fit local realities.",
-    "This short article is based on a research paper abstract published under the title Emerging Technology Entrepreneurship Trends and Performance of Multinational Organisations in Nigeria."
-   ],
-   "vocab": [
-    {
-     "w": "global",
-     "d": "operating all over the world",
-     "es": "global"
-    },
-    {
-     "w": "economy",
-     "d": "the system of trade and money in a country",
-     "es": "economía"
-    },
-    {
-     "w": "infrastructure",
-     "d": "basic systems like roads and power networks",
-     "es": "infraestructura"
-    },
-    {
-     "w": "mindset",
-     "d": "a particular way of thinking",
-     "es": "mentalidad"
-    },
-    {
-     "w": "worker",
-     "d": "a person who does a job",
-     "es": "trabajador"
-    },
-    {
-     "w": "survey",
-     "d": "a set of questions to gather data",
-     "es": "encuesta"
-    },
-    {
-     "w": "finding",
-     "d": "a discovery or result of research",
-     "es": "hallazgo"
-    },
-    {
-     "w": "market",
-     "d": "an area for buying and selling goods",
-     "es": "mercado"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What positive contributions do global companies typically make?",
-     "o": [
-      "They create jobs and bring new technology",
-      "They build public roads",
-      "They change local laws"
-     ],
-     "a": 0,
-     "why": "The text states that global companies help by creating jobs and bringing new technology."
-    },
-    {
-     "q": "What problem do these companies face in Nigeria?",
-     "o": [
-      "Too many workers",
-      "Poor infrastructure and weak institutions",
-      "Excessive technology"
-     ],
-     "a": 1,
-     "why": "The article mentions infrastructure shortfall and weak institutional setup."
-    },
-    {
-     "q": "Which sector did the study focus on?",
-     "o": [
-      "Agriculture",
-      "Telecommunications",
-      "Tourism"
-     ],
-     "a": 1,
-     "why": "The research targeted workers in the telecommunication sector."
-    },
-    {
-     "q": "How many participants were in the study?",
-     "o": [
-      "150",
-      "385",
-      "500"
-     ],
-     "a": 1,
-     "why": "The sample size was predetermined as 385 respondents."
-    },
-    {
-     "q": "What emerged as the most critical factor for success?",
-     "o": [
-      "Skilled workers",
-      "Basic technology systems",
-      "Foreign currency"
-     ],
-     "a": 0,
-     "why": "Human capital emerged as a critical predictor of performance."
-    },
-    {
-     "q": "In the sentence 'Large global companies often help develop local economies by creating jobs...', what is the grammatical function of 'creating'?",
-     "o": [
-      "A gerund acting as the object of a preposition",
-      "A present participle acting as a main verb",
-      "An adjective describing jobs",
-      "An infinitive verb phrase"
-     ],
-     "a": 0,
-     "t": "grammar",
-     "o_ext": [
-      "A gerund acting as the object of a preposition",
-      "A present participle acting as a main verb",
-      "An adjective describing jobs",
-      "An infinitive verb phrase"
-     ],
-     "why": "After the preposition 'by', the verb takes the -ing form, functioning as a gerund."
-    },
-    {
-     "q": "In the phrase '...telecommunication companies located in Osun State...', what structure is 'located in Osun State'?",
-     "o": [
-      "A relative clause with a relative pronoun",
-      "A reduced relative clause acting as an adjective",
-      "A prepositional phrase modifying the subject",
-      "A conditional clause"
-     ],
-     "a": 1,
-     "t": "grammar",
-     "o_ext": [
-      "A relative clause with a relative pronoun",
-      "A reduced relative clause acting as an adjective",
-      "A prepositional phrase modifying the subject",
-      "A conditional clause"
-     ],
-     "why": "The phrase 'located in' is a reduced form of 'that are located in', functioning to modify 'companies'."
-    }
-   ],
-   "gloss": {
-    "large": "gran",
-    "global": "globales",
-    "companies": "empresas",
-    "often": "a menudo",
-    "help": "ayudan",
-    "develop": "desarrollar",
-    "local": "locales",
-    "economies": "economías",
-    "creating": "creando",
-    "jobs": "empleos",
-    "bringing": "trayendo",
-    "new": "nueva",
-    "technology": "tecnología",
-    "however": "sin embargo",
-    "these": "estas",
-    "businesses": "empresas",
-    "nigeria": "Nigeria",
-    "frequently": "frecuentemente",
-    "deal": "lidiar",
-    "difficult": "difíciles",
-    "conditions": "condiciones",
-    "such": "como",
-    "poor": "deficiente",
-    "infrastructure": "infraestructura",
-    "weak": "débiles",
-    "institutions": "instituciones",
-    "social": "social",
-    "instability": "inestabilidad",
-    "study": "estudio",
-    "explores": "explora",
-    "how": "cómo",
-    "firms": "firmas",
-    "improve": "mejorar",
-    "business": "empresarial",
-    "results": "resultados",
-    "despite": "a pesar de",
-    "challenges": "desafíos",
-    "research": "investigación",
-    "investigates": "investiga",
-    "connection": "conexión",
-    "between": "entre",
-    "mindset": "mentalidad",
-    "systems": "sistemas",
-    "human": "humano",
-    "capital": "capital",
-    "overall": "general",
-    "company": "empresa",
-    "success": "éxito",
-    "authors": "autores",
-    "gathered": "recolectaron",
-    "information": "información",
-    "workers": "trabajadores",
-    "managers": "gerentes",
-    "telecommunication": "telecomunicaciones",
-    "located": "ubicadas",
-    "state": "estado",
-    "using": "utilizando",
-    "careful": "cuidadoso",
-    "random": "aleatorio",
-    "selection": "selección",
-    "method": "método",
-    "team": "equipo",
-    "surveyed": "encuestó",
-    "group": "grupo",
-    "three": "tres",
-    "hundred": "ciento",
-    "eighty": "ochenta",
-    "five": "cinco",
-    "participants": "participantes",
-    "through": "a través de",
-    "structured": "estructurados",
-    "questionnaires": "cuestionarios",
-    "findings": "hallazgos",
-    "show": "muestran",
-    "having": "tener",
-    "strong": "fuerte",
-    "greatly": "gran medida",
-    "helps": "ayuda",
-    "performance": "rendimiento",
-    "interestingly": "curiosamente",
-    "basic": "básicos",
-    "did": "hicieron",
-    "not": "no",
-    "direct": "directo",
-    "impact": "impacto",
-    "themselves": "sí mismos",
-    "skilled": "calificados",
-    "emerged": "surgieron",
-    "most": "más",
-    "critical": "crítico",
-    "factor": "factor",
-    "suggest": "sugieren",
-    "developing": "en desarrollo",
-    "markets": "mercados",
-    "must": "deben",
-    "adapt": "adaptar",
-    "plans": "planes",
-    "fit": "ajustar",
-    "realities": "realidades",
-    "short": "corto",
-    "article": "artículo",
-    "based": "basado",
-    "paper": "documento",
-    "abstract": "resumen",
-    "published": "publicado",
-    "under": "bajo",
-    "title": "título",
-    "emerging": "emergentes",
-    "trends": "tendencias"
-   },
-   "sources": [
-    {
-     "title": "Emerging Technology Entrepreneurship Trends and Performance of Multinational Organisations in Nigeria",
-     "url": "https://doi.org/10.30880/jtmb.2025.12.02.006",
-     "publisher": "Journal of Technology Management and Business",
-     "date": "2025-12-18"
-    }
-   ],
-   "audio": "audio/2026-11-27-tech.mp3"
   }
  ]
 }

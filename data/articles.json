@@ -1,6 +1,855 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "articles": [
+  {
+   "id": "2026-12-10-energy",
+   "date": "2026-12-10",
+   "theme": "energy",
+   "group": "Energy markets and renewables",
+   "kind": "news",
+   "title": "Chaos and Power Supply Problems in Britain",
+   "paras": [
+    "Fintan Slye, the high-earning director of Britain's National Energy System Operator, has resigned from his position. This departure follows serious internal governance concerns and growing anxiety about the stability of the national power network. The organization, known as Neso, recently issued numerous urgent supply alerts to request emergency electricity. These alerts indicate that the country faces increasing risks of power shortages and operational failures.",
+    "The core issue stems from an outdated electricity market design. The current system relies on a single national wholesale price, which was created during a time when coal and gas provided steady energy. Today, managing unpredictable weather-dependent renewable energy sources like wind power has become extremely difficult. Transmission lines often struggle to move clean energy from Scotland to England. Consequently, operators must pay wind farms to turn off and expensive gas stations to start up, causing massive financial waste.",
+    "Additional complications arise from international electricity interconnectors sending cheap power abroad while the domestic grid experiences severe strain. Fixing these emergency situations requires expensive interventions that ultimately increase utility bills for ordinary consumers. Furthermore, expert analysis reveals a disorganized bureaucracy involving multiple government bodies and regulators who cannot agree on who holds responsibility to implement necessary reforms.",
+    "This summary article is based on a news report published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "resignation",
+     "d": "the act of giving up a job",
+     "es": "dimisión"
+    },
+    {
+     "w": "governance",
+     "d": "the way that an organization is managed",
+     "es": "gobernanza"
+    },
+    {
+     "w": "shortage",
+     "d": "a situation when there is not enough of something",
+     "es": "escasez"
+    },
+    {
+     "w": "wholesale",
+     "d": "selling goods in large quantities at lower prices",
+     "es": "al por mayor"
+    },
+    {
+     "w": "transmission",
+     "d": "the process of sending power across a network",
+     "es": "transmisión"
+    },
+    {
+     "w": "bureaucracy",
+     "d": "complicated official rules and systems",
+     "es": "burocracia"
+    },
+    {
+     "w": "utility",
+     "d": "an essential public service like electricity",
+     "es": "servicio público"
+    },
+    {
+     "w": "reform",
+     "d": "an improvement made to a system or law",
+     "es": "reforma"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What event recently occurred regarding Neso's leader?",
+     "o": [
+      "He received a promotion.",
+      "He resigned from his job.",
+      "He retired after many years."
+     ],
+     "a": 1,
+     "why": "The text states that Fintan Slye, the boss of Neso, has resigned from his position."
+    },
+    {
+     "q": "What is the main cause of the current energy problem in Britain?",
+     "o": [
+      "An outdated market design ill-suited for renewables",
+      "A complete lack of wind in Scotland",
+      "Too many coal power stations working"
+     ],
+     "a": 0,
+     "why": "The article explains that the core issue is an outdated electricity market designed for old energy sources."
+    },
+    {
+     "q": "What happens when transmission lines cannot carry all the wind energy?",
+     "o": [
+      "The lines catch fire automatically.",
+      "Operators pay wind farms to turn off.",
+      "Power is immediately stored in giant batteries."
+     ],
+     "a": 1,
+     "why": "The text mentions paying Scottish wind farms to turn off so wires do not overheat."
+    },
+    {
+     "q": "Where does the extra cost of emergency interventions end up?",
+     "o": [
+      "On consumers' utility bills",
+      "Paid directly by the French government",
+      "Absorbed entirely by renewable companies"
+     ],
+     "a": 0,
+     "why": "The article states that the cost of all last-minute interventions ends up on consumers' bills."
+    },
+    {
+     "q": "Which newspaper published the original news article?",
+     "o": [
+      "The Times",
+      "The Guardian",
+      "The Telegraph"
+     ],
+     "a": 1,
+     "why": "The author of the source article is Nils Pratley, who writes for The Guardian."
+    },
+    {
+     "q": "In the sentence 'The organization, known as Neso, recently issued numerous urgent supply alerts...', what grammatical structure is 'known as Neso'?",
+     "o": [
+      "A reduced relative clause",
+      "A defining relative clause",
+      "A conditional clause",
+      "A gerund phrase"
+     ],
+     "a": 0,
+     "why": "The phrase 'known as Neso' is a reduced relative clause (short for 'which is known as Neso').",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence 'Today, managing unpredictable weather-dependent renewable energy sources has become extremely difficult,' what is the grammatical function of the word 'managing'?",
+     "o": [
+      "A present participle acting as an adjective",
+      "A gerund acting as the subject",
+      "Part of a continuous verb tense",
+      "An infinitive verb"
+     ],
+     "a": 1,
+     "why": "The word 'managing' is a gerund (an -ing verb acting as a noun) that functions as the subject of the sentence.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "fintan": "nombre propio",
+    "slye": "nombre propio",
+    "boss": "jefe",
+    "britain's": "de gran bretaña",
+    "national": "nacional",
+    "energy": "energía",
+    "system": "sistema",
+    "operator": "operador",
+    "resigned": "renunció",
+    "position": "cargo",
+    "departure": "salida",
+    "follows": "sigue a",
+    "serious": "graves",
+    "internal": "internas",
+    "governance": "gobernanza",
+    "concerns": "preocupaciones",
+    "growing": "creciente",
+    "anxiety": "ansiedad",
+    "stability": "estabilidad",
+    "power": "eléctrica",
+    "network": "red",
+    "organization": "organización",
+    "known": "conocida",
+    "neso": "neso",
+    "recently": "recientemente",
+    "issued": "emitió",
+    "numerous": "numerosas",
+    "urgent": "urgentes",
+    "supply": "suministro",
+    "alerts": "alertas",
+    "request": "solicitar",
+    "emergency": "emergencia",
+    "electricity": "electricidad",
+    "indicate": "indican",
+    "country": "país",
+    "faces": "enfrenta",
+    "increasing": "crecientes",
+    "risks": "riesgos",
+    "shortages": "escaseces",
+    "operational": "operativos",
+    "failures": "fallos",
+    "core": "central",
+    "issue": "problema",
+    "stems": "proviene",
+    "outdated": "obsoleto",
+    "market": "mercado",
+    "design": "diseño",
+    "current": "actual",
+    "relies": "depende",
+    "single": "único",
+    "wholesale": "al por mayor",
+    "price": "precio",
+    "created": "creado",
+    "time": "época",
+    "when": "cuando",
+    "coal": "carbón",
+    "gas": "gas",
+    "provided": "proporcionaban",
+    "steady": "constante",
+    "today": "hoy en día",
+    "managing": "gestionar",
+    "unpredictable": "impredecibles",
+    "weather-dependent": "dependientes del clima",
+    "renewable": "renovables",
+    "sources": "fuentes",
+    "become": "se ha vuelto",
+    "extremely": "extremadamente",
+    "difficult": "difícil",
+    "transmission": "transmisión",
+    "lines": "líneas",
+    "often": "a menudo",
+    "struggle": "luchan",
+    "move": "mover",
+    "clean": "limpia",
+    "scotland": "escocia",
+    "england": "inglaterra",
+    "consequently": "en consecuencia",
+    "operators": "operadores",
+    "must": "deben",
+    "pay": "pagar",
+    "wind": "eólica",
+    "farms": "granjas",
+    "turn": "apagar",
+    "off": "apagar",
+    "expensive": "caras",
+    "stations": "centrales",
+    "start": "arrancar",
+    "up": "arrancar",
+    "causing": "causando",
+    "massive": "masivo",
+    "financial": "financiero",
+    "waste": "desperdicio",
+    "additional": "adicionales",
+    "complications": "complicaciones",
+    "arise": "surgen",
+    "international": "internacionales",
+    "interconnectors": "interconectores",
+    "sending": "enviando",
+    "cheap": "barata",
+    "abroad": "al extranjero",
+    "while": "mientras",
+    "domestic": "doméstica",
+    "grid": "red",
+    "experiences": "experimenta",
+    "severe": "severa",
+    "strain": "tensión",
+    "fixing": "arreglar",
+    "situations": "situaciones",
+    "requires": "requiere",
+    "interventions": "intervenciones",
+    "ultimately": "en última instancia",
+    "increase": "incrementan",
+    "utility": "servicios",
+    "bills": "facturas",
+    "ordinary": "ordinarios",
+    "consumers": "consumidores",
+    "furthermore": "además",
+    "expert": "expertos",
+    "analysis": "análisis",
+    "reveals": "revela",
+    "disorganized": "desorganizada",
+    "bureaucracy": "burocracia",
+    "involving": "que involucra",
+    "multiple": "múltiples",
+    "government": "gobierno",
+    "bodies": "organismos",
+    "regulators": "reguladores",
+    "who": "que",
+    "agree": "se ponen de acuerdo",
+    "holds": "ostenta",
+    "responsibility": "responsabilidad",
+    "implement": "implementar",
+    "necessary": "necesarias",
+    "reforms": "reformas",
+    "summary": "resumen",
+    "article": "artículo",
+    "based": "basado",
+    "report": "reportaje",
+    "published": "publicado",
+    "the": "el",
+    "guardian": "guardian"
+   },
+   "sources": [
+    {
+     "title": "Blackout fears, bad price signals and a resignation: too much chaos in energy land | Nils Pratley",
+     "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/03/blackout-fears-bad-price-signals-and-a-resignation-too-much-chaos-in-energy-land",
+     "publisher": "The Guardian",
+     "date": "2026-12-03"
+    }
+   ],
+   "audio": "audio/2026-12-10-energy.mp3"
+  },
+  {
+   "id": "2026-12-10-soft",
+   "date": "2026-12-10",
+   "theme": "soft",
+   "group": "Interpersonal skills",
+   "kind": "paper",
+   "title": "Soft Skills Are Essential for Modern Career Success",
+   "paras": [
+    "The modern workplace changes quickly because of artificial intelligence and new technology. While technical abilities remain important, they are not enough for long-term career success. This text looks at the value of soft skills, which are also called power skills. These personal traits help graduates find jobs, grow in their careers, and perform well at work.",
+    "Employers look for strong communication, teamwork, adaptability, and problem-solving. These human abilities form a necessary foundation for technical skills. However, a major problem exists on job applications. Many candidates describe real experiences instead of using simple skill keywords. Because recruitment systems often search only for specific keywords, qualified applicants face difficult challenges during the hiring process.",
+    "Universities must prepare students to build and clearly display these vital traits. At the same time, companies need to evaluate candidates fairly. Job seekers must use concrete examples to show their abilities. In the age of artificial intelligence, soft skills provide a unique human advantage. They support good judgment, collaboration, fast learning, and the responsible use of new tools.",
+    "This short educational article is based on a research paper abstract titled Bridging the Gap: How Soft Skills Drive Graduate Employability, Career Growth, and Workplace Performance in the Age of AI. The original study was published by the academic source document."
+   ],
+   "vocab": [
+    {
+     "w": "workplace",
+     "d": "the office or location where people do their jobs",
+     "es": "lugar de trabajo"
+    },
+    {
+     "w": "abilities",
+     "d": "talents or skills to do something well",
+     "es": "capacidades"
+    },
+    {
+     "w": "employability",
+     "d": "the capacity to find and keep a job",
+     "es": "empleabilidad"
+    },
+    {
+     "w": "adaptability",
+     "d": "the quality of being able to adjust to new conditions",
+     "es": "adaptabilidad"
+    },
+    {
+     "w": "recruitment",
+     "d": "the process of finding and hiring new employees",
+     "es": "reclutamiento"
+    },
+    {
+     "w": "applicants",
+     "d": "people who apply for a job position",
+     "es": "candidatos"
+    },
+    {
+     "w": "judgment",
+     "d": "the ability to make sensible decisions",
+     "es": "juicio"
+    },
+    {
+     "w": "educational",
+     "d": "related to teaching and learning",
+     "es": "educativo"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why are technical abilities alone not enough for career success today?",
+     "o": [
+      "Because technology changes too fast and companies demand human traits",
+      "Because schools do not teach technical skills anymore",
+      "Because artificial intelligence does all technical tasks"
+     ],
+     "a": 0,
+     "why": "The text states that the workplace changes quickly and technical skills alone are not sufficient."
+    },
+    {
+     "q": "What is another name used for soft skills in the text?",
+     "o": [
+      "Hard skills",
+      "Power skills",
+      "Digital skills"
+     ],
+     "a": 1,
+     "why": "The text explicitly mentions that soft skills are also called power skills."
+    },
+    {
+     "q": "What problem do job seekers face with recruitment systems?",
+     "o": [
+      "Systems cost too much money to use",
+      "Systems rely heavily on keyword matching instead of descriptions",
+      "Systems only accept video applications"
+     ],
+     "a": 1,
+     "why": "The text notes that recruitment systems rely heavily on keyword matching, causing challenges for candidates who describe real experiences."
+    },
+    {
+     "q": "What should universities do according to the text?",
+     "o": [
+      "Focus only on technical training",
+      "Equip students to develop and display soft skills",
+      "Hire more recruitment staff"
+     ],
+     "a": 1,
+     "why": "The text states that universities must prepare students to build and clearly display these vital traits."
+    },
+    {
+     "q": "Why are soft skills considered a human advantage in the age of AI?",
+     "o": [
+      "They support good judgment, collaboration, and learning",
+      "They allow humans to type faster than computers",
+      "They replace the need for computers entirely"
+     ],
+     "a": 0,
+     "why": "The text explains that soft skills support good judgment, collaboration, fast learning, and responsible tool use."
+    },
+    {
+     "q": "Identify the grammar structure in the sentence: \"The modern workplace changes quickly because of artificial intelligence and new technology.\"",
+     "o": [
+      "Passive voice with modal verbs",
+      "Simple present tense describing general facts",
+      "First conditional clause for future events",
+      "Past continuous tense for ongoing actions"
+     ],
+     "a": 1,
+     "why": "The sentence uses the simple present tense ('changes') to describe general facts and ongoing truths about the workplace.",
+     "t": "grammar"
+    },
+    {
+     "q": "Analyze the modal verb usage in this sentence from the text: \"Universities must prepare students to build and clearly display these vital traits.\"",
+     "o": [
+      "It expresses a strong necessity or obligation for universities.",
+      "It shows a past ability that is no longer possible.",
+      "It indicates a low possibility or uncertainty.",
+      "It describes an action that is strictly forbidden."
+     ],
+     "a": 0,
+     "why": "The modal verb 'must' is used to express a strong obligation, recommendation, or necessity.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "modern": "moderno",
+    "workplace": "lugar de trabajo",
+    "changes": "cambia",
+    "quickly": "rapidamente",
+    "because": "debido a",
+    "artificial": "artificial",
+    "intelligence": "inteligencia",
+    "new": "nuevo",
+    "technology": "tecnologia",
+    "technical": "tecnico",
+    "abilities": "habilidades",
+    "remain": "permanecen",
+    "important": "importantes",
+    "they": "ellas",
+    "not": "no",
+    "enough": "suficiente",
+    "longterm": "largo plazo",
+    "career": "carrera",
+    "success": "exito",
+    "this": "este",
+    "text": "texto",
+    "looks": "analiza",
+    "value": "valor",
+    "soft": "blandas",
+    "skills": "habilidades",
+    "which": "las cuales",
+    "also": "tambien",
+    "called": "llamadas",
+    "power": "poder",
+    "personal": "personales",
+    "traits": "rasgos",
+    "help": "ayudan",
+    "graduates": "graduados",
+    "find": "encontrar",
+    "jobs": "empleos",
+    "grow": "crecer",
+    "their": "su",
+    "careers": "carreras",
+    "perform": "desempeñarse",
+    "well": "bien",
+    "work": "trabajo",
+    "employers": "empleadores",
+    "look": "buscan",
+    "strong": "fuertes",
+    "communication": "comunicacion",
+    "teamwork": "trabajo en equipo",
+    "adaptability": "adaptabilidad",
+    "problemsolving": "resolucion de problemas",
+    "human": "humanas",
+    "form": "forman",
+    "necessary": "necesario",
+    "foundation": "fundacion",
+    "however": "sin embargo",
+    "major": "principal",
+    "problem": "problema",
+    "exists": "existe",
+    "application": "solicitud",
+    "many": "muchos",
+    "candidates": "candidatos",
+    "describe": "describen",
+    "real": "reales",
+    "experiences": "experiencias",
+    "instead": "en lugar",
+    "using": "usar",
+    "simple": "simples",
+    "keyword": "palabra clave",
+    "keywords": "palabras clave",
+    "recruitment": "reclutamiento",
+    "systems": "sistemas",
+    "often": "a menudo",
+    "search": "buscan",
+    "only": "solo",
+    "specific": "especificas",
+    "qualified": "calificados",
+    "applicants": "solicitantes",
+    "face": "enfrentan",
+    "difficult": "difíciles",
+    "challenges": "desafios",
+    "during": "durante",
+    "hiring": "contratacion",
+    "process": "proceso",
+    "universities": "universidades",
+    "must": "deben",
+    "prepare": "preparar",
+    "students": "estudiantes",
+    "build": "construir",
+    "clearly": "claramente",
+    "display": "mostrar",
+    "vital": "vitales",
+    "same": "mismo",
+    "time": "tiempo",
+    "companies": "empresas",
+    "need": "necesitan",
+    "evaluate": "evaluar",
+    "fairly": "justamente",
+    "seekers": "buscadores",
+    "concrete": "concretos",
+    "examples": "ejemplos",
+    "show": "mostrar",
+    "age": "era",
+    "provide": "proporcionan",
+    "unique": "unico",
+    "advantage": "ventaja",
+    "support": "apoyan",
+    "good": "buen",
+    "judgment": "juicio",
+    "collaboration": "colaboracion",
+    "fast": "rapido",
+    "learning": "aprendizaje",
+    "responsible": "responsable",
+    "tools": "herramientas",
+    "short": "corto",
+    "educational": "educativo",
+    "article": "articulo",
+    "based": "basado",
+    "research": "investigacion",
+    "paper": "documento",
+    "abstract": "resumen",
+    "titled": "titulado",
+    "bridging": "puente",
+    "gap": "brecha",
+    "how": "como",
+    "drive": "impulsan",
+    "growth": "crecimiento",
+    "original": "original",
+    "study": "estudio",
+    "published": "publicado",
+    "academic": "academico",
+    "source": "fuente"
+   },
+   "sources": [
+    {
+     "title": "Bridging the Gap: How Soft Skills Drive Graduate Employability, Career Growth, and Workplace Performance in the Age of AI",
+     "url": "https://doi.org/10.56975/ijnrd.v11i9.328411",
+     "publisher": "International Journal of Novel Research and Development",
+     "date": "2026-09-01"
+    }
+   ],
+   "audio": "audio/2026-12-10-soft.mp3"
+  },
+  {
+   "id": "2026-12-10-logistics",
+   "date": "2026-12-10",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "news",
+   "title": "Poundland Enters Administration Ahead of Christmas",
+   "paras": [
+    "Poundland has entered administration, creating a major crisis for thousands of workers right before the Christmas holidays. Financial experts from AlixPartners are now managing the discount retailer, which operates hundreds of shops across the UK and Ireland. The company faced years of financial trouble, high inflation, and strong competition from other stores and online sellers. Although several groups tried to buy the struggling business, the current owners rejected these offers because they believed a breakup might bring a better financial return than selling the company as a whole.",
+    "The collapse threatens more than 10,000 jobs directly, while tens of thousands of other positions in the supply chain and related businesses could also be affected. Union representatives criticized the owners for failing to communicate and making such a difficult decision at the worst possible time of the year. Meanwhile, suppliers are worried about losing millions of pounds for products they have already delivered. Even though the stores and distribution centers remain open for now, experts predict that the chain will likely be divided and sold in smaller parts.",
+    "Government officials and members of parliament have expressed deep concern over the situation, calling for efforts to protect jobs and high street shops. Lawmakers questioned the owners about fees and interest payments taken from the retailer while it was struggling financially. Prime Minister Andy Burnham stated that authorities will do everything possible to find a deal that keeps as many locations open as they can. The administrators are currently encouraging other retail operators and interested buyers to contact them regarding potential purchases.",
+    "This summary is based on a news article published by the Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "administration",
+     "d": "a legal process when a company cannot pay its debts and gets help to manage them",
+     "es": "administración concursal"
+    },
+    {
+     "w": "retailer",
+     "d": "a business that sells goods directly to the public",
+     "es": "comerciante minorista"
+    },
+    {
+     "w": "solvent",
+     "d": "having enough money to pay debts",
+     "es": "solvente"
+    },
+    {
+     "w": "suppliers",
+     "d": "people or companies that provide goods",
+     "es": "proveedores"
+    },
+    {
+     "w": "inflation",
+     "d": "a general increase in prices over time",
+     "es": "inflación"
+    },
+    {
+     "w": "competition",
+     "d": "rivalry between businesses to sell products",
+     "es": "competencia"
+    },
+    {
+     "w": "administrators",
+     "d": "experts appointed to manage a company in financial trouble",
+     "es": "administradores"
+    },
+    {
+     "w": "breakup",
+     "d": "the division of a company into smaller parts",
+     "es": "desintegración"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is happening to Poundland?",
+     "o": [
+      "It is expanding internationally.",
+      "It has entered administration.",
+      "It is merging with a supermarket."
+     ],
+     "a": 1,
+     "why": "The text states that Poundland has entered administration."
+    },
+    {
+     "q": "Who has been appointed to manage the retailer?",
+     "o": [
+      "AlixPartners",
+      "Martin Property Group",
+      "Gordon Brothers"
+     ],
+     "a": 0,
+     "why": "Administrators at AlixPartners were appointed to the retailer."
+    },
+    {
+     "q": "Why did the owners reject the rescue bids?",
+     "o": [
+      "They wanted to run the shops themselves.",
+      "They thought breaking up the company would yield more money.",
+      "The government stopped the sale."
+     ],
+     "a": 1,
+     "why": "The owners rejected the bids because they believed a breakup would bring a better financial return."
+    },
+    {
+     "q": "How do union representatives feel about the timing?",
+     "o": [
+      "They think it is the best time of the year.",
+      "They are neutral about it.",
+      "They believe right before Christmas is the worst time."
+     ],
+     "a": 2,
+     "why": "The union stated that just before Christmas has to be the worst time for this to happen."
+    },
+    {
+     "q": "What are stores and distribution centers doing currently?",
+     "o": [
+      "They are remaining open while administrators look at options.",
+      "They have closed permanently today.",
+      "They are only selling online."
+     ],
+     "a": 0,
+     "why": "The text explains that all stores and distribution centers remain open while administrators pursue options."
+    },
+    {
+     "q": "In the sentence 'Poundland has entered administration, creating a major crisis...', what grammatical structure is 'creating'?",
+     "o": [
+      "A relative clause",
+      "A present participle clause expressing a result",
+      "A passive infinitive",
+      "A modal verb phrase"
+     ],
+     "a": 1,
+     "t": "grammar",
+     "why": "The '-ing' participle clause ('creating...') describes the resulting consequence of the main clause."
+    },
+    {
+     "q": "In the phrase 'shops that could also be affected', what grammar structure is used?",
+     "o": [
+      "Passive voice with a modal verb",
+      "Active voice in the past tense",
+      "A conditional sentence type two",
+      "A gerund subject"
+     ],
+     "a": 0,
+     "t": "grammar",
+     "why": "'could be affected' combines the modal verb 'could' with the passive infinitive 'be affected'."
+    }
+   ],
+   "gloss": {
+    "poundland": "Poundland",
+    "entered": "entró en",
+    "administration": "administración",
+    "creating": "creando",
+    "major": "gran",
+    "crisis": "crisis",
+    "thousands": "miles",
+    "workers": "trabajadores",
+    "right": "justo",
+    "before": "antes de",
+    "christmas": "Navidad",
+    "financial": "financieros",
+    "experts": "expertos",
+    "alixpartners": "AlixPartners",
+    "managing": "gestionando",
+    "discount": "de descuento",
+    "retailer": "minorista",
+    "operates": "opera",
+    "hundreds": "cientos",
+    "shops": "tiendas",
+    "across": "en todo",
+    "uk": "Reino Unido",
+    "ireland": "Irlanda",
+    "company": "empresa",
+    "faced": "enfrentó",
+    "years": "años",
+    "trouble": "problemas",
+    "high": "alta",
+    "inflation": "inflación",
+    "strong": "fuerte",
+    "competition": "competencia",
+    "other": "otros",
+    "online": "en línea",
+    "sellers": "vendedores",
+    "although": "aunque",
+    "several": "varios",
+    "groups": "grupos",
+    "tried": "intentaron",
+    "buy": "comprar",
+    "struggling": "con dificultades",
+    "business": "negocio",
+    "current": "actuales",
+    "owners": "propietarios",
+    "rejected": "rechazaron",
+    "offers": "ofertas",
+    "because": "porque",
+    "believed": "creían",
+    "breakup": "desintegración",
+    "might": "podría",
+    "bring": "traer",
+    "better": "mejor",
+    "return": "retorno",
+    "than": "de",
+    "selling": "vender",
+    "whole": "todo",
+    "collapse": "colapso",
+    "threatens": "amenaza",
+    "more": "más",
+    "10,000": "10.000",
+    "jobs": "empleos",
+    "directly": "directamente",
+    "tens": "decenas",
+    "supply": "de suministro",
+    "chain": "cadena",
+    "related": "relacionados",
+    "businesses": "negocios",
+    "also": "también",
+    "affected": "afectados",
+    "union": "sindical",
+    "representatives": "representantes",
+    "criticized": "criticaron",
+    "failing": "no lograr",
+    "communicate": "comunicarse",
+    "making": "tomar",
+    "such": "tan",
+    "difficult": "difícil",
+    "decision": "decisión",
+    "worst": "peor",
+    "time": "momento",
+    "meanwhile": "mientras tanto",
+    "suppliers": "proveedores",
+    "worried": "preocupados",
+    "losing": "perder",
+    "millions": "millones",
+    "pounds": "libras",
+    "products": "productos",
+    "already": "ya",
+    "delivered": "entregados",
+    "even": "incluso",
+    "though": "aunque",
+    "distribution": "distribución",
+    "centers": "centros",
+    "remain": "permanecen",
+    "open": "abiertos",
+    "now": "ahora",
+    "predict": "predicen",
+    "likely": "probablemente",
+    "divided": "dividida",
+    "sold": "vendida",
+    "smaller": "más pequeñas",
+    "parts": "partes",
+    "government": "gobierno",
+    "officials": "funcionarios",
+    "members": "miembros",
+    "parliament": "parlamento",
+    "expressed": "expresaron",
+    "deep": "profunda",
+    "concern": "preocupación",
+    "over": "sobre",
+    "situation": "situación",
+    "calling": "pidiendo",
+    "efforts": "esfuerzos",
+    "protect": "proteger",
+    "street": "calle",
+    "lawmakers": "legisladores",
+    "questioned": "interrogaron",
+    "fees": "tarifas",
+    "interest": "intereses",
+    "payments": "pagos",
+    "taken": "tomados",
+    "while": "mientras",
+    "financially": "financieramente",
+    "prime": "primer",
+    "minister": "ministro",
+    "andy": "Andy",
+    "burnham": "Burnham",
+    "stated": "afirmó",
+    "authorities": "autoridades",
+    "will": "harán",
+    "everything": "todo",
+    "possible": "posible",
+    "find": "encontrar",
+    "deal": "acuerdo",
+    "keeps": "mantenga",
+    "locations": "ubicaciones",
+    "can": "pueden",
+    "currently": "actualmente",
+    "encouraging": "alentando",
+    "interested": "interesados",
+    "buyers": "compradores",
+    "contact": "contactar",
+    "regarding": "sobre",
+    "potential": "potenciales",
+    "purchases": "compras",
+    "summary": "resumen",
+    "based": "basado",
+    "news": "noticia",
+    "article": "artículo",
+    "published": "publicado",
+    "guardian": "Guardian"
+   },
+   "sources": [
+    {
+     "title": "Poundland collapses, putting more than 10,000 jobs at risk",
+     "url": "https://www.theguardian.com/business/2026/nov/25/poundland-administration-jobs-at-risk-gordon-brothers",
+     "publisher": "The Guardian",
+     "date": "2026-11-25"
+    }
+   ],
+   "audio": "audio/2026-12-10-logistics.mp3"
+  },
   {
    "id": "2026-12-09-logistics",
    "date": "2026-12-09",
@@ -9239,756 +10088,6 @@
     }
    ],
    "audio": "audio/2026-11-27-tech.mp3"
-  },
-  {
-   "id": "2026-11-26-tech",
-   "date": "2026-11-26",
-   "theme": "tech",
-   "group": "Technology trends",
-   "kind": "news",
-   "title": "Jensen Huang to Testify Before US Congress",
-   "paras": [
-    "The former head of Nvidia, Jensen Huang, will speak before several congressional committees on December first. This important meeting follows his resignation after a personal relationship with a suspected Chinese spy. Nvidia's top legal officer, Tim Teter, will also speak to lawmakers in a private interview the next day. Lawmakers want to understand if these events caused a serious risk to national security.",
-    "Politicians are concerned because advanced computer processors, which are vital for artificial intelligence technology, were involved. The United States government bans selling these powerful chips to China. Reports showed that a Singapore-based cloud computing firm, Megaspeed, bought billions of dollars in hardware and broke export rules. Malaysia is also looking into whether this company sent advanced technology to other nations.",
-    "Since leaving his position, Huang mentioned that he might return to lead the company again. Important tech leaders, including Elon Musk, and many online supporters want him back in his job. President Trump has also shown support for the former executive coming back to his role.",
-    "This summary article is based on a news report published by The Guardian."
-   ],
-   "vocab": [
-    {
-     "w": "resignation",
-     "d": "the act of giving up a job",
-     "es": "renuncia"
-    },
-    {
-     "w": "spy",
-     "d": "a person who secretly collects information",
-     "es": "espía"
-    },
-    {
-     "w": "security",
-     "d": "protection from danger or harm",
-     "es": "seguridad"
-    },
-    {
-     "w": "chips",
-     "d": "small pieces of computer hardware",
-     "es": "chips"
-    },
-    {
-     "w": "bansa",
-     "d": "to say something is illegal",
-     "es": "prohibir"
-    },
-    {
-     "w": "investigating",
-     "d": "trying to find out the facts",
-     "es": "investigando"
-    },
-    {
-     "w": "reinstatement",
-     "d": "returning someone to a former position",
-     "es": "reintegración"
-    },
-    {
-     "w": "executive",
-     "d": "a person with senior managerial responsibility",
-     "es": "directivo"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "When will Jensen Huang speak before congressional committees?",
-     "o": [
-      "December 1",
-      "December 2",
-      "November 12"
-     ],
-     "a": 0,
-     "why": "The text states he will testify on 1 December."
-    },
-    {
-     "q": "What technology is central to this investigation?",
-     "o": [
-      "Electric cars",
-      "Advanced AI chips",
-      "Mobile phones"
-     ],
-     "a": 1,
-     "why": "The article mentions Nvidia chips that power the artificial intelligence boom."
-    },
-    {
-     "q": "Which country's cloud computing firm is involved in the rule violations?",
-     "o": [
-      "Singapore",
-      "Malaysia",
-      "China"
-     ],
-     "a": 0,
-     "why": "Megaspeed is described as a Singapore-based cloud computing company."
-    },
-    {
-     "q": "Who expressed support for Huang returning to his job?",
-     "o": [
-      "Only government officials",
-      "Elon Musk and other tech leaders",
-      "No one"
-     ],
-     "a": 1,
-     "why": "Elon Musk and other Silicon Valley tech giants called for his reinstatement."
-    },
-    {
-     "q": "According to the last paragraph, where does this summary come from?",
-     "o": [
-      "The New York Times",
-      "The Guardian",
-      "BBC News"
-     ],
-     "a": 1,
-     "why": "The text states the article is based on a news report published by The Guardian."
-    },
-    {
-     "q": "Which phrase from the text uses the passive voice to describe an ongoing official action?",
-     "o": [
-      "\"Malaysia stated that they were investigating\"",
-      "\"Huang stepped down as Nvidia's CEO\"",
-      "\"The United States government bans selling\""
-     ],
-     "a": 0,
-     "why": "The structure uses past continuous passive/active framing to report an action being taken by Malaysia.",
-     "t": "grammar"
-    },
-    {
-     "q": "Look at the sentence: \"The Trump administration has prohibited the selling of advanced artificial intelligence chips to China.\" What grammatical structure is \"selling\"?",
-     "o": [
-      "A present participle",
-      "A gerund acting as a noun",
-      "An adjective"
-     ],
-     "a": 1,
-     "why": "\"Selling\" follows the preposition 'of' and acts as a gerund functioning as a noun.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "former": "antiguo",
-    "head": "jefe",
-    "nvidia": "nvidia",
-    "jensen": "jensen",
-    "huang": "huang",
-    "speak": "hablar",
-    "several": "varios",
-    "congressional": "del congreso",
-    "committees": "comités",
-    "december": "diciembre",
-    "first": "primero",
-    "important": "importante",
-    "meeting": "reunión",
-    "follows": "sigue",
-    "resignation": "renuncia",
-    "personal": "personal",
-    "relationship": "relación",
-    "suspected": "sospechoso",
-    "chinese": "chino",
-    "spy": "espía",
-    "top": "principal",
-    "legal": "legal",
-    "officer": "oficial",
-    "tim": "tim",
-    "teter": "teter",
-    "lawmakers": "legisladores",
-    "private": "privado",
-    "interview": "entrevista",
-    "next": "siguiente",
-    "day": "día",
-    "want": "quieren",
-    "understand": "entender",
-    "events": "eventos",
-    "caused": "causaron",
-    "serious": "grave",
-    "risk": "riesgo",
-    "national": "nacional",
-    "security": "seguridad",
-    "politicians": "políticos",
-    "concerned": "preocupados",
-    "because": "porque",
-    "advanced": "avanzados",
-    "computer": "computadora",
-    "processors": "procesadores",
-    "vital": "vitales",
-    "artificial": "artificial",
-    "intelligence": "inteligencia",
-    "technology": "tecnología",
-    "involved": "involucrados",
-    "united": "unidos",
-    "states": "estados",
-    "government": "gobierno",
-    "bans": "prohíbe",
-    "selling": "vender",
-    "powerful": "poderosos",
-    "chips": "chips",
-    "china": "china",
-    "reports": "informes",
-    "showed": "mostraron",
-    "singapore": "singapur",
-    "based": "basado",
-    "cloud": "nube",
-    "computing": "computación",
-    "firm": "firma",
-    "megaspeed": "megaspeed",
-    "bought": "compró",
-    "billions": "miles de millones",
-    "dollars": "dólares",
-    "hardware": "hardware",
-    "broke": "violó",
-    "export": "exportación",
-    "rules": "reglas",
-    "malaysia": "malasia",
-    "also": "también",
-    "looking": "investigando",
-    "into": "sobre",
-    "whether": "si",
-    "company": "empresa",
-    "sent": "envió",
-    "nations": "naciones",
-    "since": "desde",
-    "leaving": "dejar",
-    "position": "puesto",
-    "mentioned": "mencionó",
-    "might": "podría",
-    "return": "regresar",
-    "lead": "liderar",
-    "again": "otra vez",
-    "leaders": "líderes",
-    "including": "incluyendo",
-    "elon": "elon",
-    "musk": "musk",
-    "many": "muchos",
-    "online": "en línea",
-    "supporters": "simpatizantes",
-    "job": "trabajo",
-    "president": "presidente",
-    "trump": "trump",
-    "shown": "mostrado",
-    "support": "apoyo",
-    "executive": "ejecutivo",
-    "coming": "venir",
-    "summary": "resumen",
-    "article": "artículo",
-    "news": "noticias",
-    "report": "informe",
-    "published": "publicado",
-    "guardian": "the guardian"
-   },
-   "sources": [
-    {
-     "title": "Jensen Huang to testify before Congress on ‘potential breach of national security’",
-     "url": "https://www.theguardian.com/technology/2026/nov/17/jensen-huang-testify-congress-nvidia-affair-spy",
-     "publisher": "The Guardian",
-     "date": "2026-11-17"
-    }
-   ],
-   "audio": "audio/2026-11-26-tech.mp3"
-  },
-  {
-   "id": "2026-11-26-soft",
-   "date": "2026-11-26",
-   "theme": "soft",
-   "group": "Interpersonal skills",
-   "kind": "paper",
-   "title": "How Inclusion and Teamwork Build Strong Employee Commitment",
-   "paras": [
-    "Modern workplaces often try to create environments where all workers feel valued and included. This research looks at how employee inclusion, meaning practices that encourage fairness and a sense of belonging, affects how dedicated workers feel to their companies. Researchers wanted to understand the connection between these welcoming practices and total organizational commitment, which is the long-term loyalty workers feel toward their employer.",
-    "To explore this topic, the authors gathered data from three hundred eighty-two workers in both government and private companies located in Kerala. These participants answered detailed questions about their daily work experiences. Scientists then used a statistical method called structural equation modelling to study the data and understand how different factors connect with one another in the workplace.",
-    "The results show that when companies include everyone fairly, teamwork improves greatly. Good collaboration among colleagues helps build stronger loyalty to the company. Furthermore, the analysis proves that working together as a team acts as a bridge, partially connecting inclusive workplace policies with higher levels of worker dedication and cooperation.",
-    "In summary, this text is based on a research paper abstract published by the publisher or journal that originally released the study on inclusive workplace practices and organizational commitment."
-   ],
-   "vocab": [
-    {
-     "w": "inclusion",
-     "d": "the act of including everyone",
-     "es": "inclusion"
-    },
-    {
-     "w": "commitment",
-     "d": "dedication to a company",
-     "es": "compromiso"
-    },
-    {
-     "w": "belonging",
-     "d": "feeling of fitting in",
-     "es": "pertenencia"
-    },
-    {
-     "w": "fairness",
-     "d": "treating everyone equally",
-     "es": "equidad"
-    },
-    {
-     "w": "loyalty",
-     "d": "being faithful to an organization",
-     "es": "lealtad"
-    },
-    {
-     "w": "participants",
-     "d": "people who take part in a study",
-     "es": "participantes"
-    },
-    {
-     "w": "method",
-     "d": "a way of doing something",
-     "es": "metodo"
-    },
-    {
-     "w": "bridge",
-     "d": "something that connects two things",
-     "es": "puente"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is the main topic of the research?",
-     "o": [
-      "How inclusion and teamwork affect worker commitment",
-      "How to run a government company",
-      "How to write statistical questionnaires"
-     ],
-     "a": 0,
-     "why": "The text discusses how inclusion and teamwork build employee commitment."
-    },
-    {
-     "q": "How many valid responses did the researchers analyze?",
-     "o": [
-      "Two hundred eighty-two",
-      "Three hundred eighty-two",
-      "Four hundred eighty-two"
-     ],
-     "a": 1,
-     "why": "The text states that there were 382 valid responses."
-    },
-    {
-     "q": "Where were the participants located?",
-     "o": [
-      "Kerala",
-      "Madrid",
-      "London"
-     ],
-     "a": 0,
-     "why": "The text mentions workers located in Kerala."
-    },
-    {
-     "q": "What statistical tool did scientists use?",
-     "o": [
-      "Structural equation modelling",
-      "Random guessing",
-      "Simple phone surveys"
-     ],
-     "a": 0,
-     "why": "The text explicitly names structural equation modelling."
-    },
-    {
-     "q": "What does teamwork act as between inclusion and commitment?",
-     "o": [
-      "A barrier",
-      "A bridge",
-      "A problem"
-     ],
-     "a": 1,
-     "why": "The text says teamwork acts as a bridge connecting the two."
-    },
-    {
-     "q": "In the sentence 'Modern workplaces often try to create environments where all workers feel valued and included', what grammatical structure is 'where all workers feel valued and included'?",
-     "o": [
-      "A relative clause modifying environments",
-      "A conditional clause showing a condition",
-      "A gerund phrase acting as a subject",
-      "A passive infinitive verb phrase"
-     ],
-     "a": 0,
-     "why": "The phrase 'where all workers feel valued and included' is a relative clause starting with 'where' that describes the noun 'environments'.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the phrase 'To explore this topic, the authors gathered data...', what is the grammatical function of 'To explore this topic'?",
-     "o": [
-      "An infinitive phrase showing purpose",
-      "A prepositional phrase showing time",
-      "A relative clause showing location",
-      "A participial phrase showing a result"
-     ],
-     "a": 0,
-     "why": "The infinitive 'To explore' is used here at the beginning of the sentence to explain the purpose of the action.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "modern": "modernos",
-    "workplaces": "lugares de trabajo",
-    "often": "a menudo",
-    "try": "intentan",
-    "create": "crear",
-    "environments": "ambientes",
-    "where": "donde",
-    "all": "todos",
-    "workers": "trabajadores",
-    "feel": "sienten",
-    "valued": "valorados",
-    "included": "incluidos",
-    "this": "esta",
-    "research": "investigacion",
-    "looks": "analiza",
-    "how": "como",
-    "employee": "empleado",
-    "meaning": "que significa",
-    "practices": "practicas",
-    "encourage": "fomentan",
-    "fairness": "equidad",
-    "sense": "sentido",
-    "belonging": "pertenencia",
-    "affect": "afecta",
-    "dedicated": "dedicados",
-    "companies": "empresas",
-    "researchers": "investigadores",
-    "wanted": "querian",
-    "understand": "entender",
-    "connection": "conexion",
-    "between": "entre",
-    "welcoming": "acogedoras",
-    "total": "total",
-    "organizational": "organizacional",
-    "long-term": "largo plazo",
-    "loyalty": "lealtad",
-    "toward": "hacia",
-    "employer": "empleador",
-    "explore": "explorar",
-    "topic": "tema",
-    "authors": "autores",
-    "gathered": "recolectaron",
-    "data": "datos",
-    "three": "tres",
-    "hundred": "cientos",
-    "eighty-two": "ochenta y dos",
-    "both": "ambos",
-    "government": "gobierno",
-    "private": "privadas",
-    "located": "ubicados",
-    "participants": "participantes",
-    "answered": "respondieron",
-    "detailed": "detalladas",
-    "questions": "preguntas",
-    "about": "sobre",
-    "daily": "diarias",
-    "experiences": "experiencias",
-    "scientists": "cientificos",
-    "then": "luego",
-    "used": "usaron",
-    "statistical": "estadistico",
-    "method": "metodo",
-    "called": "llamado",
-    "structural": "estructural",
-    "equation": "ecuacion",
-    "modelling": "modelado",
-    "study": "estudiar",
-    "different": "diferentes",
-    "factors": "factores",
-    "connect": "conectan",
-    "one": "otro",
-    "results": "resultados",
-    "show": "muestran",
-    "includes": "incluye",
-    "everyone": "todos",
-    "teamwork": "trabajo en equipo",
-    "improves": "mejora",
-    "greatly": "gran medida",
-    "good": "buen",
-    "collaboration": "colaboracion",
-    "among": "entre",
-    "colleagues": "colegas",
-    "helps": "ayuda",
-    "build": "construir",
-    "stronger": "mas fuerte",
-    "furthermore": "ademas",
-    "analysis": "analisis",
-    "proves": "prueba",
-    "working": "trabajar",
-    "together": "juntos",
-    "acts": "actua",
-    "bridge": "puente",
-    "partially": "parcialmente",
-    "connecting": "conectando",
-    "inclusive": "inclusivas",
-    "policies": "politicas",
-    "higher": "mas altos",
-    "levels": "niveles",
-    "dedication": "dedicacion",
-    "cooperation": "cooperacion",
-    "summary": "resumen",
-    "text": "texto",
-    "based": "basado",
-    "paper": "documento",
-    "abstract": "resumen",
-    "published": "publicado",
-    "publisher": "editorial",
-    "journal": "revista",
-    "originally": "originalmente",
-    "released": "lanzo"
-   },
-   "sources": [
-    {
-     "title": "Inclusive Workplace Practices and Organisational Commitment: The Mediating Influence of Teamwork",
-     "url": "https://doi.org/10.51583/ijltemas.2026.150500215",
-     "publisher": "International Journal of Latest Technology in Engineering Management & Applied Science",
-     "date": "2026-06-16"
-    }
-   ],
-   "audio": "audio/2026-11-26-soft.mp3"
-  },
-  {
-   "id": "2026-11-26-energy",
-   "date": "2026-11-26",
-   "theme": "energy",
-   "group": "Energy markets and renewables",
-   "kind": "news",
-   "title": "UK Invests Millions to Help Ukraine Clean Energy",
-   "paras": [
-    "The British government announced a new financial plan to support Ukraine by funding a clean energy project. Officials stated that Britain will provide nine point five million pounds to construct a large windfarm, which uses wind power to create electricity. This new power station aims to generate enough energy for three hundred thousand local homes.",
-    "Ukraine has suffered severe damage to its electricity infrastructure during the ongoing military conflict with Russia. Local authorities report that hostile attacks have ruined most of the country's original power production facilities. By developing renewable energy sources like wind power, the nation can decrease its heavy dependence on foreign gas.",
-    "The British funding is part of a much larger support package worth over seven hundred seventy million pounds. A registered company named Elementum Energy will manage the construction of the windfarm in a secret location. British leaders emphasized that this project will strengthen national recovery and secure a reliable electricity supply against future attacks.",
-    "This summary is based on a news article published by The Guardian, which details recent international efforts to repair Ukraine's damaged power grid during harsh winter conditions."
-   ],
-   "vocab": [
-    {
-     "w": "windfarm",
-     "d": "a group of wind turbines used to produce electricity",
-     "es": "parque eólico"
-    },
-    {
-     "w": "households",
-     "d": "families or groups of people living together in a house",
-     "es": "hogares"
-    },
-    {
-     "w": "reserves",
-     "d": "extra supplies of something that can be used when needed",
-     "es": "reservas"
-    },
-    {
-     "w": "capacity",
-     "d": "the maximum amount that something can produce or hold",
-     "es": "capacidad"
-    },
-    {
-     "w": "reliance",
-     "d": "dependence on someone or something for help or support",
-     "es": "dependencia"
-    },
-    {
-     "w": "infrastructure",
-     "d": "the basic systems and services needed for a country to work",
-     "es": "infraestructura"
-    },
-    {
-     "w": "outages",
-     "d": "periods when the supply of electricity is cut off",
-     "es": "apagones"
-    },
-    {
-     "w": "frontline",
-     "d": "the place where two opposing armies are fighting",
-     "es": "línea del frente"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "How much money is the UK investing in the new windfarm?",
-     "o": [
-      "£9.5m",
-      "£770m",
-      "£200m"
-     ],
-     "a": 0,
-     "why": "The text states the UK will invest £9.5m to build the windfarm."
-    },
-    {
-     "q": "How many households will the new windfarm be able to power?",
-     "o": [
-      "200,000 households",
-      "300,000 households",
-      "80% of households"
-     ],
-     "a": 1,
-     "why": "The article mentions the project is capable of powering 300,000 Ukrainian households."
-    },
-    {
-     "q": "What is the main fuel source that Ukraine previously relied on?",
-     "o": [
-      "Wind energy",
-      "Nuclear generation",
-      "Imported gas"
-     ],
-     "a": 2,
-     "why": "The text notes that prewar power generation was mostly fuelled by gas imported from Russia."
-    },
-    {
-     "q": "Which company is expected to build and operate the new windfarm?",
-     "o": [
-      "DTEK",
-      "Elementum Energy",
-      "The Guardian"
-     ],
-     "a": 1,
-     "why": "The text specifies that Elementum Energy is expected to build and operate it."
-    },
-    {
-     "q": "What publication is this article based on?",
-     "o": [
-      "The Guardian",
-      "The BBC",
-      "Reuters"
-     ],
-     "a": 0,
-     "why": "The final paragraph states the article is based on a news article from The Guardian."
-    },
-    {
-     "q": "In the sentence \"Britain will add to its multimillion pound investments...\", what grammatical structure is used for the verb phrase \"will add\"?",
-     "o": [
-      "Past simple",
-      "Future simple with 'will' for a prediction or decision",
-      "Present continuous",
-      "Present perfect"
-     ],
-     "a": 1,
-     "why": "'Will add' is the future simple tense, used here to announce a future action or decision.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the phrase \"a windfarm project capable of powering 300,000 Ukrainian households\", what is the grammatical role of \"powering\"?",
-     "o": [
-      "A main verb in the past tense",
-      "A gerund acting as the object of a preposition",
-      "An adjective modifying households",
-      "An adverb showing time"
-     ],
-     "a": 1,
-     "why": "The word 'powering' is a gerund following the preposition 'of'.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "british": "británicos",
-    "government": "gobierno",
-    "announced": "anunció",
-    "new": "nuevo",
-    "financial": "financiero",
-    "plan": "plan",
-    "support": "apoyar",
-    "ukraine": "ucrania",
-    "funding": "financiar",
-    "clean": "limpia",
-    "energy": "energía",
-    "project": "proyecto",
-    "officials": "funcionarios",
-    "stated": "afirmaron",
-    "britain": "gran bretaña",
-    "provide": "proporcionar",
-    "nine": "nueve",
-    "point": "punto",
-    "five": "cinco",
-    "million": "millones",
-    "pounds": "libras",
-    "construct": "construir",
-    "large": "grande",
-    "windfarm": "parque eólico",
-    "uses": "utiliza",
-    "wind": "viento",
-    "create": "crear",
-    "electricity": "electricidad",
-    "station": "central",
-    "aims": "tiene como objetivo",
-    "generate": "generar",
-    "enough": "suficiente",
-    "three": "tres",
-    "hundred": "ciento",
-    "thousand": "mil",
-    "local": "locales",
-    "homes": "hogares",
-    "suffered": "sufrido",
-    "severe": "severos",
-    "damage": "daños",
-    "infrastructure": "infraestructura",
-    "ongoing": "en curso",
-    "military": "militar",
-    "conflict": "conflicto",
-    "russia": "rusia",
-    "authorities": "autoridades",
-    "report": "informan",
-    "hostile": "hostiles",
-    "attacks": "ataques",
-    "ruined": "arruinado",
-    "most": "la mayor parte",
-    "countrys": "del país",
-    "original": "originales",
-    "production": "producción",
-    "facilities": "instalaciones",
-    "developing": "desarrollar",
-    "renewable": "renovable",
-    "sources": "fuentes",
-    "like": "como",
-    "nation": "la nación",
-    "decrease": "disminuir",
-    "heavy": "pesada",
-    "dependence": "dependencia",
-    "foreign": "extranjero",
-    "gas": "gas",
-    "part": "parte",
-    "much": "mucho",
-    "larger": "más amplio",
-    "package": "paquete",
-    "worth": "por valor de",
-    "over": "más de",
-    "seventy": "setenta",
-    "registered": "registrada",
-    "company": "empresa",
-    "named": "llamada",
-    "elementum": "elementum",
-    "manage": "gestionar",
-    "secret": "secreto",
-    "location": "ubicación",
-    "leaders": "líderes",
-    "emphasized": "enfatizaron",
-    "strengthen": "fortalecer",
-    "recovery": "recuperación",
-    "secure": "asegurar",
-    "reliable": "confiable",
-    "supply": "suministro",
-    "against": "contra",
-    "future": "futuros",
-    "summary": "resumen",
-    "based": "basado",
-    "news": "noticias",
-    "article": "artículo",
-    "published": "publicado",
-    "guardian": "the guardian",
-    "details": "detalla",
-    "recent": "recientes",
-    "international": "internacionales",
-    "efforts": "esfuerzos",
-    "repair": "reparar",
-    "damaged": "dañada",
-    "grid": "red",
-    "during": "durante",
-    "harsh": "duras",
-    "winter": "invierno",
-    "conditions": "condiciones"
-   },
-   "sources": [
-    {
-     "title": "UK to invest £9.5m in Ukraine windfarm to bolster war-hit energy system",
-     "url": "https://www.theguardian.com/business/2026/nov/26/uk-to-invest-95m-in-ukraine-windfarm-war-hit-energy-system",
-     "publisher": "The Guardian",
-     "date": "2026-11-26"
-    }
-   ],
-   "audio": "audio/2026-11-26-energy.mp3"
   }
  ]
 }

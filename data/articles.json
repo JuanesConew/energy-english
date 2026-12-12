@@ -1,6 +1,810 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "articles": [
+  {
+   "id": "2026-12-12-soft",
+   "date": "2026-12-12",
+   "theme": "soft",
+   "group": "Interpersonal skills",
+   "kind": "paper",
+   "title": "Understanding Teamwork During Emergency Resuscitation",
+   "paras": [
+    "Teamwork is critical for patient survival during emergency medical resuscitation. While training programs often teach teamwork, researchers still need to understand how medical staff actually apply these skills in real hospital settings. This study aims to explore the personal views of emergency department clinicians regarding teamwork during critical life-saving procedures.",
+    "To gather information, researchers interviewed fifteen doctors and nurses working in two different emergency departments in Hong Kong. These interviews focused on how staff perform teamwork, as well as the helpful factors and difficulties they experience. The researchers then analyzed the interview data to find common topics and major themes.",
+    "The study results revealed five main areas: leadership qualities, communication methods, task coordination, teamwork challenges, and performance improvement strategies. Good leaders remain calm and knowledgeable while prioritizing patients. Effective communication and coordinated care directly improve patient health. However, staff face barriers such as limited emergency experience, busy workloads, and negative emotions. Creating a strong workplace culture helps overcome these obstacles.",
+    "In conclusion, this article explores various aspects of medical teamwork and highlights ways to boost resuscitation performance. Readers can find these findings in the published research paper abstract from the emergency department study journal."
+   ],
+   "vocab": [
+    {
+     "w": "resuscitation",
+     "d": "medical procedure to revive someone",
+     "es": "resucitación"
+    },
+    {
+     "w": "clinicians",
+     "d": "medical doctors and nurses",
+     "es": "médicos y enfermeros"
+    },
+    {
+     "w": "qualitative",
+     "d": "descriptive research based on opinions",
+     "es": "cualitativo"
+    },
+    {
+     "w": "interviews",
+     "d": "formal meetings to ask questions",
+     "es": "entrevistas"
+    },
+    {
+     "w": "barriers",
+     "d": "obstacles that block progress",
+     "es": "barreras"
+    },
+    {
+     "w": "coordination",
+     "d": "organizing work to run smoothly",
+     "es": "coordinación"
+    },
+    {
+     "w": "prioritizing",
+     "d": "treating something as most important",
+     "es": "priorizando"
+    },
+    {
+     "w": "obstacles",
+     "d": "things that make success difficult",
+     "es": "obstáculos"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main goal of this study?",
+     "o": [
+      "To test new medicine",
+      "To explore clinicians' views on teamwork",
+      "To train new hospital directors"
+     ],
+     "a": 1,
+     "why": "The text states the study aims to explore the personal views of emergency department clinicians regarding teamwork."
+    },
+    {
+     "q": "How many participants were interviewed in the study?",
+     "o": [
+      "5",
+      "10",
+      "15"
+     ],
+     "a": 2,
+     "why": "The text specifies that researchers interviewed fifteen doctors and nurses."
+    },
+    {
+     "q": "Where did the study take place?",
+     "o": [
+      "In Hong Kong",
+      "In London",
+      "In New York"
+     ],
+     "a": 0,
+     "why": "The text mentions staff working in two different emergency departments in Hong Kong."
+    },
+    {
+     "q": "Which of the following is a barrier mentioned by staff?",
+     "o": [
+      "Too much free time",
+      "Limited emergency experience",
+      "Having no leaders"
+     ],
+     "a": 1,
+     "why": "The text states that staff face barriers such as limited emergency experience, busy workloads, and negative emotions."
+    },
+    {
+     "q": "What helps overcome teamwork obstacles in the workplace?",
+     "o": [
+      "Creating a strong workplace culture",
+      "Working longer hours",
+      "Ignoring negative emotions"
+     ],
+     "a": 0,
+     "why": "The text concludes that creating a strong workplace culture helps overcome these obstacles."
+    },
+    {
+     "q": "In the sentence 'While training programs often teach teamwork, researchers still need to understand how medical staff actually apply these skills...', what is the grammatical function of 'While'?",
+     "o": [
+      "A preposition showing time",
+      "A coordinating conjunction for contrast",
+      "A subordinating conjunction of concession",
+      "A relative pronoun"
+     ],
+     "a": 2,
+     "why": "t: grammar",
+     "o_full": [
+      "A preposition showing time",
+      "A coordinating conjunction for contrast",
+      "A subordinating conjunction of concession",
+      "A relative pronoun"
+     ],
+     "t": "grammar"
+    },
+    {
+     "q": "In the phrase '...how medical staff actually apply these skills...', what part of speech is 'actually'?",
+     "o": [
+      "An adjective",
+      "An adverb",
+      "A noun",
+      "A verb"
+     ],
+     "a": 1,
+     "why": "t: grammar",
+     "o_full": [
+      "An adjective",
+      "An adverb",
+      "A noun",
+      "A verb"
+     ],
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "teamwork": "trabajo en equipo",
+    "critical": "crítica",
+    "patient": "paciente",
+    "survival": "supervivencia",
+    "during": "durante",
+    "emergency": "de emergencia",
+    "medical": "médica",
+    "resuscitation": "resucitación",
+    "while": "mientras",
+    "training": "capacitación",
+    "programs": "programas",
+    "often": "a menudo",
+    "teach": "enseñan",
+    "researchers": "investigadores",
+    "still": "aún",
+    "need": "necesitan",
+    "understand": "entender",
+    "how": "cómo",
+    "staff": "personal",
+    "actually": "realmente",
+    "apply": "aplican",
+    "these": "estas",
+    "skills": "habilidades",
+    "real": "reales",
+    "hospital": "hospitalarias",
+    "settings": "entornos",
+    "study": "estudio",
+    "aims": "tiene como objetivo",
+    "explore": "explorar",
+    "personal": "personales",
+    "views": "puntos de vista",
+    "department": "departamento",
+    "clinicians": "clínicos",
+    "regarding": "respecto a",
+    "procedures": "procedimientos",
+    "gather": "recopilar",
+    "information": "información",
+    "interviewed": "entrevistaron",
+    "fifteen": "quince",
+    "doctors": "médicos",
+    "nurses": "enfermeros",
+    "working": "que trabajan",
+    "two": "dos",
+    "different": "diferentes",
+    "hong": "hong",
+    "kong": "kong",
+    "focused": "se centraron",
+    "perform": "realizan",
+    "well": "bien",
+    "helpful": "útiles",
+    "factors": "factores",
+    "difficulties": "dificultades",
+    "experience": "experimentan",
+    "analyzed": "analizaron",
+    "data": "datos",
+    "find": "encontrar",
+    "common": "comunes",
+    "topics": "temas",
+    "major": "principales",
+    "results": "resultados",
+    "revealed": "revelaron",
+    "five": "cinco",
+    "main": "principales",
+    "areas": "áreas",
+    "leadership": "liderazgo",
+    "qualities": "cualidades",
+    "communication": "comunicación",
+    "methods": "métodos",
+    "task": "de tareas",
+    "coordination": "coordinación",
+    "challenges": "desafíos",
+    "performance": "rendimiento",
+    "improvement": "mejora",
+    "strategies": "estrategias",
+    "good": "buenos",
+    "leaders": "líderes",
+    "remain": "permanecen",
+    "calm": "tranquilos",
+    "knowledgeable": "bien informados",
+    "prioritizing": "priorizando",
+    "patients": "pacientes",
+    "effective": "efectiva",
+    "directly": "directamente",
+    "improve": "mejoran",
+    "health": "salud",
+    "however": "sin embargo",
+    "face": "enfrentan",
+    "barriers": "barreras",
+    "such": "como",
+    "limited": "limitada",
+    "busy": "ocupadas",
+    "workloads": "cargas de trabajo",
+    "negative": "negativas",
+    "emotions": "emociones",
+    "creating": "crear",
+    "strong": "fuerte",
+    "workplace": "laboral",
+    "culture": "cultura",
+    "helps": "ayuda",
+    "overcome": "superar",
+    "obstacles": "obstáculos",
+    "conclusion": "conclusión",
+    "article": "artículo",
+    "various": "varios",
+    "aspects": "aspectos",
+    "highlights": "destaca",
+    "ways": "maneras",
+    "boost": "impulsar",
+    "readers": "lectores",
+    "can": "pueden",
+    "findings": "hallazgos",
+    "published": "publicado",
+    "research": "investigación",
+    "paper": "documento",
+    "abstract": "resumen",
+    "journal": "revista"
+   },
+   "sources": [
+    {
+     "title": "Perceptions of teamwork during resuscitation among emergency department clinicians: A qualitative study",
+     "url": "https://doi.org/10.1002/hkj2.70148",
+     "publisher": "Hong Kong Journal of Emergency Medicine",
+     "date": "2026-11-06"
+    }
+   ],
+   "audio": "audio/2026-12-12-soft.mp3"
+  },
+  {
+   "id": "2026-12-12-energy",
+   "date": "2026-12-12",
+   "theme": "energy",
+   "group": "Energy markets and renewables",
+   "kind": "paper",
+   "title": "Predicting Market Risk in Green Finance",
+   "paras": [
+    "Modern sustainable financial markets experience complex risk transmission. Green bonds, carbon markets, and renewable energy assets face frequent price changes. Financial experts need advanced tools to understand how market instability moves between different sustainable investments over time.",
+    "Researchers developed a new hybrid method to study and predict these market movements. This approach combines a mathematical connectedness model with deep learning networks. The system works in two stages to measure dynamic risk connections and forecast future systemic stability.",
+    "Daily market data from recent years show clear patterns. Renewable energy stocks act as the main transmitters of market instability, affecting green bonds and other sustainable products. Furthermore, this advanced forecasting framework performs much better than traditional economic models and standard machine learning techniques, lowering prediction errors significantly.",
+    "Better predictions help investors lower their portfolio risk and protect their assets more effectively. Carbon pricing and clear bond certification also help reduce market instability. This text is based on a research paper abstract published in a green finance study."
+   ],
+   "vocab": [
+    {
+     "w": "sustainable",
+     "d": "able to continue without damaging the environment",
+     "es": "sostenible"
+    },
+    {
+     "w": "instability",
+     "d": "the state of being unpredictable or unstable",
+     "es": "inestabilidad"
+    },
+    {
+     "w": "investments",
+     "d": "money put into financial schemes with the expectation of profit",
+     "es": "inversiones"
+    },
+    {
+     "w": "hybrid",
+     "d": "something made by combining two different elements",
+     "es": "híbrido"
+    },
+    {
+     "w": "forecast",
+     "d": "to predict or estimate a future event",
+     "es": "pronosticar"
+    },
+    {
+     "w": "transmitters",
+     "d": "things that pass something on to others",
+     "es": "transmisores"
+    },
+    {
+     "w": "errors",
+     "d": "mistakes or deviations in calculations",
+     "es": "errores"
+    },
+    {
+     "w": "certification",
+     "d": "an official document proving a standard is met",
+     "es": "certificación"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What do modern sustainable financial markets experience?",
+     "o": [
+      "Simple and stable prices",
+      "Complex risk transmission",
+      "Decreasing investments"
+     ],
+     "a": 1,
+     "why": "The text states that modern sustainable financial markets experience complex risk transmission."
+    },
+    {
+     "q": "How many stages does the new hybrid method use?",
+     "o": [
+      "Two stages",
+      "Four stages",
+      "One stage"
+     ],
+     "a": 0,
+     "why": "The article mentions that the approach works in two stages."
+    },
+    {
+     "q": "Which assets act as the main transmitters of market instability?",
+     "o": [
+      "Carbon markets",
+      "Green bonds",
+      "Renewable energy stocks"
+     ],
+     "a": 2,
+     "why": "The article states that renewable energy stocks act as the main transmitters of market instability."
+    },
+    {
+     "q": "How does the hybrid framework compare to traditional models?",
+     "o": [
+      "It performs much better",
+      "It performs worse",
+      "It performs the same"
+     ],
+     "a": 0,
+     "why": "The text explains that the framework performs much better than traditional economic models."
+    },
+    {
+     "q": "What helps reduce market instability according to the final paragraph?",
+     "o": [
+      "Higher taxes",
+      "Carbon pricing and bond certification",
+      "Stopping all investments"
+     ],
+     "a": 1,
+     "why": "The text notes that carbon pricing and clear bond certification help reduce market instability."
+    },
+    {
+     "q": "In the sentence 'Financial experts need advanced tools to understand how market instability moves...', what grammatical structure is 'to understand'?",
+     "o": [
+      "An infinitive of purpose",
+      "A gerund subject",
+      "A relative clause",
+      "A modal verb phrase"
+     ],
+     "a": 0,
+     "why": "The infinitive 'to understand' explains the purpose of why experts need advanced tools.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence 'Renewable energy stocks act as the main transmitters...', what is the function of 'main'?",
+     "o": [
+      "An adverb modifying the verb",
+      "A relative pronoun",
+      "An attributive adjective modifying a noun",
+      "A prepositional phrase"
+     ],
+     "a": 2,
+     "why": "'Main' is an adjective placed before the noun 'transmitters' to describe it.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "modern": "moderno",
+    "sustainable": "sostenible",
+    "financial": "financiero",
+    "markets": "mercados",
+    "experience": "experimentan",
+    "complex": "complejo",
+    "risk": "riesgo",
+    "transmission": "transmisión",
+    "green": "verde",
+    "bonds": "bonos",
+    "carbon": "carbono",
+    "renewable": "renovable",
+    "energy": "energía",
+    "assets": "activos",
+    "face": "enfrentan",
+    "frequent": "frecuente",
+    "price": "precio",
+    "changes": "cambios",
+    "experts": "expertos",
+    "need": "necesitan",
+    "advanced": "avanzado",
+    "tools": "herramientas",
+    "understand": "entender",
+    "instability": "inestabilidad",
+    "moves": "se mueve",
+    "between": "entre",
+    "different": "diferente",
+    "investments": "inversiones",
+    "over": "sobre",
+    "time": "tiempo",
+    "researchers": "investigadores",
+    "developed": "desarrollaron",
+    "new": "nuevo",
+    "hybrid": "híbrido",
+    "method": "método",
+    "study": "estudiar",
+    "predict": "predecir",
+    "movement": "movimiento",
+    "movements": "movimientos",
+    "approach": "enfoque",
+    "combines": "combina",
+    "mathematical": "matemático",
+    "connectedness": "conectividad",
+    "model": "modelo",
+    "deep": "profundo",
+    "learning": "aprendizaje",
+    "networks": "redes",
+    "system": "sistema",
+    "works": "funciona",
+    "two": "dos",
+    "stages": "etapas",
+    "measure": "medir",
+    "dynamic": "dinámico",
+    "connections": "conexiones",
+    "forecast": "pronosticar",
+    "future": "futuro",
+    "systemic": "sistémico",
+    "stability": "estabilidad",
+    "daily": "diario",
+    "data": "datos",
+    "recent": "reciente",
+    "years": "años",
+    "show": "muestran",
+    "clear": "claro",
+    "patterns": "patrones",
+    "stocks": "acciones",
+    "act": "actúan",
+    "main": "principal",
+    "transmitters": "transmisores",
+    "affecting": "afectando",
+    "other": "otro",
+    "products": "productos",
+    "furthermore": "además",
+    "framework": "marco",
+    "performs": "se desempeña",
+    "much": "mucho",
+    "better": "mejor",
+    "than": "que",
+    "traditional": "tradicional",
+    "economic": "económico",
+    "models": "modelos",
+    "standard": "estándar",
+    "machine": "máquina",
+    "techniques": "técnicas",
+    "lowering": "reduciendo",
+    "prediction": "predicción",
+    "errors": "errores",
+    "significantly": "significativamente",
+    "predictions": "predicciones",
+    "help": "ayudan",
+    "investors": "inversionistas",
+    "lower": "reducir",
+    "portfolio": "cartera",
+    "protect": "proteger",
+    "effectively": "eficazmente",
+    "pricing": "fijación de precios",
+    "certification": "certificación",
+    "reduce": "reducir",
+    "text": "texto",
+    "based": "basado",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado"
+   },
+   "sources": [
+    {
+     "title": "A Hybrid Mathematical and Deep Learning Framework for Forecasting Volatility Spillovers in Green Finance and Renewable Energy Markets",
+     "url": "https://doi.org/10.3390/math14142497",
+     "publisher": "Mathematics",
+     "date": "2026-07-10"
+    }
+   ],
+   "audio": "audio/2026-12-12-energy.mp3"
+  },
+  {
+   "id": "2026-12-12-logistics",
+   "date": "2026-12-12",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "paper",
+   "title": "Global Trends in Logistics and Supply Chain Research",
+   "paras": [
+    "This study examines recent academic publications about logistics and supply chain management. The authors used data from a large database called OpenAlex to look at more than sixty-three thousand documents published between twenty twenty and twenty twenty-four. A bibliometric analysis is a research method that uses statistical tools to study large numbers of scientific documents and find major patterns.",
+    "The findings show a large increase in scientific papers during this four-year period. Researchers focused heavily on modern topics like digital transformation, smart factory technologies known as Industry 4.0, green practices, and managing risks. These important themes grew significantly because of worldwide disruptions like the COVID-19 pandemic. Furthermore, China, Iran, and India produced the highest number of studies, backed by strong financial support from their governments.",
+    "The report also highlights how researchers share their findings. More than half of all studies were made freely available to the public, which means science is becoming more open. Among individual contributors, Dmitry Ivanov was recognized as the most influential writer based on citation scores. Meanwhile, the Journal of Cleaner Production published the greatest volume of papers and had the highest academic impact.",
+    "In conclusion, this short article is based on a research paper abstract published by the publisher or journal in twenty twenty-five. Academic studies like this help experts understand how global supply networks continue to adapt and change during difficult times."
+   ],
+   "vocab": [
+    {
+     "w": "study",
+     "d": "a detailed investigation of a subject",
+     "es": "estudio"
+    },
+    {
+     "w": "database",
+     "d": "an organized set of data stored in a computer",
+     "es": "base de datos"
+    },
+    {
+     "w": "trend",
+     "d": "a general direction in which something is developing",
+     "es": "tendencia"
+    },
+    {
+     "w": "digital",
+     "d": "involving computer technology",
+     "es": "digital"
+    },
+    {
+     "w": "sustainability",
+     "d": "avoiding the depletion of natural resources",
+     "es": "sostenibilidad"
+    },
+    {
+     "w": "pandemic",
+     "d": "a disease prevalent over a whole country or the world",
+     "es": "pandemia"
+    },
+    {
+     "w": "funding",
+     "d": "money provided for a particular purpose",
+     "es": "financiamiento"
+    },
+    {
+     "w": "impact",
+     "d": "a marked effect or influence",
+     "es": "impacto"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What database was used to collect the publication data?",
+     "o": [
+      "OpenAlex",
+      "Google Scholar",
+      "PubMed"
+     ],
+     "a": 0,
+     "why": "The text states that the authors used data retrieved from the OpenAlex scholarly database."
+    },
+    {
+     "q": "Between which years were the publications examined?",
+     "o": [
+      "2015 to 2019",
+      "2020 to 2024",
+      "2021 to 2025"
+     ],
+     "a": 1,
+     "why": "The article mentions documents published between twenty twenty and twenty twenty-four."
+    },
+    {
+     "q": "Which countries emerged as the top contributing nations?",
+     "o": [
+      "USA, UK, and Germany",
+      "China, Iran, and India",
+      "France, Japan, and Brazil"
+     ],
+     "a": 1,
+     "why": "The text explicitly names China, Iran, and India as the top contributing countries."
+    },
+    {
+     "q": "Who was identified as the most influential author?",
+     "o": [
+      "Dmitry Ivanov",
+      "OpenAlex",
+      "Industry 4.0"
+     ],
+     "a": 0,
+     "why": "Dmitry Ivanov was recognized as the most influential writer based on citation scores."
+    },
+    {
+     "q": "What proportion of the publications were open access?",
+     "o": [
+      "Less than a quarter",
+      "Exactly half",
+      "More than half"
+     ],
+     "a": 2,
+     "why": "The article states that more than half of all studies were freely available to the public."
+    },
+    {
+     "q": "In the sentence 'More than half of all studies were made freely available...', what is the grammatical function of the main verb phrase?",
+     "o": [
+      "Active past tense",
+      "Passive past tense",
+      "Present continuous",
+      "Future conditional"
+     ],
+     "a": 1,
+     "why": "The structure 'were made' is the past tense of the passive voice, focusing on the action done to the studies.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the phrase 'smart factory technologies known as Industry 4.0', what type of grammatical structure is 'known as Industry 4.0'?",
+     "o": [
+      "A relative clause",
+      "A reduced relative clause",
+      "A gerund phrase",
+      "An infinitive phrase"
+     ],
+     "a": 1,
+     "why": "It is a reduced relative clause (which are known as Industry 4.0) used here as a post-modifier for technologies.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "this": "este",
+    "study": "estudiar",
+    "examines": "examina",
+    "recent": "reciente",
+    "academic": "académicos",
+    "publications": "publicaciones",
+    "about": "sobre",
+    "logistics": "logística",
+    "and": "y",
+    "supply": "suministro",
+    "chain": "cadena",
+    "management": "gestión",
+    "authors": "autores",
+    "used": "utilizaron",
+    "data": "datos",
+    "from": "de",
+    "large": "grande",
+    "database": "base de datos",
+    "called": "llamada",
+    "openalex": "openalex",
+    "look": "observar",
+    "at": "en",
+    "more": "más",
+    "than": "que",
+    "sixty-three": "sesenta y tres",
+    "thousand": "mil",
+    "documents": "documentos",
+    "published": "publicados",
+    "between": "entre",
+    "twenty": "veinte",
+    "twenty-four": "veinticuatro",
+    "bibliometric": "bibliométrico",
+    "analysis": "análisis",
+    "is": "es",
+    "research": "investigación",
+    "method": "método",
+    "that": "que",
+    "uses": "utiliza",
+    "statistical": "estadísticas",
+    "tools": "herramientas",
+    "numbers": "números",
+    "scientific": "científicos",
+    "finds": "encuentra",
+    "major": "principales",
+    "patterns": "patrones",
+    "findings": "hallazgos",
+    "show": "muestran",
+    "increase": "aumento",
+    "papers": "artículos",
+    "period": "período",
+    "researchers": "investigadores",
+    "focused": "centraron",
+    "heavily": "fuertemente",
+    "modern": "modernos",
+    "topics": "temas",
+    "like": "como",
+    "digital": "digital",
+    "transformation": "transformación",
+    "smart": "inteligentes",
+    "factory": "fábrica",
+    "technologies": "tecnologías",
+    "known": "conocidas",
+    "industry": "industria",
+    "green": "verdes",
+    "practices": "prácticas",
+    "managing": "gestión",
+    "risks": "riesgos",
+    "these": "estos",
+    "important": "importantes",
+    "themes": "temas",
+    "grew": "crecieron",
+    "significantly": "significativamente",
+    "because": "debido",
+    "worldwide": "mundiales",
+    "disruptions": "interrupciones",
+    "covid-19": "covid-19",
+    "pandemic": "pandemia",
+    "furthermore": "además",
+    "china": "china",
+    "iran": "irán",
+    "india": "india",
+    "produced": "produjeron",
+    "highest": "más alto",
+    "number": "número",
+    "studies": "estudios",
+    "backed": "respaldados",
+    "strong": "fuerte",
+    "financial": "financiero",
+    "support": "apoyo",
+    "their": "sus",
+    "governments": "gobiernos",
+    "report": "informe",
+    "also": "también",
+    "highlights": "destaca",
+    "how": "cómo",
+    "share": "comparten",
+    "half": "mitad",
+    "all": "todos",
+    "made": "hechos",
+    "freely": "libremente",
+    "available": "disponibles",
+    "public": "público",
+    "which": "lo cual",
+    "means": "significa",
+    "science": "ciencia",
+    "becoming": "volviendo",
+    "open": "abierta",
+    "among": "entre",
+    "individual": "individuales",
+    "contributors": "colaboradores",
+    "dmitry": "dmitry",
+    "ivanov": "ivanov",
+    "recognized": "reconocido",
+    "most": "más",
+    "influential": "influyente",
+    "writer": "escritor",
+    "based": "basado",
+    "citation": "citación",
+    "scores": "puntuaciones",
+    "meanwhile": "mientras tanto",
+    "journal": "revista",
+    "cleaner": "más limpia",
+    "production": "producción",
+    "greatest": "mayor",
+    "volume": "volumen",
+    "had": "tuvo",
+    "conclusion": "conclusión",
+    "short": "corto",
+    "article": "artículo",
+    "paper": "documento",
+    "abstract": "resumen",
+    "publisher": "editorial",
+    "twenty-five": "veinticinco",
+    "help": "ayudan",
+    "experts": "expertos",
+    "understand": "entender",
+    "global": "globales",
+    "networks": "redes",
+    "continue": "continúan",
+    "adapt": "adaptarse",
+    "change": "cambiar",
+    "during": "durante",
+    "difficult": "difíciles",
+    "times": "tiempos"
+   },
+   "sources": [
+    {
+     "title": "Bibliometric analysis of logistics and supply chain research (2020–2024)",
+     "url": "https://doi.org/10.21622/ibl.2025.05.1.1308",
+     "publisher": "International Business Logistics",
+     "date": "2025-06-24"
+    }
+   ],
+   "audio": "audio/2026-12-12-logistics.mp3"
+  },
   {
    "id": "2026-12-11-finance",
    "date": "2026-12-11",
@@ -9357,791 +10161,6 @@
     }
    ],
    "audio": "audio/2026-11-29-soft.mp3"
-  },
-  {
-   "id": "2026-11-28-logistics",
-   "date": "2026-11-28",
-   "theme": "logistics",
-   "group": "Logistics trends",
-   "kind": "news",
-   "title": "Australian Fashion Retailer General Pants Co Enters Administration",
-   "paras": [
-    "General Pants Co, a well-known youth fashion chain in Australia, has entered voluntary administration. This means external experts have taken control of the company because it cannot pay its debts. This event puts nearly five hundred jobs at risk. The retail sector in Australia is currently struggling due to economic pressures, customers with less money to spend, and strong competition from online-only stores.",
-    "The appointed administrators from the consultancy firm Alvarez and Marsal stated that all thirty-five physical shops and the online store will remain open for now. They are working with management to evaluate the company's financial situation. The parent company explained that they previously tried to sell the business and find new money to save it, but those efforts failed.",
-    "The administrators assured employees that they will keep receiving payment for their work during this process, and their past work rights remain protected by law. They plan to examine if the business can be restructured into a smaller, healthier company. A meeting with people owed money is scheduled for late November.",
-    "This summary article is based on a news report published by The Guardian."
-   ],
-   "vocab": [
-    {
-     "w": "administration",
-     "d": "a legal process when a company is in financial trouble and external managers take control",
-     "es": "administracion voluntaria"
-    },
-    {
-     "w": "retailer",
-     "d": "a company that sells goods directly to the public in shops",
-     "es": "comerciante minorista"
-    },
-    {
-     "w": "debt",
-     "d": "money that is owed to someone else",
-     "es": "deuda"
-    },
-    {
-     "w": "consultancy",
-     "d": "a company that gives expert professional advice",
-     "es": "consultoria"
-    },
-    {
-     "w": "evaluate",
-     "d": "to form an idea of the amount or value of something",
-     "es": "evaluar"
-    },
-    {
-     "w": "restructure",
-     "d": "to organize a business in a new way to make it more successful",
-     "es": "reestructurar"
-    },
-    {
-     "w": "employee",
-     "d": "a person who is paid for working for someone else",
-     "es": "empleado"
-    },
-    {
-     "w": "protected",
-     "d": "kept safe from harm or damage",
-     "es": "protegido"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What happened to General Pants Co?",
-     "o": [
-      "It expanded internationally.",
-      "It entered voluntary administration.",
-      "It merged with David Jones."
-     ],
-     "a": 1,
-     "why": "The text states that General Pants Co entered voluntary administration."
-    },
-    {
-     "q": "How many jobs are put at risk by this situation?",
-     "o": [
-      "Nearly 500 jobs.",
-      "Around 1,000 jobs.",
-      "Only 50 jobs."
-     ],
-     "a": 0,
-     "why": "The article mentions that nearly 500 jobs are at risk."
-    },
-    {
-     "q": "What will happen to the physical stores while administrators are in charge?",
-     "o": [
-      "They will close immediately.",
-      "They will remain open for now.",
-      "They will be given to online competitors."
-     ],
-     "a": 1,
-     "why": "The text notes that all 35 physical shops and the online store will remain open for now."
-    },
-    {
-     "q": "Who took control of the company?",
-     "o": [
-      "The Australian government.",
-      "A consultancy firm named Alvarez and Marsal.",
-      "The parent company Alquemie Group."
-     ],
-     "a": 1,
-     "why": "The article states that administrators from the consultancy firm Alvarez and Marsal took control."
-    },
-    {
-     "q": "When is the first meeting with people owed money scheduled?",
-     "o": [
-      "Late November",
-      "Early December",
-      "Next week"
-     ],
-     "a": 0,
-     "why": "The text states a meeting with creditors is scheduled for late November."
-    },
-    {
-     "q": "Which structure is used in the phrase 'This means external experts have taken control...'?",
-     "o": [
-      "Present perfect tense",
-      "Passive voice",
-      "Second conditional",
-      "Gerund phrase"
-     ],
-     "a": 0,
-     "why": "Have taken is the present perfect tense, showing an action connected to the present.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the phrase '...evaluated if the business can be restructured...', what is the grammatical function of 'be restructured'?",
-     "o": [
-      "Active infinitive",
-      "Passive infinitive",
-      "Past participle adjective",
-      "Gerund"
-     ],
-     "a": 1,
-     "why": "Be restructured is a passive infinitive following the modal verb can.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "general": "general",
-    "pants": "pantalones",
-    "co": "empresa",
-    "well-known": "reconocida",
-    "youth": "juvenil",
-    "fashion": "moda",
-    "chain": "cadena",
-    "australia": "australia",
-    "entered": "entro",
-    "voluntary": "voluntaria",
-    "administration": "administracion",
-    "means": "significa",
-    "external": "externos",
-    "experts": "expertos",
-    "taken": "tomado",
-    "control": "control",
-    "company": "empresa",
-    "because": "porque",
-    "cannot": "no puede",
-    "pay": "pagar",
-    "debts": "deudas",
-    "event": "evento",
-    "puts": "pone",
-    "nearly": "casi",
-    "five": "cinco",
-    "hundred": "cientos",
-    "jobs": "empleos",
-    "risk": "riesgo",
-    "retail": "minorista",
-    "sector": "sector",
-    "currently": "actualmente",
-    "struggling": "luchando",
-    "due": "debido",
-    "economic": "economicas",
-    "pressures": "presiones",
-    "customers": "clientes",
-    "less": "menos",
-    "money": "dinero",
-    "spend": "gastar",
-    "strong": "fuerte",
-    "competition": "competencia",
-    "online-only": "solo en linea",
-    "stores": "tiendas",
-    "appointed": "designados",
-    "administrators": "administradores",
-    "consultancy": "consultoria",
-    "firm": "firma",
-    "alvarez": "alvarez",
-    "marsal": "marsal",
-    "stated": "afirmaron",
-    "thirty-five": "treinta y cinco",
-    "physical": "fisicas",
-    "shop": "tienda",
-    "remain": "permanecen",
-    "open": "abiertas",
-    "now": "por ahora",
-    "working": "trabajando",
-    "management": "gerencia",
-    "evaluate": "evaluar",
-    "financial": "financiera",
-    "situation": "situacion",
-    "parent": "matriz",
-    "explained": "explico",
-    "previously": "previamente",
-    "tried": "intento",
-    "sell": "vender",
-    "business": "negocio",
-    "find": "encontrar",
-    "new": "nuevo",
-    "save": "salvar",
-    "efforts": "esfuerzos",
-    "failed": "fallaron",
-    "assured": "aseguraron",
-    "employees": "empleados",
-    "keep": "continuar",
-    "receiving": "recibiendo",
-    "payment": "pago",
-    "work": "trabajo",
-    "process": "proceso",
-    "past": "pasados",
-    "rights": "derechos",
-    "protected": "protegidos",
-    "law": "ley",
-    "plan": "planean",
-    "examine": "examinar",
-    "restructured": "reestructurada",
-    "smaller": "mas pequena",
-    "healthier": "mas saludable",
-    "meeting": "reunion",
-    "people": "personas",
-    "owed": "adeudadas",
-    "scheduled": "programada",
-    "late": "finales",
-    "november": "noviembre",
-    "summary": "resumen",
-    "article": "articulo",
-    "based": "basado",
-    "report": "reporte",
-    "published": "publicado",
-    "guardian": "the guardian"
-   },
-   "sources": [
-    {
-     "title": "General Pants Co enters voluntary administration, putting hundreds of jobs at risk",
-     "url": "https://www.theguardian.com/business/2026/nov/19/general-pants-co-enters-voluntary-administration-jobs-at-risk",
-     "publisher": "The Guardian",
-     "date": "2026-11-19"
-    }
-   ],
-   "audio": "audio/2026-11-28-logistics.mp3"
-  },
-  {
-   "id": "2026-11-28-soft",
-   "date": "2026-11-28",
-   "theme": "soft",
-   "group": "Interpersonal skills",
-   "kind": "paper",
-   "title": "Preparing Young People For The Modern Workplace",
-   "paras": [
-    "A community project was recently created to help high school students get ready for modern jobs. The modern job market is very competitive, so young people need special abilities to succeed. This training program focuses on important personal traits like talking clearly, leading others, managing schedules, working in groups, and solving difficult issues.",
-    "The project followed a three-step plan to achieve its goals. First, organizers surveyed student needs and built learning materials. Second, students joined interactive talks, group discussions, and practical project simulations. Third, teachers measured success using satisfaction surveys and final reports to see how much participants learned during the sessions.",
-    "Forty-six students took part in this helpful training event. The final results were very positive, as eighty-five percent of the learners improved their abilities. They showed better skills in making resumes, practicing job interviews, and working together. This successful project helps build strong workers and could become a useful model for other areas.",
-    "This short article summarizes the main ideas from a research paper abstract published by the Soft Skills Academy. The original text discusses preparing the young generation for the workplace through targeted community service programs and structured training methods."
-   ],
-   "vocab": [
-    {
-     "w": "competitive",
-     "d": "trying to be more successful than others",
-     "es": "competitivo"
-    },
-    {
-     "w": "traits",
-     "d": "particular qualities of mind or habit",
-     "es": "rasgos"
-    },
-    {
-     "w": "organizers",
-     "d": "people who arrange an event or activity",
-     "es": "organizadores"
-    },
-    {
-     "w": "surveys",
-     "d": "gatherings of information from people",
-     "es": "encuestas"
-    },
-    {
-     "w": "participants",
-     "d": "people who take part in something",
-     "es": "participantes"
-    },
-    {
-     "w": "resumes",
-     "d": "documents listing work experience and education",
-     "es": "currículums"
-    },
-    {
-     "w": "model",
-     "d": "an example to follow or copy",
-     "es": "modelo"
-    },
-    {
-     "w": "summarizes",
-     "d": "gives a brief statement of main points",
-     "es": "resume"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is the main goal of the community project?",
-     "o": [
-      "To help high school students get ready for modern jobs",
-      "To teach advanced computer science to adults",
-      "To build a new school building in the region"
-     ],
-     "a": 0,
-     "why": "The text states the project helps high school students get ready for modern jobs."
-    },
-    {
-     "q": "Which of the following is NOT mentioned as a personal trait taught in the program?",
-     "o": [
-      "Managing schedules",
-      "Advanced accounting",
-      "Working in groups"
-     ],
-     "a": 1,
-     "why": "Advanced accounting is not listed among the soft skills in the text."
-    },
-    {
-     "q": "How many steps did the project plan include?",
-     "o": [
-      "Two steps",
-      "Three steps",
-      "Four steps"
-     ],
-     "a": 1,
-     "why": "The text mentions a three-step plan involving preparation, implementation, and evaluation."
-    },
-    {
-     "q": "How many students participated in the training event?",
-     "o": [
-      "Forty-six students",
-      "Eighty-five students",
-      "One hundred students"
-     ],
-     "a": 0,
-     "why": "Paragraph three states that forty-six students took part."
-    },
-    {
-     "q": "What publisher or organization is named in the final paragraph?",
-     "o": [
-      "Global Education Network",
-      "Soft Skills Academy",
-      "Modern Workplace Institute"
-     ],
-     "a": 1,
-     "why": "The text mentions the research paper abstract was published by the Soft Skills Academy."
-    },
-    {
-     "q": "In the phrase \"A community project was recently created\", what grammatical structure is used?",
-     "o": [
-      "Active present tense",
-      "Passive voice",
-      "Gerund phrase",
-      "Conditional clause"
-     ],
-     "a": 1,
-     "why": "The structure uses 'was' plus a past participle ('created'), which forms the passive voice.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the phrase \"young people need special abilities to succeed\", what grammatical role does \"to succeed\" play?",
-     "o": [
-      "An infinitive of purpose explaining why they need abilities",
-      "The main subject of the sentence",
-      "A gerund acting as a noun object",
-      "A relative clause modifying people"
-     ],
-     "a": 0,
-     "why": "The infinitive 'to succeed' answers the question 'why do they need special abilities?' showing purpose.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "community": "comunidad",
-    "project": "proyecto",
-    "was": "fue",
-    "recently": "recientemente",
-    "created": "creado",
-    "help": "ayudar",
-    "high": "secundaria",
-    "school": "escuela",
-    "students": "estudiantes",
-    "get": "preparar",
-    "ready": "listos",
-    "modern": "modernos",
-    "jobs": "trabajos",
-    "market": "mercado",
-    "very": "muy",
-    "competitive": "competitivo",
-    "so": "así que",
-    "young": "jóvenes",
-    "people": "personas",
-    "need": "necesitan",
-    "special": "especiales",
-    "abilities": "habilidades",
-    "succeed": "triunfar",
-    "training": "entrenamiento",
-    "program": "programa",
-    "focuses": "se enfoca",
-    "important": "importantes",
-    "personal": "personales",
-    "traits": "rasgos",
-    "like": "como",
-    "talking": "hablar",
-    "clearly": "claramente",
-    "leading": "liderar",
-    "others": "otros",
-    "managing": "administrar",
-    "schedules": "horarios",
-    "working": "trabajar",
-    "groups": "grupos",
-    "solving": "resolver",
-    "difficult": "difíciles",
-    "issues": "problemas",
-    "followed": "siguió",
-    "three-step": "de tres pasos",
-    "plan": "plan",
-    "achieve": "lograr",
-    "goals": "metas",
-    "first": "primero",
-    "organizers": "organizadores",
-    "surveyed": "encuestaron",
-    "student": "estudiantil",
-    "needs": "necesidades",
-    "built": "construyeron",
-    "learning": "aprendizaje",
-    "materials": "materiales",
-    "second": "segundo",
-    "joined": "se unieron",
-    "interactive": "interactivas",
-    "talks": "charlas",
-    "group": "grupal",
-    "discussions": "discusiones",
-    "practical": "prácticos",
-    "simulations": "simulaciones",
-    "third": "tercero",
-    "teachers": "profesores",
-    "measured": "midieron",
-    "success": "éxito",
-    "using": "usando",
-    "satisfaction": "satisfacción",
-    "surveys": "encuestas",
-    "final": "finales",
-    "reports": "informes",
-    "see": "ver",
-    "how": "cuánto",
-    "much": "mucho",
-    "learned": "aprendieron",
-    "during": "durante",
-    "sessions": "sesiones",
-    "forty-six": "cuarenta y seis",
-    "took": "tomaron",
-    "part": "parte",
-    "helpful": "útil",
-    "event": "evento",
-    "results": "resultados",
-    "positive": "positivos",
-    "as": "como",
-    "eighty-five": "ochenta y cinco",
-    "percent": "por ciento",
-    "learners": "estudiantes",
-    "improved": "mejoraron",
-    "showed": "mostraron",
-    "better": "mejores",
-    "skills": "Habilidades",
-    "making": "hacer",
-    "resumes": "currículums",
-    "practicing": "practicar",
-    "interviews": "entrevistas",
-    "together": "juntos",
-    "successful": "exitoso",
-    "build": "construir",
-    "strong": "fuertes",
-    "workers": "trabajadores",
-    "could": "podría",
-    "become": "convertirse",
-    "useful": "útil",
-    "areas": "áreas",
-    "short": "corto",
-    "article": "artículo",
-    "summarizes": "resume",
-    "main": "principales",
-    "ideas": "ideas",
-    "from": "de",
-    "research": "investigación",
-    "paper": "documento",
-    "abstract": "resumen",
-    "published": "publicado",
-    "by": "por",
-    "soft": "Suaves",
-    "academy": "Academia",
-    "original": "original",
-    "text": "texto",
-    "discusses": "discute",
-    "preparing": "preparando",
-    "generation": "generación",
-    "workplace": "lugar de trabajo",
-    "through": "a través de",
-    "targeted": "dirigidos",
-    "service": "servicio",
-    "programs": "programas",
-    "structured": "estructurados",
-    "methods": "métodos"
-   },
-   "sources": [
-    {
-     "title": "Soft Skills Academy - Preparing The Young Generation People For The Workplace",
-     "url": "https://lenterajurnalmanajemen.com/index.php/home/article/view/76",
-     "publisher": "Lentera Jurnal Manajemen",
-     "date": "2025-06-06"
-    }
-   ],
-   "audio": "audio/2026-11-28-soft.mp3"
-  },
-  {
-   "id": "2026-11-28-energy",
-   "date": "2026-11-28",
-   "theme": "energy",
-   "group": "Energy markets and renewables",
-   "kind": "paper",
-   "title": "Subsidies and Renewable Energy Investment in Indonesia",
-   "paras": [
-    "This text examines how changing government financial support affects investments in clean energy within Indonesia. Researchers wanted to see how altering monetary aid can help the country move away from traditional fossil fuels and toward sustainable power sources. The authors utilized a mixed-methods approach, which means they combined numerical data analysis with qualitative interviews involving important industry experts.",
-    "The results show that cutting fossil fuel support has only slightly increased investments in renewable power. Specifically, new sectors like solar and wind power experienced very little growth. Instead, geothermal and hydropower projects received most of the financial backing, even though solar and wind have much higher potential. Political resistance and unclear regulations also make it very difficult to apply these financial changes successfully.",
-    "Governments created social programs to help people deal with higher energy prices, but these measures are not fully effective. Experts suggest that authorities must introduce stronger financial incentives and stable long-term policies to truly accelerate sustainable energy growth. Future studies should examine carbon pricing and ways to ensure fairness for all citizens during this major energy transition.",
-    "Finally, this article is based on a research paper abstract about subsidy reforms and green investments, published by Springer Nature."
-   ],
-   "vocab": [
-    {
-     "w": "subsidy",
-     "d": "financial aid given by the government",
-     "es": "subsidio"
-    },
-    {
-     "w": "renewable",
-     "d": "energy that can be replaced naturally",
-     "es": "renovable"
-    },
-    {
-     "w": "approach",
-     "d": "a way of doing something",
-     "es": "enfoque"
-    },
-    {
-     "w": "sector",
-     "d": "a specific area of an economy",
-     "es": "sector"
-    },
-    {
-     "w": "potential",
-     "d": "natural ability or capacity for growth",
-     "es": "potencial"
-    },
-    {
-     "w": "policy",
-     "d": "an official rule or plan of action",
-     "es": "política"
-    },
-    {
-     "w": "incentive",
-     "d": "something that encourages action",
-     "es": "incentivo"
-    },
-    {
-     "w": "transition",
-     "d": "the process of changing from one state to another",
-     "es": "transición"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is the main topic of the text?",
-     "o": [
-      "Agricultural development in Indonesia",
-      "Government support and clean energy investments",
-      "New technologies for solar power"
-     ],
-     "a": 1,
-     "why": "The text discusses how subsidy reforms impact clean energy investments in Indonesia."
-    },
-    {
-     "q": "What research method did the authors use?",
-     "o": [
-      "Only numerical data",
-      "Only interviews",
-      "A mixed-methods approach"
-     ],
-     "a": 2,
-     "why": "The text states they combined numerical data analysis with qualitative interviews."
-    },
-    {
-     "q": "Which sectors received the most financial support?",
-     "o": [
-      "Solar and wind",
-      "Geothermal and hydropower",
-      "Fossil fuels"
-     ],
-     "a": 1,
-     "why": "The text notes that geothermal and hydropower received the majority of the subsidies."
-    },
-    {
-     "q": "What hinders the successful application of these reforms?",
-     "o": [
-      "Political resistance and unclear regulations",
-      "A lack of sunshine",
-      "Too many engineers"
-     ],
-     "a": 0,
-     "why": "Political resistance and unclear regulations make it difficult to apply the changes."
-    },
-    {
-     "q": "What do experts suggest is needed for true growth?",
-     "o": [
-      "Stricter taxes on citizens",
-      "Stronger financial incentives and stable policies",
-      "Stopping all energy projects"
-     ],
-     "a": 1,
-     "why": "The text states that stronger incentives and stable long-term policies are needed."
-    },
-    {
-     "q": "Which grammar structure is used in the phrase: 'Researchers wanted to see how altering monetary aid can help...'",
-     "o": [
-      "Passive voice",
-      "Gerund as a subject of a clause",
-      "First conditional",
-      "Relative clause"
-     ],
-     "a": 1,
-     "t": "grammar",
-     "why": "'Altering' is a gerund functioning as the subject of the clause 'altering monetary aid can help'."
-    },
-    {
-     "q": "In the sentence 'Experts suggest that authorities must introduce stronger financial incentives...', what is the function of the modal verb 'must'?",
-     "o": [
-      "To express past ability",
-      "To express future possibility",
-      "To express necessity or obligation",
-      "To express polite permission"
-     ],
-     "a": 2,
-     "t": "grammar",
-     "why": "'Must' is a modal verb used to express strong necessity or obligation."
-    }
-   ],
-   "gloss": {
-    "text": "texto",
-    "examines": "examina",
-    "how": "cómo",
-    "changing": "cambiando",
-    "government": "gubernamental",
-    "financial": "financiero",
-    "support": "apoyo",
-    "affect": "afecta",
-    "investments": "inversiones",
-    "clean": "limpia",
-    "energy": "energía",
-    "within": "dentro de",
-    "indonesia": "Indonesia",
-    "researchers": "investigadores",
-    "wanted": "querían",
-    "see": "ver",
-    "altering": "modificar",
-    "monetary": "monetaria",
-    "aid": "ayuda",
-    "can": "puede",
-    "help": "ayudar",
-    "country": "país",
-    "move": "moverse",
-    "away": "lejos",
-    "traditional": "tradicional",
-    "fossil": "fósiles",
-    "fuels": "combustibles",
-    "toward": "hacia",
-    "sustainable": "sostenible",
-    "power": "energía",
-    "sources": "fuentes",
-    "authors": "autores",
-    "utilized": "utilizaron",
-    "mixed-methods": "métodos mixtos",
-    "approach": "enfoque",
-    "means": "significa",
-    "combined": "combinaron",
-    "numerical": "numérico",
-    "data": "datos",
-    "analysis": "análisis",
-    "qualitative": "cualitativo",
-    "interviews": "entrevistas",
-    "involving": "que involucran",
-    "important": "importantes",
-    "industry": "industria",
-    "experts": "expertos",
-    "results": "resultados",
-    "show": "muestran",
-    "cutting": "recORTar",
-    "slightly": "ligeramente",
-    "increased": "aumentado",
-    "specifically": "específicamente",
-    "new": "nuevos",
-    "sectors": "sectores",
-    "like": "como",
-    "solar": "solar",
-    "wind": "eólica",
-    "experienced": "experimentaron",
-    "very": "muy",
-    "little": "poco",
-    "growth": "crecimiento",
-    "instead": "en su lugar",
-    "geothermal": "geotérmica",
-    "hydropower": "hidroeléctrica",
-    "projects": "proyectos",
-    "received": "recibieron",
-    "most": "la mayor parte",
-    "backing": "respaldo",
-    "even": "incluso",
-    "though": "aunque",
-    "much": "mucho",
-    "higher": "mayor",
-    "potential": "potencial",
-    "political": "política",
-    "resistance": "resistencia",
-    "unclear": "poco claras",
-    "regulations": "regulaciones",
-    "also": "también",
-    "make": "hacen",
-    "difficult": "difícil",
-    "apply": "aplicar",
-    "changes": "cambios",
-    "successfully": "con éxito",
-    "governments": "gobiernos",
-    "created": "crearon",
-    "social": "sociales",
-    "programs": "programas",
-    "people": "personas",
-    "deal": "lidiar",
-    "prices": "precios",
-    "measures": "medidas",
-    "fully": "plenamente",
-    "effective": "efectivas",
-    "suggest": "sugieren",
-    "authorities": "autoridades",
-    "must": "deben",
-    "introduce": "introducir",
-    "stronger": "más fuertes",
-    "incentives": "incentivos",
-    "stable": "estables",
-    "long-term": "a largo plazo",
-    "policies": "políticas",
-    "truly": "verdaderamente",
-    "accelerate": "acelerar",
-    "future": "futuras",
-    "studies": "estudios",
-    "examine": "examinar",
-    "carbon": "carbono",
-    "pricing": "fijación de precios",
-    "ways": "formas",
-    "ensure": "garantizar",
-    "fairness": "equidad",
-    "all": "todos",
-    "citizens": "ciudadanos",
-    "during": "durante",
-    "major": "importante",
-    "finally": "finalmente",
-    "article": "artículo",
-    "based": "basado",
-    "research": "investigación",
-    "paper": "documento",
-    "abstract": "resumen",
-    "reforms": "reformas",
-    "published": "publicado",
-    "springer": "Springer",
-    "nature": "Nature"
-   },
-   "sources": [
-    {
-     "title": "Subsidy Reforms and Their Implications for Green Investment in Indonesia’s Renewable Energy Market",
-     "url": "https://doi.org/10.37899/mjde.v2i4.281",
-     "publisher": "Mustard Journal De Ecobusin",
-     "date": "2025-12-22"
-    }
-   ],
-   "audio": "audio/2026-11-28-energy.mp3"
   }
  ]
 }

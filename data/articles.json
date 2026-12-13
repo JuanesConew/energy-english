@@ -1,6 +1,766 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "articles": [
+  {
+   "id": "2026-12-13-finance",
+   "date": "2026-12-13",
+   "theme": "finance",
+   "group": "Corporate finance",
+   "kind": "news",
+   "title": "Trump Aide Pressures Federal Reserve on Interest Rates",
+   "paras": [
+    "An administrative assistant to the American president recently contacted officials at the Federal Reserve, which is the country's central bank that controls monetary policy and borrowing costs, to demand a reduction in interest rates. This message arrived shortly before a scheduled vote by the bank regarding financial rates. Observers note this action represents a continuing pattern of political pressure from the government directed at the officially independent financial institution.",
+    "Media reports indicate the assistant's written message mirrored a public social media statement published by the president earlier in the week. The president argued that current financial rates were unfair and complicated government efforts to pay down national debt, while also asserting that consumer price inflation did not exist. Official economic data showed inflation remained well above the bank's target level during the same period.",
+    "This event forms part of a broader history of tension between the executive administration and monetary leaders. Previous conflicts involved legal investigations into central bank officials and disagreements regarding independent financial policies. Meanwhile, financial authorities in other global regions are similarly adjusting their own monetary policies to address rising costs and economic pressures.",
+    "The information presented in this reading practice text is based on a recent news report originally published by The Guardian.",
+    "This text provides information about political pressure on central banks."
+   ],
+   "vocab": [
+    {
+     "w": "assistant",
+     "d": "a person who helps someone in a more important position",
+     "es": "asistente"
+    },
+    {
+     "w": "central",
+     "d": "main or most important",
+     "es": "central"
+    },
+    {
+     "w": "bank",
+     "d": "an organization that keeps and manages money",
+     "es": "banco"
+    },
+    {
+     "w": "policy",
+     "d": "a set of ideas or a plan of what to do in particular situations",
+     "es": "política"
+    },
+    {
+     "w": "costs",
+     "d": "the amount of money needed to pay for something",
+     "es": "costos"
+    },
+    {
+     "w": "financial",
+     "d": "relating to money or the management of money",
+     "es": "financiero"
+    },
+    {
+     "w": "institution",
+     "d": "a large and important organization",
+     "es": "institución"
+    },
+    {
+     "w": "inflation",
+     "d": "a general increase in prices and fall in the purchasing value of money",
+     "es": "inflación"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Who contacted the Federal Reserve officials?",
+     "o": [
+      "The president",
+      "An administrative assistant",
+      "A bank governor"
+     ],
+     "a": 1,
+     "why": "The text states that an administrative assistant to the president contacted the officials."
+    },
+    {
+     "q": "What did the message ask the bank to do?",
+     "o": [
+      "Increase interest rates",
+      "Reduce interest rates",
+      "Stop all meetings"
+     ],
+     "a": 1,
+     "why": "The assistant wrote to demand a reduction in interest rates."
+    },
+    {
+     "q": "How does the text describe the Federal Reserve?",
+     "o": [
+      "An officially independent financial institution",
+      "A department of the executive branch",
+      "A private company owned by the president"
+     ],
+     "a": 0,
+     "why": "The text calls it an officially independent financial institution."
+    },
+    {
+     "q": "What did the president claim about inflation in his statement?",
+     "o": [
+      "It was at its highest point ever",
+      "It did not exist",
+      "It matched the bank's target"
+     ],
+     "a": 1,
+     "why": "The text notes that the president asserted that consumer price inflation did not exist."
+    },
+    {
+     "q": "According to the last paragraph, which publisher originally printed the news article?",
+     "o": [
+      "The New York Times",
+      "The Guardian",
+      "CNBC"
+     ],
+     "a": 1,
+     "why": "The text states it is based on a report published by The Guardian."
+    },
+    {
+     "q": "Which grammar structure is used in the phrase: 'which is the country's central bank that controls monetary policy and borrowing costs'?",
+     "o": [
+      "Conditional sentences",
+      "Relative clauses",
+      "Passive voice",
+      "Gerunds and infinitives"
+     ],
+     "a": 1,
+     "t": "grammar",
+     "why": "The sentence uses 'which' and 'that' to introduce relative clauses giving extra information about the Federal Reserve."
+    },
+    {
+     "q": "Analyze the grammar of the sentence: 'Media reports indicate the assistant's written message mirrored a public social media statement...'",
+     "o": [
+      "It uses a reduced relative clause after the noun 'message'",
+      "It uses the passive voice with modal verbs",
+      "It uses a gerund as the main subject",
+      "It uses a zero conditional structure"
+     ],
+     "a": 0,
+     "t": "grammar",
+     "why": "The past participle 'written' acts as an adjective before the noun, functioning as a reduced relative clause."
+    }
+   ],
+   "gloss": {
+    "administrative": "administrativa",
+    "assistant": "asistente",
+    "american": "estadounidense",
+    "president": "presidente",
+    "recently": "recientemente",
+    "contacted": "contactó",
+    "officials": "funcionarios",
+    "federal": "federal",
+    "reserve": "reserva",
+    "country's": "del país",
+    "central": "central",
+    "bank": "banco",
+    "controls": "controla",
+    "monetary": "monetaria",
+    "policy": "política",
+    "borrowing": "préstamo",
+    "costs": "costos",
+    "demand": "exigir",
+    "reduction": "reducción",
+    "interest": "interés",
+    "rates": "tasas",
+    "message": "mensaje",
+    "arrived": "llegó",
+    "shortly": "poco",
+    "before": "antes",
+    "scheduled": "programada",
+    "vote": "votación",
+    "regarding": "respecto",
+    "financial": "financieros",
+    "observers": "observadores",
+    "note": "señalan",
+    "action": "acción",
+    "represents": "representa",
+    "continuing": "continuo",
+    "pattern": "patrón",
+    "political": "política",
+    "pressure": "presión",
+    "government": "gobierno",
+    "directed": "dirigida",
+    "officially": "oficialmente",
+    "independent": "independiente",
+    "institution": "institución",
+    "media": "medios",
+    "reports": "informes",
+    "indicate": "indican",
+    "written": "escrito",
+    "mirrored": "reflejó",
+    "public": "pública",
+    "social": "social",
+    "statement": "declaración",
+    "published": "publicada",
+    "earlier": "anteriormente",
+    "week": "semana",
+    "argued": "argumentó",
+    "current": "actuales",
+    "unfair": "injustas",
+    "complicated": "complicaban",
+    "efforts": "esfuerzos",
+    "pay": "pagar",
+    "down": "abajo",
+    "national": "nacional",
+    "debt": "deuda",
+    "asserting": "afirmando",
+    "consumer": "consumidor",
+    "price": "precio",
+    "inflation": "inflación",
+    "exist": "existía",
+    "official": "oficial",
+    "economic": "económicos",
+    "data": "datos",
+    "showed": "mostraron",
+    "remained": "permaneció",
+    "well": "bien",
+    "above": "por encima",
+    "target": "objetivo",
+    "level": "nivel",
+    "period": "período",
+    "event": "evento",
+    "forms": "forma",
+    "broader": "amplia",
+    "history": "historia",
+    "tension": "tensión",
+    "between": "entre",
+    "executive": "ejecutiva",
+    "administration": "administración",
+    "leaders": "líderes",
+    "previous": "anteriores",
+    "conflicts": "conflictos",
+    "involved": "involucraron",
+    "legal": "legales",
+    "investigations": "investigaciones",
+    "disagreements": "desacuerdos",
+    "meanwhile": "mientras tanto",
+    "authorities": "autoridades",
+    "other": "otras",
+    "global": "globales",
+    "regions": "regiones",
+    "similarly": "similarmente",
+    "adjusting": "ajustando",
+    "address": "abordar",
+    "rising": "crecientes",
+    "pressures": "presiones",
+    "information": "información",
+    "presented": "presentada",
+    "reading": "lectura",
+    "practice": "práctica",
+    "text": "texto",
+    "based": "basado",
+    "news": "noticias",
+    "report": "reporte",
+    "originally": "originalmente",
+    "guardian": "the guardian"
+   },
+   "sources": [
+    {
+     "title": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
+     "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+     "publisher": "The Guardian",
+     "date": "2026-12-09"
+    }
+   ],
+   "audio": "audio/2026-12-13-finance.mp3"
+  },
+  {
+   "id": "2026-12-13-logistics",
+   "date": "2026-12-13",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "paper",
+   "title": "Automation and Competitiveness in Supply Chain Logistics",
+   "paras": [
+    "A recent scientific study examined how automated customs logistics affects supply chain competitiveness. The researchers used a bibliometric evaluation, which is a statistical method to analyze research documents, covering the years from 2001 to 2025 using a major database named Scopus.",
+    "The methodology included two phases. The first phase reviewed 252 studies, while the second phase looked closely at ten selected articles using both numbers and descriptive methods. Publication output increased by 37.3 percent between 2021 and 2024, with the United States producing the most papers at 9.7 percent. Business, management, and accounting were the most common academic categories.",
+    "The findings show clear signs of scientific progress, seen through diverse topics, international teamwork, and open data access. Furthermore, the systematic review indicates that careful implementation is essential to achieve the full benefits of automated customs and supply chain efficiency.",
+    "Finally, this text provides a review of previous literature and creates a foundation for future academic studies. This short article is based on a research paper abstract published by Scopus."
+   ],
+   "vocab": [
+    {
+     "w": "automation",
+     "d": "using machines or computers to do tasks",
+     "es": "automatización"
+    },
+    {
+     "w": "customs",
+     "d": "government department that checks goods entering a country",
+     "es": "aduanas"
+    },
+    {
+     "w": "logistics",
+     "d": "the detailed coordination of a complex operation",
+     "es": "logística"
+    },
+    {
+     "w": "competitiveness",
+     "d": "ability to compete successfully against others",
+     "es": "competitividad"
+    },
+    {
+     "w": "database",
+     "d": "an organized collection of data stored electronically",
+     "es": "base de datos"
+    },
+    {
+     "w": "methodology",
+     "d": "a system of methods used in a particular area",
+     "es": "metodología"
+    },
+    {
+     "w": "implementation",
+     "d": "the process of putting a plan or system into action",
+     "es": "implementación"
+    },
+    {
+     "w": "foundation",
+     "d": "an underlying basis or principle for something",
+     "es": "fundación"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What years did the research cover?",
+     "o": [
+      "2001 to 2025",
+      "2021 to 2024",
+      "2010 to 2020"
+     ],
+     "a": 0,
+     "why": "The text states the study covered the years from 2001 to 2025."
+    },
+    {
+     "q": "How many studies were included in the first phase?",
+     "o": [
+      "10 studies",
+      "252 studies",
+      "37 studies"
+     ],
+     "a": 1,
+     "why": "The first phase reviewed 252 studies."
+    },
+    {
+     "q": "Which country led the group with the most publications?",
+     "o": [
+      "United Kingdom",
+      "United States",
+      "Spain"
+     ],
+     "a": 1,
+     "why": "The United States led the group with 9.7 percent of publications."
+    },
+    {
+     "q": "What was the most common thematic area?",
+     "o": [
+      "Management, business, and accounting",
+      "Computer science and engineering",
+      "Medicine and biology"
+     ],
+     "a": 0,
+     "why": "The most relevant thematic areas were management, business, and accounting."
+    },
+    {
+     "q": "What is necessary for the advantages of automation to materialize?",
+     "o": [
+      "Higher taxes",
+      "Careful implementation",
+      "More workers"
+     ],
+     "a": 1,
+     "why": "The text mentions that careful implementation is essential to achieve full benefits."
+    },
+    {
+     "q": "In the sentence 'A recent scientific study examined how automated customs logistics affects supply chain competitiveness', what grammatical structure is 'examined'?",
+     "o": [
+      "Present simple active",
+      "Past simple active",
+      "Past participle",
+      "Present continuous"
+     ],
+     "a": 1,
+     "why": "'Examined' is the past simple tense in the active voice describing a completed past action.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the phrase 'Publication output increased by 37.3 percent between 2021 and 2024', what is the function of the prepositional phrase 'between 2021 and 2024'?",
+     "o": [
+      "Adverbial of time",
+      "Adjectival modifier of output",
+      "Direct object",
+      "Subject complement"
+     ],
+     "a": 0,
+     "why": "'Between 2021 and 2024' functions as an adverbial indicating the specific timeframe when the increase occurred.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "recent": "reciente",
+    "scientific": "científico",
+    "study": "estudio",
+    "examined": "examinó",
+    "how": "cómo",
+    "automated": "automatizado",
+    "customs": "aduanas",
+    "logistics": "logística",
+    "affects": "afecta",
+    "supply": "de suministro",
+    "chain": "cadena",
+    "competitiveness": "competitividad",
+    "researchers": "investigadores",
+    "used": "utilizaron",
+    "bibliometric": "bibliométrico",
+    "evaluation": "evaluación",
+    "which": "el cual",
+    "statistical": "estadístico",
+    "method": "método",
+    "analyze": "analizar",
+    "research": "investigación",
+    "documents": "documentos",
+    "covering": "que abarca",
+    "years": "años",
+    "from": "desde",
+    "major": "principal",
+    "database": "base de datos",
+    "named": "llamada",
+    "methodology": "metodología",
+    "included": "incluyó",
+    "two": "dos",
+    "phases": "fases",
+    "first": "primera",
+    "phase": "fase",
+    "reviewed": "revisó",
+    "studies": "estudios",
+    "while": "mientras que",
+    "second": "segunda",
+    "looked": "analizó",
+    "closely": "detalladamente",
+    "ten": "diez",
+    "selected": "seleccionados",
+    "articles": "artículos",
+    "using": "utilizando",
+    "both": "ambos",
+    "numbers": "números",
+    "descriptive": "descriptivos",
+    "methods": "métodos",
+    "publication": "publicación",
+    "output": "producción",
+    "increased": "aumentó",
+    "percent": "por ciento",
+    "between": "entre",
+    "with": "con",
+    "united": "unidos",
+    "states": "estados",
+    "producing": "produciendo",
+    "most": "más",
+    "papers": "documentos",
+    "business": "negocios",
+    "management": "gestión",
+    "accounting": "contabilidad",
+    "common": "comunes",
+    "academic": "académicas",
+    "categories": "categorías",
+    "findings": "hallazgos",
+    "show": "muestran",
+    "clear": "claros",
+    "signs": "signos",
+    "progress": "progreso",
+    "seen": "visto",
+    "through": "a través de",
+    "diverse": "diversos",
+    "topics": "temas",
+    "international": "internacional",
+    "teamwork": "trabajo en equipo",
+    "open": "abierto",
+    "data": "datos",
+    "access": "acceso",
+    "furthermore": "además",
+    "systematic": "sistemática",
+    "review": "revisión",
+    "indicates": "indica",
+    "that": "que",
+    "careful": "cuidadosa",
+    "implementation": "implementación",
+    "essential": "esencial",
+    "achieve": "lograr",
+    "full": "plenos",
+    "benefits": "beneficios",
+    "efficiency": "eficiencia",
+    "finally": "finalmente",
+    "text": "texto",
+    "provides": "proporciona",
+    "previous": "previa",
+    "literature": "literatura",
+    "creates": "crea",
+    "foundation": "base",
+    "future": "futuras",
+    "short": "corto",
+    "article": "artículo",
+    "based": "basado",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado",
+    "scopus": "Scopus"
+   },
+   "sources": [
+    {
+     "title": "Automation of customs logistics and competitiveness in the supply chain: Bibliometric trends and literature review",
+     "url": "https://doi.org/10.5267/j.jpm.2026.7.010",
+     "publisher": "Journal of Project Management",
+     "date": "2026-01-01"
+    }
+   ],
+   "audio": "audio/2026-12-13-logistics.mp3"
+  },
+  {
+   "id": "2026-12-13-soft",
+   "date": "2026-12-13",
+   "theme": "soft",
+   "group": "Interpersonal skills",
+   "kind": "paper",
+   "title": "The Power of School Communication",
+   "paras": [
+    "Good communication in schools is much more than simply sharing facts. It acts as a vital tool to inspire staff, encourage motivation, and coordinate daily tasks properly. When leaders and teachers speak clearly, everyone understands their specific goals and duties. This process helps build strong trust and creates a pleasant climate where people enjoy working together as a team.",
+    "Furthermore, open dialogue makes it much easier to accept helpful feedback and exchange creative ideas. These shared thoughts help improve the overall quality of educational programs. When disagreements happen inside a school group, people can resolve them wisely through honest conversation. Such discussions keep the workplace peaceful and ensure the environment remains supportive for both teaching and learning.",
+    "Ultimately, strong communication abilities are necessary to build effective leadership and solid teamwork within educational institutions. Without clear messages, coordinating group activities becomes difficult and trust can fade. Leaders who master this skill help their schools grow successfully.",
+    "This short article is based on a research paper abstract published in The Role of Communication in Developing Leadership and Teamwork in Schools."
+   ],
+   "vocab": [
+    {
+     "w": "tool",
+     "d": "an instrument used to do a job",
+     "es": "herramienta"
+    },
+    {
+     "w": "convey",
+     "d": "to communicate or express information",
+     "es": "transmitir"
+    },
+    {
+     "w": "trust",
+     "d": "firm belief in the reliability of someone",
+     "es": "confianza"
+    },
+    {
+     "w": "feedback",
+     "d": "helpful information about previous work",
+     "es": "retroalimentación"
+    },
+    {
+     "w": "disagreements",
+     "d": "arguments or conflicts between people",
+     "es": "desacuerdos"
+    },
+    {
+     "w": "peaceful",
+     "d": "free from disturbance or calm",
+     "es": "pacífico"
+    },
+    {
+     "w": "abilities",
+     "d": "talents or skills to do something well",
+     "es": "habilidades"
+    },
+    {
+     "w": "institutions",
+     "d": "large established organizations",
+     "es": "instituciones"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the primary role of communication in schools besides sharing facts?",
+     "o": [
+      "To inspire and motivate staff",
+      "To increase working hours",
+      "To punish teachers"
+     ],
+     "a": 0,
+     "why": "The text states that communication serves to inspire, motivate, and coordinate activities."
+    },
+    {
+     "q": "How does clear communication affect school goals?",
+     "o": [
+      "It confuses staff members",
+      "It ensures everyone understands goals and duties",
+      "It makes goals secret"
+     ],
+     "a": 1,
+     "why": "The text mentions that clear communication helps every team member understand goals and tasks."
+    },
+    {
+     "q": "What benefit does open dialogue provide regarding creative ideas?",
+     "o": [
+      "It stops new ideas completely",
+      "It hides innovative concepts",
+      "It allows sharing ideas to improve programs"
+     ],
+     "a": 2,
+     "why": "Open communication facilitates sharing innovative ideas to improve educational quality."
+    },
+    {
+     "q": "How should team conflicts be handled according to the text?",
+     "o": [
+      "Through wise and open dialogue",
+      "By ignoring them completely",
+      "By punishing the workers"
+     ],
+     "a": 0,
+     "why": "The text states that conflicts can be managed wisely through dialogic and open communication."
+    },
+    {
+     "q": "What are strong communication skills essential for?",
+     "o": [
+      "Only personal hobbies",
+      "Effective leadership and solid teamwork",
+      "Writing long books"
+     ],
+     "a": 1,
+     "why": "Good communication skills are essential for developing effective leadership and solid teamwork."
+    },
+    {
+     "q": "In the phrase 'Good communication in schools is much more than simply sharing facts', what grammatical structure does 'much more than' represent?",
+     "o": [
+      "A superlative adjective",
+      "A comparative structure with an intensifier",
+      "A passive voice verb",
+      "A modal verb of obligation"
+     ],
+     "a": 1,
+     "why": "'Much more than' is a comparative structure where 'much' acts as an intensifier.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence 'When leaders and teachers speak clearly, everyone understands their specific goals', what type of clause is 'When leaders and teachers speak clearly'?",
+     "o": [
+      "A relative clause",
+      "A time/conditional adverbial clause",
+      "A reduced participle clause",
+      "A noun clause"
+     ],
+     "a": 1,
+     "why": "It is an adverbial clause of time/condition introduced by 'When'.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "good": "buen",
+    "communication": "comunicación",
+    "schools": "escuelas",
+    "much": "mucho",
+    "more": "más",
+    "than": "que",
+    "simply": "simplemente",
+    "sharing": "compartir",
+    "facts": "hechos",
+    "acts": "acta",
+    "as": "como",
+    "vital": "vital",
+    "tool": "herramienta",
+    "inspire": "inspirar",
+    "staff": "personal",
+    "encourage": "alentar",
+    "motivation": "motivación",
+    "coordinate": "coordinar",
+    "daily": "diario",
+    "tasks": "tareas",
+    "properly": "adecuadamente",
+    "when": "cuando",
+    "leaders": "líderes",
+    "teachers": "profesores",
+    "speak": "hablan",
+    "clearly": "claramente",
+    "everyone": "todos",
+    "understands": "entienden",
+    "specific": "específicos",
+    "goals": "metas",
+    "process": "proceso",
+    "helps": "ayuda",
+    "builds": "construye",
+    "strong": "fuerte",
+    "trust": "confianza",
+    "creates": "crea",
+    "pleasant": "agradable",
+    "climate": "clima",
+    "where": "donde",
+    "people": "personas",
+    "enjoy": "disfrutan",
+    "working": "trabajando",
+    "together": "juntos",
+    "team": "equipo",
+    "furthermore": "además",
+    "open": "abierto",
+    "dialogue": "diálogo",
+    "makes": "hace",
+    "it": "ello",
+    "easier": "más fácil",
+    "accept": "aceptar",
+    "helpful": "útil",
+    "feedback": "retroalimentación",
+    "exchange": "intercambiar",
+    "creative": "creativas",
+    "ideas": "ideas",
+    "shared": "compartidos",
+    "thoughts": "pensamientos",
+    "improve": "mejorar",
+    "overall": "general",
+    "quality": "calidad",
+    "educational": "educativos",
+    "programs": "programas",
+    "disagreements": "desacuerdos",
+    "happen": "ocurren",
+    "inside": "dentro",
+    "group": "grupo",
+    "resolve": "resolver",
+    "wisely": "sabiamente",
+    "through": "a través",
+    "honest": "honesta",
+    "conversation": "conversación",
+    "such": "dichas",
+    "discussions": "discusiones",
+    "keep": "mantienen",
+    "workplace": "lugar de trabajo",
+    "peaceful": "pacífico",
+    "ensure": "aseguran",
+    "environment": "entorno",
+    "remains": "permanece",
+    "supportive": "de apoyo",
+    "both": "ambos",
+    "teaching": "enseñanza",
+    "learning": "aprendizaje",
+    "ultimately": "en última instancia",
+    "abilities": "habilidades",
+    "necessary": "necesarias",
+    "effective": "eficaces",
+    "leadership": "liderazgo",
+    "solid": "sólido",
+    "teamwork": "trabajo en equipo",
+    "within": "dentro",
+    "institutions": "instituciones",
+    "without": "sin",
+    "messages": "mensajes",
+    "becomes": "se vuelve",
+    "difficult": "difícil",
+    "fade": "desvanecerse",
+    "who": "quienes",
+    "master": "dominan",
+    "skill": "habilidad",
+    "grow": "crecer",
+    "successfully": "con éxito",
+    "short": "corto",
+    "article": "artículo",
+    "based": "basado",
+    "research": "investigación",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado",
+    "role": "papel",
+    "developing": "desarrollo"
+   },
+   "sources": [
+    {
+     "title": "THE ROLE OF COMMUNICATION IN DEVELOPING LEADERSHIP AND TEAMWORK IN SCHOOLS",
+     "url": "https://felifa.net/index.php/INJOE/article/view/238",
+     "publisher": "Indonesian Journal of Education (INJOE)",
+     "date": "2025-11-20"
+    }
+   ],
+   "audio": "audio/2026-12-13-soft.mp3"
+  },
   {
    "id": "2026-12-12-soft",
    "date": "2026-12-12",
@@ -9372,795 +10132,6 @@
     }
    ],
    "audio": "audio/2026-11-30-energy.mp3"
-  },
-  {
-   "id": "2026-11-29-tech",
-   "date": "2026-11-29",
-   "theme": "tech",
-   "group": "Technology trends",
-   "kind": "news",
-   "title": "Who Will Profit From the Artificial Intelligence Boom?",
-   "paras": [
-    "Artificial intelligence is creating a new group of very wealthy leaders, such as the founders of Anthropic. While these modern technology leaders are not yet as rich as older billionaires from retail or software, their sudden success shows how new digital tools will change global wealth. Experts worry that this technological shift could increase financial inequality by replacing many skilled jobs and giving most of the income to the owners of capital, rather than regular workers.",
-    "Despite high excitement, businesses are adopting this technology rather slowly. Government and international surveys show that only a small percentage of companies use artificial intelligence intensively enough to significantly improve their productivity. Some economists suggest that the technology might not deliver massive economic growth unless global financial and business institutions are completely redesigned. Furthermore, historical tech bubbles remind us that spending huge amounts of money does not guarantee high profits.",
-    "It remains uncertain who will ultimately collect the financial rewards of this digital revolution. If the market becomes intensely competitive, the technology might become a cheap tool for ordinary businesses, reducing profits for the creators of the systems while helping other companies. Alternatively, if a few major technology corporations control the market, wealth and power will concentrate heavily in the hands of a small group of technologists and investors.",
-    "This summary article is based on a news report published by Bloomberg."
-   ],
-   "vocab": [
-    {
-     "w": "wealth",
-     "d": "a large amount of money and valuable possessions",
-     "es": "riqueza"
-    },
-    {
-     "w": "inequality",
-     "d": "an unfair situation where some people have more than others",
-     "es": "desigualdad"
-    },
-    {
-     "w": "workers",
-     "d": "people who are paid to work for a company",
-     "es": "trabajadores"
-    },
-    {
-     "w": "productivity",
-     "d": "the rate at which goods or services are produced",
-     "es": "productividad"
-    },
-    {
-     "w": "economists",
-     "d": "experts who study how money and goods are produced and used",
-     "es": "economistas"
-    },
-    {
-     "w": "investors",
-     "d": "people who put money into a business to make a profit",
-     "es": "inversores"
-    },
-    {
-     "w": "profits",
-     "d": "financial gain or money made in a business",
-     "es": "ganancias"
-    },
-    {
-     "w": "market",
-     "d": "an area of trade where things are bought and sold",
-     "es": "mercado"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is one main concern about artificial intelligence mentioned in the text?",
-     "o": [
-      "It will increase financial inequality",
-      "It will make every worker a millionaire",
-      "It will stop all technological progress"
-     ],
-     "a": 0,
-     "why": "The text states that the technological shift could increase financial inequality by taking over skilled jobs."
-    },
-    {
-     "q": "How quickly are businesses adopting artificial intelligence according to surveys?",
-     "o": [
-      "Extremely fast across all companies",
-      "Rather slowly",
-      "Not at all"
-     ],
-     "a": 1,
-     "why": "Surveys show that businesses are adopting the technology rather slowly."
-    },
-    {
-     "q": "What do historical tech bubbles remind us of?",
-     "o": [
-      "Spending huge amounts of money guarantees high profits",
-      "Technology never changes the world",
-      "Spending a lot does not guarantee profits"
-     ],
-     "a": 2,
-     "why": "Historical bubbles remind us that spending huge amounts of money does not guarantee high profits."
-    },
-    {
-     "q": "What might happen if the market becomes intensely competitive?",
-     "o": [
-      "The technology could become a cheap tool for ordinary businesses",
-      "Only one company will control all wealth",
-      "All technology creators will become billionaires"
-     ],
-     "a": 0,
-     "why": "The text notes that in a competitive market, the technology might become a cheap tool for ordinary businesses."
-    },
-    {
-     "q": "Which publisher is the original news article from?",
-     "o": [
-      "Bloomberg",
-      "Reuters",
-      "BBC"
-     ],
-     "a": 0,
-     "why": "The final paragraph explicitly states the article is based on a report by Bloomberg."
-    },
-    {
-     "q": "In the sentence 'Experts worry that this technological shift could increase financial inequality...', what is the grammatical function of the word 'that'?",
-     "o": [
-      "Relative pronoun referring to shift",
-      "Demonstrative adjective",
-      "Conjunction introducing a nominal clause",
-      "Preposition"
-     ],
-     "a": 2,
-     "why": "Here, 'that' acts as a conjunction introducing the noun clause that serves as the object of the verb 'worry'.",
-     "t": "grammar"
-    },
-    {
-     "q": "Look at the phrase '...giving most of the income to the owners of capital...'. What is the grammatical form and function of the word 'giving'?",
-     "o": [
-      "Present participle functioning as part of a reduced relative clause indicating a result",
-      "Finite verb in the present continuous tense",
-      "Gerund acting as the subject of the sentence",
-      "Adjective describing capital"
-     ],
-     "a": 0,
-     "why": "'Giving' is a present participle in a participle clause showing the consequence or result of the action in the main clause.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "artificial": "artificial",
-    "intelligence": "inteligencia",
-    "creating": "creando",
-    "new": "nuevo",
-    "group": "grupo",
-    "very": "muy",
-    "wealthy": "adinerado",
-    "leaders": "líderes",
-    "such": "como",
-    "founders": "fundadores",
-    "anthropic": "anthropic",
-    "while": "mientras",
-    "these": "estos",
-    "modern": "modernos",
-    "technology": "tecnología",
-    "not": "no",
-    "yet": "aún",
-    "as": "tan",
-    "rich": "ricos",
-    "older": "mayores",
-    "billionaires": "milmillonarios",
-    "from": "de",
-    "retail": "comercio minorista",
-    "or": "o",
-    "software": "software",
-    "sudden": "repentino",
-    "success": "éxito",
-    "shows": "muestra",
-    "how": "cómo",
-    "digital": "digitales",
-    "tools": "herramientas",
-    "will": "van a",
-    "change": "cambiar",
-    "global": "global",
-    "wealth": "riqueza",
-    "experts": "expertos",
-    "worry": "se preocupan",
-    "that": "que",
-    "this": "este",
-    "technological": "tecnológico",
-    "shift": "cambio",
-    "could": "podría",
-    "increase": "aumentar",
-    "financial": "financiera",
-    "inequality": "desigualdad",
-    "by": "mediante",
-    "replacing": "reemplazando",
-    "many": "muchos",
-    "skilled": "cualificados",
-    "jobs": "empleos",
-    "giving": "dando",
-    "most": "la mayor parte",
-    "income": "ingresos",
-    "owners": "propietarios",
-    "capital": "capital",
-    "rather": "bastante",
-    "than": "que",
-    "regular": "regulares",
-    "workers": "trabajadores",
-    "despite": "a pesar de",
-    "high": "alta",
-    "excitement": "entusiasmo",
-    "businesses": "empresas",
-    "adopting": "adoptando",
-    "slowly": "lentamente",
-    "government": "gubernamentales",
-    "international": "internacionales",
-    "surveys": "encuestas",
-    "show": "muestran",
-    "only": "solo",
-    "small": "pequeño",
-    "percentage": "porcentaje",
-    "companies": "empresas",
-    "use": "usan",
-    "intensively": "intensivamente",
-    "enough": "suficiente",
-    "significantly": "significativamente",
-    "improve": "mejorar",
-    "productivity": "productividad",
-    "some": "algunos",
-    "economists": "economistas",
-    "suggest": "sugieren",
-    "might": "podría",
-    "deliver": "ofrecer",
-    "massive": "masivo",
-    "economic": "económico",
-    "growth": "crecimiento",
-    "unless": "a menos que",
-    "institutions": "instituciones",
-    "completely": "completamente",
-    "redesigned": "rediseñadas",
-    "furthermore": "además",
-    "historical": "históricas",
-    "bubbles": "burbujas",
-    "remind": "recuerdan",
-    "us": "nos",
-    "spending": "gastar",
-    "huge": "enormes",
-    "amounts": "cantidades",
-    "money": "dinero",
-    "guarantees": "garantiza",
-    "profits": "ganancias",
-    "remains": "permanece",
-    "uncertain": "incierto",
-    "who": "quién",
-    "ultimately": "en última instancia",
-    "collect": "recoger",
-    "rewards": "recompensas",
-    "revolution": "revolución",
-    "market": "mercado",
-    "becomes": "se vuelve",
-    "intensely": "intensamente",
-    "competitive": "competitivo",
-    "cheap": "barata",
-    "tool": "herramienta",
-    "ordinary": "ordinarias",
-    "reducing": "reduciendo",
-    "creators": "creadores",
-    "systems": "sistemas",
-    "helping": "ayudando",
-    "other": "otras",
-    "alternatively": "alternativamente",
-    "few": "pocos",
-    "major": "principales",
-    "corporations": "corporaciones",
-    "control": "controlan",
-    "concentrate": "concentrar",
-    "heavily": "fuertemente",
-    "hands": "manos",
-    "technologists": "tecnólogos",
-    "investors": "inversores",
-    "summary": "resumen",
-    "article": "artículo",
-    "based": "basado",
-    "report": "informe",
-    "published": "publicado",
-    "bloomberg": "bloomberg"
-   },
-   "sources": [
-    {
-     "title": "Who will reap the riches of the AI Gilded Age?",
-     "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
-     "publisher": "The Guardian",
-     "date": "2026-11-29"
-    }
-   ],
-   "audio": "audio/2026-11-29-tech.mp3"
-  },
-  {
-   "id": "2026-11-29-energy",
-   "date": "2026-11-29",
-   "theme": "energy",
-   "group": "Energy markets and renewables",
-   "kind": "paper",
-   "title": "Machine Learning and Risk Management in Renewable Energy Markets",
-   "paras": [
-    "The growth of renewable energy creates big changes in power prices. Because wind and solar depend on the weather, electricity markets face high price volatility. This means prices go up and down very quickly. Energy companies and traders need better tools to predict these changes and protect their money from unexpected losses.",
-    "This research introduces a new system that uses machine learning and data science. Machine learning means computer programs that learn from past data to make smart predictions. The framework combines advanced forecasting models with special risk assessment methods. It uses statistical tools called Value at Risk and Conditional Value at Risk to measure potential financial danger.",
-    "The study tested this new approach using three years of hourly market data. The results show great success. The system improves prediction accuracy by a large margin and reduces errors. It also provides better financial protection against severe market drops than older methods used in the industry today.",
-    "This short text summarizes the main ideas from a scientific abstract published by Elsevier, which describes how modern technology helps manage financial risks in modern energy markets."
-   ],
-   "vocab": [
-    {
-     "w": "volatility",
-     "d": "frequent and rapid changes in price",
-     "es": "volatilidad"
-    },
-    {
-     "w": "forecasting",
-     "d": "predicting future events based on data",
-     "es": "pronostico"
-    },
-    {
-     "w": "framework",
-     "d": "a basic structure underlying a system",
-     "es": "marco de trabajo"
-    },
-    {
-     "w": "assessment",
-     "d": "the evaluation or estimation of something",
-     "es": "evaluacion"
-    },
-    {
-     "w": "hedging",
-     "d": "protecting an investment against loss",
-     "es": "cobertura"
-    },
-    {
-     "w": "empirical",
-     "d": "based on observation or experience",
-     "es": "empirico"
-    },
-    {
-     "w": "accuracy",
-     "d": "the quality of being correct and precise",
-     "es": "precision"
-    },
-    {
-     "w": "stakeholders",
-     "d": "people or groups with an interest in a business",
-     "es": "partes interesadas"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What causes high price volatility in renewable energy markets?",
-     "o": [
-      "Stable weather conditions",
-      "The growth of renewable energy sources",
-      "Fixed electricity prices"
-     ],
-     "a": 1,
-     "why": "The text states that the rising share of renewable energy amplifies price volatility."
-    },
-    {
-     "q": "What is the main purpose of the new system introduced in the study?",
-     "o": [
-      "To produce more electricity",
-      "To predict price changes and manage financial risk",
-      "To replace weather forecasting"
-     ],
-     "a": 1,
-     "why": "The system combines machine learning forecasting with risk assessment to protect money."
-    },
-    {
-     "q": "Which statistical tools does the framework use to measure potential danger?",
-     "o": [
-      "Value at Risk and Conditional Value at Risk",
-      "Random Forest and XGBoost",
-      "Hourly data and error rates"
-     ],
-     "a": 0,
-     "why": "The text mentions that Value at Risk and Conditional Value at Risk measure financial danger."
-    },
-    {
-     "q": "How long was the data used for the empirical tests?",
-     "o": [
-      "One year",
-      "Two years",
-      "Three years"
-     ],
-     "a": 2,
-     "why": "The research tested the approach using three years of hourly data."
-    },
-    {
-     "q": "Which publisher released the research paper abstract?",
-     "o": [
-      "Elsevier",
-      "Springer",
-      "Nature"
-     ],
-     "a": 0,
-     "why": "The final paragraph states the abstract was published by Elsevier."
-    },
-    {
-     "q": "In the sentence 'The growth of renewable energy creates big changes in power prices.', what grammatical role does 'creates' play?",
-     "o": [
-      "It is a main verb in the simple present tense",
-      "It is a modal verb expressing possibility",
-      "It is a past participle used passively",
-      "It is a gerund acting as a subject"
-     ],
-     "a": 0,
-     "why": "Creates is the main verb of the sentence, conjugated in the simple present tense for a singular third-person subject.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the phrase 'Because wind and solar depend on the weather...', what is the function of 'Because'?",
-     "o": [
-      "It introduces a relative clause describing weather",
-      "It is a coordinating conjunction linking two nouns",
-      "It introduces a subordinate clause of cause",
-      "It functions as a preposition indicating time"
-     ],
-     "a": 2,
-     "why": "Because is a subordinating conjunction used here to introduce a clause that explains the reason why prices face volatility.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "growth": "crecimiento",
-    "renewable": "renovable",
-    "energy": "energia",
-    "creates": "crea",
-    "big": "grandes",
-    "changes": "cambios",
-    "power": "electrica",
-    "prices": "precios",
-    "because": "porque",
-    "wind": "viento",
-    "solar": "solar",
-    "depend": "dependen",
-    "weather": "clima",
-    "markets": "mercados",
-    "face": "enfrentan",
-    "high": "alta",
-    "volatility": "volatilidad",
-    "this": "esto",
-    "means": "significa",
-    "go": "van",
-    "down": "abajo",
-    "very": "muy",
-    "quickly": "rapidamente",
-    "companies": "empresas",
-    "traders": "comerciantes",
-    "need": "necesitan",
-    "better": "mejores",
-    "tools": "herramientas",
-    "predict": "predecir",
-    "protect": "proteger",
-    "money": "dinero",
-    "unexpected": "inesperados",
-    "losses": "perdidas",
-    "research": "investigacion",
-    "introduces": "introduce",
-    "new": "nuevo",
-    "system": "sistema",
-    "uses": "usa",
-    "machine": "maquina",
-    "learning": "aprendizaje",
-    "data": "datos",
-    "science": "ciencia",
-    "computer": "computadora",
-    "programs": "programas",
-    "learn": "aprenden",
-    "past": "pasado",
-    "make": "hacer",
-    "smart": "inteligentes",
-    "predictions": "predicciones",
-    "framework": "marco",
-    "combines": "combina",
-    "advanced": "avanzados",
-    "forecasting": "pronostico",
-    "models": "modelos",
-    "special": "especiales",
-    "risk": "riesgo",
-    "assessment": "evaluacion",
-    "methods": "metodos",
-    "statistical": "estadisticas",
-    "called": "llamadas",
-    "value": "valor",
-    "conditional": "condicional",
-    "measure": "medir",
-    "potential": "potencial",
-    "financial": "financiero",
-    "danger": "peligro",
-    "study": "estudio",
-    "tested": "probo",
-    "approach": "enfoque",
-    "using": "usando",
-    "three": "tres",
-    "years": "anos",
-    "hourly": "por hora",
-    "results": "resultados",
-    "show": "muestran",
-    "great": "gran",
-    "success": "exito",
-    "improves": "mejora",
-    "accuracy": "precision",
-    "large": "grande",
-    "margin": "margen",
-    "reduces": "reduce",
-    "errors": "errores",
-    "also": "tambien",
-    "provides": "proporciona",
-    "severe": "severas",
-    "drops": "caidas",
-    "older": "antiguos",
-    "industry": "industria",
-    "today": "hoy",
-    "short": "corto",
-    "text": "texto",
-    "summarizes": "resume",
-    "main": "principales",
-    "ideas": "ideas",
-    "scientific": "cientifico",
-    "abstract": "resumen",
-    "published": "publicado",
-    "elsevier": "elsevier",
-    "describes": "describe",
-    "how": "como",
-    "modern": "moderna",
-    "technology": "tecnologia",
-    "helps": "ayuda",
-    "manage": "gestionar"
-   },
-   "sources": [
-    {
-     "title": "Machine learning-based price forecasting and risk management in renewable energy markets",
-     "url": "https://doi.org/10.1186/s40807-025-00234-3",
-     "publisher": "Sustainable Energy Research",
-     "date": "2026-04-01"
-    }
-   ],
-   "audio": "audio/2026-11-29-energy.mp3"
-  },
-  {
-   "id": "2026-11-29-soft",
-   "date": "2026-11-29",
-   "theme": "soft",
-   "group": "Interpersonal skills",
-   "kind": "paper",
-   "title": "Redefining Professionalism Through Communication and Soft Skills",
-   "paras": [
-    "Today, professional success requires much more than traditional degrees or technical abilities. The modern work environment places a high value on interpersonal abilities, such as how workers speak, listen, and cooperate with each other. This text examines how communication and social talents are changing our understanding of a true professional.",
-    "Important qualities now include empathy, flexibility, and emotional intelligence. These traits allow team members to collaborate successfully and manage difficult situations calmly. Because many groups are diverse and communicate through digital screens, professional behavior must go beyond formal rules. It requires deep human understanding, emotional control, and strong personal connections.",
-    "Furthermore, schools and companies share the responsibility of developing these human traits. They can achieve this goal by providing authentic experiences and supportive atmospheres. As personal and professional values connect more closely, modern work standards become firmly based on mutual trust, respect, and honesty.",
-    "Ultimately, this new definition of professional identity focuses on rediscovering empathy and heart to make individuals and teams truly effective. This summary article is based on a research paper abstract published in Evolved Professionalism: Communication and Soft Skills in the Modern Workplace."
-   ],
-   "vocab": [
-    {
-     "w": "success",
-     "d": "the achievement of desired goals",
-     "es": "exito"
-    },
-    {
-     "w": "environment",
-     "d": "the surroundings where someone works or lives",
-     "es": "entorno"
-    },
-    {
-     "w": "talents",
-     "d": "natural abilities or skills",
-     "es": "talentos"
-    },
-    {
-     "w": "flexibility",
-     "d": "the ability to adapt to new conditions",
-     "es": "flexibilidad"
-    },
-    {
-     "w": "atmosphere",
-     "d": "the general mood or feeling of a place",
-     "es": "ambiente"
-    },
-    {
-     "w": "honesty",
-     "d": "the quality of being truthful",
-     "es": "honestidad"
-    },
-    {
-     "w": "identity",
-     "d": "who someone is",
-     "es": "identidad"
-    },
-    {
-     "w": "summary",
-     "d": "a brief statement of main points",
-     "es": "resumen"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What does modern professional success require besides technical abilities?",
-     "o": [
-      "Traditional degrees",
-      "Interpersonal abilities",
-      "Strict formal rules"
-     ],
-     "a": 1,
-     "why": "The text states that modern work places high value on interpersonal abilities."
-    },
-    {
-     "q": "Which of the following is mentioned as an important quality today?",
-     "o": [
-      "Empathy",
-      "Financial wealth",
-      "Speed"
-     ],
-     "a": 0,
-     "why": "Empathy is explicitly listed alongside flexibility and emotional intelligence."
-    },
-    {
-     "q": "How do many diverse groups often communicate in the modern workplace?",
-     "o": [
-      "Through digital screens",
-      "Only in large meetings",
-      "Exclusively by mail"
-     ],
-     "a": 0,
-     "why": "The article mentions that work often happens across screens."
-    },
-    {
-     "q": "Who shares the responsibility of developing these human traits?",
-     "o": [
-      "Government leaders",
-      "Schools and companies",
-      "Family members"
-     ],
-     "a": 1,
-     "why": "Paragraph three states that schools and companies share this responsibility."
-    },
-    {
-     "q": "What are modern work standards based on?",
-     "o": [
-      "Trust, respect, and honesty",
-      "Competition and strict limits",
-      "Titles and degrees"
-     ],
-     "a": 0,
-     "why": "The text notes standards become firmly based on mutual trust, respect, and honesty."
-    },
-    {
-     "q": "In the sentence 'The modern work environment places a high value on interpersonal abilities...', what is the grammatical function of 'places'?",
-     "o": [
-      "Main verb in the present simple tense for a singular subject",
-      "Past participle used as an adjective",
-      "Gerund acting as the subject of the clause",
-      "Modal verb expressing obligation"
-     ],
-     "a": 0,
-     "why": "'Places' is the third-person singular present simple verb agreeing with the singular subject 'environment'.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the phrase 'Because many groups are diverse and communicate through digital screens...', what type of dependent clause is 'Because many groups are diverse...'?",
-     "o": [
-      "Relative clause modifying a noun",
-      "Adverbial clause of cause or reason",
-      "Noun clause acting as an object",
-      "Conditional clause expressing a hypothetical"
-     ],
-     "a": 1,
-     "why": "The subordinating conjunction 'because' introduces an adverbial clause that explains the cause or reason for the main clause.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "today": "hoy",
-    "professional": "profesional",
-    "success": "exito",
-    "requires": "requiere",
-    "much": "mucho",
-    "more": "mas",
-    "than": "que",
-    "traditional": "tradicionales",
-    "degrees": "titulos",
-    "or": "o",
-    "technical": "tecnicas",
-    "abilities": "habilidades",
-    "modern": "moderno",
-    "work": "trabajo",
-    "environment": "entorno",
-    "places": "situa",
-    "high": "alto",
-    "value": "valor",
-    "interpersonal": "interpersonales",
-    "such": "tales",
-    "as": "como",
-    "how": "como",
-    "workers": "trabajadores",
-    "speak": "hablan",
-    "listen": "escuchan",
-    "cooperate": "cooperan",
-    "each": "cada",
-    "other": "otro",
-    "text": "texto",
-    "examines": "examina",
-    "communication": "comunicacion",
-    "social": "sociales",
-    "talents": "talentos",
-    "changing": "cambiando",
-    "our": "nuestra",
-    "understanding": "comprension",
-    "true": "verdadero",
-    "important": "importantes",
-    "qualities": "cualidades",
-    "include": "incluyen",
-    "empathy": "empatia",
-    "flexibility": "flexibilidad",
-    "emotional": "emocional",
-    "intelligence": "inteligencia",
-    "traits": "rasgos",
-    "allow": "permiten",
-    "team": "equipo",
-    "members": "miembros",
-    "collaborate": "colaborar",
-    "successfully": "exitosamente",
-    "manage": "manejar",
-    "difficult": "dificiles",
-    "situations": "situaciones",
-    "calmly": "calmamente",
-    "because": "porque",
-    "many": "muchos",
-    "groups": "grupos",
-    "are": "son",
-    "diverse": "diversos",
-    "communicate": "comunican",
-    "through": "a traves",
-    "digital": "digitales",
-    "screens": "pantallas",
-    "behavior": "comportamiento",
-    "must": "debe",
-    "go": "ir",
-    "beyond": "mas alla",
-    "formal": "formales",
-    "rules": "reglas",
-    "it": "ello",
-    "deep": "profunda",
-    "human": "humana",
-    "control": "control",
-    "strong": "fuertes",
-    "personal": "personales",
-    "connections": "conexiones",
-    "furthermore": "ademas",
-    "schools": "escuelas",
-    "companies": "empresas",
-    "share": "comparten",
-    "responsibility": "responsabilidad",
-    "developing": "desarrollar",
-    "they": "ellas",
-    "can": "pueden",
-    "achieve": "lograr",
-    "goal": "meta",
-    "by": "mediante",
-    "providing": "proporcionar",
-    "authentic": "autenticas",
-    "experiences": "experiencias",
-    "supportive": "apoyo",
-    "atmospheres": "atmósferas",
-    "values": "valores",
-    "connect": "conectan",
-    "closely": "cercanamente",
-    "standards": "estandares",
-    "become": "se vuelven",
-    "firmly": "firmemente",
-    "based": "basados",
-    "mutual": "mutua",
-    "trust": "confianza",
-    "respect": "respeto",
-    "honesty": "honestidad",
-    "ultimately": "en ultima instancia",
-    "new": "nueva",
-    "definition": "definicion",
-    "identity": "identidad",
-    "focuses": "se enfoca",
-    "rediscovering": "redescubrir",
-    "heart": "corazon",
-    "make": "hacer",
-    "individuals": "individuos",
-    "teams": "equipos",
-    "truly": "verdaderamente",
-    "effective": "efectivos",
-    "summary": "resumen",
-    "article": "articulo",
-    "published": "publicado"
-   },
-   "sources": [
-    {
-     "title": "Evolved Professionalism: Communication and Soft Skills in the Modern Workplace",
-     "url": "https://doi.org/10.36948/ijfmr.2026.v08i01.64873",
-     "publisher": "International Journal For Multidisciplinary Research",
-     "date": "2026-01-07"
-    }
-   ],
-   "audio": "audio/2026-11-29-soft.mp3"
   }
  ]
 }

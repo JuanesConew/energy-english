@@ -1,6 +1,774 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-15",
  "articles": [
+  {
+   "id": "2026-12-15-tech",
+   "date": "2026-12-15",
+   "theme": "tech",
+   "group": "Technology trends",
+   "kind": "news",
+   "title": "AI Leader Named Time Person of the Year",
+   "paras": [
+    "Time magazine has selected Dario Amodei, the creator of the artificial intelligence company Anthropic, as its Person of the Year. The publication praised his historic contributions to the technology sector. Anthropic is responsible for creating the popular chatbot Claude, which functions across various sectors such as medicine, science, and education. The startup recently became a public company with a massive initial public offering, making Amodei extremely wealthy with a large net worth.",
+    "Despite his success, Amodei is often viewed as a reluctant prophet because he frequently warns about the dangers of artificial intelligence. Unlike some of his major rivals, he actively encourages governments to create strict rules and regulations for the industry. He believes that society needs to understand these powerful systems so that people can make informed decisions about their future, even though his own company continues building advanced models.",
+    "The rapid growth of the technology has also generated significant public concern and political debate. Many citizens worry about the environmental impact of datacenters and the potential risks to humanity. This growing backlash has influenced recent elections, with politicians promising to slow down technology development and control the industry. Amodei himself has acknowledged that these powerful systems could potentially threaten human survival.",
+    "This summary of recent events and public reactions is based on a news article published by Time magazine. Readers can learn more about how major media outlets select prominent figures who significantly influence our global society each year."
+   ],
+   "vocab": [
+    {
+     "w": "selected",
+     "d": "chosen from a group",
+     "es": "seleccionado"
+    },
+    {
+     "w": "creator",
+     "d": "a person who makes something new",
+     "es": "creador"
+    },
+    {
+     "w": "chatbot",
+     "d": "a computer program designed to talk with people",
+     "es": "chatbot"
+    },
+    {
+     "w": "wealthy",
+     "d": "having a lot of money",
+     "es": "adinerado"
+    },
+    {
+     "w": "regulations",
+     "d": "official rules that control how something is done",
+     "es": "regulaciones"
+    },
+    {
+     "w": "survive",
+     "d": "to continue to live or exist",
+     "es": "sobrevivir"
+    },
+    {
+     "w": "concern",
+     "d": "a feeling of worry about something important",
+     "es": "preocupación"
+    },
+    {
+     "w": "prominent",
+     "d": "important and well-known",
+     "es": "destacado"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Who was named Person of the Year by Time magazine?",
+     "o": [
+      "A leader from Google",
+      "Dario Amodei from Anthropic",
+      "A politician from the Democrats"
+     ],
+     "a": 1,
+     "why": "The text states that Dario Amodei, creator of Anthropic, received this title."
+    },
+    {
+     "q": "What is the name of the chatbot created by Anthropic?",
+     "o": [
+      "Claude",
+      "Time",
+      "Google"
+     ],
+     "a": 0,
+     "why": "The article mentions that Anthropic is responsible for creating Claude."
+    },
+    {
+     "q": "What does Amodei encourage governments to do regarding artificial intelligence?",
+     "o": [
+      "Ignore the technology completely",
+      "Create strict rules and regulations",
+      "Stop using datacenters"
+     ],
+     "a": 1,
+     "why": "He actively encourages governments to create strict rules and regulations for the industry."
+    },
+    {
+     "q": "How do many citizens feel about the rapid growth of the technology?",
+     "o": [
+      "They have no opinion",
+      "They feel very excited without worries",
+      "They feel significant public concern"
+     ],
+     "a": 2,
+     "why": "The text notes that the growth has generated significant public concern."
+    },
+    {
+     "q": "Where does this article get its information from?",
+     "o": [
+      "Time magazine",
+      "A science fiction book",
+      "An election report"
+     ],
+     "a": 0,
+     "why": "The final paragraph states the article is based on a news report by Time magazine."
+    },
+    {
+     "q": "Identify the grammar structure in this sentence from paragraph 2: 'Unlike some of his major rivals, he actively encourages governments to create strict rules...'",
+     "o": [
+      "Passive voice with an auxiliary verb",
+      "A gerund phrase acting as a subject",
+      "An infinitive phrase acting as the object of the verb 'encourage'",
+      "A first conditional sentence"
+     ],
+     "a": 2,
+     "t": "grammar",
+     "why": "The phrase 'to create' is an infinitive used as the object complement after the verb 'encourage'."
+    },
+    {
+     "q": "Analyze the relative or modifying structure in this phrase from paragraph 4: '...based on a news article published by Time magazine.'",
+     "o": [
+      "A reduced relative clause functioning as an adjective",
+      "A modal verb expressing strong obligation",
+      "A superlative comparison",
+      "A present continuous tense verb"
+     ],
+     "a": 0,
+     "t": "grammar",
+     "why": "'published by Time magazine' is a reduced relative clause (meaning 'which was published by...') modifying 'news article'."
+    }
+   ],
+   "gloss": {
+    "time": "tiempo",
+    "magazine": "revista",
+    "has": "ha",
+    "selected": "seleccionado",
+    "dario": "dario",
+    "amodei": "amodei",
+    "creator": "creador",
+    "artificial": "artificial",
+    "intelligence": "inteligencia",
+    "company": "empresa",
+    "anthropic": "anthropic",
+    "person": "persona",
+    "year": "año",
+    "publication": "publicación",
+    "praised": "elogió",
+    "historic": "histórico",
+    "contributions": "contribuciones",
+    "technology": "tecnología",
+    "sector": "sector",
+    "responsible": "responsable",
+    "creating": "crear",
+    "popular": "popular",
+    "chatbot": "chat",
+    "claude": "claude",
+    "functions": "funciona",
+    "across": "en",
+    "various": "varios",
+    "sectors": "sectores",
+    "such": "como",
+    "medicine": "medicina",
+    "science": "ciencia",
+    "education": "educación",
+    "startup": "empresa emergente",
+    "recently": "recientemente",
+    "became": "se convirtió",
+    "public": "pública",
+    "massive": "masiva",
+    "initial": "inicial",
+    "offering": "oferta",
+    "making": "haciendo",
+    "extremely": "extremadamente",
+    "wealthy": "adinerado",
+    "large": "gran",
+    "net": "neto",
+    "worth": "valor",
+    "despite": "a pesar de",
+    "success": "éxito",
+    "often": "a menudo",
+    "viewed": "visto",
+    "reluctant": "renuente",
+    "prophet": "profeta",
+    "frequently": "frecuentemente",
+    "warns": "advierte",
+    "dangers": "peligros",
+    "unlike": "a diferencia de",
+    "major": "principales",
+    "rivals": "rivales",
+    "actively": "activamente",
+    "encourages": "alienta",
+    "governments": "gobiernos",
+    "create": "crear",
+    "strict": "estrictas",
+    "rules": "reglas",
+    "regulations": "regulaciones",
+    "industry": "industria",
+    "believes": "cree",
+    "society": "sociedad",
+    "needs": "necesita",
+    "understand": "entender",
+    "these": "estos",
+    "powerful": "poderosos",
+    "systems": "sistemas",
+    "people": "personas",
+    "can": "pueden",
+    "make": "tomar",
+    "informed": "informadas",
+    "decisions": "decisiones",
+    "about": "sobre",
+    "future": "futuro",
+    "even": "incluso",
+    "though": "aunque",
+    "own": "propia",
+    "continues": "continúa",
+    "building": "construyendo",
+    "advanced": "avanzados",
+    "models": "modelos",
+    "rapid": "rápido",
+    "growth": "crecimiento",
+    "also": "también",
+    "generated": "generado",
+    "significant": "significativa",
+    "concern": "preocupación",
+    "political": "político",
+    "debate": "debate",
+    "citizens": "ciudadanos",
+    "worry": "preocupan",
+    "environmental": "ambiental",
+    "impact": "impacto",
+    "datacenters": "centros de datos",
+    "potential": "potenciales",
+    "risks": "riesgos",
+    "humanity": "humanidad",
+    "growing": "creciente",
+    "backlash": "reacción negativa",
+    "influenced": "influenciado",
+    "recent": "recientes",
+    "elections": "elecciones",
+    "politicians": "políticos",
+    "promising": "prometiendo",
+    "slow": "frenar",
+    "down": "el",
+    "control": "controlar",
+    "himself": "él mismo",
+    "acknowledged": "reconoció",
+    "could": "podrían",
+    "potentially": "potencialmente",
+    "threaten": "amenazar",
+    "human": "humana",
+    "survival": "supervivencia",
+    "summary": "resumen",
+    "events": "eventos",
+    "reactions": "reacciones",
+    "based": "basado",
+    "news": "noticia",
+    "article": "artículo",
+    "published": "publicado",
+    "readers": "lectores",
+    "learn": "aprender",
+    "more": "más",
+    "how": "cómo",
+    "media": "medios",
+    "outlets": "medios",
+    "select": "seleccionan",
+    "prominent": "destacados",
+    "figures": "figuras",
+    "significantly": "significativamente",
+    "influence": "influyen",
+    "global": "global",
+    "every": "cada"
+   },
+   "sources": [
+    {
+     "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+     "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
+     "publisher": "The Guardian",
+     "date": "2026-12-10"
+    }
+   ],
+   "audio": "audio/2026-12-15-tech.mp3"
+  },
+  {
+   "id": "2026-12-15-energy",
+   "date": "2026-12-15",
+   "theme": "energy",
+   "group": "Energy markets and renewables",
+   "kind": "paper",
+   "title": "Managing Revenue Risk in Renewable Energy Markets",
+   "paras": [
+    "Clean energy producers face a complex financial danger known as shape risk. This danger comes from changing electricity prices, total production amounts, and how these two factors move together over time. As solar and wind power become more common in local grids, managing this revenue uncertainty grows increasingly important for operators.",
+    "This study investigates whether a specific metric called the Quality Factor index can help reduce this risk. The index measures the actual market value of generated power compared to average prices. Researchers built daily and weekly indices for solar power in Japan and wind power in Texas to test potential financial contracts.",
+    "The findings demonstrate that using this index in risk management strategies can successfully lower financial exposure. The benefits vary depending on the specific energy technology and the timeframe used. Solar power in Japan showed improvements at both daily and weekly levels, while wind power in Texas mainly improved over weekly periods. Advanced statistical models also helped forecast future index values and price derivatives.",
+    "Ultimately, these results suggest that Quality Factor indices could play a valuable role in future renewable energy risk management. This short article is based on a research paper abstract published by Elsevier."
+   ],
+   "vocab": [
+    {
+     "w": "revenue",
+     "d": "money that a company receives from its business activities",
+     "es": "ingresos"
+    },
+    {
+     "w": "uncertainty",
+     "d": "a state of having doubt about what will happen",
+     "es": "incertidumbre"
+    },
+    {
+     "w": "metric",
+     "d": "a standard of measurement",
+     "es": "métrica"
+    },
+    {
+     "w": "exposure",
+     "d": "being in a situation where financial loss is possible",
+     "es": "exposición"
+    },
+    {
+     "w": "timeframe",
+     "d": "a period of time during which something happens",
+     "es": "plazo"
+    },
+    {
+     "w": "forecast",
+     "d": "to predict or calculate future events",
+     "es": "pronosticar"
+    },
+    {
+     "w": "derivatives",
+     "d": "financial contracts whose value depends on an underlying asset",
+     "es": "derivados"
+    },
+    {
+     "w": "publisher",
+     "d": "a company that prepares and issues books or research papers",
+     "es": "editorial"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is shape risk?",
+     "o": [
+      "A danger related to prices, production amounts, and their movement over time",
+      "The physical damage to solar panels caused by storms",
+      "The risk of running out of fossil fuels completely"
+     ],
+     "a": 0,
+     "why": "The text states that shape risk comes from changing electricity prices, total production amounts, and how they move together over time."
+    },
+    {
+     "q": "What index did the researchers evaluate?",
+     "o": [
+      "The Quality Factor index",
+      "The Global Weather index",
+      "The Carbon Emission index"
+     ],
+     "a": 0,
+     "why": "The study investigates whether the Quality Factor index can help reduce revenue risk."
+    },
+    {
+     "q": "Where was the wind power data collected?",
+     "o": [
+      "Kyushu, Japan",
+      "ERCOT, Texas",
+      "London, United Kingdom"
+     ],
+     "a": 1,
+     "why": "The text mentions researchers tested solar power in Japan and wind power in Texas."
+    },
+    {
+     "q": "How did wind power in Texas benefit from the index?",
+     "o": [
+      "It improved mainly at weekly horizons",
+      "It showed no improvement at all",
+      "It improved only at daily horizons"
+     ],
+     "a": 0,
+     "why": "The article states that wind power in Texas mainly improved over weekly periods."
+    },
+    {
+     "q": "Who published the research paper abstract?",
+     "o": [
+      "Springer",
+      "Elsevier",
+      "Wiley"
+     ],
+     "a": 1,
+     "why": "The final paragraph explicitly states the paper was published by Elsevier."
+    },
+    {
+     "q": "In the sentence 'This study investigates whether a specific metric called the Quality Factor index can help reduce this risk,' what grammatical role does the phrase 'called the Quality Factor index' play?",
+     "o": [
+      "A reduced relative clause acting as an adjective to modify 'metric'",
+      "An independent main clause explaining a new idea",
+      "A conditional clause expressing a future possibility",
+      "A prepositional phrase indicating location"
+     ],
+     "a": 0,
+     "why": "The phrase 'called the Quality Factor index' is a reduced relative clause (which is called) modifying the noun 'metric'.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence 'Advanced statistical models also helped forecast future index values,' which grammatical structure follows the verb 'helped'?",
+     "o": [
+      "A gerund with a preposition",
+      "A bare infinitive without 'to'",
+      "A passive participle",
+      "A relative pronoun"
+     ],
+     "a": 1,
+     "why": "The verb 'help' can be followed directly by an infinitive without 'to' (forecast), which is a bare infinitive.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "clean": "limpio",
+    "energy": "energía",
+    "producers": "productores",
+    "face": "enfrentan",
+    "complex": "complejo",
+    "financial": "financiero",
+    "danger": "peligro",
+    "known": "conocido",
+    "shape": "de forma",
+    "risk": "riesgo",
+    "comes": "proviene",
+    "changing": "cambiantes",
+    "electricity": "electricidad",
+    "prices": "precios",
+    "total": "total",
+    "production": "producción",
+    "amounts": "cantidades",
+    "how": "cómo",
+    "these": "estos",
+    "two": "dos",
+    "factors": "factores",
+    "move": "se mueven",
+    "together": "juntos",
+    "over": "con el",
+    "time": "tiempo",
+    "solar": "solar",
+    "wind": "eólica",
+    "power": "energía",
+    "become": "se vuelven",
+    "more": "más",
+    "common": "comunes",
+    "local": "locales",
+    "grids": "redes",
+    "managing": "gestionar",
+    "revenue": "ingresos",
+    "uncertainty": "incertidumbre",
+    "grows": "crece",
+    "increasingly": "cada vez",
+    "important": "importante",
+    "operators": "operadores",
+    "study": "estudio",
+    "investigates": "investiga",
+    "whether": "si",
+    "specific": "específico",
+    "metric": "métrica",
+    "called": "llamado",
+    "quality": "de calidad",
+    "factor": "factor",
+    "index": "índice",
+    "help": "ayudar",
+    "reduce": "reducir",
+    "this": "este",
+    "measures": "mide",
+    "actual": "real",
+    "market": "de mercado",
+    "value": "valor",
+    "generated": "generada",
+    "compared": "comparado",
+    "average": "promedio",
+    "researchers": "investigadores",
+    "built": "construyeron",
+    "daily": "diarios",
+    "weekly": "semanales",
+    "indices": "índices",
+    "japan": "japón",
+    "texas": "texas",
+    "test": "probar",
+    "potential": "potenciales",
+    "contracts": "contratos",
+    "findings": "hallazgos",
+    "demonstrate": "demuestran",
+    "using": "utilizar",
+    "strategies": "estrategias",
+    "can": "pueden",
+    "successfully": "exitosamente",
+    "lower": "reducir",
+    "exposure": "exposición",
+    "benefits": "beneficios",
+    "vary": "varían",
+    "depending": "dependiendo",
+    "technology": "tecnología",
+    "timeframe": "plazo",
+    "used": "utilizado",
+    "showed": "mostró",
+    "improvements": "mejoras",
+    "both": "ambos",
+    "levels": "niveles",
+    "while": "mientras",
+    "mainly": "principalmente",
+    "improved": "mejoró",
+    "periods": "períodos",
+    "advanced": "avanzados",
+    "statistical": "estadísticos",
+    "models": "modelos",
+    "also": "también",
+    "helped": "ayudaron",
+    "forecast": "pronosticar",
+    "future": "futuros",
+    "values": "valores",
+    "derivatives": "derivados",
+    "ultimately": "en última instancia",
+    "results": "resultados",
+    "suggest": "sugieren",
+    "could": "podrían",
+    "play": "desempeñar",
+    "valuable": "valioso",
+    "role": "papel",
+    "short": "corto",
+    "article": "artículo",
+    "based": "basado",
+    "research": "de investigación",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado",
+    "elsevier": "elsevier"
+   },
+   "sources": [
+    {
+     "title": "Hedging Shape Risk in Renewable Energy Markets: Empirical Evidence on Hedging Effectiveness Using the Quality Factor (QF) Index",
+     "url": "https://doi.org/10.3390/en19133044",
+     "publisher": "Energies",
+     "date": "2026-06-27"
+    }
+   ],
+   "audio": "audio/2026-12-15-energy.mp3"
+  },
+  {
+   "id": "2026-12-15-soft",
+   "date": "2026-12-15",
+   "theme": "soft",
+   "group": "Interpersonal skills",
+   "kind": "paper",
+   "title": "How Inclusion and Teamwork Build Stronger Employee Loyalty",
+   "paras": [
+    "Modern workplaces often try to create environments where every worker feels valued and treated fairly. This research explores how these inclusive practices connect to worker dedication and company loyalty. Specifically, the study looks at how teamwork helps connect an inclusive workplace to stronger employee commitment.",
+    "To understand this dynamic, researchers gathered data from workers in both government and private companies. They used a detailed questionnaire to collect responses from 382 participants. Then, they applied a statistical method called structural equation modelling to analyze the connections between inclusion, teamwork, and loyalty.",
+    "The results show that making workers feel included has a very positive effect on collaboration and dedication. Good teamwork also boosts loyalty on its own and partially connects inclusion to commitment. In short, when companies build collaborative and welcoming spaces, workers feel much more loyal and cooperative.",
+    "This short article is based on a research paper abstract published in the journal that examines inclusive workplace practices and organisational commitment, mediated by teamwork."
+   ],
+   "vocab": [
+    {
+     "w": "workplace",
+     "d": "the office or building where people do their jobs",
+     "es": "lugar de trabajo"
+    },
+    {
+     "w": "fairly",
+     "d": "in a way that is right and treats everyone equally",
+     "es": "equitativamente"
+    },
+    {
+     "w": "dedication",
+     "d": "hard work and loyalty given to something",
+     "es": "dedicación"
+    },
+    {
+     "w": "questionnaire",
+     "d": "a list of written questions used to gather information",
+     "es": "cuestionario"
+    },
+    {
+     "w": "statistical",
+     "d": "relating to the use of numbers and data",
+     "es": "estadístico"
+    },
+    {
+     "w": "collaboration",
+     "d": "working together with others to achieve a goal",
+     "es": "colaboración"
+    },
+    {
+     "w": "welcoming",
+     "d": "friendly and making people feel comfortable",
+     "es": "acogedor"
+    },
+    {
+     "w": "journal",
+     "d": "an academic magazine that publishes research papers",
+     "es": "revista académica"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What two main sectors did the study include?",
+     "o": [
+      "Government and private companies",
+      "Schools and hospitals",
+      "Small and large factories"
+     ],
+     "a": 0,
+     "why": "The text states that researchers gathered data from workers in both government and private companies."
+    },
+    {
+     "q": "How many valid responses did the researchers analyze?",
+     "o": [
+      "182 responses",
+      "282 responses",
+      "382 responses"
+     ],
+     "a": 2,
+     "why": "The text explicitly mentions that they collected responses from 382 participants."
+    },
+    {
+     "q": "What statistical method did the researchers use?",
+     "o": [
+      "Structural equation modelling",
+      "Random sampling theory",
+      "Linear regression analysis"
+     ],
+     "a": 0,
+     "why": "The second paragraph explains that they used a statistical method called structural equation modelling."
+    },
+    {
+     "q": "What did the results reveal about inclusive practices?",
+     "o": [
+      "They have a negative effect on collaboration.",
+      "They have a very positive effect on collaboration and dedication.",
+      "They have no impact on worker loyalty."
+     ],
+     "a": 1,
+     "why": "Paragraph three states that making workers feel included has a very positive effect on collaboration and dedication."
+    },
+    {
+     "q": "What helps connect inclusion to employee commitment?",
+     "o": [
+      "Higher salaries",
+      "Good teamwork",
+      "Longer working hours"
+     ],
+     "a": 1,
+     "why": "The text explains that teamwork helps connect an inclusive workplace to stronger employee commitment."
+    },
+    {
+     "q": "In the phrase \"where every worker feels valued\", what type of clause is \"where every worker feels valued\"?",
+     "o": [
+      "An adverbial clause",
+      "A relative clause",
+      "A noun clause",
+      "A conditional clause"
+     ],
+     "a": 1,
+     "t": "grammar",
+     "why": "The relative adverb 'where' introduces a relative clause that modifies the noun phrase 'environments'."
+    },
+    {
+     "q": "In the sentence \"Researchers gathered data from workers in both government and private companies\", which word functions as a coordinating correlative conjunction pair?",
+     "o": [
+      "gathered ... from",
+      "workers ... in",
+      "both ... and",
+      "private ... companies"
+     ],
+     "a": 2,
+     "t": "grammar",
+     "why": "The structure 'both ... and' is a correlative conjunction used to join two parallel elements (government and private companies)."
+    }
+   ],
+   "gloss": {
+    "modern": "moderno",
+    "workplaces": "lugares de trabajo",
+    "often": "a menudo",
+    "try": "intentan",
+    "create": "crear",
+    "environments": "entornos",
+    "where": "donde",
+    "every": "cada",
+    "worker": "trabajador",
+    "feels": "siente",
+    "valued": "valorado",
+    "treated": "tratado",
+    "fairly": "equitativamente",
+    "this": "esta",
+    "research": "investigación",
+    "explores": "explora",
+    "how": "cómo",
+    "these": "estas",
+    "inclusive": "inclusivas",
+    "practices": "prácticas",
+    "connect": "conectan",
+    "dedication": "dedicación",
+    "company": "empresa",
+    "loyalty": "lealtad",
+    "specifically": "específicamente",
+    "study": "estudio",
+    "looks": "analiza",
+    "teamwork": "trabajo en equipo",
+    "helps": "ayuda",
+    "stronger": "más fuerte",
+    "employee": "empleado",
+    "commitment": "compromiso",
+    "understand": "entender",
+    "dynamic": "dinámica",
+    "researchers": "investigadores",
+    "gathered": "recolectaron",
+    "data": "datos",
+    "workers": "trabajadores",
+    "both": "ambos",
+    "government": "gobierno",
+    "private": "privadas",
+    "companies": "empresas",
+    "used": "utilizaron",
+    "detailed": "detallado",
+    "questionnaire": "cuestionario",
+    "collect": "recopilar",
+    "responses": "respuestas",
+    "participants": "participantes",
+    "then": "luego",
+    "applied": "aplicaron",
+    "statistical": "estadístico",
+    "method": "método",
+    "called": "llamado",
+    "structural": "estructural",
+    "equation": "ecuación",
+    "modelling": "modelado",
+    "analyze": "analizar",
+    "connections": "conexiones",
+    "results": "resultados",
+    "show": "muestran",
+    "making": "hacer que",
+    "included": "incluido",
+    "very": "muy",
+    "positive": "positivo",
+    "effect": "efecto",
+    "collaboration": "colaboración",
+    "good": "buen",
+    "also": "también",
+    "boosts": "impulsa",
+    "own": "propio",
+    "partially": "parcialmente",
+    "short": "corto",
+    "build": "construyen",
+    "welcoming": "acogedores",
+    "spaces": "espacios",
+    "much": "mucho",
+    "cooperative": "cooperativos",
+    "article": "artículo",
+    "based": "basado",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado",
+    "journal": "revista",
+    "examines": "examina",
+    "mediated": "mediado"
+   },
+   "sources": [
+    {
+     "title": "Inclusive Workplace Practices and Organisational Commitment: The Mediating Influence of Teamwork",
+     "url": "https://doi.org/10.51583/ijltemas.2026.150500215",
+     "publisher": "International Journal of Latest Technology in Engineering Management & Applied Science",
+     "date": "2026-06-16"
+    }
+   ],
+   "audio": "audio/2026-12-15-soft.mp3"
+  },
   {
    "id": "2026-12-13-finance",
    "date": "2026-12-13",
@@ -9403,735 +10171,6 @@
     }
    ],
    "audio": "audio/2026-12-02-energy.mp3"
-  },
-  {
-   "id": "2026-11-30-finance",
-   "date": "2026-11-30",
-   "theme": "finance",
-   "group": "Corporate finance",
-   "kind": "news",
-   "title": "US Home Sales Fall to 16-Year Low",
-   "paras": [
-    "Purchasing a house in the United States became much harder recently. Data shows that sales of previously built properties reached their lowest point in sixteen years during October. Fewer people bought homes because borrowing costs increased significantly. High inflation and geopolitical conflicts also made the financial situation worse for everyday buyers.",
-    "Property prices remained high despite the drop in transactions. The typical cost for a home increased a little bit. Different regions experienced various changes, with most areas seeing fewer purchases while one region stayed stable. Experts noted that signed contracts for future purchases also fell to record lows recently.",
-    "Higher borrowing costs are closely linked to decisions made by financial authorities. The central bank raised interest rates to fight rising inflation, which directly affected home loans. Additionally, political events and economic uncertainty created difficult conditions for the housing market just as it entered a slower season.",
-    "This summary of the housing market situation is based on a news report published by The Guardian."
-   ],
-   "vocab": [
-    {
-     "w": "purchasing",
-     "d": "buying something",
-     "es": "comprando"
-    },
-    {
-     "w": "previously",
-     "d": "before now or before a specific time",
-     "es": "previamente"
-    },
-    {
-     "w": "borrowing",
-     "d": "taking and using money that you must repay",
-     "es": "préstamo"
-    },
-    {
-     "w": "costs",
-     "d": "amounts of money needed to pay for something",
-     "es": "costos"
-    },
-    {
-     "w": "conflicts",
-     "d": "serious disagreements or wars",
-     "es": "conflictos"
-    },
-    {
-     "w": "typical",
-     "d": "usual or normal",
-     "es": "típico"
-    },
-    {
-     "w": "stable",
-     "d": "steady and not changing much",
-     "es": "estable"
-    },
-    {
-     "w": "authorities",
-     "d": "people or organizations with official power",
-     "es": "autoridades"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What happened to US home sales in October?",
-     "o": [
-      "They reached a sixteen-year low.",
-      "They increased dramatically.",
-      "They remained completely unchanged."
-     ],
-     "a": 0,
-     "why": "The text states that sales of previously built properties reached their lowest point in sixteen years."
-    },
-    {
-     "q": "Why did fewer people buy homes?",
-     "o": [
-      "Borrowing costs increased significantly.",
-      "There were no houses available.",
-      "The government stopped all sales."
-     ],
-     "a": 0,
-     "why": "The article explains that fewer people bought homes because borrowing costs increased."
-    },
-    {
-     "q": "What happened to property prices despite fewer sales?",
-     "o": [
-      "They dropped to zero.",
-      "They remained high.",
-      "They became unknown."
-     ],
-     "a": 1,
-     "why": "The text mentions that property prices remained high despite the drop in transactions."
-    },
-    {
-     "q": "Why did financial authorities raise interest rates?",
-     "o": [
-      "To fight rising inflation",
-      "To help home buyers",
-      "To stop the elections"
-     ],
-     "a": 0,
-     "why": "The article notes that the central bank raised interest rates to fight rising inflation."
-    },
-    {
-     "q": "Which publisher is the source of the original article?",
-     "o": [
-      "The Guardian",
-      "The New York Times",
-      "BBC News"
-     ],
-     "a": 0,
-     "why": "The last paragraph states that the article is based on a report published by The Guardian."
-    },
-    {
-     "q": "Identify the grammar structure in the sentence: \"Purchasing a house in the United States became much harder recently.\"",
-     "o": [
-      "Passive voice",
-      "Gerund as the subject",
-      "First conditional",
-      "Relative clause"
-     ],
-     "a": 1,
-     "why": "The word 'Purchasing' is a gerund acting as the subject of the sentence.",
-     "t": "grammar"
-    },
-    {
-     "q": "Identify the grammar structure in the phrase: \"properties reached their lowest point\"",
-     "o": [
-      "Comparative adjective",
-      "Superlative adjective",
-      "Modal verb",
-      "Past continuous"
-     ],
-     "a": 1,
-     "why": "The phrase uses 'lowest', which is the superlative form of the adjective 'low'.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "purchasing": "comprando",
-    "house": "casa",
-    "united": "unidos",
-    "states": "estados",
-    "became": "se volvió",
-    "much": "más",
-    "harder": "difícil",
-    "recently": "recientemente",
-    "data": "datos",
-    "shows": "muestra",
-    "sales": "ventas",
-    "previously": "previamente",
-    "built": "construidas",
-    "properties": "propiedades",
-    "reached": "alcanzaron",
-    "lowest": "más bajo",
-    "point": "punto",
-    "sixteen": "dieciséis",
-    "years": "años",
-    "during": "durante",
-    "october": "octubre",
-    "fewer": "menos",
-    "people": "personas",
-    "bought": "compraron",
-    "homes": "hogares",
-    "because": "porque",
-    "borrowing": "préstamo",
-    "costs": "costos",
-    "increased": "aumentaron",
-    "significantly": "significativamente",
-    "high": "alta",
-    "inflation": "inflación",
-    "geopolitical": "geopolíticos",
-    "conflicts": "conflictos",
-    "also": "también",
-    "made": "tomadas",
-    "financial": "financiera",
-    "situation": "situación",
-    "worse": "peor",
-    "everyday": "cotidianos",
-    "buyers": "compradores",
-    "property": "propiedad",
-    "prices": "precios",
-    "remained": "permanecieron",
-    "despite": "a pesar de",
-    "drop": "caída",
-    "transactions": "transacciones",
-    "typical": "típico",
-    "cost": "costo",
-    "home": "vivienda",
-    "little": "poco",
-    "bit": "poco",
-    "different": "diferentes",
-    "regions": "regiones",
-    "experienced": "experimentaron",
-    "various": "varios",
-    "changes": "cambios",
-    "most": "la mayoría",
-    "areas": "áreas",
-    "seeing": "viendo",
-    "purchases": "compras",
-    "while": "mientras",
-    "one": "una",
-    "region": "región",
-    "stayed": "se mantuvo",
-    "stable": "estable",
-    "experts": "expertos",
-    "noted": "señalaron",
-    "signed": "firmados",
-    "contracts": "contratos",
-    "future": "futuras",
-    "fell": "cayeron",
-    "record": "récord",
-    "lows": "mínimos",
-    "higher": "más altos",
-    "closely": "estrechamente",
-    "linked": "vinculados",
-    "decisions": "decisiones",
-    "authorities": "autoridades",
-    "central": "central",
-    "bank": "banco",
-    "raised": "subió",
-    "interest": "interés",
-    "rates": "tasas",
-    "fight": "combatir",
-    "rising": "creciente",
-    "directly": "directamente",
-    "affected": "afectó",
-    "loans": "préstamos",
-    "additionally": "además",
-    "political": "políticos",
-    "events": "eventos",
-    "economic": "económica",
-    "uncertainty": "incertidumbre",
-    "created": "crearon",
-    "difficult": "difíciles",
-    "conditions": "condiciones",
-    "market": "mercado",
-    "just": "justo",
-    "entered": "entró",
-    "slower": "más lento",
-    "season": "temporada",
-    "summary": "resumen",
-    "housing": "vivienda",
-    "based": "basado",
-    "news": "noticias",
-    "report": "informe",
-    "published": "publicado",
-    "guardian": "guardian"
-   },
-   "sources": [
-    {
-     "title": "US home sales hit 16-year low in October amid soaring mortgage rates",
-     "url": "https://www.theguardian.com/business/2026/nov/12/home-sales-october-low",
-     "publisher": "The Guardian",
-     "date": "2026-11-13"
-    }
-   ],
-   "audio": "audio/2026-11-30-finance.mp3"
-  },
-  {
-   "id": "2026-11-30-logistics",
-   "date": "2026-11-30",
-   "theme": "logistics",
-   "group": "Logistics trends",
-   "kind": "news",
-   "title": "European Gas Prices Rise Rapidly Ahead Of Cold Winter",
-   "paras": [
-    "Gas prices across Europe increased sharply on Monday. This sudden price jump happened because weather forecasts predicted a cold period soon. People are worried about low gas reserves and expensive energy bills for families during the winter months.",
-    "The region faces several supply challenges. Storage tanks are only about sixty-nine percent full, which is much lower than the normal eighty percent average. This shortage is caused by fewer exports from Qatar because of the conflict in the Middle East, plus high energy use for air conditioning during the summer heatwave.",
-    "In the United Kingdom, officials warn that households will face extremely high costs. Regulators might raise the price limit by twenty-six percent, increasing annual bills significantly. Charities report that many families have no money left after years of financial crises and need emergency help urgently.",
-    "This summary text is based on a news article originally published by The Guardian."
-   ],
-   "vocab": [
-    {
-     "w": "surge",
-     "d": "to increase very quickly",
-     "es": "subir rapidamente"
-    },
-    {
-     "w": "forecast",
-     "d": "a prediction about future weather",
-     "es": "pronostico"
-    },
-    {
-     "w": "depleted",
-     "d": "reduced or almost empty",
-     "es": "agotado"
-    },
-    {
-     "w": "benchmark",
-     "d": "a standard used for comparison",
-     "es": "referencia"
-    },
-    {
-     "w": "demand",
-     "d": "the desire of consumers for a product",
-     "es": "demanda"
-    },
-    {
-     "w": "regulator",
-     "d": "an official organization that controls an industry",
-     "es": "regulador"
-    },
-    {
-     "w": "crisis",
-     "d": "a difficult or dangerous situation",
-     "es": "crisis"
-    },
-    {
-     "w": "lifeline",
-     "d": "something vital that saves someone in difficulty",
-     "es": "salvavidas"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Why did European gas prices increase on Monday?",
-     "o": [
-      "A warm summer started",
-      "A cold snap was forecast",
-      "New taxes were introduced"
-     ],
-     "a": 1,
-     "why": "The text states that a forecast cold snap fed supply fears."
-    },
-    {
-     "q": "What is the current state of gas storage in Europe?",
-     "o": [
-      "It is completely full",
-      "It is at eighty percent",
-      "It is below the seasonal average"
-     ],
-     "a": 2,
-     "why": "Storage levels are about sixty-nine percent, which is well below the typical eighty percent level."
-    },
-    {
-     "q": "What caused a slowdown in gas exports from Qatar?",
-     "o": [
-      "The war in the Middle East",
-      "A severe storm at sea",
-      "New trade laws"
-     ],
-     "a": 0,
-     "why": "The text mentions a slowdown in exports due to the war in the Middle East."
-    },
-    {
-     "q": "What change might UK regulators announce this week?",
-     "o": [
-      "A price reduction",
-      "A price cap rise of twenty-six percent",
-      "Free energy for everyone"
-     ],
-     "a": 1,
-     "why": "The energy regulator Ofgem is expected to announce a 26 percent rise in its quarterly price cap."
-    },
-    {
-     "q": "Which organization is mentioned as providing emergency help?",
-     "o": [
-      "British Gas",
-      "Citizens Advice",
-      "The BBC"
-     ],
-     "a": 1,
-     "why": "The charity Citizens Advice expects a wave of people seeking emergency help."
-    },
-    {
-     "q": "Which of the following describes the phrase \"Gas prices across Europe increased sharply on Monday\"?",
-     "o": [
-      "It uses the passive voice",
-      "It uses the past simple tense",
-      "It uses the present continuous tense",
-      "It uses a modal verb"
-     ],
-     "a": 1,
-     "why": "The verbs 'increased' and 'happened' are in the past simple tense to describe completed past actions.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the sentence \"Regulators might raise the price limit by twenty-six percent\", what is the function of the modal verb \"might\"?",
-     "o": [
-      "To show obligation",
-      "To express certainty",
-      "To express possibility",
-      "To give permission"
-     ],
-     "a": 2,
-     "why": "The modal verb 'might' expresses that something is possible in the future.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "gas": "gas",
-    "prices": "precios",
-    "across": "en",
-    "europe": "Europa",
-    "increased": "aumentaron",
-    "sharply": "bruscamente",
-    "monday": "el lunes",
-    "sudden": "repentino",
-    "price": "precio",
-    "jump": "salto",
-    "happened": "ocurrio",
-    "because": "porque",
-    "weather": "meteorologico",
-    "forecasts": "pronosticos",
-    "predicted": "predijeron",
-    "cold": "frio",
-    "period": "periodo",
-    "soon": "pronto",
-    "people": "la gente",
-    "worried": "preocupada",
-    "low": "bajos",
-    "reserves": "reservas",
-    "expensive": "caras",
-    "energy": "energia",
-    "bills": "facturas",
-    "families": "familias",
-    "during": "durante",
-    "winter": "invierno",
-    "months": "meses",
-    "region": "region",
-    "faces": "enfrenta",
-    "several": "varios",
-    "supply": "suministro",
-    "challenges": "retos",
-    "storage": "almacenamiento",
-    "tanks": "tanques",
-    "only": "solo",
-    "about": "aproximadamente",
-    "sixty-nine": "sesenta y nueve",
-    "percent": "por ciento",
-    "full": "llenos",
-    "much": "mucho",
-    "lower": "mas bajos",
-    "than": "que",
-    "normal": "normal",
-    "eighty": "ochenta",
-    "average": "promedio",
-    "shortage": "escasez",
-    "caused": "causado",
-    "fewer": "menos",
-    "exports": "exportaciones",
-    "from": "de",
-    "qatar": "Catar",
-    "conflict": "conflicto",
-    "middle": "Medio",
-    "east": "Oriente",
-    "plus": "ademas de",
-    "high": "alto",
-    "use": "uso",
-    "air": "aire",
-    "conditioning": "acondicionado",
-    "summer": "verano",
-    "heatwave": "ola de calor",
-    "united": "Unido",
-    "kingdom": "Reino",
-    "officials": "funcionarios",
-    "warn": "advierten",
-    "households": "hogares",
-    "face": "enfrentaran",
-    "extremely": "extremadamente",
-    "costs": "costes",
-    "regulators": "reguladores",
-    "might": "podrian",
-    "raise": "subir",
-    "limit": "limite",
-    "increasing": "aumentando",
-    "annual": "anuales",
-    "significantly": "significativamente",
-    "charities": "organizaciones beneficas",
-    "report": "informan",
-    "no": "ningun",
-    "money": "dinero",
-    "left": "restante",
-    "after": "despues de",
-    "years": "anos",
-    "financial": "financieras",
-    "crises": "crisis",
-    "need": "necesitan",
-    "emergency": "de emergencia",
-    "help": "ayuda",
-    "urgently": "urgentemente",
-    "summary": "resumen",
-    "text": "texto",
-    "based": "basado",
-    "news": "noticias",
-    "article": "articulo",
-    "originally": "originalmente",
-    "published": "publicado",
-    "guardian": "The Guardian"
-   },
-   "sources": [
-    {
-     "title": "Gas prices in Europe surge as forecast cold snap feeds supply shortage fears",
-     "url": "https://www.theguardian.com/business/2026/nov/23/gas-prices-in-europe-surge-as-forecast-cold-snap-feeds-supply-shortage-fears",
-     "publisher": "The Guardian",
-     "date": "2026-11-23"
-    }
-   ],
-   "audio": "audio/2026-11-30-logistics.mp3"
-  },
-  {
-   "id": "2026-11-30-energy",
-   "date": "2026-11-30",
-   "theme": "energy",
-   "group": "Energy markets and renewables",
-   "kind": "paper",
-   "title": "Renewable Energy Growth Causes Zero Prices in Europe",
-   "paras": [
-    "Renewable energy sources are changing how power systems work in the European Union. When green energy enters the power grid, it interacts with daily pricing systems. This interaction creates unusual and unexpected results in the electricity market. Researchers study these events to understand future energy trends across the continent.",
-    "A specific problem involves electricity prices staying near zero for long periods in south-western Europe. This region uses a mix of power sources similar to future European goals. While cheap energy sounds good, very low prices can threaten electrical stability. Traditional backup power plants reduce their output when prices stay too low, leaving fewer reserves available.",
-    "The study also shows that energy storage systems may not solve this low-price challenge completely. Researchers look at the situation in Spain to guess what might happen next. However, studying the entire power market is very difficult because many different factors influence prices at the same time. Market rules must balance reliable power supplies with lower fossil fuel use and fewer carbon emissions.",
-    "This article is based on a research paper abstract published by EU Energy Markets and Renewable Energy Sources."
-   ],
-   "vocab": [
-    {
-     "w": "grid",
-     "d": "a network for distributing power",
-     "es": "red electrica"
-    },
-    {
-     "w": "green",
-     "d": "friendly to the natural environment",
-     "es": "ecologico"
-    },
-    {
-     "w": "grid",
-     "d": "a network for distributing power",
-     "es": "red"
-    },
-    {
-     "w": "reserve",
-     "d": "an extra supply kept for use",
-     "es": "reserva"
-    },
-    {
-     "w": "storage",
-     "d": "keeping things for future use",
-     "es": "almacenamiento"
-    },
-    {
-     "w": "emission",
-     "d": "releasing gas into the air",
-     "es": "emision"
-    },
-    {
-     "w": "stable",
-     "d": "firm and steady",
-     "es": "estable"
-    },
-    {
-     "w": "trend",
-     "d": "a general direction of change",
-     "es": "tendencia"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What happens when green energy enters the power grid?",
-     "o": [
-      "It creates unexpected market results.",
-      "It immediately stops all carbon emissions.",
-      "It doubles the cost of electricity."
-     ],
-     "a": 0,
-     "why": "The text states that renewable energy creates unexpected and paradoxical consequences in the market."
-    },
-    {
-     "q": "What unusual pricing problem happens in south-western Europe?",
-     "o": [
-      "Prices stay near zero for long periods.",
-      "Prices change every single minute.",
-      "Prices are too high for normal people."
-     ],
-     "a": 0,
-     "why": "The article mentions the long-term maintenance of prices around zero."
-    },
-    {
-     "q": "Why are very low energy prices a potential problem?",
-     "o": [
-      "They threaten electrical stability.",
-      "They make people use too much oil.",
-      "They close down all renewable plants."
-     ],
-     "a": 0,
-     "why": "Low prices reduce disposable power sources used as reserves."
-    },
-    {
-     "q": "Does the study say energy storage is a complete solution?",
-     "o": [
-      "No, it refutes that idea.",
-      "Yes, it solves everything.",
-      "It does not mention storage."
-     ],
-     "a": 0,
-     "why": "The work refutes the most frequently proposed solution based on energy storage."
-    },
-    {
-     "q": "What must the European Union balance?",
-     "o": [
-      "Reliable power with lower fossil fuel use",
-      "Only the cost of daily coal",
-      "Just the needs of factories"
-     ],
-     "a": 0,
-     "why": "The text explains the need for constant electricity supply while reducing fossil fuels."
-    },
-    {
-     "q": "Which sentence structure is used in the phrase 'prices staying near zero'?",
-     "o": [
-      "Present participle clause",
-      "Conditional clause",
-      "Passive voice",
-      "Infinitive phrase"
-     ],
-     "a": 0,
-     "why": "The phrase uses a present participle (-ing) to describe an ongoing state.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the sentence 'Researchers study these events to understand future energy trends', what is the grammatical role of 'to understand'?",
-     "o": [
-      "Infinitive of purpose",
-      "Direct object",
-      "Adjective modifier",
-      "Gerund subject"
-     ],
-     "a": 0,
-     "why": "An infinitive with 'to' expresses the purpose of the action.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "renewable": "renovable",
-    "energy": "energia",
-    "sources": "fuentes",
-    "changing": "cambiando",
-    "power": "energia",
-    "systems": "sistemas",
-    "work": "trabajar",
-    "european": "europeo",
-    "union": "union",
-    "green": "ecologico",
-    "enters": "entra",
-    "grid": "red",
-    "interacts": "interactua",
-    "daily": "diario",
-    "pricing": "precios",
-    "creates": "crea",
-    "inual": "inusual",
-    "unexpected": "inesperado",
-    "results": "resultados",
-    "electricity": "electricidad",
-    "market": "mercado",
-    "researchers": "investigadores",
-    "study": "estudio",
-    "events": "eventos",
-    "understand": "entender",
-    "future": "futuro",
-    "trends": "tendencias",
-    "continent": "continente",
-    "specific": "especifico",
-    "problem": "problema",
-    "involves": "implica",
-    "prices": "precios",
-    "staying": "mantenerse",
-    "near": "cerca",
-    "zero": "cero",
-    "long": "largo",
-    "periods": "periodos",
-    "south-western": "suroccidental",
-    "region": "region",
-    "uses": "utiliza",
-    "mix": "mezcla",
-    "similar": "similar",
-    "goals": "objetivos",
-    "cheap": "barato",
-    "sounds": "suena",
-    "good": "bueno",
-    "threaten": "amenazar",
-    "electrical": "electrico",
-    "stability": "estabilidad",
-    "traditional": "tradicional",
-    "backup": "respaldo",
-    "plants": "centrales",
-    "reduce": "reducen",
-    "output": "produccion",
-    "leaving": "dejando",
-    "fewer": "menos",
-    "reserves": "reservas",
-    "available": "disponibles",
-    "storage": "almacenamiento",
-    "solve": "resolver",
-    "challenge": "desafio",
-    "completely": "completamente",
-    "situation": "situacion",
-    "spain": "espana",
-    "guess": "adivinar",
-    "happen": "suceder",
-    "next": "proximo",
-    "however": "sin embargo",
-    "entire": "entero",
-    "difficult": "dificial",
-    "many": "muchos",
-    "different": "diferentes",
-    "factors": "factores",
-    "influence": "influyen",
-    "same": "mismo",
-    "time": "tiempo",
-    "rules": "reglas",
-    "balance": "equilibrar",
-    "reliable": "confiable",
-    "supplies": "suministros",
-    "lower": "mas bajo",
-    "fossil": "fosil",
-    "fuel": "combustible",
-    "use": "uso",
-    "carbon": "carbono",
-    "emissions": "emisiones",
-    "article": "articulo",
-    "based": "basado",
-    "research": "investigacion",
-    "paper": "documento",
-    "abstract": "resumen",
-    "published": "publicado"
-   },
-   "sources": [
-    {
-     "title": "EU Energy Markets and Renewable Energy Sources—Are We Waiting for a Crisis?",
-     "url": "https://doi.org/10.3390/en18154201",
-     "publisher": "Energies",
-     "date": "2025-08-07"
-    }
-   ],
-   "audio": "audio/2026-11-30-energy.mp3"
   }
  ]
 }

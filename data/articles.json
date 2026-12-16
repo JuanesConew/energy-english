@@ -1,6 +1,825 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "articles": [
+  {
+   "id": "2026-12-16-logistics",
+   "date": "2026-12-16",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "news",
+   "title": "UK Supermarkets Slash Christmas Dinner Prices",
+   "paras": [
+    "Major British supermarkets are offering holiday meals for about one pound per person. A price war has caused stores to lower the cost of festive ingredients like turkeys and vegetables. Aldi offers the cheapest meal at one pound and three pence per person. Other large stores like Tesco and Sainsbury also offer big discounts for their loyal shoppers.",
+    "The winter holiday period is the most profitable time of the year for food stores. Experts expect shoppers to spend billions of pounds during these weeks. Retailers lower prices to attract buyers into their shops for their large holiday grocery purchases. These promotions make holiday food cheaper than normal chicken, even though general food bills are rising.",
+    "However, food producers and independent butchers are unhappy with these cheap prices. They argue that selling turkeys and vegetables for pennies creates unfair competition. Small local shops cannot lose money like large chains do, which makes their normal prices look too high. Farmers and organic food sellers say that massive discounts do not reflect the real cost of growing food.",
+    "The major supermarkets state that they absorb the promotional costs themselves. They explain that farmers still receive their normal payments despite the cheap retail prices. This summary is based on a news article published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "supermarket",
+     "d": "a large self-service shop selling foods and household goods",
+     "es": "supermercado"
+    },
+    {
+     "w": "discount",
+     "d": "a reduction in the usual price",
+     "es": "descuento"
+    },
+    {
+     "w": "ingredient",
+     "d": "any of the foods or substances that are combined to make a particular dish",
+     "es": "ingrediente"
+    },
+    {
+     "w": "shopper",
+     "d": "a person who is shopping",
+     "es": "comprador"
+    },
+    {
+     "w": "profitable",
+     "d": "yielding profit or financial gain",
+     "es": "rentable"
+    },
+    {
+     "w": "producer",
+     "d": "a person, company, or country that makes, grows, or supplies goods",
+     "es": "productor"
+    },
+    {
+     "w": "competition",
+     "d": "the activity or condition of competing",
+     "es": "competencia"
+    },
+    {
+     "w": "retailer",
+     "d": "a person or business that sells goods to the public",
+     "es": "comerciante"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How much does Aldi's holiday meal cost per person?",
+     "o": [
+      "One pound and three pence",
+      "One pound and six pence",
+      "One pound and fifteen pence"
+     ],
+     "a": 0,
+     "why": "The text states that Aldi's promotion adds up to one pound and three pence a person."
+    },
+    {
+     "q": "Which stores offer loyalty card discounts mentioned in the text alongside Aldi?",
+     "o": [
+      "Asda and Morrisons",
+      "Tesco and Sainsbury",
+      "Riverford and KellyBronze"
+     ],
+     "a": 1,
+     "why": "The text mentions loyalty card discounts offered at Tesco and Sainsbury."
+    },
+    {
+     "q": "Why do supermarkets lower their prices before the holiday?",
+     "o": [
+      "To help local farmers earn more money",
+      "To attract buyers for their large holiday grocery purchases",
+      "To obey new government laws"
+     ],
+     "a": 1,
+     "why": "Retailers lower prices to tempt buyers into their shops for their large holiday grocery shopping."
+    },
+    {
+     "q": "How do independent butchers feel about the supermarket discounts?",
+     "o": [
+      "They are happy to lower their prices too",
+      "They think it makes their normal prices look too high",
+      "They want to sell organic vegetables"
+     ],
+     "a": 1,
+     "why": "Small shops cannot lose money like large chains do, which makes their normal prices look expensive."
+    },
+    {
+     "q": "What do major supermarkets say about payments to farmers during promotions?",
+     "o": [
+      "Farmers still receive their normal payments",
+      "Farmers must pay for the discounts",
+      "Farmers stop growing vegetables"
+     ],
+     "a": 0,
+     "why": "The supermarkets state that they absorb the costs and prices paid to farmers remain the same."
+    },
+    {
+     "q": "In the sentence 'Major British supermarkets are offering holiday meals for about one pound per person', what is the grammatical function of the verb phrase?",
+     "o": [
+      "Present simple for habitual actions",
+      "Present continuous for current trends or temporary actions",
+      "Past continuous for past background actions",
+      "Future simple for predictions"
+     ],
+     "a": 1,
+     "why": "The present continuous ('are offering') is used here to describe an ongoing trend happening around the holiday season.",
+     "t": "grammar"
+    },
+    {
+     "q": "Look at the sentence: 'Small local shops cannot lose money like large chains do'. What is the grammatical role of the modal verb 'cannot'?",
+     "o": [
+      "To express a past ability",
+      "To express future possibility",
+      "To express present impossibility or inability",
+      "To give advice"
+     ],
+     "a": 2,
+     "why": "'Cannot' is a modal verb used here to express that something is impossible or beyond the ability of small shops in the present situation.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "major": "principales",
+    "british": "británicos",
+    "supermarkets": "supermercados",
+    "are": "están",
+    "offering": "ofreciendo",
+    "holiday": "festivas",
+    "meals": "comidas",
+    "for": "por",
+    "about": "alrededor de",
+    "one": "una",
+    "pound": "libra",
+    "per": "por",
+    "person": "persona",
+    "price": "guerra de precios",
+    "war": "guerra",
+    "has": "ha",
+    "caused": "provocado",
+    "stores": "tiendas",
+    "to": "a",
+    "lower": "bajar",
+    "cost": "coste",
+    "festive": "festivos",
+    "ingredients": "ingredientes",
+    "like": "como",
+    "turkeys": "pavos",
+    "vegetables": "verduras",
+    "aldi": "aldi",
+    "offers": "ofrece",
+    "cheapest": "más barata",
+    "meal": "comida",
+    "at": "a",
+    "three": "tres",
+    "pence": "peniques",
+    "other": "otras",
+    "large": "grandes",
+    "tesco": "tesco",
+    "and": "y",
+    "sainsbury": "sainsbury",
+    "also": "también",
+    "big": "grandes",
+    "discounts": "descuentos",
+    "their": "sus",
+    "loyal": "leales",
+    "shoppers": "compradores",
+    "winter": "invierno",
+    "period": "periodo",
+    "most": "más",
+    "profitable": "rentable",
+    "time": "tiempo",
+    "year": "año",
+    "food": "comida",
+    "experts": "expertos",
+    "expect": "esperan",
+    "spend": "gastar",
+    "billions": "miles de millones",
+    "pounds": "libras",
+    "during": "durante",
+    "these": "estas",
+    "weeks": "semanas",
+    "retailers": "comerciantes",
+    "attract": "atraer",
+    "buyers": "compradores",
+    "into": "a",
+    "shops": "tiendas",
+    "grocery": "supermercado",
+    "purchases": "compras",
+    "promotions": "promociones",
+    "make": "hacen",
+    "cheaper": "más barata",
+    "than": "que",
+    "normal": "normal",
+    "chicken": "pollo",
+    "even": "incluso",
+    "though": "aunque",
+    "general": "general",
+    "bills": "facturas",
+    "rising": "subiendo",
+    "however": "sin embargo",
+    "producers": "productores",
+    "independent": "independientes",
+    "butchers": "carniceros",
+    "unhappy": "infelices",
+    "with": "con",
+    "they": "ellos",
+    "argue": "argumentan",
+    "that": "que",
+    "selling": "vender",
+    "creates": "crea",
+    "unfair": "injusta",
+    "competition": "competencia",
+    "small": "pequeñas",
+    "local": "locales",
+    "cannot": "no pueden",
+    "lose": "perder",
+    "money": "dinero",
+    "chains": "cadenas",
+    "do": "hacen",
+    "which": "lo cual",
+    "watch": "observa",
+    "makes": "hace",
+    "prices": "precios",
+    "look": "parecer",
+    "too": "demasiado",
+    "high": "altos",
+    "farmers": "agricultores",
+    "organic": "ecológicos",
+    "sellers": "vendedores",
+    "say": "dicen",
+    "not": "no",
+    "reflect": "reflejan",
+    "real": "real",
+    "growing": "cultivar",
+    "state": "afirman",
+    "absorb": "absorben",
+    "promotional": "promocionales",
+    "themselves": "ellos mismos",
+    "explain": "explican",
+    "still": "todavía",
+    "receive": "reciben",
+    "payments": "pagos",
+    "despite": "a pesar de",
+    "retail": "minorista",
+    "summary": "resumen",
+    "is": "está",
+    "based": "basado",
+    "news": "noticias",
+    "article": "artículo",
+    "published": "publicado",
+    "by": "por",
+    "guardian": "the guardian"
+   },
+   "sources": [
+    {
+     "title": "Price of supermarket Christmas dinner slashed to £1 as chains accused of ‘race to bottom’",
+     "url": "https://www.theguardian.com/business/2026/dec/11/uk-supermarket-christmas-dinner-price-cost-turkey-aldi",
+     "publisher": "The Guardian",
+     "date": "2026-12-11"
+    }
+   ],
+   "audio": "audio/2026-12-16-logistics.mp3"
+  },
+  {
+   "id": "2026-12-16-finance",
+   "date": "2026-12-16",
+   "theme": "finance",
+   "group": "Corporate finance",
+   "kind": "news",
+   "title": "Bank of England warns financial institutions may shift taxes",
+   "paras": [
+    "The head of the Bank of England stated that financial institutions might transfer the cost of a recent tax rise to their clients. The government recently raised the profit tax for banks temporarily. This policy aims to help families deal with financial pressure and high living costs. Officials collected billions through this measure to fund support programs for households facing expensive energy bills.",
+    "Major British banks have achieved huge financial gains recently. Following global economic changes and conflicts, these lenders increased loan rates faster than savings rates. Consequently, millions of homeowners face much higher monthly mortgage payments. Large banking corporations earned massive profits over the past few years while ordinary citizens struggled with rising expenses.",
+    "Financial leaders have already discussed methods to recover the lost money caused by the tax increase. Meanwhile, regular consumers continue to experience severe financial hardship. Utility prices are climbing significantly, and numerous potential buyers cannot afford to purchase property due to high interest rates. Millions of families must renew their home loans soon under much worse conditions.",
+    "This summary is based on a news article published by the Guardian, featuring warnings from the governor of the Bank of England about upcoming consumer costs."
+   ],
+   "vocab": [
+    {
+     "w": "financial",
+     "d": "relating to money and monetary management",
+     "es": "financiero"
+    },
+    {
+     "w": "profit",
+     "d": "financial gain or the money made in a business",
+     "es": "beneficio"
+    },
+    {
+     "w": "policy",
+     "d": "a course of action adopted by a government",
+     "es": "política"
+    },
+    {
+     "w": "support",
+     "d": "giving assistance or help to someone",
+     "es": "apoyo"
+    },
+    {
+     "w": "lenders",
+     "d": "organizations that lend money, such as banks",
+     "es": "prestamistas"
+    },
+    {
+     "w": "citizens",
+     "d": "inhabitants of a particular country",
+     "es": "ciudadanos"
+    },
+    {
+     "w": "hardship",
+     "d": "severe suffering or privation",
+     "es": "dificultad"
+    },
+    {
+     "w": "utility",
+     "d": "a service like gas or electricity provided to the public",
+     "es": "servicio público"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What might banks do to cover the cost of the new tax?",
+     "o": [
+      "Lower their loan rates",
+      "Transfer the cost to clients",
+      "Close their branches"
+     ],
+     "a": 1,
+     "why": "The text states that financial institutions might transfer the cost of the tax rise to their clients."
+    },
+    {
+     "q": "Why did the government raise taxes on banks?",
+     "o": [
+      "To help families with living costs",
+      "To buy new military equipment",
+      "To build more houses"
+     ],
+     "a": 0,
+     "why": "The policy aims to help families deal with financial pressure and high living costs."
+    },
+    {
+     "q": "How did major banks increase their earnings recently?",
+     "o": [
+      "By selling real estate",
+      "By raising loan rates faster than savings rates",
+      "By reducing staff members"
+     ],
+     "a": 1,
+     "why": "Lenders achieved huge financial gains because they increased loan rates faster than savings rates."
+    },
+    {
+     "q": "What problem are many homeowners facing?",
+     "o": [
+      "Higher monthly mortgage payments",
+      "Mandatory house renovations",
+      "Stricter government zoning laws"
+     ],
+     "a": 0,
+     "why": "Millions of homeowners face much higher monthly mortgage payments."
+    },
+    {
+     "q": "Which publisher originally printed the news article?",
+     "o": [
+      "The Guardian",
+      "The Times",
+      "The BBC"
+     ],
+     "a": 0,
+     "why": "The final paragraph explicitly states the article is based on a news report published by the Guardian."
+    },
+    {
+     "q": "Identify the grammar structure in this phrase: \"financial institutions might transfer the cost\".",
+     "o": [
+      "Past continuous tense",
+      "Modal verb for possibility",
+      "Conditional sentence type two",
+      "Passive voice structure"
+     ],
+     "a": 1,
+     "t": "grammar",
+     "why": "The word \"might\" is a modal verb used to express a possibility in the present or future."
+    },
+    {
+     "q": "Identify the grammar structure in this phrase: \"millions of homeowners face much higher monthly mortgage payments\".",
+     "o": [
+      "Comparative adjective modifying a noun phrase",
+      "Superlative form indicating the highest extreme",
+      "Gerund acting as the subject of the clause",
+      "Relative clause defining the homeowners"
+     ],
+     "a": 0,
+     "t": "grammar",
+     "why": "The phrase \"much higher\" uses the comparative adjective \"higher\" modified by \"much\" to show a comparison."
+    }
+   ],
+   "gloss": {
+    "head": "cabeza",
+    "bank": "banco",
+    "england": "inglaterra",
+    "stated": "afirmó",
+    "financial": "financiero",
+    "institutions": "instituciones",
+    "might": "podría",
+    "transfer": "trasladar",
+    "cost": "costo",
+    "recent": "reciente",
+    "tax": "impuesto",
+    "rise": "aumento",
+    "clients": "clientes",
+    "government": "gobierno",
+    "recently": "recientemente",
+    "raised": "subió",
+    "profit": "beneficio",
+    "banks": "bancos",
+    "temporarily": "temporalmente",
+    "policy": "política",
+    "aims": "apunta",
+    "help": "ayudar",
+    "families": "familias",
+    "deal": "lidiar",
+    "pressure": "presión",
+    "high": "altos",
+    "living": "vida",
+    "costs": "costos",
+    "officials": "funcionarios",
+    "collected": "recaudaron",
+    "billions": "miles de millones",
+    "through": "a través de",
+    "measure": "medida",
+    "fund": "financiar",
+    "support": "apoyo",
+    "programs": "programas",
+    "households": "hogares",
+    "facing": "enfrentando",
+    "expensive": "caros",
+    "energy": "energía",
+    "bills": "facturas",
+    "major": "principales",
+    "british": "británicos",
+    "achieved": "logrado",
+    "huge": "enormes",
+    "gains": "ganancias",
+    "following": "tras",
+    "global": "globales",
+    "economic": "económicos",
+    "changes": "cambios",
+    "conflicts": "conflictos",
+    "lenders": "prestamistas",
+    "increased": "incrementaron",
+    "loan": "préstamo",
+    "rates": "tasas",
+    "faster": "más rápido",
+    "than": "que",
+    "savings": "ahorros",
+    "consequently": "en consecuencia",
+    "millions": "millones",
+    "homeowners": "propietarios",
+    "much": "mucho",
+    "monthly": "mensuales",
+    "mortgage": "hipoteca",
+    "payments": "pagos",
+    "large": "grandes",
+    "banking": "bancarias",
+    "corporations": "corporaciones",
+    "earned": "ganaron",
+    "massive": "masivas",
+    "profits": "ganancias",
+    "over": "durante",
+    "past": "últimos",
+    "few": "pocos",
+    "years": "años",
+    "while": "mientras que",
+    "ordinary": "ordinarios",
+    "citizens": "ciudadanos",
+    "struggled": "lucharon",
+    "expenses": "gastos",
+    "leaders": "líderes",
+    "already": "ya",
+    "discussed": "discutido",
+    "methods": "métodos",
+    "recover": "recuperar",
+    "lost": "perdido",
+    "money": "dinero",
+    "caused": "causado",
+    "meanwhile": "mientras tanto",
+    "regular": "regulares",
+    "consumers": "consumidores",
+    "continue": "continúan",
+    "experience": "experimentando",
+    "severe": "severa",
+    "hardship": "dificultad",
+    "utility": "servicios públicos",
+    "pricing": "precios",
+    "climbing": "subiendo",
+    "significantly": "significativamente",
+    "numerous": "numerosos",
+    "potential": "potenciales",
+    "buyers": "compradores",
+    "cannot": "pueden",
+    "afford": "permitirse",
+    "purchase": "comprar",
+    "property": "propiedad",
+    "due": "debido",
+    "interest": "interés",
+    "must": "deben",
+    "renew": "renovar",
+    "home": "casa",
+    "loans": "préstamos",
+    "soon": "pronto",
+    "under": "bajo",
+    "worse": "peores",
+    "conditions": "condiciones",
+    "summary": "resumen",
+    "based": "basado",
+    "news": "noticias",
+    "article": "artículo",
+    "published": "publicado",
+    "guardian": "guardian",
+    "featuring": "presentando",
+    "warnings": "advertencias",
+    "governor": "gobernador",
+    "upcoming": "próximos",
+    "consumer": "consumidor"
+   },
+   "sources": [
+    {
+     "title": "Banks may pass on £1.5bn tax rise to customers, warns Bank of England chief",
+     "url": "https://www.theguardian.com/business/2026/nov/27/bank-tax-rise-customers-bank-of-england-andrew-bailey",
+     "publisher": "The Guardian",
+     "date": "2026-11-27"
+    }
+   ],
+   "audio": "audio/2026-12-16-finance.mp3"
+  },
+  {
+   "id": "2026-12-16-tech",
+   "date": "2026-12-16",
+   "theme": "tech",
+   "group": "Technology trends",
+   "kind": "news",
+   "title": "Nvidia CEO Faces Ongoing Lawmaker Scrutiny Over Spy Scandal",
+   "paras": [
+    "Nvidia chief executive Jensen Huang recently attended another closed-door hearing with US lawmakers regarding a global espionage scandal. This controversy involves his past relationship with a woman alleged to be a Chinese spy and questions about illegal chip smuggling. Investigators are trying to determine if China benefited from intelligence operations or obtained advanced technology that violates export laws. Although Huang admitted that his personal devices were left unsupervised at times, he denied believing his former partner was working as an intelligence agent.",
+    "The ongoing investigation also focuses on internal actions within Nvidia and whether other company leaders knew about the situation. Lawmakers have expressed doubt regarding Huang claims about his lack of awareness over certain operations. Furthermore, political scrutiny is increasing for commerce secretary Howard Lutnick, who faces upcoming questions about government oversight and whether officials ignored warnings regarding shipments to a cloud computing firm linked to the case.",
+    "Meanwhile, Nvidia is experiencing severe financial and legal pressures as its market value drops significantly. The company recently disclosed multiple investigations by federal authorities and warned investors about potential penalties. Lawmakers from both political parties have promised deeper inquiries into the matter, with some threatening possible legal consequences or perjury charges if wrongdoing is discovered during the official testimonies.",
+    "This educational reading practice article is based on a news report published by The Guardian detailing the parliamentary hearings and investigations surrounding Nvidia and its chief executive."
+   ],
+   "vocab": [
+    {
+     "w": "espionage",
+     "d": "the practice of spying or using spies to obtain political and military information",
+     "es": "espionaje"
+    },
+    {
+     "w": "smuggling",
+     "d": "the illegal movement of goods into or out of a country",
+     "es": "contrabando"
+    },
+    {
+     "w": "scrutiny",
+     "d": "critical observation or examination",
+     "es": "escrutinio"
+    },
+    {
+     "w": "investigation",
+     "d": "a formal inquiry or systematic study to uncover facts",
+     "es": "investigación"
+    },
+    {
+     "w": "unsupervised",
+     "d": "not being watched or guided by anyone",
+     "es": "sin supervisión"
+    },
+    {
+     "w": "oversight",
+     "d": "the action of overseeing something, supervision or regulatory control",
+     "es": "supervisión"
+    },
+    {
+     "w": "penalties",
+     "d": "punishments imposed for breaking a law, rule, or contract",
+     "es": "multas"
+    },
+    {
+     "w": "perjury",
+     "d": "the crime of telling a lie in court after promising to tell the truth",
+     "es": "perjurio"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main subject of the hearings involving Jensen Huang?",
+     "o": [
+      "A global espionage scandal and chip smuggling",
+      "The launch of a new product by Nvidia",
+      "Environmental policies for technology companies"
+     ],
+     "a": 0,
+     "why": "The text states that Huang faced questions on a global espionage scandal and illegal chip smuggling."
+    },
+    {
+     "q": "What did Jensen Huang admit about his personal devices?",
+     "o": [
+      "They were completely stolen by spies",
+      "They were left unsupervised at times",
+      "They never contained any secure information"
+     ],
+     "a": 1,
+     "why": "The text mentions that Huang admitted his devices were left unsupervised at times."
+    },
+    {
+     "q": "Who is Howard Lutnick, according to the text?",
+     "o": [
+      "The chief executive of Megaspeed",
+      "The US commerce secretary",
+      "A Republican senator from Louisiana"
+     ],
+     "a": 1,
+     "why": "The text identifies Howard Lutnick as the US commerce secretary."
+    },
+    {
+     "q": "How has Nvidia's financial situation been affected recently?",
+     "o": [
+      "Its market value has dropped significantly",
+      "It has experienced record profits with zero debt",
+      "It was bought by a foreign government"
+     ],
+     "a": 0,
+     "why": "The text notes that Nvidia's market value has dropped significantly and it faces federal investigations."
+    },
+    {
+     "q": "What publication is this article based on?",
+     "o": [
+      "The Guardian",
+      "The New York Times",
+      "CNN Business"
+     ],
+     "a": 0,
+     "why": "The final paragraph explicitly states the article is based on a news report published by The Guardian."
+    },
+    {
+     "t": "grammar",
+     "q": "In the sentence 'Investigators are trying to determine if China benefited from intelligence operations...', what grammar structure is used?",
+     "o": [
+      "Indirect yes/no question clause using 'if'",
+      "A third conditional sentence",
+      "The passive voice in past tense",
+      "A relative clause modifying China"
+     ],
+     "a": 0,
+     "why": "The conjunction 'if' is used here to introduce an embedded indirect question reporting a possibility."
+    },
+    {
+     "t": "grammar",
+     "q": "Look at the phrase '...whether officials ignored warnings regarding shipments to a cloud computing firm linked to the case.' What is the grammar function of 'linked to the case'?",
+     "o": [
+      "A reduced relative clause modifying the cloud computing firm",
+      "A gerund phrase acting as the subject",
+      "An adverbial clause of time",
+      "A modal verb phrase showing obligation"
+     ],
+     "a": 0,
+     "why": "The past participle phrase 'linked to the case' functions as a reduced relative clause meaning 'that is linked to the case'."
+    }
+   ],
+   "gloss": {
+    "nvidia": "Nvidia",
+    "chief": "principal",
+    "executive": "director ejecutivo",
+    "recently": "recientemente",
+    "attended": "asistió",
+    "another": "otra",
+    "closed-door": "a puerta cerrada",
+    "hearing": "audiencia",
+    "lawmakers": "legisladores",
+    "regarding": "sobre",
+    "global": "global",
+    "espionage": "espionaje",
+    "scandal": "escándalo",
+    "controversy": "controversia",
+    "involves": "involucra",
+    "past": "pasado",
+    "relationship": "relación",
+    "woman": "mujer",
+    "alleged": "supuesta",
+    "chinese": "china",
+    "spy": "espía",
+    "questions": "preguntas",
+    "illegal": "ilegal",
+    "chip": "microchip",
+    "smuggling": "contrabando",
+    "investigators": "investigadores",
+    "trying": "intentan",
+    "determine": "determinar",
+    "china": "China",
+    "benefited": "se benefició",
+    "intelligence": "inteligencia",
+    "operations": "operaciones",
+    "obtained": "obtuvo",
+    "advanced": "avanzada",
+    "technology": "tecnología",
+    "violates": "viola",
+    "export": "exportación",
+    "laws": "leyes",
+    "although": "aunque",
+    "huang": "Huang",
+    "admitted": "admitió",
+    "personal": "personales",
+    "devices": "dispositivos",
+    "left": "dejados",
+    "unsupervised": "sin supervisión",
+    "times": "veces",
+    "denied": "negó",
+    "believing": "creer",
+    "former": "ex",
+    "partner": "pareja",
+    "working": "trabajando",
+    "agent": "agente",
+    "ongoing": "en curso",
+    "investigation": "investigación",
+    "also": "también",
+    "focuses": "se centra",
+    "internal": "internas",
+    "actions": "acciones",
+    "within": "dentro",
+    "whether": "si",
+    "other": "otros",
+    "leaders": "líderes",
+    "knew": "sabían",
+    "situation": "situación",
+    "expressed": "expresado",
+    "doubt": "duda",
+    "claims": "afirmaciones",
+    "lack": "falta",
+    "awareness": "conciencia",
+    "certain": "ciertas",
+    "furthermore": "además",
+    "political": "político",
+    "scrutiny": "escrutinio",
+    "increasing": "aumentando",
+    "commerce": "comercio",
+    "secretary": "secretario",
+    "howard": "Howard",
+    "lutnick": "Lutnick",
+    "faces": "enfrenta",
+    "upcoming": "próximas",
+    "government": "gobierno",
+    "oversight": "supervisión",
+    "officials": "funcionarios",
+    "ignored": "ignoraron",
+    "warnings": "advertencias",
+    "shipments": "envíos",
+    "cloud": "nube",
+    "computing": "computación",
+    "firm": "empresa",
+    "linked": "vinculada",
+    "case": "caso",
+    "meanwhile": "mientras tanto",
+    "experiencing": "experimentando",
+    "severe": "graves",
+    "financial": "financieras",
+    "legal": "legales",
+    "pressures": "presiones",
+    "market": "mercado",
+    "value": "valor",
+    "drops": "cae",
+    "significantly": "significativamente",
+    "company": "empresa",
+    "disclosed": "reveló",
+    "multiple": "múltiples",
+    "authorities": "autoridades",
+    "warned": "advirtió",
+    "investors": "inversionistas",
+    "potential": "potenciales",
+    "penalties": "multas",
+    "parties": "partidos",
+    "promised": "prometido",
+    "deeper": "más profundas",
+    "inquiries": "investigaciones",
+    "matter": "asunto",
+    "some": "algunos",
+    "threatening": "amenazando",
+    "perjury": "perjurio",
+    "charges": "cargos",
+    "wrongdoing": "irregularidades",
+    "discovered": "descubiertas",
+    "official": "oficiales",
+    "testimonies": "testimonios",
+    "educational": "educativa",
+    "reading": "lectura",
+    "practice": "práctica",
+    "article": "artículo",
+    "based": "basado",
+    "news": "noticias",
+    "report": "reporte",
+    "published": "publicado",
+    "guardian": "Guardian",
+    "detailing": "detallando",
+    "parliamentary": "parlamentarias"
+   },
+   "sources": [
+    {
+     "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+     "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+     "publisher": "The Guardian",
+     "date": "2026-12-12"
+    }
+   ],
+   "audio": "audio/2026-12-16-tech.mp3"
+  },
   {
    "id": "2026-12-15-tech",
    "date": "2026-12-15",
@@ -9381,796 +10200,6 @@
     }
    ],
    "audio": "audio/2026-12-03-soft.mp3"
-  },
-  {
-   "id": "2026-12-02-finance",
-   "date": "2026-12-02",
-   "theme": "finance",
-   "group": "Corporate finance",
-   "kind": "news",
-   "title": "Protecting Your Savings Against UK Inflation",
-   "paras": [
-    "Inflation acts like an invisible tax that reduces the value of personal savings over time. In the United Kingdom, inflation reached 3.6% and is expected to climb further. When bank interest rates stay below the rate of inflation, people actually lose purchasing power even if their account balance grows. Tax-free accounts and careful planning help protect money from losing value.",
-    "Savers can find many accounts offering rates above current inflation. Financial data shows numerous fixed-rate bonds, easy access accounts, and cash Isas that pay competitive rates. Choosing better interest rates prevents money from losing value. Experts advise finding competitive deals and using tax-efficient accounts to protect cash.",
-    "Retirees and investors have other choices to beat rising costs. Annuities convert pension funds into regular income, and escalating annuities provide payments that increase yearly. Additionally, government bonds known as gilts allow investors to buy index-linked products that track inflation and grow alongside living costs.",
-    "This summary article is based on a news article published by The Guardian."
-   ],
-   "vocab": [
-    {
-     "w": "inflation",
-     "d": "a general increase in prices over time",
-     "es": "la inflación"
-    },
-    {
-     "w": "savings",
-     "d": "money kept in a bank for the future",
-     "es": "los ahorros"
-    },
-    {
-     "w": "interest",
-     "d": "money paid by a bank for keeping money there",
-     "es": "el interés"
-    },
-    {
-     "w": "tax",
-     "d": "money paid to the government",
-     "es": "el impuesto"
-    },
-    {
-     "w": "account",
-     "d": "an arrangement with a bank",
-     "es": "la cuenta"
-    },
-    {
-     "w": "pension",
-     "d": "money received after retiring from work",
-     "es": "la pensión"
-    },
-    {
-     "w": "income",
-     "d": "money received from work or investments",
-     "es": "los ingresos"
-    },
-    {
-     "w": "bonds",
-     "d": "financial products that pay interest over time",
-     "es": "los bonos"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What effect does high inflation have on personal savings?",
-     "o": [
-      "It increases purchasing power.",
-      "It reduces the real value of money.",
-      "It stops banks from paying interest."
-     ],
-     "a": 1,
-     "why": "The text explains that inflation acts as a tax that silently takes a bite out of savings."
-    },
-    {
-     "q": "Why are tax-free accounts useful according to the text?",
-     "o": [
-      "They make it easier to beat inflation.",
-      "They guarantee zero risk.",
-      "They double the initial investment instantly."
-     ],
-     "a": 0,
-     "why": "It is much easier to beat inflation if you do not pay tax on the savings interest you earn."
-    },
-    {
-     "q": "What do escalating annuities offer retirees?",
-     "o": [
-      "Fixed payments that never change.",
-      "Payments that increase every year.",
-      "Immediate access to pension pots."
-     ],
-     "a": 1,
-     "why": "Escalating annuities provide an income that goes up every year to avoid inflation."
-    },
-    {
-     "q": "What are government bonds often called in the UK?",
-     "o": [
-      "Gilts",
-      "Isas",
-      "Annuities"
-     ],
-     "a": 0,
-     "why": "When the UK government borrows money, it can issue bonds, which are often called gilts."
-    },
-    {
-     "q": "What is recommended to protect money from losing value?",
-     "o": [
-      "Keeping money under a mattress.",
-      "Finding competitive interest rates and tax-efficient accounts.",
-      "Closing all bank accounts."
-     ],
-     "a": 1,
-     "why": "Experts advise securing competitive rates and utilizing tax-efficient options."
-    },
-    {
-     "q": "Which grammatical structure is used in the phrase 'When bank interest rates stay below the rate of inflation, people actually lose purchasing power'?",
-     "o": [
-      "First conditional",
-      "Second conditional",
-      "Third conditional",
-      "Zero conditional"
-     ],
-     "a": 3,
-     "why": "This is a zero conditional sentence (When/If + present simple, present simple) used to express general truths.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the sentence 'Annuities convert pension funds into regular income, and escalating annuities provide payments that increase yearly', what is the grammatical function of the word 'that'?",
-     "o": [
-      "Demonstrative pronoun",
-      "Relative pronoun introducing a defining clause",
-      "Conjunction joining two main clauses",
-      "Preposition of time"
-     ],
-     "a": 1,
-     "why": "The word 'that' acts as a relative pronoun introducing a defining relative clause that describes the payments.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "acts": "actúa",
-    "invisible": "invisible",
-    "tax": "impuesto",
-    "reduces": "reduce",
-    "value": "valor",
-    "personal": "personal",
-    "savings": "ahorros",
-    "over": "con el",
-    "time": "tiempo",
-    "united": "Reino",
-    "kingdom": "Unido",
-    "inflation": "inflación",
-    "reached": "llegó",
-    "expected": "se espera",
-    "climb": "subir",
-    "further": "aún más",
-    "bank": "bancarios",
-    "interest": "interés",
-    "rates": "tipos",
-    "stay": "permanecen",
-    "below": "por debajo",
-    "rate": "tasa",
-    "people": "las personas",
-    "actually": "realmente",
-    "lose": "pierden",
-    "purchasing": "poder adquisitivo",
-    "power": "poder",
-    "even": "incluso",
-    "if": "si",
-    "account": "cuenta",
-    "balance": "saldo",
-    "grows": "crece",
-    "taxfree": "libres de impuestos",
-    "accounts": "cuentas",
-    "careful": "cuidadosa",
-    "planning": "planificación",
-    "help": "ayudan",
-    "protect": "proteger",
-    "money": "dinero",
-    "losing": "perder",
-    "savers": "los ahorradores",
-    "find": "encontrar",
-    "many": "muchas",
-    "offering": "ofrecen",
-    "current": "actual",
-    "financial": "financiera",
-    "data": "información",
-    "shows": "muestra",
-    "numerous": "numerosas",
-    "fixedrate": "a tipo fijo",
-    "bonds": "bonos",
-    "easy": "de fácil",
-    "access": "acceso",
-    "cash": "efectivo",
-    "isas": "cuentas Isa",
-    "pay": "pagan",
-    "competitive": "competitivos",
-    "choosing": "elegir",
-    "better": "mejores",
-    "prevents": "evita",
-    "experts": "los expertos",
-    "advise": "aconsejan",
-    "finding": "encontrar",
-    "deals": "ofertas",
-    "using": "utilizar",
-    "taxefficient": "eficientes fiscalmente",
-    "options": "opciones",
-    "retirees": "los jubilados",
-    "investors": "inversores",
-    "other": "otras",
-    "choices": "opciones",
-    "beat": "vencer",
-    "rising": "crecientes",
-    "costs": "costos",
-    "annuities": "rentas vitalicias",
-    "convert": "convierten",
-    "pension": "de pensiones",
-    "funds": "fondos",
-    "regular": "regular",
-    "escalating": "escalonadas",
-    "provide": "proporcionan",
-    "payments": "pagos",
-    "increase": "aumentan",
-    "yearly": "anualmente",
-    "additionally": "además",
-    "government": "gubernamentales",
-    "known": "conocidos",
-    "gilts": "títulos del Estado",
-    "allow": "permiten",
-    "buy": "comprar",
-    "indexlinked": "indexados",
-    "products": "productos",
-    "track": "siguen",
-    "grow": "crecen",
-    "alongside": "junto con",
-    "living": "vida",
-    "summary": "resumen",
-    "article": "artículo",
-    "based": "se basa",
-    "published": "publicado",
-    "publisher": "The Guardian"
-   },
-   "sources": [
-    {
-     "title": "‘Like an invisible stealth tax’: ways to shield your cash from UK inflation",
-     "url": "https://www.theguardian.com/money/2026/nov/21/ways-to-shield-savings-pensions-from-uk-inflation-cost-of-living",
-     "publisher": "The Guardian",
-     "date": "2026-11-21"
-    }
-   ],
-   "audio": "audio/2026-12-02-finance.mp3"
-  },
-  {
-   "id": "2026-12-02-tech",
-   "date": "2026-12-02",
-   "theme": "tech",
-   "group": "Technology trends",
-   "kind": "news",
-   "title": "Nvidia Doubles Revenue Despite CEO Ouster and Turmoil",
-   "paras": [
-    "The technology firm Nvidia recently reported that its quarterly income doubled to reach one hundred fifteen billion dollars. This strong financial result beat expectations from Wall Street, which is the financial center of New York. The positive news arrived shortly after the departure of the company leader, Jensen Huang, who stepped down following serious personal scandals. After his exit, the share price of the enterprise fell significantly, dropping its total market value by hundreds of billions of dollars. Despite this unstable period, the business continues to dominate the global market for specialized computer processors.",
-    "Jensen Huang helped start the enterprise in nineteen ninety-three and built it into a massive corporation central to the artificial intelligence boom. However, after allegations emerged regarding personal relationships, including one with a person suspected of working for a foreign government, the board of directors removed him from his position. Colette Kress, the chief financial officer, took over temporarily as the leader of the organization. While prominent figures and investors suggested bringing the former chief back to his role, the chairman of the board stated clearly that the leadership team has no intention of reinstating him.",
-    "During a recent meeting with investors, the interim leader assured everyone that staff members remain dedicated to their work and that operations will continue normally. Meanwhile, the former chief issued a public apology for his actions and mentioned he would be willing to return if the board asked him to do so. In addition to the internal leadership changes, the organization faces upcoming interviews with government committees and an official investigation by financial regulators regarding its business activities in China.",
-    "This summary article is based on a news report published by The Verge."
-   ],
-   "vocab": [
-    {
-     "w": "revenue",
-     "d": "money that a company receives from its business activities",
-     "es": "ingresos"
-    },
-    {
-     "w": "ouster",
-     "d": "the forced removal of someone from a position of power",
-     "es": "destitución"
-    },
-    {
-     "w": "allegations",
-     "d": "claims that someone has done something wrong before proof is shown",
-     "es": "alegaciones"
-    },
-    {
-     "w": "valuation",
-     "d": "an estimation of the monetary worth of a company",
-     "es": "valoración"
-    },
-    {
-     "w": "interim",
-     "d": "temporary leader during a transition period",
-     "es": "interino"
-    },
-    {
-     "w": "reinstating",
-     "d": "putting someone back into a previous job or position",
-     "es": "restitución"
-    },
-    {
-     "w": "regulators",
-     "d": "official government organizations that control business rules",
-     "es": "reguladores"
-    },
-    {
-     "w": "apology",
-     "d": "a statement saying sorry for a mistake",
-     "es": "disculpa"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What happened to Nvidia's quarterly revenue?",
-     "o": [
-      "It decreased by half.",
-      "It doubled to reach over one hundred billion dollars.",
-      "It remained exactly the same as last year."
-     ],
-     "a": 1,
-     "why": "The text states that quarterly income doubled to reach one hundred fifteen billion dollars."
-    },
-    {
-     "q": "Why did Jensen Huang leave his position?",
-     "o": [
-      "He retired due to old age.",
-      "He stepped down following personal scandals and allegations.",
-      "He accepted a job at another technology company."
-     ],
-     "a": 1,
-     "why": "The article explains he stepped down following serious personal scandals."
-    },
-    {
-     "q": "Who became the temporary leader of Nvidia?",
-     "o": [
-      "Colette Kress",
-      "Harvey Jones",
-      "An outside investor"
-     ],
-     "a": 0,
-     "why": "The text notes that Colette Kress took over temporarily as the leader."
-    },
-    {
-     "q": "What is the board's current stance on the former CEO?",
-     "o": [
-      "They plan to hire him back next week.",
-      "They have no intention of reinstating him.",
-      "They are voting on his return tomorrow."
-     ],
-     "a": 1,
-     "why": "The chairman stated clearly that the leadership team has no intention of reinstating him."
-    },
-    {
-     "q": "Which publisher is the source of the original news article?",
-     "o": [
-      "The Verge",
-      "BBC News",
-      "Reuters"
-     ],
-     "a": 0,
-     "why": "The final paragraph explicitly states the report was published by The Verge."
-    },
-    {
-     "q": "In the phrase \"the company continues to dominate the global market for specialized computer processors\", what grammatical role does the phrase play?",
-     "o": [
-      "It is a relative clause describing a noun.",
-      "It is a main independent clause expressing a current fact.",
-      "It is a passive voice construction.",
-      "It is a conditional sentence expressing a hypothetical situation."
-     ],
-     "a": 1,
-     "why": "This is an independent clause in the simple present tense stating a fact.",
-     "t": "grammar"
-    },
-    {
-     "q": "Look at the sentence: \"After his exit, the share price of the enterprise fell significantly.\" What is the grammatical function of \"After his exit\"?",
-     "o": [
-      "A prepositional phrase acting as a time adjunct.",
-      "A relative pronoun clause modifying the enterprise.",
-      "A modal verb phrase indicating necessity.",
-      "A gerund phrase acting as the subject."
-     ],
-     "a": 0,
-     "why": "The phrase starts with the preposition \"After\" and establishes when the action took place, functioning as a time adjunct.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "technology": "tecnología",
-    "firm": "empresa",
-    "nvidia": "Nvidia",
-    "recently": "recientemente",
-    "reported": "informó",
-    "quarterly": "trimestrales",
-    "income": "ingresos",
-    "doubled": "duplicaron",
-    "reach": "alcanzar",
-    "one": "uno",
-    "hundred": "ciento",
-    "fifteen": "quince",
-    "billion": "mil millones",
-    "dollars": "dólares",
-    "strong": "fuertes",
-    "financial": "financieros",
-    "result": "resultado",
-    "beat": "superaron",
-    "expectations": "expectativas",
-    "wall": "Wall",
-    "street": "Street",
-    "center": "centro",
-    "new": "Nueva",
-    "york": "York",
-    "positive": "positivas",
-    "news": "noticias",
-    "arrived": "llegaron",
-    "shortly": "poco",
-    "after": "después",
-    "departure": "salida",
-    "leader": "líder",
-    "jensen": "Jensen",
-    "huang": "Huang",
-    "stepped": "dimitió",
-    "down": "abajo",
-    "following": "tras",
-    "serious": "graves",
-    "personal": "personales",
-    "scandals": "escándalos",
-    "exit": "salida",
-    "share": "acciones",
-    "price": "precio",
-    "enterprise": "empresa",
-    "fell": "cayó",
-    "significantly": "significativamente",
-    "dropping": "reduciendo",
-    "total": "total",
-    "market": "mercado",
-    "value": "valor",
-    "hundreds": "cientos",
-    "unstable": "inestable",
-    "period": "periodo",
-    "business": "negocio",
-    "continues": "continúa",
-    "dominate": "dominar",
-    "global": "global",
-    "specialized": "especializados",
-    "computer": "computadora",
-    "processors": "procesadores",
-    "helped": "ayudó",
-    "start": "fundar",
-    "ninety": "noventa",
-    "three": "tres",
-    "built": "construyó",
-    "massive": "masiva",
-    "corporation": "corporación",
-    "central": "central",
-    "artificial": "artificial",
-    "intelligence": "inteligencia",
-    "boom": "auge",
-    "however": "sin embargo",
-    "allegations": "acusaciones",
-    "emerged": "surgieron",
-    "regarding": "sobre",
-    "relationships": "relaciones",
-    "person": "persona",
-    "suspected": "sospechosa",
-    "working": "trabajar",
-    "foreign": "extranjero",
-    "government": "gobierno",
-    "board": "junta",
-    "directors": "directores",
-    "removed": "destituyó",
-    "position": "cargo",
-    "colette": "Colette",
-    "kress": "Kress",
-    "chief": "directora",
-    "officer": "financiera",
-    "took": "asumió",
-    "over": "sobre",
-    "temporarily": "temporalmente",
-    "organization": "organización",
-    "prominent": "prominentes",
-    "figures": "figuras",
-    "investors": "inversores",
-    "suggested": "sugirieron",
-    "bringing": "traer",
-    "former": "ex",
-    "chairman": "presidente",
-    "stated": "afirmó",
-    "clearly": "claramente",
-    "team": "equipo",
-    "no": "ninguna",
-    "intention": "intención",
-    "reinstating": "reintegrar",
-    "him": "él",
-    "during": "durante",
-    "recent": "reciente",
-    "meeting": "reunión",
-    "interim": "interina",
-    "assured": "aseguró",
-    "everyone": "todos",
-    "staff": "personal",
-    "members": "miembros",
-    "remain": "permanecen",
-    "dedicated": "dedicados",
-    "work": "trabajo",
-    "operations": "operaciones",
-    "continue": "continúan",
-    "normally": "normalmente",
-    "meanwhile": "mientras tanto",
-    "issued": "emitió",
-    "public": "pública",
-    "apology": "disculpa",
-    "actions": "acciones",
-    "mentioned": "mencionó",
-    "willing": "dispuesto",
-    "return": "regresar",
-    "asked": "pidiera",
-    "do": "hacer",
-    "so": "así",
-    "addition": "además",
-    "internal": "internos",
-    "changes": "cambios",
-    "faces": "enfrenta",
-    "upcoming": "próximas",
-    "interviews": "entrevistas",
-    "committees": "comités",
-    "official": "oficial",
-    "investigation": "investigación",
-    "regulators": "reguladores",
-    "activities": "actividades",
-    "china": "China",
-    "summary": "resumen",
-    "article": "artículo",
-    "based": "basado",
-    "report": "informe",
-    "published": "publicado",
-    "verge": "Verge"
-   },
-   "sources": [
-    {
-     "title": "Nvidia doubles revenue as board says it does not intend to reinstate Jensen Huang",
-     "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-third-quarter-revenue-jensen-huang",
-     "publisher": "The Guardian",
-     "date": "2026-11-17"
-    }
-   ],
-   "audio": "audio/2026-12-02-tech.mp3"
-  },
-  {
-   "id": "2026-12-02-energy",
-   "date": "2026-12-02",
-   "theme": "energy",
-   "group": "Energy markets and renewables",
-   "kind": "news",
-   "title": "UK Energy Projects Face Security Warnings Over Chinese Batteries",
-   "paras": [
-    "Several energy storage projects tied to China are likely to receive government funding in Great Britain. This situation worries experts who fear that foreign technology could harm European energy systems. Ofgem, the British energy regulator, created a short list for a new storage program earlier this year. Many chosen projects use lithium-ion batteries that come from China and run on Chinese software.",
-    "These Chinese batteries are very cheap, so they beat local British technologies during the selection process. Eleven out of sixteen chosen projects rely on these foreign materials. Meanwhile, local companies like Invinity Energy Systems struggle to compete. This British producer of alternative batteries even thought about stopping its local manufacturing plans because Ofgem chose only one of its projects.",
-    "Critics argue that the regulator focuses too much on low costs and fast delivery rather than long-term security. A former national security official recently warned that Europe depends too much on Chinese green technology. Although Ofgem checks basic security rules, it does not deeply analyze future hacking risks. Companies such as Field Energy and Statera Energy defended their choices, stating they follow all national security laws.",
-    "In conclusion, this text summarizes a recent news article published by The Guardian, which discusses the debate around Chinese-linked battery funding in the United Kingdom."
-   ],
-   "vocab": [
-    {
-     "w": "subsidy",
-     "d": "money given by the government to help an industry",
-     "es": "subsidio"
-    },
-    {
-     "w": "regulator",
-     "d": "an official organization that controls an industry",
-     "es": "regulador"
-    },
-    {
-     "w": "shortlist",
-     "d": "a list of selected people or things for an award or project",
-     "es": "lista de candidatos"
-    },
-    {
-     "w": "outcompete",
-     "d": "to be more successful than competitors",
-     "es": "superar a la competencia"
-    },
-    {
-     "w": "watchdog",
-     "d": "an organization that protects the public from unfair practices",
-     "es": "organismo de control"
-    },
-    {
-     "w": "cybersecurity",
-     "d": "protection of computer systems from theft or damage",
-     "es": "ciberseguridad"
-    },
-    {
-     "w": "reliance",
-     "d": "dependence on someone or something",
-     "es": "dependencia"
-    },
-    {
-     "w": "vulnerability",
-     "d": "weakness that can be attacked or harmed",
-     "es": "vulnerabilidad"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What type of batteries dominated Ofgem's shortlist?",
-     "o": [
-      "Vanadium flow batteries",
-      "Lithium-ion batteries",
-      "Pumped hydro power batteries"
-     ],
-     "a": 1,
-     "why": "The text states the list was dominated by projects relying on lithium-ion batteries."
-    },
-    {
-     "q": "Why were the Chinese-linked projects able to make the shortlist?",
-     "o": [
-      "They had better security",
-      "They were more expensive",
-      "They had low costs"
-     ],
-     "a": 2,
-     "why": "The low cost of lithium-ion batteries allowed 11 projects to outcompete local technologies."
-    },
-    {
-     "q": "What did Invinity Energy Systems consider doing?",
-     "o": [
-      "Stopping its UK manufacturing plans",
-      "Buying Chinese software",
-      "Merging with Field Energy"
-     ],
-     "a": 0,
-     "why": "Invinity threatened to reconsider its plans to manufacture batteries in the UK."
-    },
-    {
-     "q": "What did a former national security official warn Europe about?",
-     "o": [
-      "An overreliance on Chinese green technology",
-      "A lack of lithium-ion batteries",
-      "High energy prices"
-     ],
-     "a": 0,
-     "why": "The report warned that Europe was sleepwalking into problems because of an overreliance on Chinese green technology."
-    },
-    {
-     "q": "What is Ofgem's assessment mainly weighted towards?",
-     "o": [
-      "Long-term security",
-      "The cost of each project",
-      "British manufacturing"
-     ],
-     "a": 1,
-     "why": "Ofgem's assessment is heavily weighted towards the cost of each project."
-    },
-    {
-     "q": "Which sentence structure is used in: 'Several energy storage projects tied to China are likely to receive government funding in Great Britain'?",
-     "o": [
-      "Passive voice",
-      "Active voice with a modal verb",
-      "First conditional",
-      "Gerund phrase"
-     ],
-     "a": 1,
-     "why": "t: grammar. The phrase uses the modal verb 'are likely to' combined with active-meaning subject action in a descriptive context.",
-     "t": "grammar"
-    },
-    {
-     "q": "Identify the grammar structure in this phrase: 'This British producer of alternative batteries even thought about stopping its local manufacturing plans...'",
-     "o": [
-      "A relative clause",
-      "A gerund following a preposition",
-      "A passive infinitive",
-      "A third conditional"
-     ],
-     "a": 1,
-     "why": "t: grammar. The verb 'thought' is followed by the preposition 'about' and then the gerund 'stopping'.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "several": "varios",
-    "energy": "energía",
-    "storage": "almacenamiento",
-    "projects": "proyectos",
-    "tied": "vinculados",
-    "china": "china",
-    "likely": "probablemente",
-    "receive": "recibir",
-    "government": "gobierno",
-    "funding": "financiamiento",
-    "great": "gran",
-    "britain": "bretaña",
-    "situation": "situación",
-    "worries": "preocupa",
-    "experts": "expertos",
-    "fear": "temen",
-    "foreign": "extranjeros",
-    "technology": "tecnología",
-    "harm": "dañar",
-    "european": "europeos",
-    "systems": "sistemas",
-    "ofgem": "ofgem",
-    "british": "británico",
-    "regulator": "regulador",
-    "created": "creó",
-    "short": "corta",
-    "list": "lista",
-    "program": "programa",
-    "earlier": "principios",
-    "year": "año",
-    "chosen": "elegidos",
-    "use": "usan",
-    "lithium": "litio",
-    "ion": "ion",
-    "batteries": "baterías",
-    "come": "provienen",
-    "run": "funcionan",
-    "software": "software",
-    "chinese": "chinas",
-    "cheap": "baratas",
-    "beat": "superaron",
-    "local": "locales",
-    "technologies": "tecnologías",
-    "during": "durante",
-    "selection": "selección",
-    "process": "proceso",
-    "eleven": "once",
-    "sixteen": "dieciséis",
-    "rely": "dependen",
-    "materials": "materiales",
-    "meanwhile": "mientras tanto",
-    "companies": "empresas",
-    "like": "como",
-    "invinity": "invinity",
-    "struggle": "luchan",
-    "compete": "competir",
-    "producer": "productor",
-    "alternative": "alternativas",
-    "thought": "pensó",
-    "stopping": "detener",
-    "manufacturing": "fabricación",
-    "plans": "planes",
-    "critics": "críticos",
-    "argue": "argumentan",
-    "focuses": "se enfoca",
-    "much": "tanto",
-    "costs": "costos",
-    "fast": "rápida",
-    "delivery": "entrega",
-    "rather": "en lugar",
-    "than": "que",
-    "long": "largo",
-    "term": "plazo",
-    "security": "seguridad",
-    "former": "antiguo",
-    "national": "nacional",
-    "official": "funcionario",
-    "recently": "recientemente",
-    "warned": "advirtió",
-    "europe": "europa",
-    "depends": "depende",
-    "too": "demasiado",
-    "green": "verde",
-    "although": "aunque",
-    "checks": "verifica",
-    "basic": "básicos",
-    "rules": "reglas",
-    "does": "hace",
-    "deeply": "profundamente",
-    "analyze": "analizar",
-    "future": "futuros",
-    "hacking": "piratería",
-    "risks": "riesgos",
-    "field": "field",
-    "statera": "statera",
-    "defended": "defendieron",
-    "choices": "elecciones",
-    "stating": "afirmando",
-    "follow": "siguen",
-    "laws": "leyes",
-    "conclusion": "conclusión",
-    "text": "texto",
-    "summarizes": "resume",
-    "news": "noticia",
-    "article": "artículo",
-    "published": "publicado",
-    "guardian": "the guardian",
-    "discusses": "analiza",
-    "debate": "debate",
-    "around": "en torno",
-    "linked": "vinculado"
-   },
-   "sources": [
-    {
-     "title": "China-linked battery projects could receive UK funding despite security warnings",
-     "url": "https://www.theguardian.com/business/2026/nov/25/china-battery-projects-uk-funding-security-warnings",
-     "publisher": "The Guardian",
-     "date": "2026-11-25"
-    }
-   ],
-   "audio": "audio/2026-12-02-energy.mp3"
   }
  ]
 }

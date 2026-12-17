@@ -2,6 +2,551 @@
  "updated": "2026-12-17",
  "articles": [
   {
+   "id": "2026-12-17-energy",
+   "date": "2026-12-17",
+   "theme": "energy",
+   "group": "Energy markets and renewables",
+   "kind": "news",
+   "title": "Australia falls behind Asian trading partners in switching to electricity",
+   "paras": [
+    "A recent study shows that many major Asian nations are moving faster than Australia to use electricity instead of burning fossil fuels. Electrification means changing homes, vehicles, and industries to run on power rather than direct fuel, which helps lower greenhouse gas emissions. While nine important Asian trade partners increased their use of power significantly since two thousand ten, Australia showed very little progress. Experts warn that this slow pace could hurt the national economy as global demand for coal and gas eventually drops.",
+    "Asian countries are changing quickly because affordable green technology is widely available and cities need better air quality. High oil prices and expensive energy have also pushed families and businesses to buy products that protect them from sudden cost changes. Meanwhile, Australia still depends heavily on direct combustion of coal and gas, and the transport system relies mostly on liquid fuels. This reliance on imported fuel makes the nation vulnerable to unstable global prices and inflation.",
+    "A government regulator notes that helping households switch to electric appliances and solar panels could lower energy bills and increase power use. Experts argue that self-supplying energy needs through renewable sources will protect the country from foreign market shocks. Therefore, leaders urge the nation to invest in clean industries and prepare for the decline of fossil fuels before the market forces it to do so.",
+    "This summary article is based on a news report published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "study",
+     "d": "a detailed investigation or analysis of a subject",
+     "es": "estudio"
+    },
+    {
+     "w": "emissions",
+     "d": "gases released into the air",
+     "es": "emisiones"
+    },
+    {
+     "w": "progress",
+     "d": "forward movement or improvement",
+     "es": "progreso"
+    },
+    {
+     "w": "demand",
+     "d": "the desire of customers for a product",
+     "es": "demanda"
+    },
+    {
+     "w": "technology",
+     "d": "advanced scientific equipment and methods",
+     "es": "tecnología"
+    },
+    {
+     "w": "reliance",
+     "d": "dependence on someone or something",
+     "es": "dependencia"
+    },
+    {
+     "w": "appliances",
+     "d": "devices used in the home for specific tasks",
+     "es": "electrodomésticos"
+    },
+    {
+     "w": "shocks",
+     "d": "unexpected and disturbing events",
+     "es": "impactos"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What are major Asian countries doing faster than Australia?",
+     "o": [
+      "Importing more coal",
+      "Electrifying their economies",
+      "Building new gas stations"
+     ],
+     "a": 1,
+     "why": "The text states that major Asian nations are electrifying at a faster rate than Australia."
+    },
+    {
+     "q": "What does electrification mean in this context?",
+     "o": [
+      "Using electricity instead of burning fossil fuels directly",
+      "Shutting down all factories",
+      "Exporting more gas to the west"
+     ],
+     "a": 0,
+     "why": "The text defines electrification as converting devices and industries to run on electricity instead of directly burning fossil fuels."
+    },
+    {
+     "q": "Why are Asian countries shifting to electricity quickly?",
+     "o": [
+      "Because they have no coal left",
+      "Because of affordable green technology and air quality needs",
+      "Because governments banned oil"
+     ],
+     "a": 1,
+     "why": "The text mentions affordable electrotech and steps to improve air quality as catalysts."
+    },
+    {
+     "q": "What problem does Australia face due to imported liquid fuel?",
+     "o": [
+      "Water shortages",
+      "High inflation and vulnerability to price changes",
+      "Too many electric vehicles"
+     ],
+     "a": 1,
+     "why": "The text notes that heavy dependence on imported liquid fuel affects inflation and prices have skyrocketed."
+    },
+    {
+     "q": "How can Australian households reduce their energy bills?",
+     "o": [
+      "By switching to electric appliances and solar panels",
+      "By buying more petrol",
+      "By stopping all manufacturing"
+     ],
+     "a": 0,
+     "why": "A government regulator stated that support to electrify could cut average bills by 26%."
+    },
+    {
+     "q": "Which grammar structure is used in the phrase 'are moving faster than Australia'? ('Asian countries are moving faster than Australia...')",
+     "o": [
+      "Passive voice",
+      "Comparative form",
+      "First conditional",
+      "Gerund phrase"
+     ],
+     "a": 1,
+     "why": "The sentence uses 'faster than' to compare the speed of Asian countries with Australia.",
+     "t": "grammar"
+    },
+    {
+     "q": "Identify the grammar structure in the clause: 'before the market forces it to do so.'",
+     "o": [
+      "Time conjunction with a present tense verb",
+      "Relative clause defining a noun",
+      "Modal verb expressing ability",
+      "Reported speech statement"
+     ],
+     "a": 0,
+     "why": "The word 'before' acts as a time conjunction introducing a dependent clause with the present tense verb 'forces'.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "recent": "reciente",
+    "study": "estudio",
+    "shows": "muestra",
+    "that": "que",
+    "many": "muchos",
+    "major": "principales",
+    "asian": "asiáticos",
+    "nations": "países",
+    "are": "están",
+    "moving": "avanzando",
+    "faster": "más rápido",
+    "than": "que",
+    "australia": "australia",
+    "to": "para",
+    "use": "usar",
+    "electricity": "electricidad",
+    "instead": "en lugar",
+    "burning": "quemar",
+    "fossil": "fósiles",
+    "fuels": "combustibles",
+    "electrification": "electrificación",
+    "means": "significa",
+    "changing": "cambiar",
+    "homes": "hogares",
+    "vehicles": "vehículos",
+    "industries": "industrias",
+    "run": "funcionar",
+    "on": "con",
+    "power": "energía",
+    "rather": "más bien",
+    "direct": "directo",
+    "fuel": "combustible",
+    "which": "lo cual",
+    "helps": "ayuda",
+    "lower": "reducir",
+    "greenhouse": "invernadero",
+    "gases": "gases",
+    "while": "mientras",
+    "nine": "nueve",
+    "important": "importantes",
+    "trade": "comerciales",
+    "partners": "socios",
+    "increased": "aumentaron",
+    "their": "su",
+    "significantly": "significativamente",
+    "since": "desde",
+    "two": "dos",
+    "thousand": "mil",
+    "ten": "diez",
+    "showed": "mostró",
+    "very": "muy",
+    "little": "poco",
+    "progress": "progreso",
+    "experts": "expertos",
+    "warn": "advierten",
+    "this": "este",
+    "slow": "lento",
+    "pace": "ritmo",
+    "could": "podría",
+    "hurt": "dañar",
+    "national": "nacional",
+    "economy": "economía",
+    "global": "global",
+    "demand": "demanda",
+    "coal": "carbón",
+    "and": "y",
+    "gas": "gas",
+    "eventually": "finalmente",
+    "drops": "caiga",
+    "countries": "países",
+    "quickly": "rápidamente",
+    "because": "porque",
+    "affordable": "asequible",
+    "green": "verde",
+    "technology": "tecnología",
+    "is": "está",
+    "widely": "ampliamente",
+    "available": "disponible",
+    "cities": "ciudades",
+    "need": "necesitan",
+    "better": "mejor",
+    "air": "aire",
+    "quality": "calidad",
+    "high": "altos",
+    "oil": "petróleo",
+    "prices": "precios",
+    "expensive": "caros",
+    "energy": "energía",
+    "also": "también",
+    "pushed": "impulsado",
+    "families": "familias",
+    "businesses": "empresas",
+    "buy": "comprar",
+    "products": "productos",
+    "protect": "proteger",
+    "them": "ellos",
+    "from": "de",
+    "sudden": "repentinos",
+    "cost": "costo",
+    "changes": "cambios",
+    "meanwhile": "mientras tanto",
+    "still": "aún",
+    "depends": "depende",
+    "heavily": "fuertemente",
+    "combustion": "combustión",
+    "transport": "transporte",
+    "system": "sistema",
+    "relies": "depende",
+    "mostly": "principalmente",
+    "liquid": "líquidos",
+    "reliance": "dependencia",
+    "imported": "importado",
+    "makes": "hace",
+    "nation": "nación",
+    "vulnerable": "vulnerable",
+    "unstable": "inestables",
+    "inflation": "inflación",
+    "government": "gubernamental",
+    "regulator": "regulador",
+    "notes": "nota",
+    "helping": "ayudar",
+    "households": "hogares",
+    "switch": "cambiar",
+    "electric": "eléctricos",
+    "appliances": "electrodomésticos",
+    "solar": "solares",
+    "panels": "paneles",
+    "bills": "facturas",
+    "increase": "aumentar",
+    "argue": "argumentan",
+    "self-supplying": "autoabastecer",
+    "needs": "necesidades",
+    "through": "a través de",
+    "renewable": "renovables",
+    "sources": "fuentes",
+    "country": "país",
+    "foreign": "extranjeros",
+    "market": "mercado",
+    "shocks": "impactos",
+    "therefore": "por lo tanto",
+    "leaders": "líderes",
+    "urge": "instan",
+    "invest": "invertir",
+    "clean": "limpias",
+    "prepare": "prepararse",
+    "decline": "declive",
+    "before": "antes de que",
+    "forces": "force",
+    "do": "hacer",
+    "so": "así",
+    "summary": "resumen",
+    "article": "artículo",
+    "based": "basado",
+    "report": "informe",
+    "published": "publicado",
+    "by": "por"
+   },
+   "sources": [
+    {
+     "title": "Australia lags behind Asian trading partners in electrification, report finds",
+     "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
+     "publisher": "The Guardian",
+     "date": "2026-12-06"
+    }
+   ],
+   "audio": "audio/2026-12-17-energy.mp3"
+  },
+  {
+   "id": "2026-12-17-finance",
+   "date": "2026-12-17",
+   "theme": "finance",
+   "group": "Corporate finance",
+   "kind": "news",
+   "title": "Bank of England Keeps Interest Rates Unchanged at Four Percent",
+   "paras": [
+    "The central financial institution of the United Kingdom has decided to maintain its main borrowing cost at 4%. A borrowing cost, or interest rate, is the price you pay to borrow money from a bank. Financial experts in the city had guessed that this fee would go up, but committee members voted by a very small margin of five to four to keep it steady.",
+    "Officials lowered their prediction for future inflation, which means the rate at which general prices increase over time. This change happened because global petroleum prices dropped recently. Even though some leaders wanted an immediate increase to help control the economy, the governor used his final vote to keep the rate stable for now.",
+    "British families are currently preparing for higher winter power costs because of conflicts in the Middle East. At the same time, national economic growth stopped completely in October, and jobless numbers increased. Leaders are still watching the situation carefully and might increase borrowing fees in February if price pressures continue to grow.",
+    "This summary text is based on a news article published by The Guardian, which explains the recent financial decisions and economic challenges facing British households during this difficult winter period."
+   ],
+   "vocab": [
+    {
+     "w": "institution",
+     "d": "an organization created for a specific purpose",
+     "es": "institución"
+    },
+    {
+     "w": "maintain",
+     "d": "to keep something in the same state or condition",
+     "es": "mantener"
+    },
+    {
+     "w": "borrowing",
+     "d": "taking money that you promise to pay back",
+     "es": "préstamo"
+    },
+    {
+     "w": "margin",
+     "d": "the amount by which one thing wins or differs",
+     "es": "margen"
+    },
+    {
+     "w": "inflation",
+     "d": "a general increase in prices over time",
+     "es": "inflación"
+    },
+    {
+     "w": "petroleum",
+     "d": "oil found underground used to make fuel",
+     "es": "petróleo"
+    },
+    {
+     "w": "stable",
+     "d": "firmly fixed and not likely to change",
+     "es": "estable"
+    },
+    {
+     "w": "jobless",
+     "d": "without a job; unemployed",
+     "es": "desempleado"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did the central financial institution decide to do with the main borrowing cost?",
+     "o": [
+      "Increase it to 5%",
+      "Keep it at 4%",
+      "Decrease it to 2%"
+     ],
+     "a": 1,
+     "why": "The text states that the institution decided to maintain its main borrowing cost at 4%."
+    },
+    {
+     "q": "How did the committee members vote on this decision?",
+     "o": [
+      "Unanimously",
+      "By a narrow margin of five to four",
+      "Eight to one"
+     ],
+     "a": 1,
+     "why": "The text mentions they voted by a very small margin of five to four."
+    },
+    {
+     "q": "Why did officials lower their prediction for future inflation?",
+     "o": [
+      "Because global petroleum prices dropped",
+      "Because the government reduced taxes",
+      "Because winter ended early"
+     ],
+     "a": 0,
+     "why": "The summary explains this change happened because global petroleum prices dropped recently."
+    },
+    {
+     "q": "What are British families preparing for during the winter?",
+     "o": [
+      "Lower taxes",
+      "Higher power costs",
+      "More job opportunities"
+     ],
+     "a": 1,
+     "why": "The text notes that families are preparing for higher winter power costs due to conflicts."
+    },
+    {
+     "q": "When might leaders consider increasing borrowing fees again?",
+     "o": [
+      "In February",
+      "Next year in 2028",
+      "Immediately tomorrow"
+     ],
+     "a": 0,
+     "why": "The text states they might increase borrowing fees in February if price pressures continue."
+    },
+    {
+     "q": "In the sentence 'Financial experts in the city had guessed that this fee would go up,' what is the grammatical function of the clause 'that this fee would go up'?",
+     "o": [
+      "A relative clause modifying experts",
+      "A noun clause acting as the object of the verb guessed",
+      "An adverbial clause of time",
+      "A conditional clause"
+     ],
+     "a": 1,
+     "t": "grammar",
+     "why": "The clause follows the past-tense verb 'guessed' and serves as its direct object, introduced by the conjunction 'that'."
+    },
+    {
+     "q": "Look at this phrase from the text: 'to keep the rate stable'. What grammatical form is 'to keep'?",
+     "o": [
+      "A gerund used as a subject",
+      "A modal verb",
+      "An infinitive of purpose",
+      "A past participle"
+     ],
+     "a": 2,
+     "t": "grammar",
+     "why": "'To keep' is an infinitive used here to express the purpose of the governor's final vote."
+    }
+   ],
+   "gloss": {
+    "central": "central",
+    "financial": "financiera",
+    "institution": "institución",
+    "united": "unido",
+    "kingdom": "reino",
+    "decided": "decidió",
+    "maintain": "mantener",
+    "main": "principal",
+    "borrowing": "de préstamo",
+    "cost": "costo",
+    "rate": "tasa",
+    "experts": "expertos",
+    "city": "ciudad",
+    "guessed": "habían pronosticado",
+    "fee": "tarifa",
+    "go": "subir",
+    "committee": "comité",
+    "members": "miembros",
+    "voted": "votaron",
+    "very": "muy",
+    "small": "pequeño",
+    "margin": "margen",
+    "five": "cinco",
+    "four": "cuatro",
+    "keep": "mantener",
+    "steady": "estable",
+    "officials": "funcionarios",
+    "lowered": "redujeron",
+    "prediction": "predicción",
+    "future": "futura",
+    "inflation": "inflación",
+    "general": "general",
+    "prices": "precios",
+    "increase": "aumento",
+    "over": "sobre",
+    "time": "tiempo",
+    "change": "cambio",
+    "happened": "ocurrió",
+    "because": "porque",
+    "global": "globales",
+    "petroleum": "petróleo",
+    "dropped": "cayeron",
+    "recently": "recientemente",
+    "even": "incluso",
+    "though": "aunque",
+    "some": "algunos",
+    "leaders": "líderes",
+    "wanted": "querían",
+    "immediate": "inmediato",
+    "help": "ayudar",
+    "control": "controlar",
+    "economy": "economía",
+    "governor": "gobernador",
+    "used": "utilizó",
+    "final": "final",
+    "stable": "estable",
+    "now": "ahora",
+    "british": "británicas",
+    "families": "familias",
+    "currently": "actualmente",
+    "preparing": "preparando",
+    "higher": "más altos",
+    "winter": "de invierno",
+    "power": "de energía",
+    "costs": "costos",
+    "due": "debido",
+    "conflicts": "conflictos",
+    "middle": "medio",
+    "east": "oriente",
+    "same": "mismo",
+    "national": "nacional",
+    "economic": "económico",
+    "growth": "crecimiento",
+    "stopped": "se detuvo",
+    "completely": "completamente",
+    "october": "octubre",
+    "jobless": "desempleo",
+    "numbers": "números",
+    "increased": "aumentaron",
+    "watching": "observando",
+    "situation": "situación",
+    "carefully": "cuidadosamente",
+    "might": "podrían",
+    "fees": "tarifas",
+    "february": "febrero",
+    "pressure": "presión",
+    "continue": "continúan",
+    "grow": "creciendo",
+    "summary": "resumen",
+    "text": "texto",
+    "based": "basado",
+    "news": "noticia",
+    "article": "artículo",
+    "published": "publicado",
+    "guardian": "guardian",
+    "explains": "explica",
+    "recent": "recientes",
+    "decisions": "decisiones",
+    "challenges": "desafíos",
+    "facing": "enfrentando",
+    "households": "hogares",
+    "difficult": "difícil",
+    "period": "periodo"
+   },
+   "sources": [
+    {
+     "title": "Bank of England leaves interest rates on hold at 4%",
+     "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+     "publisher": "The Guardian",
+     "date": "2026-12-17"
+    }
+   ],
+   "audio": "audio/2026-12-17-finance.mp3"
+  },
+  {
    "id": "2026-12-17-tech",
    "date": "2026-12-17",
    "theme": "tech",

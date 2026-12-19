@@ -1,6 +1,733 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "articles": [
+  {
+   "id": "2026-12-19-energy",
+   "date": "2026-12-19",
+   "theme": "energy",
+   "group": "Energy markets and renewables",
+   "kind": "news",
+   "title": "UK Ten-Year Climate Plan Raises Questions and Hopes",
+   "paras": [
+    "The government has introduced a ten-year strategy to lower energy bills, build efficient council houses, and support renewable energy. Prime Minister Andy Burnham announced plans to switch energy sources from fossil fuels to electricity. Under this system, excess electricity from windfarms will be sold cheaply to local homes and businesses instead of being wasted when the power grid lacks capacity. Funding for affordable green housing will come from redirected funds originally meant for carbon capture and storage, a technology that collects and stores carbon emissions underground.",
+    "Despite positive steps, environmental groups and experts warn that crucial climate decisions are missing from the document. The strategy fails to address major issues like the Rosebank oilfield development, potential airport expansion, and electric vehicle sales targets. Critics also argue that the plan ignores the accelerating impact of global heating. It assumes the next decade will remain stable, ignoring warnings about extreme weather threatening health, infrastructure, and food security.",
+    "Furthermore, researchers note that the official advisory committee on climate change was not consulted. Important topics like protecting nature and preparing for severe heatwaves lack clear funding or detailed strategies. While the plan mentions lowering costs and supporting green jobs, experts emphasize that building true resilience against climate change is essential for future economic stability.",
+    "This summary article is based on a news report published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "strategy",
+     "d": "a detailed plan for achieving success",
+     "es": "estrategia"
+    },
+    {
+     "w": "excess",
+     "d": "more than what is needed",
+     "es": "exceso"
+    },
+    {
+     "w": "capacity",
+     "d": "the maximum amount that can be contained or produced",
+     "es": "capacidad"
+    },
+    {
+     "w": "affordable",
+     "d": "reasonably priced",
+     "es": "accesible"
+    },
+    {
+     "w": "emissions",
+     "d": "gas discharged into the atmosphere",
+     "es": "emisiones"
+    },
+    {
+     "w": "development",
+     "d": "the process of building or creating something new",
+     "es": "desarrollo"
+    },
+    {
+     "w": "resilience",
+     "d": "the ability to recover quickly from difficulties",
+     "es": "resistencia"
+    },
+    {
+     "w": "stability",
+     "d": "the state of being stable and not changing or falling apart",
+     "es": "estabilidad"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is one goal of the new ten-year plan?",
+     "o": [
+      "To increase fossil fuel usage",
+      "To lower energy bills",
+      "To expand international trade"
+     ],
+     "a": 1,
+     "why": "The text states that the plan aims to lower energy bills and build efficient council houses."
+    },
+    {
+     "q": "Where does the funding for green council houses come from?",
+     "o": [
+      "Higher taxes on ordinary citizens",
+      "International climate funds",
+      "Redirected funds from carbon capture and storage"
+     ],
+     "a": 2,
+     "why": "The article explains that funding for these houses will come from funds previously pledged to carbon capture and storage."
+    },
+    {
+     "q": "What do critics say the plan ignores?",
+     "o": [
+      "The accelerating impact of global heating",
+      "The price of electricity",
+      "The need for windfarms"
+     ],
+     "a": 0,
+     "why": "Critics argue the plan ignores the accelerating impact of global heating and extreme weather."
+    },
+    {
+     "q": "Which advisory group was reportedly not consulted on the plan?",
+     "o": [
+      "The World Health Organization",
+      "The Climate Change Committee",
+      "The United Nations"
+     ],
+     "a": 1,
+     "why": "The article notes that the official advisory committee on climate change was not consulted."
+    },
+    {
+     "q": "Which publisher originally released the news article this summary is based on?",
+     "o": [
+      "The Guardian",
+      "BBC News",
+      "The Times"
+     ],
+     "a": 0,
+     "why": "The final paragraph states that the article is based on a news report published by The Guardian."
+    },
+    {
+     "q": "Identify the passive structure in the sentence: \"Under this system, excess electricity from windfarms will be sold cheaply to local homes...\"",
+     "o": [
+      "will be sold",
+      "excess electricity",
+      "to local homes",
+      "from windfarms"
+     ],
+     "a": 0,
+     "why": "The phrase 'will be sold' uses the modal verb 'will' followed by 'be' and a past participle, forming the future passive voice.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence \"...experts emphasize that building true resilience against climate change is essential...\", what grammatical role does the phrase \"building true resilience\" play?",
+     "o": [
+      "A relative clause modifying experts",
+      "A gerund phrase acting as the subject of the clause",
+      "An infinitive phrase indicating purpose",
+      "A conditional clause expressing doubt"
+     ],
+     "a": 1,
+     "why": "The -ing form 'building' starts a gerund phrase that functions as the subject of the verb 'is'.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "government": "gobierno",
+    "introduced": "introdujo",
+    "ten-year": "de diez años",
+    "strategy": "estrategia",
+    "lower": "reducir",
+    "energy": "energía",
+    "bills": "facturas",
+    "build": "construir",
+    "efficient": "eficiente",
+    "council": "municipal",
+    "houses": "viviendas",
+    "support": "apoyar",
+    "renewable": "renovable",
+    "prime": "primer",
+    "minister": "ministro",
+    "andy": "andy",
+    "burnham": "burnham",
+    "announced": "anunció",
+    "plans": "planes",
+    "switch": "cambiar",
+    "sources": "fuentes",
+    "fossil": "fósiles",
+    "fuels": "combustibles",
+    "electricity": "electricidad",
+    "system": "sistema",
+    "excess": "exceso",
+    "windfarms": "parques eólicos",
+    "sold": "vendidos",
+    "cheaply": "baratamente",
+    "local": "locales",
+    "homes": "hogares",
+    "businesses": "empresas",
+    "instead": "en su lugar",
+    "wasted": "desperdiciada",
+    "when": "cuando",
+    "power": "energía",
+    "grid": "red",
+    "lacks": "carece",
+    "capacity": "capacidad",
+    "funding": "financiación",
+    "affordable": "asequible",
+    "green": "verde",
+    "housing": "vivienda",
+    "come": "provendrán",
+    "redirected": "redirigidos",
+    "originally": "originalmente",
+    "meant": "destinados",
+    "carbon": "carbono",
+    "capture": "captura",
+    "storage": "almacenamiento",
+    "technology": "tecnología",
+    "collects": "recolecta",
+    "stores": "almacena",
+    "emissions": "emisiones",
+    "underground": "subterráneo",
+    "despite": "a pesar de",
+    "positive": "positivos",
+    "steps": "pasos",
+    "environmental": "ambientales",
+    "groups": "grupos",
+    "experts": "expertos",
+    "warn": "advierten",
+    "crucial": "cruciales",
+    "climate": "climáticos",
+    "decisions": "decisiones",
+    "missing": "ausentes",
+    "document": "documento",
+    "fails": "falla",
+    "address": "abordar",
+    "major": "principales",
+    "issues": "problemas",
+    "rosebank": "rosebank",
+    "oilfield": "yacimiento petrolífero",
+    "development": "desarrollo",
+    "potential": "potencial",
+    "airport": "aeropuerto",
+    "expansion": "expansión",
+    "electric": "eléctricos",
+    "vehicle": "vehículo",
+    "sales": "ventas",
+    "targets": "objetivos",
+    "critics": "críticos",
+    "argue": "argumentan",
+    "ignores": "ignora",
+    "accelerating": "acelerado",
+    "impact": "impacto",
+    "global": "global",
+    "heating": "calentamiento",
+    "assumes": "asume",
+    "decade": "década",
+    "remain": "permanecer",
+    "stable": "estable",
+    "ignoring": "ignorando",
+    "warnings": "advertencias",
+    "severe": "severo",
+    "weather": "clima",
+    "threatening": "amenazando",
+    "health": "salud",
+    "infrastructure": "infraestructura",
+    "food": "alimentaria",
+    "security": "seguridad",
+    "furthermore": "además",
+    "note": "señalan",
+    "official": "oficial",
+    "advisory": "asesor",
+    "committee": "comité",
+    "consulted": "consultado",
+    "important": "importantes",
+    "topics": "temas",
+    "protecting": "proteger",
+    "nature": "naturaleza",
+    "preparing": "preparar",
+    "heatwaves": "olas de calor",
+    "lack": "carecen",
+    "clear": "claros",
+    "detailed": "detallados",
+    "mentions": "menciona",
+    "jobs": "empleos",
+    "emphasize": "enfatizan",
+    "building": "construir",
+    "true": "verdadera",
+    "resilience": "resiliencia",
+    "essential": "esencial",
+    "future": "futura",
+    "economic": "económica",
+    "summary": "resumen",
+    "article": "artículo",
+    "based": "basado",
+    "news": "noticia",
+    "report": "informe",
+    "published": "publicado",
+    "guardian": "guardian"
+   },
+   "sources": [
+    {
+     "title": "Plenty to cheer for climate in 10-year plan but key questions left unanswered",
+     "url": "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
+     "publisher": "The Guardian",
+     "date": "2026-12-18"
+    }
+   ],
+   "audio": "audio/2026-12-19-energy.mp3"
+  },
+  {
+   "id": "2026-12-19-finance",
+   "date": "2026-12-19",
+   "theme": "finance",
+   "group": "Corporate finance",
+   "kind": "news",
+   "title": "UK House Prices and Incomes Expected to Align",
+   "paras": [
+    "Property values in the United Kingdom will likely reach a twenty-five-year low compared to salaries by the end of next year. According to property researchers, the relationship between home costs and earnings should drop significantly over the coming years.",
+    "Although salaries are growing faster than property values, high borrowing expenses and expensive utility bills continue to limit people from buying new homes. Central bank officials note that overall inflation remains a concern, which keeps interest rates elevated.",
+    "Property experts suggest that upcoming years will focus mainly on helping more citizens move rather than seeing rapid property value increases. Markets in the northern regions show stronger growth, while southern areas experience modest price drops and more available homes.",
+    "This summary is based on a news article published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "property",
+     "d": "a building or land owned by someone",
+     "es": "propiedad"
+    },
+    {
+     "w": "salaries",
+     "d": "fixed regular payments earned for work",
+     "es": "salarios"
+    },
+    {
+     "w": "borrowing",
+     "d": "taking and using money that must be returned",
+     "es": "préstamo"
+    },
+    {
+     "w": "expenses",
+     "d": "the costs required for something",
+     "es": "gastos"
+    },
+    {
+     "w": "utility",
+     "d": "public services like gas and electricity",
+     "es": "servicios públicos"
+    },
+    {
+     "w": "inflation",
+     "d": "a general increase in prices over time",
+     "es": "inflación"
+    },
+    {
+     "w": "citizens",
+     "d": "inhabitants of a particular place",
+     "es": "ciudadanos"
+    },
+    {
+     "w": "regions",
+     "d": "particular areas or parts of a country",
+     "es": "regiones"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is expected to happen to the relationship between home costs and salaries?",
+     "o": [
+      "It will reach a twenty-five-year low.",
+      "It will increase rapidly.",
+      "It will remain completely unchanged."
+     ],
+     "a": 0,
+     "why": "The text states that property values will reach a twenty-five-year low compared to salaries."
+    },
+    {
+     "q": "Why do high utility bills and borrowing costs affect home buyers?",
+     "o": [
+      "They make buying new homes easier.",
+      "They limit people from purchasing properties.",
+      "They eliminate all inflation."
+     ],
+     "a": 1,
+     "why": "The text explains that these expenses continue to limit people from buying new homes."
+    },
+    {
+     "q": "What will upcoming years focus on according to property experts?",
+     "o": [
+      "Rapid property value increases",
+      "Helping more citizens move",
+      "Stopping all property sales"
+     ],
+     "a": 1,
+     "why": "Experts suggest the focus will be on helping more citizens move rather than rapid price increases."
+    },
+    {
+     "q": "Which areas show stronger property growth in the UK?",
+     "o": [
+      "Northern regions",
+      "Southern areas",
+      "Central London only"
+     ],
+     "a": 0,
+     "why": "The text notes that markets in the northern regions show stronger growth."
+    },
+    {
+     "q": "Which publisher is this article based upon?",
+     "o": [
+      "The Guardian",
+      "Zoopla",
+      "Miller Metcalfe"
+     ],
+     "a": 0,
+     "why": "The final paragraph explicitly states the article is based on a news article published by The Guardian."
+    },
+    {
+     "q": "In the sentence \"Property values in the United Kingdom will likely reach a twenty-five-year low compared to salaries by the end of next year,\" what is the grammatical function of \"will likely reach\"?",
+     "o": [
+      "A passive voice construction indicating past action",
+      "A modal verb phrase expressing future probability",
+      "A conditional clause showing an unreal situation",
+      "A gerund phrase acting as a subject"
+     ],
+     "a": 1,
+     "why": "The phrase uses the modal verb \"will\" combined with the adverb \"likely\" to express a probable future event.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the phrase \"helping more citizens move,\" what is the grammatical form of \"move\"?",
+     "o": [
+      "A bare infinitive following the verb helping",
+      "A past participle describing citizens",
+      "A gerund acting as the main verb",
+      "A finite verb in the present tense"
+     ],
+     "a": 0,
+     "why": "Verbs like help can be followed by a bare infinitive (an infinitive without 'to'), in this case 'move'.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "property": "propiedades",
+    "values": "valores",
+    "united": "unido",
+    "kingdom": "reino",
+    "will": "futuro",
+    "likely": "probablemente",
+    "reach": "alcanzar",
+    "twenty-five-year": "de veinticinco años",
+    "low": "bajo",
+    "compared": "comparado",
+    "salaries": "salarios",
+    "end": "final",
+    "next": "próximo",
+    "year": "año",
+    "according": "según",
+    "researchers": "investigadores",
+    "relationship": "relación",
+    "between": "entre",
+    "home": "casa",
+    "costs": "costos",
+    "earnings": "ganancias",
+    "should": "debería",
+    "drop": "caer",
+    "significantly": "significativamente",
+    "over": "durante",
+    "coming": "próximos",
+    "years": "años",
+    "although": "aunque",
+    "growing": "creciendo",
+    "faster": "más rápido",
+    "high": "altos",
+    "borrowing": "préstamo",
+    "expenses": "gastos",
+    "expensive": "caros",
+    "utility": "servicios",
+    "bills": "facturas",
+    "continue": "continúan",
+    "limit": "limitar",
+    "people": "personas",
+    "buying": "comprar",
+    "new": "nuevos",
+    "homes": "hogares",
+    "central": "central",
+    "bank": "banco",
+    "officials": "funcionarios",
+    "note": "señalan",
+    "overall": "general",
+    "inflation": "inflación",
+    "remains": "permanece",
+    "concern": "preocupación",
+    "which": "lo cual",
+    "keeps": "mantiene",
+    "interest": "interés",
+    "rates": "tasas",
+    "elevated": "elevadas",
+    "experts": "expertos",
+    "suggest": "sugieren",
+    "upcoming": "próximos",
+    "focus": "enfocar",
+    "mainly": "principalmente",
+    "helping": "ayudar",
+    "more": "más",
+    "citizens": "ciudadanos",
+    "move": "mudarse",
+    "rather": "en lugar",
+    "seeing": "ver",
+    "rapid": "rápido",
+    "increase": "incremento",
+    "markets": "mercados",
+    "northern": "del norte",
+    "regions": "regiones",
+    "show": "muestran",
+    "stronger": "más fuerte",
+    "growth": "crecimiento",
+    "while": "mientras",
+    "southern": "del sur",
+    "areas": "áreas",
+    "experience": "experimentan",
+    "modest": "modesto",
+    "price": "precio",
+    "drops": "caídas",
+    "available": "disponibles",
+    "summary": "resumen",
+    "based": "basado",
+    "news": "noticia",
+    "article": "artículo",
+    "published": "publicado",
+    "guardian": "el guardián"
+   },
+   "sources": [
+    {
+     "title": "UK house prices forecast to hit 25-year low relative to incomes ",
+     "url": "https://www.theguardian.com/money/2026/nov/30/uk-house-prices-forecast-to-hit-25-year-low-relative-to-incomes",
+     "publisher": "The Guardian",
+     "date": "2026-11-30"
+    }
+   ],
+   "audio": "audio/2026-12-19-finance.mp3"
+  },
+  {
+   "id": "2026-12-19-logistics",
+   "date": "2026-12-19",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "paper",
+   "title": "A Bibliometric Review of Green Logistics and Sustainability",
+   "paras": [
+    "Green logistics is now a vital part of sustainable supply chain management. This field focuses on reducing environmental damage while improving operational efficiency through new technologies.",
+    "A recent academic study analyzed publications released between 2015 and August 2026. Using strict screening methods, researchers evaluated 374 peer-reviewed papers to understand publication trends and key research themes.",
+    "The findings show significant growth in studies about the circular economy and green logistics. Newer papers often discuss advanced tools like artificial intelligence, blockchain, electric vehicles, and optimization methods. However, the study also notes missing elements, such as social sustainability, real-data validation, and standardized measurement.",
+    "This article is based on a research paper abstract published by ScienceDirect."
+   ],
+   "vocab": [
+    {
+     "w": "logistics",
+     "d": "the organization of moving goods and services",
+     "es": "logística"
+    },
+    {
+     "w": "sustainable",
+     "d": "causing little or no damage to the environment",
+     "es": "sostenible"
+    },
+    {
+     "w": "efficiency",
+     "d": "good use of time and energy without waste",
+     "es": "eficiencia"
+    },
+    {
+     "w": "screening",
+     "d": "a careful evaluation or checking process",
+     "es": "selección"
+    },
+    {
+     "w": "findings",
+     "d": "the results or conclusions of research",
+     "es": "hallazgos"
+    },
+    {
+     "w": "advanced",
+     "d": "modern and newly developed",
+     "es": "avanzado"
+    },
+    {
+     "w": "validation",
+     "d": "proving that something is true or correct",
+     "es": "validación"
+    },
+    {
+     "w": "publisher",
+     "d": "a company that prepares and issues books or journals",
+     "es": "editorial"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is green logistics a vital part of?",
+     "o": [
+      "Sustainable supply chain management",
+      "Traditional manufacturing processes",
+      "Retail store management"
+     ],
+     "a": 0,
+     "why": "The text states that green logistics is a vital part of sustainable supply chain management."
+    },
+    {
+     "q": "How many peer-reviewed papers were kept for the final analysis?",
+     "o": [
+      "861 papers",
+      "374 papers",
+      "2015 papers"
+     ],
+     "a": 1,
+     "why": "The text mentions that 374 peer-reviewed papers were kept for analysis."
+    },
+    {
+     "q": "Which time period does the study cover?",
+     "o": [
+      "2000 to 2015",
+      "2015 to August 2026",
+      "August 2026 to present"
+     ],
+     "a": 1,
+     "why": "The study analyzed publications released between 2015 and August 2026."
+    },
+    {
+     "q": "What do newer papers frequently discuss?",
+     "o": [
+      "Advanced tools like artificial intelligence and blockchain",
+      "Only traditional paper documents",
+      "Outdated delivery methods"
+     ],
+     "a": 0,
+     "why": "The text notes that newer papers discuss advanced tools like artificial intelligence and blockchain."
+    },
+    {
+     "q": "What missing element does the study point out?",
+     "o": [
+      "Too many computers",
+      "Social sustainability and real-data validation",
+      "An excess of workers"
+     ],
+     "a": 1,
+     "why": "The text states that missing elements include social sustainability and real-data validation."
+    },
+    {
+     "q": "In the sentence 'Green logistics is now a vital part of sustainable supply chain management,' what is the grammatical function of the phrase 'is now'?",
+     "o": [
+      "Passive voice structure",
+      "Simple present tense linking verb and adverb",
+      "Conditional clause",
+      "Gerund phrase"
+     ],
+     "a": 1,
+     "why": "'Is' is a simple present linking verb, and 'now' is an adverb of time showing the current state.",
+     "t": "grammar"
+    },
+    {
+     "q": "Consider the sentence: 'Using strict screening methods, researchers evaluated 374 peer-reviewed papers...' What does the opening phrase 'Using strict screening methods' function as?",
+     "o": [
+      "A relative clause",
+      "A modal verb phrase",
+      "A participial phrase acting as an adverbial modifier",
+      "A passive infinitive"
+     ],
+     "a": 2,
+     "why": "The phrase starts with a present participle ('using') and modifies the main clause by explaining how the action was performed.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "green": "verde",
+    "logistics": "logística",
+    "now": "ahora",
+    "vital": "vital",
+    "part": "parte",
+    "sustainable": "sostenible",
+    "supply": "suministro",
+    "chain": "cadena",
+    "management": "gestión",
+    "field": "campo",
+    "focuses": "se enfoca",
+    "reducing": "reduciendo",
+    "environmental": "ambiental",
+    "damage": "daño",
+    "while": "mientras",
+    "improving": "mejorando",
+    "operational": "operativa",
+    "efficiency": "eficiencia",
+    "through": "a través de",
+    "new": "nuevas",
+    "technologies": "tecnologías",
+    "recent": "reciente",
+    "academic": "académico",
+    "study": "estudio",
+    "analyzed": "analizó",
+    "publications": "publicaciones",
+    "released": "publicadas",
+    "between": "entre",
+    "august": "agosto",
+    "using": "usando",
+    "strict": "estrictos",
+    "screening": "selección",
+    "methods": "métodos",
+    "researchers": "investigadores",
+    "evaluated": "evaluaron",
+    "peer-reviewed": "revisados por pares",
+    "papers": "artículos",
+    "kept": "mantenidos",
+    "understand": "entender",
+    "publication": "publicación",
+    "trends": "tendencias",
+    "key": "clave",
+    "themes": "temas",
+    "findings": "hallazgos",
+    "show": "muestran",
+    "significant": "significativo",
+    "growth": "crecimiento",
+    "studies": "estudios",
+    "circular": "circular",
+    "economy": "economía",
+    "newer": "más recientes",
+    "often": "a menudo",
+    "discuss": "discuten",
+    "advanced": "avanzadas",
+    "tools": "herramientas",
+    "like": "como",
+    "artificial": "artificial",
+    "intelligence": "inteligencia",
+    "blockchain": "cadena de bloques",
+    "electric": "eléctricos",
+    "vehicles": "vehículos",
+    "optimization": "optimización",
+    "however": "sin embargo",
+    "notes": "nota",
+    "missing": "faltantes",
+    "elements": "elementos",
+    "such": "tales como",
+    "social": "social",
+    "real-data": "de datos reales",
+    "validation": "validación",
+    "standardized": "estandarizada",
+    "measurement": "medición",
+    "article": "artículo",
+    "based": "basado",
+    "research": "de investigación",
+    "abstract": "resumen",
+    "published": "publicado",
+    "sciencedirect": "sciencedirect"
+   },
+   "sources": [
+    {
+     "title": "A Bibliometric Review of Sustainable Supply Chain Management: Green Logistics",
+     "url": "https://doi.org/10.55041/ijsrem67910",
+     "publisher": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+     "date": "2026-10-01"
+    }
+   ],
+   "audio": "audio/2026-12-19-logistics.mp3"
+  },
   {
    "id": "2026-12-18-energy",
    "date": "2026-12-18",
@@ -9842,766 +10569,6 @@
     }
    ],
    "audio": "audio/2026-12-06-soft.mp3"
-  },
-  {
-   "id": "2026-12-05-finance",
-   "date": "2026-12-05",
-   "theme": "finance",
-   "group": "Corporate finance",
-   "kind": "paper",
-   "title": "How ESG Frameworks Improve Corporate Financing Strategies",
-   "paras": [
-    "Global industries are currently experiencing a rapid green transformation. Because sustainable development is becoming very popular today, the framework of Environmental, Social, and Corporate Governance has become a major topic in business finance.",
-    "This research paper studies three important financing areas. These areas are financing efficiency, financing costs, and financing constraints. The study explains how environmental, social, and governance practices help companies improve their financial methods.",
-    "The research helps businesses create better financing strategies. It also encourages companies to share clearer information, which helps reduce information gaps. Furthermore, these practices guide firms to accept social responsibilities and support sustainable economic growth.",
-    "This short educational article is based on a research paper abstract published in the journal regarding the impact of ESG on corporate financing optimization."
-   ],
-   "vocab": [
-    {
-     "w": "framework",
-     "d": "a basic structure underlying a system",
-     "es": "marco de trabajo"
-    },
-    {
-     "w": "governance",
-     "d": "the way that a city or company is controlled",
-     "es": "gobernanza"
-    },
-    {
-     "w": "efficiency",
-     "d": "good use of time and resources",
-     "es": "eficiencia"
-    },
-    {
-     "w": "constraints",
-     "d": "limitations or restrictions",
-     "es": "restricciones"
-    },
-    {
-     "w": "mechanism",
-     "d": "a system of parts working together",
-     "es": "mecanismo"
-    },
-    {
-     "w": "disclosure",
-     "d": "the action of making new information known",
-     "es": "divulgación"
-    },
-    {
-     "w": "asymmetry",
-     "d": "lack of equality or equivalence",
-     "es": "asimetría"
-    },
-    {
-     "w": "synergistic",
-     "d": "working together for a greater effect",
-     "es": "sinérgico"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is becoming very popular in global industries today according to the text?",
-     "o": [
-      "Sustainable development",
-      "Traditional banking",
-      "Rapid manufacturing"
-     ],
-     "a": 0,
-     "why": "The text states that sustainable development is becoming very popular."
-    },
-    {
-     "q": "Which of the following is NOT one of the three financing areas studied in the paper?",
-     "o": [
-      "Financing efficiency",
-      "Financing location",
-      "Financing constraints"
-     ],
-     "a": 1,
-     "why": "Financing location is not mentioned; efficiency, costs, and constraints are the three areas."
-    },
-    {
-     "q": "What do clear information disclosures help to reduce?",
-     "o": [
-      "Information gaps",
-      "Company profits",
-      "Employee numbers"
-     ],
-     "a": 0,
-     "why": "The text explains that sharing clearer information helps reduce information gaps."
-    },
-    {
-     "q": "What should companies accept according to the third paragraph?",
-     "o": [
-      "Social responsibilities",
-      "Higher interest rates",
-      "Strict government control"
-     ],
-     "a": 0,
-     "why": "The text notes that practices guide firms to accept social responsibilities."
-    },
-    {
-     "q": "Where does this article get its information from?",
-     "o": [
-      "A newspaper interview",
-      "A research paper abstract",
-      "A business textbook"
-     ],
-     "a": 1,
-     "why": "The final paragraph explicitly states the article is based on a research paper abstract."
-    },
-    {
-     "t": "grammar",
-     "q": "In the sentence 'Global industries are currently experiencing a rapid green transformation', what is the grammatical function of 'experiencing'?",
-     "o": [
-      "Part of the present continuous tense",
-      "A gerund acting as a subject",
-      "An infinitive expressing purpose",
-      "A past participle adjective"
-     ],
-     "a": 0,
-     "why": "The auxiliary verb 'are' plus the '-ing' form 'experiencing' creates the present continuous tense.",
-     "o_ext": [
-      "Part of the present continuous tense",
-      "A gerund acting as a subject",
-      "An infinitive expressing purpose",
-      "A past participle adjective"
-     ]
-    },
-    {
-     "t": "grammar",
-     "q": "In the phrase 'helps companies improve their financial methods', what grammar pattern follows the verb 'help'?",
-     "o": [
-      "Verb + object + bare infinitive",
-      "Verb + object + gerund",
-      "Verb + to-infinitive",
-      "Verb + past participle"
-     ],
-     "a": 0,
-     "why": "The verb 'help' can be followed directly by an object ('companies') and an infinitive without 'to' ('improve').",
-     "o_ext": [
-      "Verb + object + bare infinitive",
-      "Verb + object + gerund",
-      "Verb + to-infinitive",
-      "Verb + past participle"
-     ]
-    }
-   ],
-   "gloss": {
-    "global": "globales",
-    "industries": "industrias",
-    "currently": "actualmente",
-    "experiencing": "experimentando",
-    "rapid": "rápida",
-    "green": "verde",
-    "transformation": "transformación",
-    "sustainable": "sostenible",
-    "development": "desarrollo",
-    "becoming": "volviéndose",
-    "very": "muy",
-    "popular": "popular",
-    "today": "hoy",
-    "framework": "marco",
-    "environmental": "ambiental",
-    "social": "social",
-    "corporate": "corporativa",
-    "governance": "gobernanza",
-    "has": "ha",
-    "become": "convertido",
-    "major": "principal",
-    "topic": "tema",
-    "business": "empresarial",
-    "finance": "finanzas",
-    "this": "este",
-    "research": "investigación",
-    "paper": "documento",
-    "studies": "estudia",
-    "three": "tres",
-    "important": "importantes",
-    "financing": "financiamiento",
-    "areas": "áreas",
-    "these": "estas",
-    "efficiency": "eficiencia",
-    "costs": "costos",
-    "constraints": "restricciones",
-    "study": "estudio",
-    "explains": "explica",
-    "how": "cómo",
-    "practices": "prácticas",
-    "help": "ayudan",
-    "companies": "empresas",
-    "improve": "mejorar",
-    "financial": "financieros",
-    "methods": "métodos",
-    "helps": "ayuda",
-    "businesses": "negocios",
-    "create": "crear",
-    "better": "mejores",
-    "strategies": "estrategias",
-    "encourages": "incentiva",
-    "share": "compartir",
-    "clearer": "más clara",
-    "information": "información",
-    "which": "lo cual",
-    "reduces": "reduce",
-    "gaps": "brechas",
-    "furthermore": "además",
-    "guide": "guían",
-    "firms": "firmas",
-    "accept": "aceptar",
-    "responsibilities": "responsabilidades",
-    "support": "apoyar",
-    "economic": "económico",
-    "growth": "crecimiento",
-    "short": "corto",
-    "educational": "educativo",
-    "article": "artículo",
-    "based": "basado",
-    "abstract": "resumen",
-    "published": "publicado",
-    "journal": "revista",
-    "regarding": "acerca de",
-    "impact": "impacto",
-    "optimization": "optimización"
-   },
-   "sources": [
-    {
-     "title": "Impact of ESG on Corporate Financing Optimization",
-     "url": "https://doi.org/10.54097/y75var60",
-     "publisher": "Highlights in Business Economics and Management",
-     "date": "2025-09-21"
-    }
-   ],
-   "audio": "audio/2026-12-05-finance.mp3"
-  },
-  {
-   "id": "2026-12-05-tech",
-   "date": "2026-12-05",
-   "theme": "tech",
-   "group": "Technology trends",
-   "kind": "news",
-   "title": "The Dangers of Outsourcing Tech Policy to Billionaire Tycoons",
-   "paras": [
-    "Donald Trump recently demanded that Jensen Huang return as the leader of Nvidia. This decision highlights a major problem for the United States. Nvidia is vital for artificial intelligence development, making Huang a central figure in American technology policy. However, critics worry about his personal connections and his disagreement with government bans on selling advanced computer chips to China. Huang argues that selling these items keeps foreign nations dependent on American technology, but critics believe his financial goals conflict with national security.",
-    "Nvidia is not the only private business with massive influence over public policy. Other artificial intelligence laboratories and space exploration companies, such as SpaceX, also control critical infrastructure. These technology giants make important decisions that affect national security, foreign policy, and everyday safety. The unclear division of power between elected officials and private billionaires creates a worrying situation where important public policies are shaped by unelected business leaders.",
-    "Furthermore, Nvidia acts as the main financial supporter and coordinator of the entire artificial intelligence industry. The company encourages manufacturing investments, supports new startups, and helps build large data centers. This massive economic influence gives the firm immense leverage over the federal government, even when leadership faces questions regarding security and foreign technology leaks. Despite these concerns, government leaders continue to support these technology executives, outsourcing the future of innovation to private billionaires.",
-    "This summary article is based on a news report published by Eduardo Porter on his Substack newsletter Being There."
-   ],
-   "vocab": [
-    {
-     "w": "reinstatement",
-     "d": "returning someone to a previous job or position",
-     "es": "reintegración"
-    },
-    {
-     "w": "indispensable",
-     "d": "absolutely necessary",
-     "es": "indispensable"
-    },
-    {
-     "w": "dilemma",
-     "d": "a difficult choice between two options",
-     "es": "dilema"
-    },
-    {
-     "w": "ecosystem",
-     "d": "a complex network of connected elements",
-     "es": "ecosistema"
-    },
-    {
-     "w": "infrastructure",
-     "d": "the basic systems and services needed for a country to function",
-     "es": "infraestructura"
-    },
-    {
-     "w": "leverage",
-     "d": "power or control to influence things",
-     "es": "influencia"
-    },
-    {
-     "w": "technocrat",
-     "d": "an expert in technology who holds a high political role",
-     "es": "tecnócrata"
-    },
-    {
-     "w": "outsourcer",
-     "d": "giving work to external companies or people",
-     "es": "externalizador"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Why does Donald Trump want Jensen Huang to lead Nvidia?",
-     "o": [
-      "Nvidia is crucial for developing artificial intelligence in America.",
-      "Huang promised to stop trading with China completely.",
-      "Huang is an elected government official."
-     ],
-     "a": 0,
-     "why": "The text explains that the administration deems Nvidia indispensable for artificial intelligence development."
-    },
-    {
-     "q": "What is Huang's argument regarding selling computer chips to China?",
-     "o": [
-      "It helps China build better weapons faster.",
-      "It keeps the world dependent on American technology.",
-      "It completely destroys the American economy."
-     ],
-     "a": 1,
-     "why": "Huang stated it is advantageous for the world to build economies upon American technology."
-    },
-    {
-     "q": "Which other private company is mentioned as having massive power over public policy?",
-     "o": [
-      "Huawei",
-      "SpaceX",
-      "TSMC"
-     ],
-     "a": 1,
-     "why": "The text mentions SpaceX controlling access to space and affecting policy."
-    },
-    {
-     "q": "How does Nvidia support the artificial intelligence economy according to the article?",
-     "o": [
-      "By building public schools",
-      "By buying unused computing capacity and supporting startups",
-      "By writing new national laws"
-     ],
-     "a": 1,
-     "why": "The text notes Nvidia offers credit guarantees, supports startups, and commits to buying unused computing capacity."
-    },
-    {
-     "q": "What is the main concern expressed by experts like Carla Norrlöf?",
-     "o": [
-      "Nvidia has leverage over the US government, and the US has leverage over China.",
-      "Nvidia is losing too much money.",
-      "Nvidia is going bankrupt soon."
-     ],
-     "a": 0,
-     "why": "Norrlöf stated that Nvidia gives the US leverage over China, but also has leverage over the US government."
-    },
-    {
-     "q": "Which phrase from the text is a passive structure?",
-     "o": [
-      "Trump seems more than willing",
-      "Nvidia is not the only private company",
-      "chips got through",
-      "bans on selling advanced computer chips to China"
-     ],
-     "a": 3,
-     "why": "The question tests passive structures or related noun phrases. Wait, let's look at the options. Option 4 'bans on selling advanced computer chips to China' uses a gerund phrase, or let's review grammar. Let's use a clear sentence quote.",
-     "t": "grammar"
-    },
-    {
-     "q": "Identify the grammar rule in this sentence quote from the text: 'Nvidia is powerful: the longstanding banker of the ecosystem...'",
-     "o": [
-      "It uses an appositive noun phrase to rename the subject.",
-      "It uses a second conditional clause.",
-      "It uses the past perfect tense.",
-      "It uses a modal verb for permission."
-     ],
-     "a": 0,
-     "why": "The phrase 'the longstanding banker...' acts as an appositive explaining Nvidia.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "donald": "donald",
-    "trump": "trump",
-    "recently": "recientemente",
-    "demanded": "exigió",
-    "jensen": "jensen",
-    "huang": "huang",
-    "return": "regresar",
-    "leader": "líder",
-    "nvidia": "nvidia",
-    "highlights": "destaca",
-    "major": "principal",
-    "problem": "problema",
-    "united": "unidos",
-    "states": "estados",
-    "crucial": "crucial",
-    "artificial": "artificial",
-    "intelligence": "inteligencia",
-    "development": "desarrollo",
-    "making": "haciendo",
-    "central": "central",
-    "figure": "figura",
-    "american": "estadounidense",
-    "technology": "tecnología",
-    "policy": "política",
-    "however": "sin embargo",
-    "critics": "críticos",
-    "worry": "preocupan",
-    "personal": "personales",
-    "connections": "conexiones",
-    "disagreement": "desacuerdo",
-    "government": "gobierno",
-    "bans": "prohibiciones",
-    "selling": "vender",
-    "advanced": "avanzados",
-    "computer": "computadora",
-    "chips": "chips",
-    "china": "china",
-    "argues": "argumenta",
-    "items": "artículos",
-    "keeps": "mantiene",
-    "foreign": "extranjeras",
-    "nations": "naciones",
-    "dependent": "dependientes",
-    "financial": "financieros",
-    "goals": "objetivos",
-    "conflict": "entran en conflicto",
-    "national": "nacional",
-    "security": "seguridad",
-    "private": "privada",
-    "business": "empresa",
-    "massive": "masiva",
-    "influence": "influencia",
-    "public": "pública",
-    "other": "otras",
-    "laboratories": "laboratorios",
-    "space": "espacial",
-    "exploration": "exploración",
-    "companies": "compañías",
-    "such": "tales como",
-    "spacex": "spacex",
-    "controls": "controla",
-    "critical": "crítica",
-    "infrastructure": "infraestructura",
-    "make": "toman",
-    "important": "importantes",
-    "decisions": "decisiones",
-    "affect": "afectan",
-    "foreignpolicy": "política exterior",
-    "everyday": "cotidiana",
-    "safety": "seguridad",
-    "unclear": "poco clara",
-    "division": "división",
-    "power": "poder",
-    "between": "entre",
-    "elected": "elegidos",
-    "officials": "funcionarios",
-    "creates": "crea",
-    "worrying": "preocupante",
-    "situation": "situación",
-    "where": "donde",
-    "shaped": "formadas",
-    "unelected": "no elegidos",
-    "businessleaders": "líderes empresariales",
-    "furthermore": "además",
-    "acts": "actúa",
-    "main": "principal",
-    "supporter": "patrocinador",
-    "coordinator": "coordinador",
-    "entire": "entera",
-    "industry": "industria",
-    "company": "empresa",
-    "encourages": "fomenta",
-    "manufacturing": "manufactura",
-    "investments": "inversiones",
-    "supports": "apoya",
-    "startups": "nuevas empresas",
-    "helps": "ayuda",
-    "build": "construir",
-    "large": "grandes",
-    "data": "datos",
-    "centers": "centros",
-    "economic": "económica",
-    "gives": "otorga",
-    "immense": "inmensa",
-    "leverage": "influencia",
-    "even": "incluso",
-    "when": "cuando",
-    "leadership": "liderazgo",
-    "faces": "enfrenta",
-    "questions": "preguntas",
-    "regarding": "sobre",
-    "securityleaks": "filtraciones de seguridad",
-    "despite": "a pesar de",
-    "concerns": "preocupaciones",
-    "continue": "continúan",
-    "support": "apoyar",
-    "executives": "ejecutivos",
-    "outsourcing": "externalizando",
-    "future": "futuro",
-    "innovation": "innovación",
-    "summary": "resumen",
-    "article": "artículo",
-    "based": "basado",
-    "report": "reporte",
-    "published": "publicado",
-    "eduardo": "eduardo",
-    "porter": "porter",
-    "substack": "substack",
-    "newsletter": "boletín",
-    "beingthere": "being there"
-   },
-   "sources": [
-    {
-     "title": "Trump seems more than willing to hand control to the Huang gang",
-     "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
-     "publisher": "The Guardian",
-     "date": "2026-12-04"
-    }
-   ],
-   "audio": "audio/2026-12-05-tech.mp3"
-  },
-  {
-   "id": "2026-12-05-logistics",
-   "date": "2026-12-05",
-   "theme": "logistics",
-   "group": "Logistics trends",
-   "kind": "paper",
-   "title": "Improving Port Logistics Through Business Analytics",
-   "paras": [
-    "Modern supply chains often face serious problems like uneven cargo distribution, unpredictable demand, and poor resource use. This research investigates how business analytics can improve logistics efficiency, operational performance, and decision-making inside port ecosystems. Ports must solve these growing challenges to remain competitive and effective today.",
-    "The study focuses on Indian ports by examining official government reports, annual publications, and logistics databases. Researchers used predictive techniques and statistical tools, such as Microsoft Excel, Power BI, regression analysis, and time series forecasting, to study past cargo trends, customer behavior, and regional performance.",
-    "The results show steady monthly cargo movement and clear long-term growth. Furthermore, the analysis proves that cargo volume directly increases revenue and that customer types match specific cargo categories. Future forecasting also suggests rising demand, meaning ports need better infrastructure and data-driven planning.",
-    "In conclusion, adopting advanced forecasting and business analytics helps ports optimize operations and plan for sustainable growth. This short article is based on the research paper abstract titled Smart Supply Chains and Logistics Optimization through Business Analytics, published by Springer."
-   ],
-   "vocab": [
-    {
-     "w": "supply",
-     "d": "the amount of goods available",
-     "es": "suministro"
-    },
-    {
-     "w": "efficiency",
-     "d": "working well without wasting time or resources",
-     "es": "eficiencia"
-    },
-    {
-     "w": "distribution",
-     "d": "how things are shared out",
-     "es": "distribución"
-    },
-    {
-     "w": "predictive",
-     "d": "able to show what will happen in the future",
-     "es": "predictivo"
-    },
-    {
-     "w": "revenue",
-     "d": "money that a business receives",
-     "es": "ingresos"
-    },
-    {
-     "w": "infrastructure",
-     "d": "basic systems and structures like ports and roads",
-     "es": "infraestructura"
-    },
-    {
-     "w": "sustainable",
-     "d": "able to continue over a long time",
-     "es": "sostenible"
-    },
-    {
-     "w": "publishing",
-     "d": "to produce and make information available",
-     "es": "publicación"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is one problem modern supply chains face according to the text?",
-     "o": [
-      "Too many workers",
-      "Uneven cargo distribution",
-      "Low software costs"
-     ],
-     "a": 1,
-     "why": "The text states that modern supply chains face problems like uneven cargo distribution."
-    },
-    {
-     "q": "Which data sources did the researchers use?",
-     "o": [
-      "Social media posts",
-      "Interviews with captains",
-      "Official government reports"
-     ],
-     "a": 2,
-     "why": "The study examined official government reports, annual publications, and logistics databases."
-    },
-    {
-     "q": "What did the regression analysis prove about cargo volume?",
-     "o": [
-      "It directly increases revenue",
-      "It decreases port safety",
-      "It has no impact on money"
-     ],
-     "a": 0,
-     "why": "The text explains that cargo volume directly increases revenue."
-    },
-    {
-     "q": "What do future forecasts suggest for ports?",
-     "o": [
-      "Decreasing trade",
-      "Rising demand",
-      "Fewer customers"
-     ],
-     "a": 1,
-     "why": "Future forecasting suggests rising demand for cargo."
-    },
-    {
-     "q": "What should ports do to handle future demand?",
-     "o": [
-      "Close some locations",
-      "Ignore the data",
-      "Improve infrastructure and planning"
-     ],
-     "a": 2,
-     "why": "Rising demand means ports need better infrastructure and data-driven planning."
-    },
-    {
-     "q": "In the sentence 'Modern supply chains often face serious problems like uneven cargo distribution...', what is the grammatical function of 'often'?",
-     "o": [
-      "Adverb of frequency",
-      "Main verb",
-      "Direct object",
-      "Demonstrative adjective"
-     ],
-     "a": 0,
-     "why": "'Often' is an adverb of frequency placed before the main verb to show how regularly something happens.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the sentence 'The study focuses on Indian ports by examining official government reports...', what form is 'examining'?",
-     "o": [
-      "Past participle",
-      "Gerund after a preposition",
-      "Infinitive verb",
-      "Subject pronoun"
-     ],
-     "a": 1,
-     "why": "'Examining' is a gerund (-ing form) used directly after the preposition 'by' to explain how something is done.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "modern": "moderno",
-    "supply": "suministro",
-    "chains": "cadenas",
-    "often": "a menudo",
-    "face": "enfrentan",
-    "serious": "graves",
-    "problems": "problemas",
-    "like": "como",
-    "uneven": "desigual",
-    "cargo": "carga",
-    "distribution": "distribución",
-    "unpredictable": "impredecible",
-    "demand": "demanda",
-    "poor": "pobre",
-    "resource": "recurso",
-    "use": "uso",
-    "research": "investigación",
-    "investigates": "investiga",
-    "how": "cómo",
-    "business": "empresarial",
-    "analytics": "analítica",
-    "improve": "mejorar",
-    "logistics": "logística",
-    "efficiency": "eficiencia",
-    "operational": "operativo",
-    "performance": "rendimiento",
-    "decision-making": "toma de decisiones",
-    "inside": "dentro",
-    "port": "portuario",
-    "ecosystems": "ecosistemas",
-    "ports": "puertos",
-    "must": "deben",
-    "solve": "resolver",
-    "these": "estos",
-    "growing": "crecientes",
-    "challenges": "desafíos",
-    "remain": "permanecer",
-    "competitive": "competitivos",
-    "effective": "efectivos",
-    "today": "hoy",
-    "study": "estudio",
-    "focuses": "se centra",
-    "indian": "indios",
-    "examining": "examinando",
-    "official": "oficiales",
-    "government": "gubernamentales",
-    "reports": "informes",
-    "annual": "anuales",
-    "publications": "publicaciones",
-    "databases": "bases de datos",
-    "researchers": "investigadores",
-    "used": "usaron",
-    "predictive": "predictivas",
-    "techniques": "técnicas",
-    "statistical": "estadísticas",
-    "tools": "herramientas",
-    "such": "como",
-    "microsoft": "microsoft",
-    "excel": "excel",
-    "power": "power",
-    "bi": "bi",
-    "regression": "regresión",
-    "analysis": "análisis",
-    "time": "tiempo",
-    "series": "series",
-    "forecasting": "predicción",
-    "past": "pasadas",
-    "trends": "tendencias",
-    "customer": "cliente",
-    "behavior": "comportamiento",
-    "regional": "regional",
-    "results": "resultados",
-    "show": "muestran",
-    "steady": "constante",
-    "monthly": "mensual",
-    "movement": "movimiento",
-    "clear": "claro",
-    "long-term": "largo plazo",
-    "growth": "crecimiento",
-    "furthermore": "además",
-    "proves": "prueba",
-    "volume": "volumen",
-    "directly": "directamente",
-    "increases": "aumenta",
-    "revenue": "ingresos",
-    "types": "tipos",
-    "match": "coinciden",
-    "specific": "específicas",
-    "categories": "categorías",
-    "future": "futura",
-    "suggests": "sugiere",
-    "rising": "creciente",
-    "meaning": "significa",
-    "need": "necesitan",
-    "better": "mejor",
-    "infrastructure": "infraestructura",
-    "data-driven": "basada en datos",
-    "planning": "planificación",
-    "conclusion": "conclusión",
-    "adopting": "adoptar",
-    "advanced": "avanzadas",
-    "helps": "ayuda",
-    "optimize": "optimizar",
-    "operations": "operaciones",
-    "plan": "planificar",
-    "sustainable": "sostenible",
-    "short": "corto",
-    "article": "artículo",
-    "based": "basado",
-    "paper": "documento",
-    "abstract": "resumen",
-    "titled": "titulado",
-    "published": "publicado",
-    "springer": "springer"
-   },
-   "sources": [
-    {
-     "title": "Smart Supply Chains and Logistics Optimization through Business Analytics",
-     "url": "https://doi.org/10.62823/ijgrit/4.2(ii).9088",
-     "publisher": "International Journal of Global Research Innovations & Technology (IJGRIT).",
-     "date": "2026-06-30"
-    }
-   ],
-   "audio": "audio/2026-12-05-logistics.mp3"
   }
  ]
 }

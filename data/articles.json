@@ -1,6 +1,769 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "articles": [
+  {
+   "id": "2026-12-20-logistics",
+   "date": "2026-12-20",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "paper",
+   "title": "Classifying Supply Chain Modifications in Transport and Logistics",
+   "paras": [
+    "Managing supply chains in the transport sector involves unique challenges. These challenges include high mobility, constant change, complex routes, and various geographic factors. Because of this complexity, transport management needs to be flexible. Flexible management, known as agile supply chain management, allows companies to respond quickly to market changes and external demands through short cycles and high adaptability.",
+    "A recent academic paper explores digitalization and management issues within transport and logistics. The authors show that transport plays a central connecting role across different types of supply chains. To better understand these systems, researchers created a multi-criteria classification method. This system organizes transport-oriented supply chains using six different criteria and includes twenty typical modifications with detailed descriptions of their pros and cons.",
+    "This new classification helps organizations diagnose supply chain networks thoroughly. It allows managers to identify risks more accurately and choose appropriate management and digital strategies. Notably, the framework treats the level of digitalization as an independent classification criterion. Digital transformation improves daily operations and helps companies build resilience by providing real-time visibility and predictive risk analysis.",
+    "Ultimately, this structured approach helps businesses handle unexpected disruptions smoothly. Readers should note that this short article is based on a research paper abstract published by MDPI."
+   ],
+   "vocab": [
+    {
+     "w": "mobility",
+     "d": "the ability to move easily and quickly",
+     "es": "movilidad"
+    },
+    {
+     "w": "agile",
+     "d": "able to move quickly and easily, or flexible",
+     "es": "ágil"
+    },
+    {
+     "w": "digitalization",
+     "d": "the integration of digital technologies into everyday life",
+     "es": "digitalización"
+    },
+    {
+     "w": "criteria",
+     "d": "principles or standards used to judge or decide something",
+     "es": "criterios"
+    },
+    {
+     "w": "modifications",
+     "d": "changes or adjustments made to something",
+     "es": "modificaciones"
+    },
+    {
+     "w": "resilience",
+     "d": "the capacity to recover quickly from difficulties",
+     "es": "resiliencia"
+    },
+    {
+     "w": "disruptions",
+     "d": "problems that interrupt an event, activity, or process",
+     "es": "interrupciones"
+    },
+    {
+     "w": "visibility",
+     "d": "the state of being able to see or be seen clearly",
+     "es": "visibilidad"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What makes transport supply chain management especially complex?",
+     "o": [
+      "High mobility and constant change",
+      "Low operational costs",
+      "Fixed geographical routes"
+     ],
+     "a": 0,
+     "why": "The text states that transport management requires special attention due to high mobility, dynamics, and complex routing."
+    },
+    {
+     "q": "What does agile supply chain management allow companies to do?",
+     "o": [
+      "Ignore external market factors",
+      "Respond quickly to changes",
+      "Eliminate all transport networks"
+     ],
+     "a": 1,
+     "why": "Agile management helps companies respond quickly to changes in demand and external factors."
+    },
+    {
+     "q": "How many criteria are used in the new classification system?",
+     "o": [
+      "Four criteria",
+      "Six criteria",
+      "Twenty criteria"
+     ],
+     "a": 1,
+     "why": "The classification is developed based on six criteria and includes twenty typical modifications."
+    },
+    {
+     "q": "What role does digitalization play according to the text?",
+     "o": [
+      "It complicates daily tasks and reduces visibility",
+      "It only affects manufacturing processes",
+      "It improves operational efficiency and builds resilience"
+     ],
+     "a": 2,
+     "why": "Digital transformation improves operational efficiency and acts as a key tool for ensuring resilience."
+    },
+    {
+     "q": "Where does this article originate from?",
+     "o": [
+      "An academic research paper abstract",
+      "A daily newspaper report",
+      "A commercial logistics manual"
+     ],
+     "a": 0,
+     "why": "The final paragraph explicitly states that the article is based on this research paper abstract."
+    },
+    {
+     "q": "In the phrase 'Management in transport requires special attention due to high mobility...', what grammatical function does 'due to' serve?",
+     "o": [
+      "It is a prepositional phrase expressing cause",
+      "It is a relative clause modifying attention",
+      "It is a modal verb showing necessity",
+      "It is a passive voice construction"
+     ],
+     "a": 0,
+     "t": "grammar",
+     "why": "'Due to' functions as a prepositional phrase meaning 'because of', indicating the reason for something."
+    },
+    {
+     "q": "In the sentence 'To better understand these systems, researchers created a multi-criteria classification method,' what is the grammatical function of 'To better understand'?",
+     "o": [
+      "A gerund acting as the subject",
+      "An infinitive phrase expressing purpose",
+      "A relative clause giving extra detail",
+      "A passive participle modifying systems"
+     ],
+     "a": 1,
+     "t": "grammar",
+     "why": "The infinitive phrase 'To better understand' explains the purpose of why the researchers created the classification method."
+    }
+   ],
+   "gloss": {
+    "managing": "gestionando",
+    "supply": "de suministro",
+    "chains": "cadenas",
+    "transport": "transporte",
+    "sector": "sector",
+    "involves": "involucra",
+    "unique": "únicos",
+    "challenges": "desafíos",
+    "include": "incluyen",
+    "high": "alta",
+    "mobility": "movilidad",
+    "constant": "constante",
+    "change": "cambio",
+    "complex": "complejas",
+    "routes": "rutas",
+    "various": "varios",
+    "geographic": "geográficos",
+    "factors": "factores",
+    "because": "debido",
+    "complexity": "complejidad",
+    "management": "gestión",
+    "needs": "necesita",
+    "flexible": "flexible",
+    "known": "conocida",
+    "agile": "ágil",
+    "allows": "permite",
+    "companies": "empresas",
+    "respond": "responder",
+    "quickly": "rápidamente",
+    "market": "mercado",
+    "changes": "cambios",
+    "external": "externos",
+    "demands": "demandas",
+    "through": "a través",
+    "short": "cortos",
+    "cycles": "ciclos",
+    "adaptability": "adaptabilidad",
+    "recent": "reciente",
+    "academic": "académico",
+    "paper": "documento",
+    "explores": "explora",
+    "digitalization": "digitalización",
+    "issues": "problemas",
+    "within": "dentro",
+    "logistics": "logística",
+    "authors": "autores",
+    "show": "muestran",
+    "plays": "desempeña",
+    "central": "central",
+    "connecting": "conector",
+    "role": "papel",
+    "across": "a través",
+    "different": "diferentes",
+    "types": "tipos",
+    "better": "mejor",
+    "understand": "entender",
+    "systems": "sistemas",
+    "researchers": "investigadores",
+    "created": "crearon",
+    "multi-criteria": "multicriterio",
+    "classification": "clasificación",
+    "method": "método",
+    "system": "sistema",
+    "organizes": "organiza",
+    "transport-oriented": "orientadas al transporte",
+    "using": "usando",
+    "six": "seis",
+    "includes": "incluye",
+    "twenty": "veinte",
+    "typical": "típicas",
+    "modifications": "modificaciones",
+    "detailed": "detalladas",
+    "descriptions": "descripciones",
+    "pros": "ventajas",
+    "cons": "desventajas",
+    "helps": "ayuda",
+    "organizations": "organizaciones",
+    "diagnose": "diagnosticar",
+    "networks": "redes",
+    "thoroughly": "exhaustivamente",
+    "managers": "gerentes",
+    "identify": "identificar",
+    "risks": "riesgos",
+    "accurately": "con precisión",
+    "choose": "elegir",
+    "appropriate": "apropiadas",
+    "strategies": "estrategias",
+    "notably": "notablemente",
+    "framework": "marco",
+    "treats": "trata",
+    "level": "nivel",
+    "independent": "independiente",
+    "criterion": "criterio",
+    "digital": "digital",
+    "transformation": "transformación",
+    "improves": "mejora",
+    "daily": "diarias",
+    "operations": "operaciones",
+    "build": "construir",
+    "resilience": "resiliencia",
+    "providing": "proporcionando",
+    "real-time": "tiempo real",
+    "visibility": "visibilidad",
+    "predictive": "predictivo",
+    "analysis": "análisis",
+    "ultimately": "en última instancia",
+    "structured": "estructurado",
+    "approach": "enfoque",
+    "businesses": "negocios",
+    "handle": "manejar",
+    "unexpected": "inesperadas",
+    "disruptions": "interrupciones",
+    "smoothly": "sin problemas",
+    "readers": "lectores",
+    "note": "notar",
+    "article": "artículo",
+    "based": "basado",
+    "abstract": "resumen",
+    "published": "publicado",
+    "mdpi": "mdpi"
+   },
+   "sources": [
+    {
+     "title": "Multi-Criteria Classification of Supply Chain Modifications in Transport and Logistics Activities",
+     "url": "https://doi.org/10.21122/2227-1031-2026-25-2-154-166",
+     "publisher": "Science & Technique",
+     "date": "2026-04-25"
+    }
+   ],
+   "audio": "audio/2026-12-20-logistics.mp3"
+  },
+  {
+   "id": "2026-12-20-tech",
+   "date": "2026-12-20",
+   "theme": "tech",
+   "group": "Technology trends",
+   "kind": "news",
+   "title": "UK Nuclear Agency Suffers Cyber-Attack",
+   "paras": [
+    "The United Kingdom Atomic Energy Authority recently suffered a computer security breach. This digital attack forced the agency to temporarily stop several of its normal activities. The organization stated that all physical sites and work remain completely safe, and experts have already contained the incident. Technicians are currently working hard to restore normal computer services safely.",
+    "This important agency studies nuclear fusion, which is an advanced technology to create clean energy by combining atomic nuclei. The government strongly supports this research and has promised large investments to build new fusion power projects. However, this computer hack is only part of a larger wave of recent digital attacks affecting many different British organizations and companies.",
+    "In recent weeks, several other major targets experienced security breaches. These incidents affected government departments, retail investment firms, online health services, airlines, hotels, and political parties. Experts worry that modern artificial intelligence tools make it much easier for criminals to find security weaknesses and launch dangerous cyber-attacks against critical national infrastructure.",
+    "This summary article is based on a news report published by The Sunday Times, which details the recent wave of digital security incidents across the United Kingdom."
+   ],
+   "vocab": [
+    {
+     "w": "agency",
+     "d": "an organization that provides a particular service",
+     "es": "agencia"
+    },
+    {
+     "w": "breach",
+     "d": "an act of breaking a law, promise, or security system",
+     "es": "violación de seguridad"
+    },
+    {
+     "w": "suspend",
+     "d": "to officially stop something for a period of time",
+     "es": "suspender"
+    },
+    {
+     "w": "contain",
+     "d": "to keep something harmful under control or within limits",
+     "es": "contener"
+    },
+    {
+     "w": "fusion",
+     "d": "the process of joining two things together to create energy",
+     "es": "fusión"
+    },
+    {
+     "w": "investment",
+     "d": "the action or process of investing money for profit",
+     "es": "inversión"
+    },
+    {
+     "w": "flaws",
+     "d": "faults or weaknesses in something",
+     "es": "fallos"
+    },
+    {
+     "w": "infrastructure",
+     "d": "the basic systems and services that a country needs to function",
+     "es": "infraestructura"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did the UK Atomic Energy Authority do after discovering the breach?",
+     "o": [
+      "It closed all physical nuclear reactors permanently.",
+      "It suspended a range of its operations temporarily.",
+      "It handed control over to a private company."
+     ],
+     "a": 1,
+     "why": "The text states that the breach forced the agency to suspend a range of its operations."
+    },
+    {
+     "q": "What is nuclear fusion?",
+     "o": [
+      "A process that combines atomic nuclei to produce clean energy.",
+      "A method of storing nuclear waste safely.",
+      "A technique used by hackers to break into computers."
+     ],
+     "a": 0,
+     "why": "The text explains that nuclear fusion combines two light atomic nuclei to form a heavier one, releasing clean energy."
+    },
+    {
+     "q": "Which sector was NOT mentioned as being affected by recent attacks?",
+     "o": [
+      "Airlines",
+      "Space exploration agencies",
+      "Hotels"
+     ],
+     "a": 1,
+     "why": "Airlines and hotels are mentioned, but space exploration agencies are not."
+    },
+    {
+     "q": "What do experts worry artificial intelligence will enable malicious actors to do?",
+     "o": [
+      "Create unlimited clean energy sources.",
+      "Easily identify flaws in systems and carry out attacks.",
+      "Manage government pension systems better."
+     ],
+     "a": 1,
+     "why": "The article mentions growing concern that AI will enable attackers to more easily identify system flaws."
+    },
+    {
+     "q": "Which newspaper published the investigation mentioned in the source?",
+     "o": [
+      "The Guardian",
+      "The Sunday Times",
+      "The Daily Telegraph"
+     ],
+     "a": 1,
+     "why": "The text notes that staff were unable to access services according to an investigation by the Sunday Times."
+    },
+    {
+     "q": "In the phrase \"forced the agency to suspend a range of its operations,\" what is the grammatical function of the structure \"to suspend\"?",
+     "o": [
+      "A gerund acting as the subject of the sentence",
+      "An infinitive of purpose following the verb and its object",
+      "A relative clause modifying the noun agency",
+      "A conditional clause expressing a hypothetical result"
+     ],
+     "a": 1,
+     "why": "Verbs like 'force' take an object followed by an infinitive with 'to' (to suspend) to describe the action compelled.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence \"Technicians are currently working hard to restore normal computer services safely,\" what type of word is \"safely\" and what is its role?",
+     "o": [
+      "An adjective describing the noun services",
+      "A prepositional phrase indicating location",
+      "An adverb describing how the action is performed",
+      "A conjunction connecting two independent clauses"
+     ],
+     "a": 2,
+     "why": "The suffix '-ly' typically turns adjectives into adverbs, and 'safely' modifies the verb phrase by describing the manner of the action.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "united": "unido",
+    "kingdom": "reino",
+    "atomic": "atómicos",
+    "energy": "energía",
+    "authority": "autoridad",
+    "recently": "recientemente",
+    "suffered": "sufrió",
+    "computer": "informática",
+    "security": "seguridad",
+    "digital": "digital",
+    "attack": "ataque",
+    "forced": "obligó",
+    "temporarily": "temporalmente",
+    "stop": "detener",
+    "several": "varias",
+    "normal": "normales",
+    "activities": "actividades",
+    "organization": "organización",
+    "stated": "afirmó",
+    "physical": "físicas",
+    "sites": "sitios",
+    "work": "trabajo",
+    "remain": "permanecen",
+    "completely": "completamente",
+    "safe": "seguros",
+    "experts": "expertos",
+    "already": "ya",
+    "contained": "contenido",
+    "incident": "incidente",
+    "technicians": "técnicos",
+    "currently": "actualmente",
+    "working": "trabajando",
+    "hard": "arduamente",
+    "restore": "restaurar",
+    "services": "servicios",
+    "safely": "con seguridad",
+    "important": "importante",
+    "studies": "estudia",
+    "nuclear": "nuclear",
+    "fusion": "fusión",
+    "advanced": "avanzada",
+    "technology": "tecnología",
+    "create": "crear",
+    "clean": "limpia",
+    "combining": "combinando",
+    "nuclei": "núcleos",
+    "government": "gobierno",
+    "strongly": "fuertemente",
+    "supports": "apoya",
+    "research": "investigación",
+    "promised": "prometido",
+    "large": "grandes",
+    "investments": "inversiones",
+    "build": "construir",
+    "new": "nuevos",
+    "power": "energía",
+    "projects": "proyectos",
+    "however": "sin embargo",
+    "hack": "piratería",
+    "only": "solo",
+    "part": "parte",
+    "larger": "mayor",
+    "wave": "ola",
+    "recent": "recientes",
+    "attacks": "ataques",
+    "affecting": "afectando",
+    "many": "muchas",
+    "different": "diferentes",
+    "british": "británicas",
+    "organizations": "organizaciones",
+    "companies": "empresas",
+    "weeks": "semanas",
+    "other": "otras",
+    "major": "principales",
+    "targets": "objetivos",
+    "experienced": "experimentaron",
+    "breaches": "vulneraciones",
+    "incidents": "incidentes",
+    "affected": "afectaron",
+    "departments": "departamentos",
+    "retail": "minoristas",
+    "investment": "inversión",
+    "firms": "firmas",
+    "online": "en línea",
+    "health": "salud",
+    "airlines": "aerolíneas",
+    "hotels": "hoteles",
+    "political": "políticos",
+    "parties": "partidos",
+    "worry": "temen",
+    "modern": "modernas",
+    "artificial": "artificial",
+    "intelligence": "inteligencia",
+    "tools": "herramientas",
+    "make": "hacen",
+    "much": "mucho",
+    "easier": "más fácil",
+    "criminals": "delincuentes",
+    "find": "encontrar",
+    "weaknesses": "debilidades",
+    "launch": "lanzar",
+    "dangerous": "peligrosos",
+    "critical": "crítica",
+    "national": "nacional",
+    "infrastructure": "infraestructura",
+    "summary": "resumen",
+    "article": "artículo",
+    "based": "basado",
+    "news": "noticias",
+    "report": "informe",
+    "published": "publicado",
+    "sunday": "domingo",
+    "times": "tiempos",
+    "details": "detalla",
+    "across": "a través de"
+   },
+   "sources": [
+    {
+     "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
+     "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
+     "publisher": "The Guardian",
+     "date": "2026-12-12"
+    }
+   ],
+   "audio": "audio/2026-12-20-tech.mp3"
+  },
+  {
+   "id": "2026-12-20-finance",
+   "date": "2026-12-20",
+   "theme": "finance",
+   "group": "Corporate finance",
+   "kind": "paper",
+   "title": "How Green Finance Shapes Business Funding",
+   "paras": [
+    "Green finance is becoming very important in China as the country grows its economy while protecting the environment. Researchers look at policies and past academic studies to understand how ecological money rules change business funding. This topic helps experts see how environmental goals connect with money management in modern companies.",
+    "Green finance affects businesses in many ways, such as getting money, paying for loans, and making financial choices. The study shows that eco-friendly money policies help companies that protect nature by making it easier and cheaper to get funds. When firms invest in green projects, their overall financial structure changes for the better.",
+    "However, these benefits are not equal for every business. State-owned companies and very large firms usually receive more advantages from green policies than smaller businesses. Different industry sectors and company types experience varied results because of company size and ownership rules. The authors also note some study limits, like data problems, and suggest new ideas for future research.",
+    "This article is based on a research paper abstract published by Atlantis Press."
+   ],
+   "vocab": [
+    {
+     "w": "growth",
+     "d": "the process of increasing in size or development",
+     "es": "crecimiento"
+    },
+    {
+     "w": "policy",
+     "d": "a official rule or plan of action",
+     "es": "política"
+    },
+    {
+     "w": "fund",
+     "d": "money ready for use",
+     "es": "fondo"
+    },
+    {
+     "w": "nature",
+     "d": "the physical world and living things",
+     "es": "naturaleza"
+    },
+    {
+     "w": "benefit",
+     "d": "an advantage or helpful result",
+     "es": "beneficio"
+    },
+    {
+     "w": "size",
+     "d": "how large or small something is",
+     "es": "tamaño"
+    },
+    {
+     "w": "limit",
+     "d": "a restriction or boundary",
+     "es": "límite"
+    },
+    {
+     "w": "paper",
+     "d": "a written research study",
+     "es": "artículo"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is green finance connected with in China?",
+     "o": [
+      "Economic growth and environmental protection",
+      "Only foreign trade",
+      "Reducing all company sizes"
+     ],
+     "a": 0,
+     "why": "The text states China grows its economy while protecting the environment."
+    },
+    {
+     "q": "How does green finance help eco-friendly companies?",
+     "o": [
+      "By making loans more expensive",
+      "By lowering financing costs",
+      "By stopping all investments"
+     ],
+     "a": 1,
+     "why": "The text explains that green finance lowers financing costs for environmentally responsible firms."
+    },
+    {
+     "q": "Which companies usually get more advantages from green policies?",
+     "o": [
+      "Small private startups",
+      "State-owned and larger firms",
+      "Foreign companies only"
+     ],
+     "a": 1,
+     "why": "The text states that state-owned and larger firms often benefit more."
+    },
+    {
+     "q": "What limitation of the study is mentioned?",
+     "o": [
+      "Data constraints",
+      "Too many interviews",
+      "High printing costs"
+     ],
+     "a": 0,
+     "why": "The text mentions existing research limitations such as data constraints."
+    },
+    {
+     "q": "Who published the abstract that inspired this article?",
+     "o": [
+      "Oxford University Press",
+      "Springer",
+      "Atlantis Press"
+     ],
+     "a": 2,
+     "why": "The final paragraph names Atlantis Press as the publisher."
+    },
+    {
+     "q": "In the sentence 'Green finance is becoming very important...', what is the function of 'becoming'?",
+     "o": [
+      "Past simple verb",
+      "Present participle in a continuous tense",
+      "An infinitive noun",
+      "A modal verb"
+     ],
+     "a": 1,
+     "t": "grammar",
+     "why": "'is becoming' uses the present continuous tense to show an ongoing change."
+    },
+    {
+     "q": "In the phrase '...companies that protect nature...', what type of clause is 'that protect nature'?",
+     "o": [
+      "Relative clause",
+      "Conditional clause",
+      "Gerund phrase",
+      "Reduced adverbial clause"
+     ],
+     "a": 0,
+     "t": "grammar",
+     "why": "'that protect nature' is a relative clause defining which companies receive help."
+    }
+   ],
+   "gloss": {
+    "green": "verde",
+    "finance": "finanzas",
+    "becoming": "volviéndose",
+    "very": "muy",
+    "important": "importante",
+    "china": "china",
+    "country": "país",
+    "grows": "crece",
+    "economy": "economía",
+    "while": "mientras",
+    "protecting": "protege",
+    "environment": "medio ambiente",
+    "researchers": "investigadores",
+    "look": "miran",
+    "policies": "políticas",
+    "past": "pasado",
+    "academic": "académico",
+    "studies": "estudios",
+    "understand": "entender",
+    "ecological": "ecológico",
+    "money": "dinero",
+    "rules": "reglas",
+    "change": "cambiar",
+    "business": "negocio",
+    "funding": "financiamiento",
+    "topic": "tema",
+    "helps": "ayuda",
+    "experts": "expertos",
+    "see": "ver",
+    "environmental": "ambiental",
+    "goals": "metas",
+    "connect": "conectan",
+    "management": "gestión",
+    "modern": "moderno",
+    "companies": "empresas",
+    "affects": "afecta",
+    "businesses": "negocios",
+    "many": "mucho",
+    "ways": "formas",
+    "such": "tal",
+    "getting": "conseguir",
+    "paying": "pagar",
+    "loans": "préstamos",
+    "making": "hacer",
+    "financial": "financiero",
+    "choices": "elecciones",
+    "study": "estudio",
+    "shows": "muestra",
+    "eco-friendly": "ecológico",
+    "help": "ayudar",
+    "makes": "hace",
+    "easier": "más fácil",
+    "cheaper": "más barato",
+    "funds": "fondos",
+    "firms": "firmas",
+    "invest": "invierten",
+    "projects": "proyectos",
+    "overall": "general",
+    "structure": "estructura",
+    "changes": "cambia",
+    "better": "mejor",
+    "however": "sin embargo",
+    "benefits": "beneficios",
+    "equal": "igual",
+    "every": "cada",
+    "state-owned": "estatal",
+    "large": "grande",
+    "usually": "usualmente",
+    "receive": "reciben",
+    "more": "más",
+    "advantages": "ventajas",
+    "smaller": "más pequeño",
+    "different": "diferente",
+    "industry": "industria",
+    "sectors": "sectores",
+    "experience": "experimentan",
+    "varied": "variado",
+    "results": "resultados",
+    "because": "porque",
+    "size": "tamaño",
+    "ownership": "propiedad",
+    "authors": "autores",
+    "note": "nota",
+    "limits": "límites",
+    "data": "datos",
+    "problems": "problemas",
+    "suggest": "sugieren",
+    "new": "nuevo",
+    "ideas": "ideas",
+    "future": "futuro",
+    "research": "investigación",
+    "article": "artículo",
+    "based": "basado",
+    "paper": "artículo",
+    "abstract": "resumen",
+    "published": "publicado",
+    "by": "por",
+    "atlantis": "atlantis",
+    "press": "press"
+   },
+   "sources": [
+    {
+     "title": "The Impact of Green Finance's on Corporate Finance",
+     "url": "https://doi.org/10.54097/k3hc4591",
+     "publisher": "Highlights in Business Economics and Management",
+     "date": "2025-07-22"
+    }
+   ],
+   "audio": "audio/2026-12-20-finance.mp3"
+  },
   {
    "id": "2026-12-19-energy",
    "date": "2026-12-19",
@@ -9810,765 +10573,6 @@
     }
    ],
    "audio": "audio/2026-12-07-logistics.mp3"
-  },
-  {
-   "id": "2026-12-06-tech",
-   "date": "2026-12-06",
-   "theme": "tech",
-   "group": "Technology trends",
-   "kind": "news",
-   "title": "Hackers Reportedly Breach US Air Force Cloud Platform",
-   "paras": [
-    "Recent reports indicate that unauthorized users have gained access to the primary digital data network of the United States air force. This major computer system, known as a cloud computing platform where information is stored online, contains important details about military personnel, equipment movement, and supply operations.",
-    "Experts discovered this digital break-in recently while performing routine software updates on the network. Although investigators cannot yet confirm who carried out the attack or how much information was compromised, sources warn that the affected system manages critical military functions and worldwide weapons tracking.",
-    "This cybersecurity incident follows several similar electronic attacks targeting other major government agencies and intelligence departments in the country. While military officials refuse to discuss specific network vulnerabilities publicly, they maintain that protective measures are constantly reviewed to keep vital defense information safe from outside threats.",
-    "This reading practice article is based on a recent news report published by Reuters."
-   ],
-   "vocab": [
-    {
-     "w": "unauthorized",
-     "d": "done without official permission",
-     "es": "no autorizado"
-    },
-    {
-     "w": "primary",
-     "d": "main or most important",
-     "es": "principal"
-    },
-    {
-     "w": "network",
-     "d": "a connected system of computers",
-     "es": "red"
-    },
-    {
-     "w": "routine",
-     "d": "done on a regular basis",
-     "es": "rutinario"
-    },
-    {
-     "w": "compromised",
-     "d": "exposed to danger or risk",
-     "es": "comprometido"
-    },
-    {
-     "w": "incident",
-     "d": "an event or occurrence",
-     "es": "incidente"
-    },
-    {
-     "w": "agencies",
-     "d": "government organizations",
-     "es": "agencias"
-    },
-    {
-     "w": "vulnerabilities",
-     "d": "weaknesses that can be attacked",
-     "es": "vulnerabilidades"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What system of the US air force was recently accessed by hackers?",
-     "o": [
-      "The primary digital data network",
-      "A private email service",
-      "An old training computer"
-     ],
-     "a": 0,
-     "why": "The text states that unauthorized users gained access to the primary digital data network of the air force."
-    },
-    {
-     "q": "When was the digital break-in discovered?",
-     "o": [
-      "During a routine software update",
-      "After a public announcement",
-      "During a financial audit"
-     ],
-     "a": 0,
-     "why": "Experts discovered the break-in recently while performing routine software updates on the network."
-    },
-    {
-     "q": "What can investigators confirm about the attack so far?",
-     "o": [
-      "The exact identity of the hackers",
-      "Who carried out the attack and the exact amount of stolen data",
-      "They cannot yet confirm who carried out the attack"
-     ],
-     "a": 2,
-     "why": "The article mentions that investigators cannot yet confirm who carried out the attack or how much information was compromised."
-    },
-    {
-     "q": "What else does the affected system manage besides personnel data?",
-     "o": [
-      "Commercial flight schedules",
-      "Worldwide weapons tracking",
-      "Weather forecasting"
-     ],
-     "a": 1,
-     "why": "Sources warn that the affected system manages critical military functions and worldwide weapons tracking."
-    },
-    {
-     "q": "How do military officials respond to questions about network vulnerabilities?",
-     "o": [
-      "They refuse to discuss specific vulnerabilities publicly",
-      "They give detailed explanations on television",
-      "They share all security files online"
-     ],
-     "a": 0,
-     "why": "The text notes that military officials refuse to discuss specific network vulnerabilities publicly."
-    },
-    {
-     "q": "In the sentence 'Experts discovered this digital break-in recently while performing routine software updates', what is the grammatical function of 'while performing'?",
-     "o": [
-      "A reduced adverbial time clause",
-      "A passive voice verb phrase",
-      "A modal verb construction",
-      "A direct object noun phrase"
-     ],
-     "a": 0,
-     "why": "The phrase 'while performing' is a reduced dependent clause indicating the time when an action occurred.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the sentence 'Although investigators cannot yet confirm who carried out the attack...', what does the modal verb 'cannot' express?",
-     "o": [
-      "Past permission",
-      "Future intention",
-      "Present inability",
-      "Conditional possibility"
-     ],
-     "a": 2,
-     "why": "The modal verb 'cannot' expresses the present inability of the investigators to confirm certain details.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "recent": "reciente",
-    "reports": "informes",
-    "indicate": "indican",
-    "that": "que",
-    "unauthorized": "no autorizado",
-    "users": "usuarios",
-    "have": "han",
-    "gained": "obtenido",
-    "access": "acceso",
-    "primary": "principal",
-    "digital": "digital",
-    "data": "datos",
-    "network": "red",
-    "united": "unidos",
-    "states": "estados",
-    "air": "aire",
-    "force": "fuerza",
-    "major": "importante",
-    "computer": "computadora",
-    "system": "sistema",
-    "known": "conocido",
-    "as": "como",
-    "cloud": "nube",
-    "computing": "informática",
-    "platform": "plataforma",
-    "where": "donde",
-    "information": "información",
-    "stored": "almacenada",
-    "online": "en línea",
-    "contains": "contiene",
-    "important": "importante",
-    "details": "detalles",
-    "about": "sobre",
-    "military": "militar",
-    "personnel": "personal",
-    "equipment": "equipo",
-    "movement": "movimiento",
-    "supply": "suministro",
-    "operations": "operaciones",
-    "experts": "expertos",
-    "discovered": "descubrieron",
-    "this": "este",
-    "break-in": "intrusión",
-    "recently": "recientemente",
-    "while": "mientras",
-    "performing": "realizando",
-    "routine": "rutinario",
-    "software": "programa",
-    "updates": "actualizaciones",
-    "although": "aunque",
-    "investigators": "investigadores",
-    "cannot": "no pueden",
-    "yet": "todavía",
-    "confirm": "confirmar",
-    "who": "quién",
-    "carried": "llevó a cabo",
-    "out": "a cabo",
-    "attack": "ataque",
-    "how": "cuánto",
-    "much": "mucho",
-    "compromised": "comprometido",
-    "sources": "fuentes",
-    "warn": "advierten",
-    "affected": "afectado",
-    "manages": "gestiona",
-    "critical": "crítico",
-    "functions": "funciones",
-    "worldwide": "mundial",
-    "weapons": "armas",
-    "tracking": "rastreo",
-    "cybersecurity": "ciberseguridad",
-    "incident": "incidente",
-    "follows": "sigue",
-    "several": "varios",
-    "similar": "similares",
-    "electronic": "electrónico",
-    "attacks": "ataques",
-    "targeting": "dirigidos a",
-    "other": "otros",
-    "government": "gobierno",
-    "agencies": "agencias",
-    "intelligence": "inteligencia",
-    "departments": "departamentos",
-    "country": "país",
-    "officials": "funcionarios",
-    "refuse": "se niegan",
-    "discuss": "discutir",
-    "specific": "específico",
-    "vulnerabilities": "vulnerabilidades",
-    "publicly": "públicamente",
-    "maintain": "afirman",
-    "protective": "protectores",
-    "measures": "medidas",
-    "constantly": "constantemente",
-    "reviewed": "revisados",
-    "keep": "mantener",
-    "vital": "vital",
-    "defense": "defensa",
-    "safe": "seguro",
-    "from": "de",
-    "outside": "externas",
-    "threats": "amenazas",
-    "reading": "lectura",
-    "practice": "práctica",
-    "article": "artículo",
-    "based": "basado",
-    "published": "publicado",
-    "by": "por",
-    "reuters": "reuters"
-   },
-   "sources": [
-    {
-     "title": "Hackers reportedly breach US air force’s flagship cloud computing platform",
-     "url": "https://www.theguardian.com/technology/2026/nov/27/hackers-breach-us-air-force-cloud-computing",
-     "publisher": "The Guardian",
-     "date": "2026-11-27"
-    }
-   ],
-   "audio": "audio/2026-12-06-tech.mp3"
-  },
-  {
-   "id": "2026-12-06-energy",
-   "date": "2026-12-06",
-   "theme": "energy",
-   "group": "Energy markets and renewables",
-   "kind": "news",
-   "title": "British Manufacturers Demand Major Electricity Price Reforms",
-   "paras": [
-    "British manufacturers are asking the government for a major change in electricity pricing. They believe this action will lower inflation, boost economic growth, and decrease expenses for factories. A group called Make UK says that shifting certain policy charges, which pay for the electricity network, from consumer bills to general taxes would significantly reduce costs for both families and businesses.",
-    "Specialists suggest this proposal would create several economic benefits. Lower energy prices could decrease overall inflation, which would help the government save money on national debt and allow the central bank to maintain lower interest rates. Furthermore, companies could use their financial savings to invest more effectively, helping the country's economic output grow over the coming decades.",
-    "Right now, industrial electricity prices in the United Kingdom are the most expensive among the major G7 economies. Electricity is much more expensive than gas in Britain, which discourages companies from adopting cleaner electric technologies. Unlike rival nations, the UK currently adds billions of pounds in extra fees to energy bills in order to pay for grid improvements and support new renewable energy sources.",
-    "Industry leaders warn that the country cannot rebuild its industrial sector without cheaper energy. This summary of the situation is based on a news article published by the Financial Times."
-   ],
-   "vocab": [
-    {
-     "w": "manufacturers",
-     "d": "companies that make goods on a large scale",
-     "es": "fabricantes"
-    },
-    {
-     "w": "reform",
-     "d": "an improvement or change to a system",
-     "es": "reforma"
-    },
-    {
-     "w": "inflation",
-     "d": "a general increase in prices over time",
-     "es": "inflación"
-    },
-    {
-     "w": "household",
-     "d": "all the people living in one house",
-     "es": "hogar"
-    },
-    {
-     "w": "consultancy",
-     "d": "a company that gives expert professional advice",
-     "es": "consultora"
-    },
-    {
-     "w": "interest",
-     "d": "the cost of borrowing money",
-     "es": "interés"
-    },
-    {
-     "w": "fossil",
-     "d": "fuels formed from natural organic materials",
-     "es": "fósil"
-    },
-    {
-     "w": "renewable",
-     "d": "energy from a source that does not run out",
-     "es": "renovable"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What do British manufacturers want the government to change?",
-     "o": [
-      "Electricity pricing",
-      "Import taxes",
-      "Minimum wages"
-     ],
-     "a": 0,
-     "why": "The text states that manufacturers are asking for a major reform of electricity prices."
-    },
-    {
-     "q": "Where should the policy costs be moved according to the proposal?",
-     "o": [
-      "To general taxation",
-      "To foreign investors",
-      "To local councils"
-     ],
-     "a": 0,
-     "why": "The proposal suggests moving policy costs off bills and onto general taxation."
-    },
-    {
-     "q": "How do UK industrial electricity prices compare internationally?",
-     "o": [
-      "They are the cheapest in Europe",
-      "They are the highest among G7 economies",
-      "They are average compared to other nations"
-     ],
-     "a": 1,
-     "why": "The article mentions that UK industrial electricity prices are the highest among G7 economies."
-    },
-    {
-     "q": "Why do high electricity prices harm factories?",
-     "o": [
-      "They stop companies from using cleaner electric technology",
-      "They force factories to close completely",
-      "They prevent workers from traveling"
-     ],
-     "a": 0,
-     "why": "High costs make it harder for firms to justify investments in efficient electric technology."
-    },
-    {
-     "q": "What additional fees are currently added to UK energy bills?",
-     "o": [
-      "Costs for grid upgrades and renewable energy",
-      "Taxes for military defense",
-      "Fees for public transport"
-     ],
-     "a": 0,
-     "why": "Extra costs are added to fund upgrades to the electricity grid and guarantee prices for renewable energy."
-    },
-    {
-     "q": "Which sentence structure is used in the phrase 'are asking the government for a major change'?",
-     "o": [
-      "Present continuous tense",
-      "Past perfect tense",
-      "First conditional",
-      "Passive voice"
-     ],
-     "a": 0,
-     "why": "The structure uses 'are' plus an '-ing' verb to describe an ongoing action in the present.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the sentence 'Lower energy prices could decrease overall inflation', what is the grammatical function of 'could'?",
-     "o": [
-      "A modal verb expressing possibility",
-      "A main verb showing past action",
-      "An adjective describing a noun",
-      "A relative pronoun"
-     ],
-     "a": 0,
-     "why": "'Could' is a modal verb used here to express a possible future result or ability.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "british": "británicos",
-    "manufacturers": "fabricantes",
-    "asking": "pidiendo",
-    "government": "gobierno",
-    "major": "principales",
-    "change": "cambio",
-    "electricity": "electricidad",
-    "pricing": "tarifas",
-    "believe": "creen",
-    "action": "acción",
-    "lower": "reducir",
-    "inflation": "inflación",
-    "boost": "impulsar",
-    "economic": "económico",
-    "growth": "crecimiento",
-    "decrease": "disminuir",
-    "expenses": "gastos",
-    "factories": "fábricas",
-    "group": "grupo",
-    "called": "llamado",
-    "shifting": "transferir",
-    "certain": "ciertos",
-    "policy": "política",
-    "charges": "cargos",
-    "pay": "pagar",
-    "network": "red",
-    "consumer": "consumidor",
-    "bills": "facturas",
-    "general": "general",
-    "taxes": "impuestos",
-    "significantly": "significativamente",
-    "reduce": "reducir",
-    "costs": "costos",
-    "families": "familias",
-    "businesses": "empresas",
-    "specialists": "especialistas",
-    "suggest": "sugieren",
-    "proposal": "propuesta",
-    "create": "crear",
-    "several": "varios",
-    "benefits": "beneficios",
-    "prices": "precios",
-    "overall": "general",
-    "help": "ayudar",
-    "save": "ahorrar",
-    "money": "dinero",
-    "national": "nacional",
-    "debt": "deuda",
-    "allow": "permitir",
-    "central": "central",
-    "bank": "banco",
-    "maintain": "mantener",
-    "interest": "interés",
-    "rates": "tasas",
-    "furthermore": "además",
-    "companies": "empresas",
-    "use": "usar",
-    "financial": "financial",
-    "savings": "ahorros",
-    "invest": "invertir",
-    "effectively": "eficazmente",
-    "helping": "ayudando",
-    "country's": "del país",
-    "output": "producción",
-    "grow": "crecer",
-    "coming": "próximas",
-    "decades": "décadas",
-    "right": "ahora",
-    "now": "mismo",
-    "industrial": "industrial",
-    "united": "unido",
-    "kingdom": "reino",
-    "expensive": "caros",
-    "among": "entre",
-    "g7": "g7",
-    "economies": "economías",
-    "much": "mucho",
-    "gas": "gas",
-    "britain": "gran bretaña",
-    "discourages": "desalienta",
-    "adopting": "adoptar",
-    "cleaner": "más limpias",
-    "electric": "eléctricas",
-    "technologies": "tecnologías",
-    "unlike": "a diferencia de",
-    "rival": "rivales",
-    "nations": "naciones",
-    "currently": "actualmente",
-    "adds": "añade",
-    "billions": "miles de millones",
-    "pounds": "libras",
-    "extra": "adicionales",
-    "fees": "tarifas",
-    "energy": "energía",
-    "order": "orden",
-    "grid": "red",
-    "improvements": "mejoras",
-    "support": "apoyar",
-    "renewable": "renovables",
-    "sources": "fuentes",
-    "industry": "industria",
-    "leaders": "líderes",
-    "warn": "advierten",
-    "rebuild": "reconstruir",
-    "sector": "sector",
-    "cheaper": "más barata",
-    "summary": "resumen",
-    "situation": "situación",
-    "based": "basado",
-    "news": "noticia",
-    "article": "artículo",
-    "published": "publicado",
-    "times": "times"
-   },
-   "sources": [
-    {
-     "title": "‘Big bang’ reform of UK electricity prices needed to revive industry, firms say",
-     "url": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
-     "publisher": "The Guardian",
-     "date": "2026-11-29"
-    }
-   ],
-   "audio": "audio/2026-12-06-energy.mp3"
-  },
-  {
-   "id": "2026-12-06-soft",
-   "date": "2026-12-06",
-   "theme": "soft",
-   "group": "Interpersonal skills",
-   "kind": "paper",
-   "title": "MBA Students Assess Their Workplace Readiness and Skills",
-   "paras": [
-    "This research explores how business students judge their own readiness for professional careers. Researchers surveyed two hundred seventy-five final year master students in India. The study examines how well learners understand what employers want. It also measures how practical abilities shape their confidence about starting new jobs.",
-    "Statistical analysis shows that participants feel very positive about their academic preparation. They believe they communicate well, adapt easily to changes, and work effectively in groups. However, the study finds notable weaknesses in practical experience, particularly regarding formal internships. Hands-on learning remains an area that needs more attention.",
-    "The results confirm a strong and positive connection between practical abilities and career confidence. When students possess these necessary talents, they feel much better prepared for the professional world. These discoveries highlight the need for universities to update their teaching methods. Schools must match their programs with current market demands to help graduates succeed.",
-    "This informative article is based on a research paper abstract published by Workplace Readiness Among MBA Students: The Role of Employability Skills in Shaping Self-Assessment."
-   ],
-   "vocab": [
-    {
-     "w": "readiness",
-     "d": "being prepared for something",
-     "es": "preparacion"
-    },
-    {
-     "w": "surveyed",
-     "d": "asked questions to a group of people",
-     "es": "encuestado"
-    },
-    {
-     "w": "adapt",
-     "d": "change to fit new conditions",
-     "es": "adaptarse"
-    },
-    {
-     "w": "weaknesses",
-     "d": "parts of something that are not strong",
-     "es": "debilidades"
-    },
-    {
-     "w": "internships",
-     "d": "temporary jobs for gaining work experience",
-     "es": "pasantias"
-    },
-    {
-     "w": "connection",
-     "d": "a link between two things",
-     "es": "conexion"
-    },
-    {
-     "w": "confidence",
-     "d": "belief in one's abilities",
-     "es": "confianza"
-    },
-    {
-     "w": "demands",
-     "d": "requirements or needs",
-     "es": "exigencias"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "How many students participated in the research?",
-     "o": [
-      "Two hundred seventy-five",
-      "Two hundred fifty",
-      "Three hundred"
-     ],
-     "a": 0,
-     "why": "The text states that researchers surveyed 275 final year master students."
-    },
-    {
-     "q": "What is one area where students showed weaknesses?",
-     "o": [
-      "Communication",
-      "Internships",
-      "Group work"
-     ],
-     "a": 1,
-     "why": "The article mentions notable weaknesses in practical experience, particularly regarding formal internships."
-    },
-    {
-     "q": "What connection did the statistical analysis confirm?",
-     "o": [
-      "Between age and career success",
-      "Between practical abilities and career confidence",
-      "Between writing skills and test scores"
-     ],
-     "a": 1,
-     "why": "The results confirm a strong and positive connection between practical abilities and career confidence."
-    },
-    {
-     "q": "What should universities do according to the findings?",
-     "o": [
-      "Reduce the number of classes",
-      "Update their teaching methods",
-      "Focus only on theory"
-     ],
-     "a": 1,
-     "why": "The discoveries highlight the need for universities to update their teaching methods to match market demands."
-    },
-    {
-     "q": "Where did the study take place?",
-     "o": [
-      "India",
-      "The United States",
-      "Great Britain"
-     ],
-     "a": 0,
-     "why": "The text notes that the study surveyed students in India."
-    },
-    {
-     "q": "In the sentence 'This research explores how business students judge their own readiness', what is the grammatical function of the clause 'how business students judge their own readiness'?",
-     "o": [
-      "Indirect question functioning as a direct object",
-      "Relative clause modifying research",
-      "Adverbial clause of time",
-      "Conditional clause"
-     ],
-     "a": 0,
-     "why": "The clause acts as a noun clause functioning as the direct object of the verb explores.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the phrase 'When students possess these necessary talents, they feel much better prepared', what type of clause is 'When students possess these necessary talents'?",
-     "o": [
-      "Adverbial clause of time/condition",
-      "Relative clause",
-      "Noun clause",
-      "Independent clause"
-     ],
-     "a": 0,
-     "why": "It is a dependent adverbial clause introduced by the subordinating conjunction when.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "research": "investigacion",
-    "explores": "explora",
-    "business": "negocios",
-    "students": "estudiantes",
-    "judge": "juzgan",
-    "own": "propio",
-    "readiness": "preparacion",
-    "professional": "profesional",
-    "careers": "carreras",
-    "surveyed": "encuestaron",
-    "two": "dos",
-    "hundred": "cientos",
-    "seventy": "setenta",
-    "five": "cinco",
-    "final": "ultimo",
-    "year": "ano",
-    "master": "maestria",
-    "india": "india",
-    "study": "estudio",
-    "examines": "examina",
-    "well": "bien",
-    "learners": "aprendices",
-    "understand": "entienden",
-    "employers": "empleadores",
-    "want": "quieren",
-    "also": "tambien",
-    "measures": "mide",
-    "practical": "practicas",
-    "abilities": "habilidades",
-    "shape": "forman",
-    "confidence": "confianza",
-    "starting": "comenzar",
-    "new": "nuevos",
-    "jobs": "trabajos",
-    "statistical": "estadistico",
-    "analysis": "analisis",
-    "shows": "muestra",
-    "participants": "participantes",
-    "feel": "sienten",
-    "very": "muy",
-    "positive": "positivos",
-    "academic": "academica",
-    "preparation": "preparacion",
-    "believe": "creen",
-    "communicate": "comunican",
-    "easily": "facilmente",
-    "changes": "cambios",
-    "work": "trabajan",
-    "effectively": "efectivamente",
-    "groups": "grupos",
-    "however": "sin embargo",
-    "finds": "encuentra",
-    "notable": "notables",
-    "weaknesses": "debilidades",
-    "experience": "experiencia",
-    "particularly": "particularmente",
-    "regarding": "respecto",
-    "formal": "formales",
-    "internships": "pasantias",
-    "hands": "practico",
-    "learning": "aprendizaje",
-    "remains": "permanece",
-    "area": "area",
-    "needs": "necesita",
-    "more": "mas",
-    "attention": "atencion",
-    "results": "resultados",
-    "confirm": "confirman",
-    "strong": "fuerte",
-    "connection": "conexion",
-    "between": "entre",
-    "career": "profesional",
-    "possess": "poseen",
-    "necessary": "necesarios",
-    "talents": "talentos",
-    "much": "mucho",
-    "better": "mejor",
-    "prepared": "preparados",
-    "world": "mundo",
-    "discoveries": "descubrimientos",
-    "highlight": "destacan",
-    "need": "necesidad",
-    "universities": "universidades",
-    "update": "actualizar",
-    "teaching": "ensenanza",
-    "methods": "metodos",
-    "schools": "escuelas",
-    "must": "deben",
-    "match": "coincidir",
-    "programs": "programas",
-    "current": "actuales",
-    "market": "mercado",
-    "demands": "exigencias",
-    "help": "ayudar",
-    "graduates": "graduados",
-    "succeed": "tener exito",
-    "informative": "informativo",
-    "article": "articulo",
-    "based": "basado",
-    "paper": "documento",
-    "abstract": "resumen",
-    "published": "publicado",
-    "workplace": "lugar de trabajo",
-    "role": "papel",
-    "employability": "empleabilidad",
-    "shaping": "formacion",
-    "self": "auto",
-    "assessment": "evaluacion"
-   },
-   "sources": [
-    {
-     "title": "Workplace Readiness Among MBA Students: The Role of Employability Skills in Shaping Self-Assessment",
-     "url": "https://doi.org/10.9790/487x-2708064868",
-     "publisher": "IOSR Journal of Business and Management",
-     "date": "2025-08-01"
-    }
-   ],
-   "audio": "audio/2026-12-06-soft.mp3"
   }
  ]
 }

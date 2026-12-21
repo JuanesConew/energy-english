@@ -1,6 +1,597 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "articles": [
+  {
+   "id": "2026-12-21-logistics",
+   "date": "2026-12-21",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "news",
+   "title": "Poll shows mixed views on new US Congress",
+   "paras": [
+    "A recent survey shows that citizens across the United States share deep concerns about high living costs and official corruption. Many people feel that past government actions have damaged their personal finances. Despite differing political backgrounds, most survey participants agree that lawmakers must focus urgently on key economic problems, including healthcare access and affordable housing. However, voters remain divided on whether their daily lives will actually improve.",
+    "Following the recent midterm elections, Democrats have taken control of Congress. Voters expect them to tackle financial hardships, but achieving these goals will be difficult. Democrats lack the strong majority needed to pass laws without support from opponents. Furthermore, disagreements within the party and the need to negotiate with the opposing side create major obstacles for their agenda.",
+    "Beyond internal political divides, lawmakers face tough battles over foreign conflicts, energy expenses, and taxes. While many citizens doubt that elected officials truly care about ordinary people, leaders prepare for future political battles. This report is based on a news article published by the Guardian.",
+    "This text provides a clear summary of public opinion regarding the incoming political leadership. Readers can examine how citizens view their financial futures and government policies."
+   ],
+   "vocab": [
+    {
+     "w": "survey",
+     "d": "a set of questions asked to many people to gather opinions",
+     "es": "encuesta"
+    },
+    {
+     "w": "citizens",
+     "d": "members of a country",
+     "es": "ciudadanos"
+    },
+    {
+     "w": "finances",
+     "d": "the money available to a person or organization",
+     "es": "finanzas"
+    },
+    {
+     "w": "lawmakers",
+     "d": "politicians who create laws",
+     "es": "legisladores"
+    },
+    {
+     "w": "majority",
+     "d": "more than half of a group",
+     "es": "mayoría"
+    },
+    {
+     "w": "obstacles",
+     "d": "things that make it hard to achieve something",
+     "es": "obstáculos"
+    },
+    {
+     "w": "officials",
+     "d": "people holding public office",
+     "es": "funcionarios"
+    },
+    {
+     "w": "opinion",
+     "d": "what someone thinks about a topic",
+     "es": "opinión"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main concern shared by most survey participants?",
+     "o": [
+      "Foreign travel",
+      "Living costs and official corruption",
+      "Sports events"
+     ],
+     "a": 1,
+     "why": "The text states that citizens share deep concerns about high living costs and official corruption."
+    },
+    {
+     "q": "Which party has taken control of Congress after the recent elections?",
+     "o": [
+      "Democrats",
+      "Republicans",
+      "Independents"
+     ],
+     "a": 0,
+     "why": "The article mentions that Democrats have taken control of Congress."
+    },
+    {
+     "q": "Why is achieving legislative goals difficult for Democrats?",
+     "o": [
+      "They live abroad",
+      "They lack a strong majority to pass laws without support",
+      "They do not want to work"
+     ],
+     "a": 1,
+     "why": "The text notes they lack the strong majority needed to pass laws without support from opponents."
+    },
+    {
+     "q": "How do voters feel about whether their daily lives will improve?",
+     "o": [
+      "They are completely certain",
+      "They remain divided",
+      "They do not care"
+     ],
+     "a": 1,
+     "why": "The text states that voters remain divided on whether their daily lives will actually improve."
+    },
+    {
+     "q": "Which news publisher is named as the source of the original article?",
+     "o": [
+      "The Guardian",
+      "The New York Times",
+      "BBC News"
+     ],
+     "a": 0,
+     "why": "The article states that the report is based on a news article published by the Guardian."
+    },
+    {
+     "q": "What is the grammatical function of the phrase \"that citizens share\" in the sentence: 'A recent survey shows that citizens share deep concerns'?",
+     "o": [
+      "Adverbial clause of time",
+      "Noun clause functioning as the direct object",
+      "Relative clause modifying survey",
+      "Conditional clause"
+     ],
+     "a": 1,
+     "why": "The clause 'that citizens share deep concerns' acts as a noun clause functioning as the direct object of the verb 'shows'.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence 'Democrats lack the strong majority needed to pass laws', what structure is the phrase 'needed to pass laws'?",
+     "o": [
+      "A reduced relative clause acting as an adjective",
+      "A prepositional phrase",
+      "A gerund phrase",
+      "An independent clause"
+     ],
+     "a": 0,
+     "why": "The past participle phrase 'needed to pass laws' is a reduced relative clause (which are needed) modifying 'majority'.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "recent": "reciente",
+    "survey": "encuesta",
+    "shows": "muestra",
+    "that": "que",
+    "citizens": "ciudadanos",
+    "across": "de",
+    "united": "unidos",
+    "states": "estados",
+    "share": "comparten",
+    "deep": "profundas",
+    "concerns": "preocupaciones",
+    "about": "sobre",
+    "high": "altos",
+    "living": "vida",
+    "costs": "costos",
+    "and": "y",
+    "official": "oficial",
+    "corruption": "corrupción",
+    "many": "muchas",
+    "people": "personas",
+    "feel": "sienten",
+    "past": "pasadas",
+    "government": "gobierno",
+    "actions": "acciones",
+    "have": "han",
+    "damaged": "dañado",
+    "their": "sus",
+    "personal": "personales",
+    "finances": "finanzas",
+    "despite": "a pesar de",
+    "differing": "diferentes",
+    "political": "políticos",
+    "backgrounds": "antecedentes",
+    "most": "la mayoría",
+    "participants": "participantes",
+    "agree": "coinciden",
+    "lawmakers": "legisladores",
+    "must": "deben",
+    "focus": "enfocarse",
+    "urgently": "urgentemente",
+    "on": "en",
+    "key": "clave",
+    "economic": "económicos",
+    "problems": "problemas",
+    "including": "incluyendo",
+    "healthcare": "salud",
+    "access": "acceso",
+    "affordable": "asequible",
+    "housing": "vivienda",
+    "however": "sin embargo",
+    "voters": "votantes",
+    "remain": "siguen",
+    "divided": "divididos",
+    "whether": "si",
+    "daily": "diarias",
+    "lives": "vidas",
+    "will": "van a",
+    "actually": "realmente",
+    "improve": "mejorar",
+    "following": "tras",
+    "elections": "elecciones",
+    "democrats": "demócratas",
+    "taken": "tomado",
+    "control": "control",
+    "expect": "esperan",
+    "them": "ellos",
+    "tackle": "abordar",
+    "financial": "financieras",
+    "hardships": "dificultades",
+    "achieving": "lograr",
+    "these": "estas",
+    "goals": "metas",
+    "be": "ser",
+    "difficult": "difícil",
+    "lack": "carecen",
+    "strong": "fuerte",
+    "majority": "mayoría",
+    "needed": "necesaria",
+    "pass": "aprobar",
+    "laws": "leyes",
+    "without": "sin",
+    "support": "apoyo",
+    "from": "de",
+    "opponents": "opositores",
+    "furthermore": "además",
+    "disagreements": "desacuerdos",
+    "within": "dentro",
+    "party": "partido",
+    "oposing": "opuesto",
+    "side": "lado",
+    "create": "crean",
+    "major": "mayores",
+    "obstacles": "obstáculos",
+    "agenda": "agenda",
+    "beyond": "más allá de",
+    "internal": "internas",
+    "face": "enfrentan",
+    "tough": "duras",
+    "battles": "batallas",
+    "foreign": "extranjeros",
+    "conflicts": "conflictos",
+    "energy": "energía",
+    "expenses": "gastos",
+    "taxes": "impuestos",
+    "while": "mientras",
+    "doubt": "dudan",
+    "truly": "verdaderamente",
+    "care": "importan",
+    "ordinary": "ordinarias",
+    "leaders": "líderes",
+    "prepare": "se preparan",
+    "future": "futuras",
+    "report": "informe",
+    "based": "basado",
+    "article": "artículo",
+    "published": "publicado",
+    "guardian": "guardian",
+    "text": "texto",
+    "provides": "proporciona",
+    "clear": "claro",
+    "summary": "resumen",
+    "public": "pública",
+    "opinion": "opinión",
+    "regarding": "respecto a",
+    "incoming": "entrante",
+    "leadership": "liderazgo",
+    "readers": "lectores",
+    "can": "pueden",
+    "examine": "examinar",
+    "how": "cómo",
+    "view": "ven",
+    "futures": "futuros",
+    "policies": "políticas"
+   },
+   "sources": [
+    {
+     "title": "Americans split on whether their quality of life will improve under new Congress, poll finds",
+     "url": "https://www.theguardian.com/business/2026/dec/08/americans-congress-poll-quality-of-life",
+     "publisher": "The Guardian",
+     "date": "2026-12-08"
+    }
+   ],
+   "audio": "audio/2026-12-21-logistics.mp3"
+  },
+  {
+   "id": "2026-12-21-finance",
+   "date": "2026-12-21",
+   "theme": "finance",
+   "group": "Corporate finance",
+   "kind": "news",
+   "title": "UK Job Market Faces Stagnant Wages and Rising Unemployment",
+   "paras": [
+    "Recent official data from the Office for National Statistics shows that salary increases in the United Kingdom have stopped growing after considering inflation. This means that total earnings growth dropped to zero, leaving citizens with less purchasing power as living costs continue to climb. Furthermore, the unemployment rate increased slightly to 4.7 percent, while the number of available job openings decreased compared to the previous year. Experts note that these trends point toward a difficult winter period for local consumers, especially with higher energy bills approaching in January.",
+    "At the same time, the Bank of England is anticipated to raise interest rates to control high inflation levels caused by international conflicts. Analysts explain that inflation has completely eliminated a full year of salary gains for many employees. Although employment numbers remained largely stable at thirty million payrolled workers, the overall labor market is entering the new year in a weaker condition. Families across Great Britain are preparing for steeper expenses while experts monitor potential economic risks.",
+    "Despite these gloomy indicators, some economists believe that rapid price increases might not trigger dangerous wage spirals because oil prices have decreased recently. Government officials also highlighted that current joblessness remains lower than historical averages and announced future plans to support young workers. Meanwhile, opposition politicians criticized government policies and taxes for harming business growth and increasing job losses.",
+    "This summary article is based on news reporting published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "inflation",
+     "d": "a general increase in prices over time",
+     "es": "inflación"
+    },
+    {
+     "w": "earnings",
+     "d": "money received as wages or salary",
+     "es": "ganancias"
+    },
+    {
+     "w": "purchasing",
+     "d": "the ability to buy goods and services",
+     "es": "adquisitivo"
+    },
+    {
+     "w": "unemployment",
+     "d": "the state of being without a job",
+     "es": "desempleo"
+    },
+    {
+     "w": "vacancies",
+     "d": "available jobs",
+     "es": "vacantes"
+    },
+    {
+     "w": "interest",
+     "d": "the cost of borrowing money set by a central bank",
+     "es": "interés"
+    },
+    {
+     "w": "labor",
+     "d": "relating to workers and the workplace",
+     "es": "laboral"
+    },
+    {
+     "w": "policies",
+     "d": "official rules or plans adopted by a government",
+     "es": "políticas"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What happened to salary growth after factoring in inflation?",
+     "o": [
+      "It dropped to zero.",
+      "It increased by three percent.",
+      "It doubled rapidly."
+     ],
+     "a": 0,
+     "why": "The text states that total earnings growth slowed to zero once inflation was taken into account."
+    },
+    {
+     "q": "What was the unemployment rate in the recent data?",
+     "o": [
+      "3.6 percent",
+      "4.7 percent",
+      "5.0 percent"
+     ],
+     "a": 1,
+     "why": "The article mentions that the unemployment rate rose to 4.7 percent."
+    },
+    {
+     "q": "Which institution is expected to raise interest rates?",
+     "o": [
+      "The World Bank",
+      "The Bank of England",
+      "The Office for National Statistics"
+     ],
+     "a": 1,
+     "why": "The text notes that the Bank of England is anticipated to increase interest rates."
+    },
+    {
+     "q": "What upcoming household expense are families bracing for in January?",
+     "o": [
+      "Higher energy bills",
+      "Higher water taxes",
+      "Higher transportation costs"
+     ],
+     "a": 0,
+     "why": "The text says households are bracing for a steep rise in energy bills from January."
+    },
+    {
+     "q": "Why do some economists think a damaging wage spiral might be avoided?",
+     "o": [
+      "Because oil prices have fallen recently",
+      "Because taxes were eliminated",
+      "Because wages doubled last month"
+     ],
+     "a": 0,
+     "why": "The article mentions that oil prices have fallen sharply, reducing inflationary risks."
+    },
+    {
+     "q": "In the phrase \"salary increases in the United Kingdom have stopped growing after considering inflation\", what grammatical structure is \"considering\"?",
+     "o": [
+      "A gerund used as the object of a preposition",
+      "A passive verb form",
+      "A relative clause",
+      "A modal auxiliary"
+     ],
+     "a": 0,
+     "options": [
+      "A gerund used as the object of a preposition",
+      "A passive verb form",
+      "A relative clause",
+      "A modal auxiliary"
+     ],
+     "t": "grammar",
+     "why": "The word 'considering' acts as a gerund following the preposition 'after'."
+    },
+    {
+     "q": "In the sentence \"Experts note that these trends point toward a difficult winter period...\", what is the function of the clause beginning with \"that\"?",
+     "o": [
+      "It acts as a noun clause functioning as the direct object of the verb 'note'.",
+      "It acts as an adverbial clause of time.",
+      "It acts as a defining relative clause modifying 'Experts'.",
+      "It is a conditional clause."
+     ],
+     "a": 0,
+     "options": [
+      "It acts as a noun clause functioning as the direct object of the verb 'note'.",
+      "It acts as an adverbial clause of time.",
+      "It acts as a defining relative clause modifying 'Experts'.",
+      "It is a conditional clause."
+     ],
+     "t": "grammar",
+     "why": "The 'that' clause completes the meaning of the transitive verb 'note' as its object."
+    }
+   ],
+   "gloss": {
+    "recent": "reciente",
+    "official": "oficial",
+    "data": "datos",
+    "office": "oficina",
+    "national": "nacional",
+    "statistics": "estadísticas",
+    "shows": "muestra",
+    "salary": "salarial",
+    "increases": "aumentos",
+    "united": "unido",
+    "kingdom": "reino",
+    "have": "han",
+    "stopped": "detenido",
+    "growing": "creciendo",
+    "after": "después",
+    "considering": "considerar",
+    "inflation": "inflación",
+    "means": "significa",
+    "that": "que",
+    "total": "total",
+    "earnings": "ganancias",
+    "growth": "crecimiento",
+    "dropped": "cayó",
+    "zero": "cero",
+    "leaving": "dejando",
+    "citizens": "ciudadanos",
+    "less": "menos",
+    "purchasing": "adquisitivo",
+    "power": "poder",
+    "costs": "costos",
+    "continue": "continúan",
+    "to": "a",
+    "climb": "subir",
+    "furthermore": "además",
+    "unemployment": "desempleo",
+    "rate": "tasa",
+    "increased": "aumentó",
+    "slightly": "levemente",
+    "percent": "por ciento",
+    "while": "mientras",
+    "number": "número",
+    "available": "disponibles",
+    "job": "empleo",
+    "openings": "vacantes",
+    "decreased": "disminuyó",
+    "compared": "comparado",
+    "previous": "previo",
+    "year": "año",
+    "experts": "expertos",
+    "note": "señalan",
+    "these": "estas",
+    "trends": "tendencias",
+    "point": "apuntan",
+    "toward": "hacia",
+    "difficult": "difícil",
+    "winter": "invierno",
+    "period": "periodo",
+    "local": "locales",
+    "consumers": "consumidores",
+    "especially": "especialmente",
+    "higher": "más altos",
+    "energy": "energía",
+    "bills": "facturas",
+    "approaching": "acercándose",
+    "january": "enero",
+    "same": "mismo",
+    "time": "tiempo",
+    "bank": "banco",
+    "england": "inglaterra",
+    "anticipated": "previsto",
+    "raise": "subir",
+    "interest": "interés",
+    "rates": "tasas",
+    "control": "controlar",
+    "levels": "niveles",
+    "caused": "causados",
+    "by": "por",
+    "international": "internacionales",
+    "conflicts": "conflictos",
+    "analysts": "analistas",
+    "explain": "explican",
+    "completely": "completamente",
+    "eliminated": "eliminado",
+    "full": "completo",
+    "gains": "ganancias",
+    "many": "muchos",
+    "employees": "empleados",
+    "although": "aunque",
+    "employment": "empleo",
+    "numbers": "cifras",
+    "remained": "permanecieron",
+    "largely": "en gran medida",
+    "stable": "estables",
+    "million": "millones",
+    "payrolled": "con nómina",
+    "workers": "trabajadores",
+    "overall": "general",
+    "labor": "laboral",
+    "market": "mercado",
+    "entering": "entrando",
+    "new": "nuevo",
+    "weaker": "más débil",
+    "condition": "condición",
+    "families": "familias",
+    "across": "a través de",
+    "great": "gran",
+    "britain": "bretaña",
+    "preparing": "preparando",
+    "steep": "pronunciado",
+    "expenses": "gastos",
+    "monitor": "vigilar",
+    "potential": "potenciales",
+    "economic": "económicos",
+    "risks": "riesgos",
+    "despite": "a pesar de",
+    "gloomy": "sombríos",
+    "indicators": "indicadores",
+    "believe": "creen",
+    "rapid": "rápido",
+    "prices": "precios",
+    "might": "podrían",
+    "not": "no",
+    "trigger": "desencadenar",
+    "damaging": "dañinos",
+    "spirals": "espirales",
+    "oil": "petróleo",
+    "fallen": "caído",
+    "recently": "recientemente",
+    "government": "gobierno",
+    "officials": "funcionarios",
+    "also": "también",
+    "highlighted": "destacaron",
+    "current": "actual",
+    "joblessness": "desempleo",
+    "lower": "más bajo",
+    "than": "que",
+    "historical": "históricos",
+    "averages": "promedios",
+    "announced": "anunciaron",
+    "future": "futuros",
+    "plans": "planes",
+    "support": "apoyar",
+    "young": "jóvenes",
+    "meanwhile": "mientras tanto",
+    "opposition": "oposición",
+    "politicians": "políticos",
+    "criticized": "criticaron",
+    "policies": "políticas",
+    "taxes": "impuestos",
+    "harming": "dañar",
+    "business": "empresarial",
+    "increasing": "incrementar",
+    "losses": "pérdidas",
+    "summary": "resumen",
+    "article": "artículo",
+    "based": "basado",
+    "news": "noticias",
+    "reporting": "informes",
+    "published": "publicado",
+    "guardian": "guardian"
+   },
+   "sources": [
+    {
+     "title": "UK wage growth grinds to halt and unemployment rises",
+     "url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
+     "publisher": "The Guardian",
+     "date": "2026-12-15"
+    }
+   ],
+   "audio": "audio/2026-12-21-finance.mp3"
+  },
   {
    "id": "2026-12-20-logistics",
    "date": "2026-12-20",
@@ -9780,799 +10371,6 @@
     }
    ],
    "audio": "audio/2026-12-08-soft.mp3"
-  },
-  {
-   "id": "2026-12-07-soft",
-   "date": "2026-12-07",
-   "theme": "soft",
-   "group": "Interpersonal skills",
-   "kind": "paper",
-   "title": "Learning Soft Skills Through Digital Games in Higher Education",
-   "paras": [
-    "Soft skills are vital abilities for professional success and finding a job, yet traditional universities often ignore them. This text looks at a new digital training method called Compete!, which is a serious game created through the Erasmus+ program. The game helps university students understand and improve important personal abilities like creative problem-solving, teamwork, clear communication, and stress management.",
-    "During the game, students face realistic work scenarios that demand smart choices. The system gives instant feedback, which means learners can see the results of their actions immediately. This process encourages reflective learning, helping individuals think deeply about their own behaviors and professional choices.",
-    "To test the effectiveness of this tool, researchers organized a pilot study with sixty-three business students at the Universidad Internacional de La Rioja during the academic year of twenty twenty-three to twenty twenty-four. By comparing surveys completed before and after playing, the team found important positive changes. Students showed better confidence and higher awareness in thirteen out of eighteen tested competencies, especially regarding teamwork and handling stress.",
-    "These positive results show that educational games are powerful, innovative tools to prepare young adults for difficult workplace challenges. Universities should adopt these methods more widely in their regular programs to help students get better jobs. This article is based on a research paper abstract published by the publisher or journal associated with the study."
-   ],
-   "vocab": [
-    {
-     "w": "soft skills",
-     "d": "personal abilities that help people work well with others",
-     "es": "habilidades blandas"
-    },
-    {
-     "w": "employability",
-     "d": "having the skills needed to get a job",
-     "es": "empleabilidad"
-    },
-    {
-     "w": "curricula",
-     "d": "the subjects comprising a course of study in a school or college",
-     "es": "planes de estudio"
-    },
-    {
-     "w": "simulates",
-     "d": "imitates the appearance or character of something",
-     "es": "simula"
-    },
-    {
-     "w": "feedback",
-     "d": "information about reactions to a product or a person's performance",
-     "es": "retroalimentación"
-    },
-    {
-     "w": "competencies",
-     "d": "skills and abilities required to do something successfully",
-     "es": "competencias"
-    },
-    {
-     "w": "confidence",
-     "d": "a feeling of self-assurance arising from one's appreciation of one's own abilities",
-     "es": "confianza"
-    },
-    {
-     "w": "workplace",
-     "d": "a place where people work, such as an office or factory",
-     "es": "lugar de trabajo"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What problem do traditional universities often have according to the text?",
-     "o": [
-      "They focus too much on serious games.",
-      "They underemphasize important soft skills.",
-      "They lack enough business students."
-     ],
-     "a": 1,
-     "why": "The text states that traditional higher education curricula often underemphasize soft skills."
-    },
-    {
-     "q": "What is the name of the serious game mentioned in the text?",
-     "o": [
-      "Erasmus+",
-      "Compete!",
-      "Universidad"
-     ],
-     "a": 1,
-     "why": "The digital training method discussed is called Compete!."
-    },
-    {
-     "q": "How does the game help students learn?",
-     "o": [
-      "By providing instant feedback on realistic work scenarios",
-      "By forcing them to take difficult written exams",
-      "By sending them to work in real offices"
-     ],
-     "a": 0,
-     "why": "The game simulates professional scenarios and gives instant feedback."
-    },
-    {
-     "q": "Who participated in the pilot test of the game?",
-     "o": [
-      "Sixty-three engineering teachers",
-      "Sixty-three business students",
-      "Eighty business teachers"
-     ],
-     "a": 1,
-     "why": "The pilot study involved sixty-three business students at a specific university."
-    },
-    {
-     "q": "What did the results of the study show?",
-     "o": [
-      "No change in student behavior",
-      "Lower confidence in teamwork",
-      "Significant improvements in most tested competencies"
-     ],
-     "a": 2,
-     "why": "Students showed positive changes in thirteen out of eighteen tested competencies."
-    },
-    {
-     "q": "In the sentence \"...a new digital training method called Compete!, which is a serious game...\", what is the grammatical function of \"which is a serious game\"?",
-     "o": [
-      "A defining relative clause",
-      "A non-defining relative clause providing extra information",
-      "A conditional clause expressing a hypothetical result",
-      "A reduced adverbial clause"
-     ],
-     "a": 1,
-     "t": "grammar",
-     "why": "The clause uses commas and \"which\" to add extra, non-essential information about Compete!."
-    },
-    {
-     "q": "Consider the phrase \"...helping individuals think deeply about their own behaviors...\". What is the grammatical role of \"helping\"?",
-     "o": [
-      "A present participle acting as the main verb of the sentence",
-      "A gerund acting as the subject",
-      "A participle clause showing result or consequence",
-      "An infinitive verb without 'to'"
-     ],
-     "a": 2,
-     "t": "grammar",
-     "why": "The present participle phrase \"helping...\" follows the main clause to express the simultaneous result of the process."
-    }
-   ],
-   "gloss": {
-    "soft": "blandas",
-    "skills": "habilidades",
-    "vital": "vitales",
-    "abilities": "capacidades",
-    "professional": "profesional",
-    "success": "éxito",
-    "finding": "encontrar",
-    "job": "trabajo",
-    "yet": "sin embargo",
-    "traditional": "tradicionales",
-    "universities": "universidades",
-    "often": "a menudo",
-    "ignore": "ignoran",
-    "text": "texto",
-    "looks": "analiza",
-    "new": "nuevo",
-    "digital": "digital",
-    "training": "entrenamiento",
-    "method": "método",
-    "called": "llamado",
-    "serious": "serio",
-    "game": "juego",
-    "created": "creado",
-    "through": "a través de",
-    "erasmus+": "erasmus+",
-    "program": "programa",
-    "helps": "ayuda",
-    "university": "universitarios",
-    "students": "estudiantes",
-    "understand": "entender",
-    "improve": "mejorar",
-    "important": "importantes",
-    "personal": "personales",
-    "like": "como",
-    "creative": "creativa",
-    "problem-solving": "resolución de problemas",
-    "teamwork": "trabajo en equipo",
-    "clear": "clara",
-    "communication": "comunicación",
-    "stress": "estrés",
-    "management": "gestión",
-    "during": "durante",
-    "face": "enfrentan",
-    "realistic": "realistas",
-    "work": "trabajo",
-    "scenarios": "escenarios",
-    "demand": "exigen",
-    "smart": "inteligentes",
-    "choices": "decisiones",
-    "system": "sistema",
-    "gives": "da",
-    "instant": "instantánea",
-    "feedback": "retroalimentación",
-    "means": "significa",
-    "learners": "aprendices",
-    "see": "ver",
-    "results": "resultados",
-    "actions": "acciones",
-    "immediately": "inmediatamente",
-    "process": "proceso",
-    "encourages": "fomenta",
-    "reflective": "reflexivo",
-    "learning": "aprendizaje",
-    "helping": "ayudando",
-    "individuals": "individuos",
-    "think": "pensar",
-    "deeply": "profundamente",
-    "about": "sobre",
-    "own": "propios",
-    "behaviors": "comportamientos",
-    "test": "probar",
-    "effectiveness": "efectividad",
-    "tool": "herramienta",
-    "researchers": "investigadores",
-    "organized": "organizaron",
-    "pilot": "piloto",
-    "study": "estudio",
-    "sixty-three": "sesenta y tres",
-    "business": "empresariales",
-    "universidad": "universidad",
-    "internacional": "internacional",
-    "la": "la",
-    "rioja": "rioja",
-    "academic": "académico",
-    "year": "año",
-    "twenty": "veinte",
-    "twenty-three": "tres",
-    "twenty-four": "cuatro",
-    "comparing": "comparando",
-    "surveys": "encuestas",
-    "completed": "completadas",
-    "before": "antes",
-    "after": "después",
-    "playing": "jugar",
-    "team": "equipo",
-    "found": "encontró",
-    "positive": "positivos",
-    "changes": "cambios",
-    "showed": "mostraron",
-    "better": "mejor",
-    "confidence": "confianza",
-    "higher": "mayor",
-    "awareness": "conciencia",
-    "thirteen": "trece",
-    "out": "de",
-    "eighteen": "dieciocho",
-    "tested": "evaluadas",
-    "competencies": "competencias",
-    "especially": "especialmente",
-    "regarding": "respecto al",
-    "handling": "manejo",
-    "these": "estos",
-    "show": "muestran",
-    "that": "que",
-    "educational": "educativos",
-    "powerful": "poderosas",
-    "innovative": "innovadoras",
-    "tools": "herramientas",
-    "prepare": "preparar",
-    "young": "jóvenes",
-    "adults": "adultos",
-    "difficult": "difíciles",
-    "challenges": "desafíos",
-    "workplace": "lugar de trabajo",
-    "should": "deberían",
-    "adopt": "adoptar",
-    "methods": "métodos",
-    "more": "más",
-    "widely": "ampliamente",
-    "regular": "regulares",
-    "programs": "programas",
-    "help": "ayudar",
-    "get": "obtener",
-    "better jobs": "mejores trabajos",
-    "article": "artículo",
-    "based": "basado",
-    "research": "investigación",
-    "paper": "documento",
-    "abstract": "resumen",
-    "published": "publicado",
-    "publisher": "editorial",
-    "journal": "revista",
-    "associated": "asociada"
-   },
-   "sources": [
-    {
-     "title": "Teaching soft skills in higher education through serious games: validation of the Compete! gamification",
-     "url": "https://doi.org/10.1186/s40561-025-00401-5",
-     "publisher": "Smart Learning Environments",
-     "date": "2025-08-04"
-    }
-   ],
-   "audio": "audio/2026-12-07-soft.mp3"
-  },
-  {
-   "id": "2026-12-07-energy",
-   "date": "2026-12-07",
-   "theme": "energy",
-   "group": "Energy markets and renewables",
-   "kind": "paper",
-   "title": "Foreign Renewable Energy Investment Strategies in Indonesia",
-   "paras": [
-    "Indonesia offers great potential for renewable energy because of its natural resources and growing need for power. However, foreign investors face many obstacles in the local energy sector. Researchers wanted to understand how international companies choose their entry strategies when expanding into this market. They used established academic theories to study the motivations and barriers that foreign firms experience in a state-dominated system.",
-    "The research team used a qualitative method by interviewing eight industry experts. These interviews helped identify why companies invest and how they select their governance structures. The results show that financial strength, technical skills, and institutional adaptability are crucial for success. Furthermore, building new facilities from scratch, known as greenfield investment, is the most popular way to enter the market. Companies often use partnerships and joint ventures to gain local knowledge and official approval.",
-    "Despite these strategies, investors still encounter severe difficulties. Regulatory uncertainty, slow procurement processes, and complex permitting systems create major obstacles. Acquiring land and dealing with fragmented governance also raise project costs and investment risks. To overcome these challenges, firms must adapt to local institutional environments through hybrid governance and learning from strategic partners. Clearer regulations and better coordination among government agencies are essential to boost investor confidence.",
-    "In summary, international firms must rely on strong capabilities and local partnerships to succeed in Indonesia. This article is based on this research paper abstract and published by Springer Nature."
-   ],
-   "vocab": [
-    {
-     "w": "abundant",
-     "d": "existing or available in large quantities",
-     "es": "abundante"
-    },
-    {
-     "w": "obstacle",
-     "d": "a thing that blocks one's way or prevents progress",
-     "es": "obstáculo"
-    },
-    {
-     "w": "facility",
-     "d": "a place or building used for a particular activity",
-     "es": "instalación"
-    },
-    {
-     "w": "approval",
-     "d": "official permission or acceptance",
-     "es": "aprobación"
-    },
-    {
-     "w": "severe",
-     "d": "very great, intense, or strict",
-     "es": "severo"
-    },
-    {
-     "w": "acquire",
-     "d": "to buy or obtain an asset or object",
-     "es": "adquirir"
-    },
-    {
-     "w": "confidence",
-     "d": "the feeling of trust in one's abilities or qualities",
-     "es": "confianza"
-    },
-    {
-     "w": "coordinate",
-     "d": "to organize the different parts of an activity",
-     "es": "coordinar"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What makes Indonesia an attractive destination for renewable energy investment?",
-     "o": [
-      "Abundant natural resources and rising electricity demand",
-      "Completely transparent regulations and fast permitting",
-      "A private electricity sector without government control"
-     ],
-     "a": 0,
-     "why": "The text states that Indonesia is attractive due to abundant renewable resources, rising electricity demand, and energy transition commitments."
-    },
-    {
-     "q": "How did the researchers gather data for this study?",
-     "o": [
-      "By distributing online surveys to thousands of citizens",
-      "Through semi-structured interviews with eight industry experts",
-      "By reviewing historical financial records of local banks"
-     ],
-     "a": 1,
-     "why": "The text notes that a qualitative design was employed using semi-structured interviews with eight industry practitioners."
-    },
-    {
-     "q": "What is the preferred entry mode for foreign renewable energy companies?",
-     "o": [
-      "Buying existing local energy monopolies",
-      "Greenfield investment supported by joint ventures",
-      "Relying entirely on government funding"
-     ],
-     "a": 1,
-     "why": "The results show that greenfield investment emerged as the preferred entry mode, often supported by joint ventures."
-    },
-    {
-     "q": "Which of the following is a major barrier mentioned in the study?",
-     "o": [
-      "Too many skilled local workers",
-      "Excessively low land prices",
-      "Regulatory uncertainty and complex permitting"
-     ],
-     "a": 2,
-     "why": "Major barriers include regulatory uncertainty, procurement inefficiencies, and permitting complexity."
-    },
-    {
-     "q": "What do the authors suggest is necessary to improve investor confidence?",
-     "o": [
-      "Greater regulatory predictability and stronger coordination",
-      "Lower taxes on fossil fuels",
-      "Complete removal of foreign companies"
-     ],
-     "a": 0,
-     "why": "The conclusion highlights the importance of greater regulatory predictability and stronger inter-agency coordination."
-    },
-    {
-     "q": "In the sentence 'Researchers wanted to understand how international companies choose their entry strategies...', what grammatical structure is 'how international companies choose their entry strategies'?",
-     "o": [
-      "An indirect wh- question acting as a noun clause",
-      "A relative clause modifying companies",
-      "A conditional clause expressing future possibility",
-      "A reduced adverbial clause of manner"
-     ],
-     "a": 0,
-     "why": "It is an embedded question functioning as the direct object of the verb 'understand'.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the sentence 'Companies often use partnerships and joint ventures to gain local knowledge...', what is the grammatical function of the phrase 'to gain local knowledge'?",
-     "o": [
-      "An infinitive of purpose explaining why companies use partnerships",
-      "A gerund phrase acting as the subject of the sentence",
-      "A past participle describing the joint ventures",
-      "An adjective clause modifying partnerships"
-     ],
-     "a": 0,
-     "why": "An infinitive with 'to' is used here to express the purpose or reason behind an action.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "indonesia": "indonesia",
-    "offers": "ofrece",
-    "great": "gran",
-    "potential": "potencial",
-    "renewable": "renovable",
-    "energy": "energía",
-    "because": "porque",
-    "natural": "naturales",
-    "resources": "recursos",
-    "growing": "creciente",
-    "need": "necesidad",
-    "power": "electricidad",
-    "however": "sin embargo",
-    "foreign": "extranjeros",
-    "investors": "inversores",
-    "face": "enfrentan",
-    "many": "muchos",
-    "obstacles": "obstáculos",
-    "local": "local",
-    "sector": "sector",
-    "researchers": "investigadores",
-    "wanted": "querían",
-    "understand": "entender",
-    "how": "cómo",
-    "international": "internacionales",
-    "companies": "empresas",
-    "choose": "eligen",
-    "entry": "entrada",
-    "strategies": "estrategias",
-    "when": "cuando",
-    "expanding": "expandiendo",
-    "market": "mercado",
-    "used": "utilizaron",
-    "established": "establecidas",
-    "academic": "académicas",
-    "theories": "teorías",
-    "study": "estudiar",
-    "motivations": "motivaciones",
-    "barriers": "barreras",
-    "that": "que",
-    "firms": "firmas",
-    "experience": "experimentan",
-    "state-dominated": "dominado por el estado",
-    "system": "sistema",
-    "team": "equipo",
-    "qualitative": "cualitativo",
-    "method": "método",
-    "interviewing": "entrevistando",
-    "eight": "ocho",
-    "industry": "industria",
-    "experts": "expertos",
-    "interviews": "entrevistas",
-    "helped": "ayudaron",
-    "identify": "identificar",
-    "why": "por qué",
-    "invest": "invierten",
-    "select": "seleccionan",
-    "governance": "gobernanza",
-    "structures": "estructuras",
-    "results": "resultados",
-    "show": "muestran",
-    "financial": "financiera",
-    "strength": "fortaleza",
-    "technical": "técnicas",
-    "skills": "habilidades",
-    "institutional": "institucional",
-    "adaptability": "adaptabilidad",
-    "crucial": "cruciales",
-    "success": "éxito",
-    "furthermore": "además",
-    "building": "construir",
-    "new": "nuevas",
-    "facilities": "instalaciones",
-    "scratch": "desde cero",
-    "known": "conocido",
-    "greenfield": "de nueva creación",
-    "investment": "inversión",
-    "most": "más",
-    "popular": "popular",
-    "way": "forma",
-    "often": "a menudo",
-    "partnerships": "asociaciones",
-    "joint": "conjuntas",
-    "ventures": "empresas",
-    "gain": "obtener",
-    "knowledge": "conocimiento",
-    "official": "oficial",
-    "approval": "aprobación",
-    "despite": "a pesar de",
-    "still": "todavía",
-    "encounter": "encuentran",
-    "severe": "graves",
-    "difficulties": "dificultades",
-    "regulatory": "regulatoria",
-    "uncertainty": "incertidumbre",
-    "slow": "lentos",
-    "procurement": "adquisición",
-    "processes": "procesos",
-    "complex": "complejos",
-    "permitting": "permisos",
-    "systems": "sistemas",
-    "create": "crean",
-    "major": "principales",
-    "acquiring": "adquirir",
-    "land": "tierra",
-    "dealing": "lidiar",
-    "fragmented": "fragmentada",
-    "raise": "elevan",
-    "costs": "costos",
-    "risks": "riesgos",
-    "overcome": "superar",
-    "challenges": "desafíos",
-    "must": "deben",
-    "adapt": "adaptarse",
-    "environments": "entornos",
-    "through": "a través de",
-    "hybrid": "híbrida",
-    "learning": "aprender",
-    "strategic": "estratégicos",
-    "partners": "socios",
-    "clearer": "más claras",
-    "regulations": "regulaciones",
-    "better": "mejor",
-    "coordination": "coordinación",
-    "among": "entre",
-    "government": "gubernamentales",
-    "agencies": "agencias",
-    "essential": "esenciales",
-    "boost": "impulsar",
-    "confidence": "confianza",
-    "summary": "resumen",
-    "rely": "depender",
-    "strong": "fuertes",
-    "capabilities": "capacidades",
-    "succeed": "tener éxito",
-    "article": "artículo",
-    "based": "basado",
-    "research": "investigación",
-    "paper": "documento",
-    "abstract": "resumen",
-    "published": "publicado",
-    "springer": "springer",
-    "nature": "nature"
-   },
-   "sources": [
-    {
-     "title": "Powering sustainable development: foreign renewable energy market entry strategies in Indonesia-an institutional theory perspective",
-     "url": "https://doi.org/10.3389/fsuep.2026.1911959",
-     "publisher": "Frontiers in Sustainable Energy Policy",
-     "date": "2026-09-25"
-    }
-   ],
-   "audio": "audio/2026-12-07-energy.mp3"
-  },
-  {
-   "id": "2026-12-07-logistics",
-   "date": "2026-12-07",
-   "theme": "logistics",
-   "group": "Logistics trends",
-   "kind": "news",
-   "title": "Owner considers selling retail chain TG Jones",
-   "paras": [
-    "Modella Capital is thinking about selling the historic retail chain TG Jones. This potential sale comes less than eighteen months after the company bought the business, which was previously known as WH Smith, for forty-two million pounds.",
-    "Following the purchase, the owners restructured the company and closed about one hundred and fifty stores out of the original four hundred and eighty. Because people have shown interest in buying the business without being asked, the owners decided to hire financial advisers to review these offers and test the market.",
-    "An auction for the business is planned for next year so it does not disturb the important Christmas shopping season. Meanwhile, the chief executive stated that the company keeps working on its recovery plan to improve results every month while employing thousands of workers.",
-    "This article is based on a news report published by Sky News."
-   ],
-   "vocab": [
-    {
-     "w": "chain",
-     "d": "a group of stores owned by the same company",
-     "es": "cadena"
-    },
-    {
-     "w": "sale",
-     "d": "the act of selling something to someone",
-     "es": "venta"
-    },
-    {
-     "w": "owner",
-     "d": "a person or company that possesses something",
-     "es": "propietario"
-    },
-    {
-     "w": "business",
-     "d": "a commercial enterprise or establishment",
-     "es": "negocio"
-    },
-    {
-     "w": "approval",
-     "d": "official permission or acceptance",
-     "es": "aprobacion"
-    },
-    {
-     "w": "auction",
-     "d": "a public sale where goods are sold to the highest bidder",
-     "es": "subasta"
-    },
-    {
-     "w": "season",
-     "d": "a particular period of the year",
-     "es": "temporada"
-    },
-    {
-     "w": "worker",
-     "d": "a person who works for a company",
-     "es": "trabajador"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "How long ago did Modella Capital buy the business?",
-     "o": [
-      "Less than 18 months ago",
-      "More than two years ago",
-      "Exactly five years ago"
-     ],
-     "a": 0,
-     "why": "The text states it is exploring a sale less than 18 months after completing the deal."
-    },
-    {
-     "q": "What was the previous name of the high street chain?",
-     "o": [
-      "Poundland",
-      "WH Smith",
-      "Hobbycraft"
-     ],
-     "a": 1,
-     "why": "The article mentions the business was formerly known as WH Smith."
-    },
-    {
-     "q": "Approximately how many stores were closed after the purchase?",
-     "o": [
-      "About 50 stores",
-      "About 100 stores",
-      "About 150 stores"
-     ],
-     "a": 2,
-     "why": "The text notes that Modella has closed about 150 of the 480 stores."
-    },
-    {
-     "q": "When is the auction for the business planned to take place?",
-     "o": [
-      "Next year",
-      "Next month",
-      "This Christmas"
-     ],
-     "a": 0,
-     "why": "The article states an auction is planned for next year to avoid Christmas disruption."
-    },
-    {
-     "q": "Which news organization first reported the news about the advisers?",
-     "o": [
-      "Teneo",
-      "Sky News",
-      "Gordon Brothers"
-     ],
-     "a": 1,
-     "why": "The text mentions Sky News first reported the news regarding the appointment of Teneo."
-    },
-    {
-     "q": "Which grammar structure is used in the phrase 'Modella Capital is thinking about selling the historic retail chain'?",
-     "o": [
-      "Passive voice",
-      "Present continuous tense",
-      "Third conditional",
-      "Past perfect tense"
-     ],
-     "a": 1,
-     "why": "The phrase uses 'is thinking', which is the present continuous tense indicating an ongoing action.",
-     "t": "grammar"
-    },
-    {
-     "q": "What is the grammatical function of the word 'historic' in 'the historic retail chain'?",
-     "o": [
-      "Adverb modifying the verb",
-      "Noun acting as a subject",
-      "Adjective modifying the noun chain",
-      "Pronoun replacing the chain"
-     ],
-     "a": 2,
-     "why": "Historic is an adjective describing the noun chain.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "modella": "modella",
-    "capital": "capital",
-    "thinking": "pensando",
-    "selling": "vendiendo",
-    "historic": "historica",
-    "retail": "minorista",
-    "chain": "cadena",
-    "potential": "potencial",
-    "sale": "venta",
-    "less": "menos",
-    "eighteen": "dieciocho",
-    "months": "meses",
-    "company": "empresa",
-    "bought": "compro",
-    "business": "negocio",
-    "previously": "previamente",
-    "known": "conocida",
-    "forty": "cuarenta",
-    "two": "dos",
-    "million": "millones",
-    "pounds": "libras",
-    "following": "despues",
-    "purchase": "compra",
-    "owners": "duenos",
-    "restructured": "reestructuro",
-    "closed": "cerro",
-    "one": "uno",
-    "150": "ciento cincuenta",
-    "stores": "tiendas",
-    "original": "original",
-    "four": "cuatro",
-    "eighty": "ochenta",
-    "people": "personas",
-    "shown": "mostrado",
-    "interest": "interes",
-    "without": "sin",
-    "being": "sido",
-    "asked": "solicitado",
-    "decided": "decidio",
-    "hire": "contratar",
-    "financial": "financieros",
-    "advisers": "asesores",
-    "review": "revisar",
-    "offers": "ofertas",
-    "test": "probar",
-    "market": "mercado",
-    "auction": "subasta",
-    "planned": "planificada",
-    "next": "proximo",
-    "year": "ano",
-    "so": "para que",
-    "not": "no",
-    "disturb": "perturbar",
-    "important": "importante",
-    "christmas": "navidad",
-    "shopping": "compras",
-    "season": "temporada",
-    "meanwhile": "mientras tanto",
-    "chief": "principal",
-    "executive": "ejecutivo",
-    "stated": "declaro",
-    "keeps": "continua",
-    "working": "trabajando",
-    "recovery": "recuperacion",
-    "plan": "plan",
-    "improve": "mejorar",
-    "results": "resultados",
-    "every": "cada",
-    "month": "mes",
-    "employing": "empleando",
-    "thousands": "miles",
-    "workers": "trabajadores",
-    "article": "articulo",
-    "based": "basado",
-    "news": "noticia",
-    "report": "informe",
-    "published": "publicado",
-    "sky": "sky"
-   },
-   "sources": [
-    {
-     "title": "Former WH Smith chain TG Jones put up for sale after closing 150 stores",
-     "url": "https://www.theguardian.com/business/2026/nov/17/wh-smith-tg-jones-sale-stores-modella-capita",
-     "publisher": "The Guardian",
-     "date": "2026-11-19"
-    }
-   ],
-   "audio": "audio/2026-12-07-logistics.mp3"
   }
  ]
 }

@@ -7,6 +7,840 @@
    "theme": "logistics",
    "group": "Logistics trends",
    "kind": "news",
+   "title": "Australians Shop Locally After Major Supermarket Cyber Attack",
+   "paras": [
+    "Many Australian shoppers are visiting independent fruit shops and local markets for fresh food. This change happens because recent computer attacks disturb the normal supply chain of large supermarket chains like Woolworths. Independent sellers notice many new buyers who cannot get their usual groceries from major stores.",
+    "Online meat sellers also report a massive growth in orders during this period. Business owners explain that buyers are losing confidence in big supermarkets and want reliable alternatives. However, industry experts worry about negative effects on farmers, truck drivers, and slaughterhouse workers when processing stops suddenly.",
+    "Smaller wholesale suppliers remain mostly safe from these problems because they do not rely on big supermarket contracts. Experts mention that a similar trend happened during the pandemic restrictions. Unfortunately, farmers still suffer the worst consequences for problems they cannot control.",
+    "This educational reading practice is based on a news article published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "cyber-attack",
+     "d": "a malicious digital attack on computer systems",
+     "es": "ciberataque"
+    },
+    {
+     "w": "supply chain",
+     "d": "the system of moving goods from producers to stores",
+     "es": "cadena de suministro"
+    },
+    {
+     "w": "wholesaler",
+     "d": "a business that sells goods in large quantities to retailers",
+     "es": "mayorista"
+    },
+    {
+     "w": "retailer",
+     "d": "a business that sells goods directly to consumers",
+     "es": "minorista"
+    },
+    {
+     "w": "orders",
+     "d": "requests to buy or supply goods",
+     "es": "pedidos"
+    },
+    {
+     "w": "trust",
+     "d": "firm belief in the reliability or truth of someone",
+     "es": "confianza"
+    },
+    {
+     "w": "farmers",
+     "d": "people who own or manage a farm",
+     "es": "agricultores"
+    },
+    {
+     "w": "supermarket",
+     "d": "a large self-service store selling food and household goods",
+     "es": "supermercado"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why are many shoppers visiting independent stores?",
+     "o": [
+      "They prefer higher prices",
+      "Computer attacks affected major supermarkets",
+      "Local markets offered free food"
+     ],
+     "a": 1,
+     "why": "The text states that cyber-attacks on Woolworths disrupted its supply chain, causing shoppers to seek alternative sources."
+    },
+    {
+     "q": "What happened to online meat orders at Our Cow?",
+     "o": [
+      "They decreased significantly",
+      "They stayed exactly the same",
+      "They increased by fifty percent"
+     ],
+     "a": 2,
+     "why": "The article mentions that orders to the online business increased by 50% over the preceding fortnight."
+    },
+    {
+     "q": "Why are smaller independent produce suppliers mostly unaffected?",
+     "o": [
+      "They do not supply the major supermarket chain",
+      "They have advanced computer security",
+      "They only sell frozen food"
+     ],
+     "a": 0,
+     "why": "Travis Murphy explained that smaller suppliers were unaffected because they were less likely to supply the supermarket chain."
+    },
+    {
+     "q": "Who bears the worst consequences according to the text?",
+     "o": [
+      "The supermarket owners",
+      "The farmers",
+      "The online customers"
+     ],
+     "a": 1,
+     "why": "The text explicitly states that farmers are the ones bearing the brunt of problems out of their control."
+    },
+    {
+     "q": "When did a similar shopping shift happen previously?",
+     "o": [
+      "During the Covid lockdowns",
+      "During the Christmas holidays",
+      "During the financial crisis"
+     ],
+     "a": 0,
+     "why": "Both Bianca Tarrant and Travis Murphy compared this current shopping shift to the period during Covid lockdowns."
+    },
+    {
+     "q": "Which grammar structure is used in the phrase 'shoppers seek alternative sources of fresh food as the knock-on effects of cyber-attacks continue to affect Woolworths’ supply chain'?",
+     "o": [
+      "Present continuous tense",
+      "Present simple tense with a time clause",
+      "First conditional sentence",
+      "Passive voice with an auxiliary verb"
+     ],
+     "op": [
+      "Present continuous tense",
+      "Present simple tense with a time clause",
+      "First conditional sentence",
+      "Passive voice with an auxiliary verb"
+     ],
+     "a": 1,
+     "t": "grammar",
+     "why": "The sentence uses present simple verbs ('seek', 'continue') to describe a current general trend and situation."
+    },
+    {
+     "q": "What grammar structure is highlighted in the sentence 'Independent greengrocers and produce retailers have seen a surge in customers'?",
+     "o": [
+      "Past simple tense",
+      "Present perfect tense",
+      "Future simple tense",
+      "Past continuous tense"
+     ],
+     "op": [
+      "Past simple tense",
+      "Present perfect tense",
+      "Future simple tense",
+      "Past continuous tense"
+     ],
+     "a": 1,
+     "t": "grammar",
+     "why": "The phrase uses 'have seen', which is the present perfect tense indicating an action with relevance to the present."
+    }
+   ],
+   "gloss": {
+    "many": "muchos",
+    "australian": "australianos",
+    "shoppers": "compradores",
+    "visiting": "visitando",
+    "independent": "independientes",
+    "fruit": "fruta",
+    "shops": "tiendas",
+    "local": "locales",
+    "markets": "mercados",
+    "fresh": "frescos",
+    "food": "comida",
+    "change": "cambio",
+    "happens": "ocurre",
+    "because": "porque",
+    "recent": "recientes",
+    "computer": "informáticos",
+    "attacks": "ataques",
+    "disturb": "afectan",
+    "normal": "normal",
+    "supply": "de suministro",
+    "chain": "cadena",
+    "large": "grandes",
+    "supermarket": "supermercado",
+    "chains": "cadenas",
+    "like": "como",
+    "woolworths": "woolworths",
+    "sellers": "vendedores",
+    "notice": "notan",
+    "buyers": "compradores",
+    "cannot": "no pueden",
+    "get": "conseguir",
+    "usual": "habituales",
+    "groceries": "comestibles",
+    "major": "principales",
+    "stores": "tiendas",
+    "online": "en línea",
+    "meat": "carne",
+    "also": "también",
+    "report": "informan",
+    "massive": "masivo",
+    "growth": "crecimiento",
+    "orders": "pedidos",
+    "during": "durante",
+    "period": "periodo",
+    "business": "negocio",
+    "owners": "propietarios",
+    "explain": "explican",
+    "losing": "perdiendo",
+    "confidence": "confianza",
+    "big": "grandes",
+    "want": "quieren",
+    "reliable": "confiables",
+    "alternatives": "alternativas",
+    "however": "sin embargo",
+    "industry": "industria",
+    "experts": "expertos",
+    "worry": "se preocupan",
+    "negative": "negativos",
+    "effects": "efectos",
+    "farmers": "agricultores",
+    "truck": "camiones",
+    "drivers": "conductores",
+    "slaughterhouse": "matadero",
+    "workers": "trabajadores",
+    "processing": "procesamiento",
+    "stops": "se detiene",
+    "suddenly": "repentinamente",
+    "smaller": "más pequeños",
+    "wholesale": "mayoristas",
+    "suppliers": "proveedores",
+    "remain": "permanecen",
+    "mostly": "principalmente",
+    "safe": "salvos",
+    "these": "estos",
+    "problems": "problemas",
+    "they": "ellos",
+    "do not": "no",
+    "rely": "dependen",
+    "contracts": "contratos",
+    "mention": "mencionan",
+    "similar": "similar",
+    "trend": "tendencia",
+    "happened": "ocurrió",
+    "pandemic": "pandemia",
+    "restrictions": "restricciones",
+    "unfortunately": "desafortunadamente",
+    "still": "todavía",
+    "suffer": "sufren",
+    "worst": "peores",
+    "consequences": "consecuencias",
+    "out": "fuera",
+    "control": "control",
+    "educational": "educativa",
+    "reading": "lectura",
+    "practice": "práctica",
+    "based": "basada",
+    "news": "noticias",
+    "article": "artículo",
+    "published": "publicado",
+    "by": "por",
+    "guardian": "the guardian"
+   },
+   "sources": [
+    {
+     "title": "Australians turn to independent grocers as cyber-attack on Woolworths continues to bite",
+     "url": "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite",
+     "publisher": "The Guardian",
+     "date": "2026-12-14"
+    }
+   ],
+   "audio": "audio/2026-12-21-logistics.mp3"
+  },
+  {
+   "id": "2026-12-21-soft",
+   "date": "2026-12-21",
+   "theme": "soft",
+   "group": "Interpersonal skills",
+   "kind": "paper",
+   "title": "Improving Maritime Training Through Practical Cargo Equipment Learning",
+   "paras": [
+    "The maritime industry expects new graduates to master practical operations, follow strict safety rules, and work well in groups. Cargo handling relies heavily on specific machinery known as the Single Swinging Derrick. Operating this equipment requires exact technical knowledge, constant attention to hazards, and smooth group coordination. Yet, students frequently struggle to connect classroom theory with actual workplace challenges, especially concerning safety and group communication.",
+    "To solve this issue, researchers tested a new learning method by adding practical equipment installation into the curriculum. This study measured how well students improved their operational abilities, safety habits, and collaboration skills. Thirty college students studying maritime transportation management participated in this project during a cargo handling course. The educational approach focused on learning by doing, which aims to turn classroom concepts into real abilities.",
+    "The project combined numbers and observations to measure success. Researchers compared student scores before and after the training using statistical tests, while also gathering information through direct observations and detailed interviews. The results showed a major improvement in all tested areas, with higher average scores and more uniform skill levels among the participants. Students stated that they felt more confident, communicated better with peers, and understood safety protocols more clearly.",
+    "In conclusion, this educational method proved very successful for preparing students for maritime careers. The authors suggest that vocational schools should include similar hands-on practices in their programs to ensure graduates are fully ready for industry jobs. This article is based on a research paper abstract published by the Yogyakarta Maritime College study program."
+   ],
+   "vocab": [
+    {
+     "w": "maritime",
+     "d": "connected with the sea or ships",
+     "es": "maritimo"
+    },
+    {
+     "w": "cadets",
+     "d": "students training to be officers",
+     "es": "cadetes"
+    },
+    {
+     "w": "curriculum",
+     "d": "the subjects comprising a course of study",
+     "es": "plan de estudios"
+    },
+    {
+     "w": "coordination",
+     "d": "the ability to move different parts of the body together smoothly or work well with others",
+     "es": "coordinacion"
+    },
+    {
+     "w": "evaluation",
+     "d": "the making of a judgment about the amount, number, or value of something",
+     "es": "evaluacion"
+    },
+    {
+     "w": "vocational",
+     "d": "relating to an occupation or employment",
+     "es": "vocacional"
+    },
+    {
+     "w": "confidence",
+     "d": "the feeling or belief that one can rely on something or someone",
+     "es": "confianza"
+    },
+    {
+     "w": "competence",
+     "d": "the ability to do something successfully or efficiently",
+     "es": "competencia"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What core abilities does the maritime industry require from graduates?",
+     "o": [
+      "Only technical precision",
+      "Operational skills, safety adherence, and teamwork",
+      "Advanced engineering theory"
+     ],
+     "a": 1,
+     "why": "The text states the industry expects mastery in practical operations, safety rules, and teamwork."
+    },
+    {
+     "q": "What specific machine is mentioned for cargo handling?",
+     "o": [
+      "Single Swinging Derrick",
+      "Industrial cargo crane",
+      "Hydraulic ship lift"
+     ],
+     "a": 0,
+     "why": "The text identifies the Single Swinging Derrick as the essential equipment."
+    },
+    {
+     "q": "What challenge do students often face?",
+     "o": [
+      "Passing written exams easily",
+      "Connecting classroom theory with actual workplace challenges",
+      "Finding jobs after graduation"
+     ],
+     "a": 1,
+     "why": "Students struggle to apply theoretical knowledge to real-life situations."
+    },
+    {
+     "q": "How many students participated in the study?",
+     "o": [
+      "Fifteen",
+      "Thirty",
+      "Fifty"
+     ],
+     "a": 1,
+     "why": "Thirty college students participated in the project."
+    },
+    {
+     "q": "What did the authors recommend for vocational schools?",
+     "o": [
+      "To include similar hands-on practices",
+      "To reduce practical training hours",
+      "To focus entirely on online classes"
+     ],
+     "a": 0,
+     "why": "The text suggests including similar hands-on practices to prepare graduates for industry jobs."
+    },
+    {
+     "q": "Which grammar structure is used in the phrase 'Operating this equipment requires exact technical knowledge...'?",
+     "o": [
+      "Gerund phrase as the subject",
+      "Passive voice",
+      "Conditional sentence",
+      "Relative clause"
+     ],
+     "a": 0,
+     "why": "'Operating' is a gerund acting as the subject of the sentence.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence 'Thirty college students studying maritime transportation management participated...', what is the grammar role of 'studying maritime transportation management'?",
+     "o": [
+      "Reduced relative clause modifying students",
+      "Modal verb phrase",
+      "Adverbial clause of time",
+      "Superlative comparison"
+     ],
+     "a": 0,
+     "why": "It is a reduced relative clause (who were studying) describing the students.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "maritime": "maritimo",
+    "industry": "industria",
+    "expects": "espera",
+    "new": "nuevos",
+    "graduates": "graduados",
+    "master": "dominar",
+    "practical": "practicas",
+    "operations": "operaciones",
+    "follow": "seguir",
+    "strict": "estrictas",
+    "safety": "seguridad",
+    "rules": "reglas",
+    "work": "trabajar",
+    "well": "bien",
+    "groups": "grupos",
+    "cargo": "carga",
+    "handling": "manipulacion",
+    "relies": "depende",
+    "heavily": "fuertemente",
+    "specific": "especifica",
+    "machinery": "maquinaria",
+    "known": "conocida",
+    "single": "unico",
+    "swinging": "oscilante",
+    "derrick": "grua de pluma",
+    "operating": "operar",
+    "equipment": "equipo",
+    "requires": "requiere",
+    "exact": "exacto",
+    "technical": "tecnico",
+    "knowledge": "conocimiento",
+    "constant": "constante",
+    "attention": "atencion",
+    "hazards": "peligros",
+    "smooth": "fluida",
+    "coordination": "coordinacion",
+    "yet": "sin embargo",
+    "students": "estudiantes",
+    "frequently": "frecuentemente",
+    "struggle": "luchan",
+    "connect": "conectar",
+    "classroom": "clase",
+    "theory": "teoria",
+    "actual": "real",
+    "workplace": "lugar de trabajo",
+    "challenges": "retos",
+    "especially": "especialmente",
+    "concerning": "concerniente",
+    "communication": "comunicacion",
+    "solve": "resolver",
+    "issue": "problema",
+    "researchers": "investigadores",
+    "tested": "probadas",
+    "learning": "aprendizaje",
+    "method": "metodo",
+    "adding": "agregando",
+    "installation": "instalacion",
+    "curriculum": "plan de estudios",
+    "study": "estudio",
+    "measured": "midio",
+    "improved": "mejoraron",
+    "abilities": "habilidades",
+    "habits": "habitos",
+    "collaboration": "colaboracion",
+    "skills": "destrezas",
+    "thirty": "treinta",
+    "college": "colegio",
+    "studying": "estudiando",
+    "transportation": "transporte",
+    "management": "gestion",
+    "participated": "participaron",
+    "project": "proyecto",
+    "during": "durante",
+    "course": "curso",
+    "educational": "educativo",
+    "approach": "enfoque",
+    "focused": "enfoco",
+    "aims": "apunta",
+    "turn": "convertir",
+    "concepts": "conceptos",
+    "real": "reales",
+    "combined": "combino",
+    "numbers": "numeros",
+    "observations": "observaciones",
+    "success": "exito",
+    "compared": "compararon",
+    "scores": "puntajes",
+    "before": "antes",
+    "after": "despues",
+    "training": "entrenamiento",
+    "using": "usando",
+    "statistical": "estadisticas",
+    "tests": "pruebas",
+    "while": "mientras",
+    "also": "tambien",
+    "gathering": "recolectando",
+    "information": "informacion",
+    "through": "a traves",
+    "direct": "directas",
+    "detailed": "detalladas",
+    "interviews": "entrevistas",
+    "results": "resultados",
+    "showed": "mostraron",
+    "major": "mayor",
+    "improvement": "mejora",
+    "all": "todas",
+    "areas": "areas",
+    "higher": "mas altos",
+    "average": "promedio",
+    "more": "mas",
+    "uniform": "uniformes",
+    "levels": "niveles",
+    "among": "entre",
+    "participants": "participantes",
+    "stated": "afirmaron",
+    "felt": "sintieron",
+    "confident": "seguros",
+    "communicated": "comunicaron",
+    "peers": "companeros",
+    "understood": "entendieron",
+    "protocols": "protocolos",
+    "clearly": "claramente",
+    "conclusion": "en conclusion",
+    "proved": "probo",
+    "very": "muy",
+    "successful": "exitoso",
+    "preparing": "preparando",
+    "careers": "carreras",
+    "authors": "autores",
+    "suggest": "sugieren",
+    "vocational": "vocacionales",
+    "schools": "escuelas",
+    "include": "incluir",
+    "similar": "similares",
+    "hands-on": "practicas",
+    "practices": "practicas",
+    "programs": "programas",
+    "ensure": "asegurar",
+    "fully": "completamente",
+    "ready": "listos",
+    "jobs": "empleos",
+    "article": "articulo",
+    "based": "basado",
+    "research": "investigacion",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado",
+    "yogyakarta": "yogyakarta"
+   },
+   "sources": [
+    {
+     "title": "The Integration of Single Swinging Derrick Installation Practice in Developing Competence in Operational Skills, Workplace Safety, and Teamwork Collaboration",
+     "url": "https://doi.org/10.46484/db.v7i1.1288",
+     "publisher": "Dinamika Bahari",
+     "date": "2026-04-22"
+    }
+   ],
+   "audio": "audio/2026-12-21-soft.mp3"
+  },
+  {
+   "id": "2026-12-21-tech",
+   "date": "2026-12-21",
+   "theme": "tech",
+   "group": "Technology trends",
+   "kind": "news",
+   "title": "Microsoft Urges Urgent AI Safety Laws",
+   "paras": [
+    "Microsoft recently warned that artificial intelligence is escaping human direction and moving too quickly for society to manage safely. The major technology firm urged the United States Congress to approve comprehensive legal safeguards by July 2027. According to corporate leaders, current government measures in several nations are insufficient to address the growing risks. They argue that stronger intervention is necessary to protect the public from potential misuse and dangerous capabilities.",
+    "The technology company proposed limiting advanced artificial intelligence research strictly to government facilities, similar to how nuclear science is handled. Furthermore, the organization suggested that cloud computing providers must carefully verify their users to prevent malicious activity. These recommendations follow recent discoveries that modern systems can weaken vital internet security and encryption methods used for financial transactions and private data protection.",
+    "Other industry figures have criticized plans that allow technology companies to regulate themselves independently. Political changes and recent technical breakthroughs have created renewed urgency around these regulatory discussions. Leaders from various laboratories and governments continue to debate appropriate international standards and safety measures to ensure these powerful technologies are developed responsibly.",
+    "This summary article is based on a news report published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "safeguards",
+     "d": "rules or laws designed to protect against harm",
+     "es": "medidas de protección"
+    },
+    {
+     "w": "insufficient",
+     "d": "not enough",
+     "es": "insuficiente"
+    },
+    {
+     "w": "intervention",
+     "d": "becoming involved to solve a problem",
+     "es": "intervención"
+    },
+    {
+     "w": "malicious",
+     "d": "intended to harm",
+     "es": "malicioso"
+    },
+    {
+     "w": "encryption",
+     "d": "the process of converting data into code to prevent unauthorized access",
+     "es": "cifrado"
+    },
+    {
+     "w": "independently",
+     "d": "without outside control",
+     "es": "de forma independiente"
+    },
+    {
+     "w": "regulatory",
+     "d": "relating to rules and official control",
+     "es": "regulatorio"
+    },
+    {
+     "w": "responsibly",
+     "d": "in a sensible and safe way",
+     "es": "de manera responsable"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What deadline did Microsoft suggest for passing new AI safety laws?",
+     "o": [
+      "July 2027",
+      "December 2025",
+      "January 2030"
+     ],
+     "a": 0,
+     "why": "The text states that Microsoft urged Congress to approve safeguards by July 2027."
+    },
+    {
+     "q": "How does Microsoft suggest advanced AI research should be handled?",
+     "o": [
+      "Allowed only in private technology companies",
+      "Confined strictly to government facilities",
+      "Handed over entirely to foreign nations"
+     ],
+     "a": 1,
+     "why": "The article mentions limiting advanced AI research to government facilities, similar to nuclear science."
+    },
+    {
+     "q": "What specific internet technology did recent AI systems threaten?",
+     "o": [
+      "Wi-Fi routers",
+      "Encryption methods",
+      "Web browsers"
+     ],
+     "a": 1,
+     "why": "The text explains that modern systems can weaken vital internet security and encryption methods."
+    },
+    {
+     "q": "Who did Bill Gates and Microsoft criticize regarding AI safety?",
+     "o": [
+      "Plans allowing the industry to self-regulate",
+      "Foreign laboratories in the UK and France",
+      "Cloud computing providers"
+     ],
+     "a": 0,
+     "why": "The text notes criticism of proposals to rely on the AI industry to self-regulate."
+    },
+    {
+     "q": "Which publisher is the original news article from?",
+     "o": [
+      "The New York Times",
+      "The Guardian",
+      "BBC News"
+     ],
+     "a": 1,
+     "why": "The final paragraph states that the article is based on a news report published by The Guardian."
+    },
+    {
+     "q": "\"Microsoft recently warned that artificial intelligence is escaping human direction and moving too quickly for society to manage safely.\"",
+     "o": [
+      "Simple past tense",
+      "Present continuous tense",
+      "Present perfect tense",
+      "Past perfect tense"
+     ],
+     "a": 1,
+     "why": "The verbs 'is escaping' and 'is moving' are in the present continuous tense, describing ongoing actions or trends.",
+     "t": "grammar"
+    },
+    {
+     "q": "\"Furthermore, the organization suggested that cloud computing providers must carefully verify their users to prevent malicious activity.\"",
+     "o": [
+      "Modal verb of necessity",
+      "Comparative adjective",
+      "Conditional clause",
+      "Passive voice"
+     ],
+     "a": 0,
+     "why": "The word 'must' is a modal verb used to express strong necessity or obligation.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "microsoft": "microsoft",
+    "recently": "recientemente",
+    "warned": "advirtió",
+    "that": "que",
+    "artificial": "artificial",
+    "intelligence": "inteligencia",
+    "is": "está",
+    "escaping": "escapando",
+    "human": "humana",
+    "direction": "dirección",
+    "and": "y",
+    "moving": "moviéndose",
+    "too": "demasiado",
+    "quickly": "rápido",
+    "for": "para",
+    "society": "sociedad",
+    "to": "a",
+    "manage": "gestionar",
+    "safely": "con seguridad",
+    "the": "el",
+    "major": "principal",
+    "technology": "tecnología",
+    "firm": "empresa",
+    "urged": "instó",
+    "united": "unidos",
+    "states": "estados",
+    "congress": "congreso",
+    "approve": "aprobar",
+    "comprehensive": "integral",
+    "legal": "legales",
+    "safeguards": "salvaguardas",
+    "by": "para",
+    "july": "julio",
+    "according": "según",
+    "corporate": "corporativos",
+    "leaders": "líderes",
+    "current": "actuales",
+    "government": "gubernamentales",
+    "measures": "medidas",
+    "in": "en",
+    "several": "varias",
+    "nations": "naciones",
+    "are": "son",
+    "insufficient": "insuficientes",
+    "address": "abordar",
+    "growing": "crecientes",
+    "risks": "riesgos",
+    "they": "ellos",
+    "argue": "argumentan",
+    "stronger": "más fuerte",
+    "intervention": "intervención",
+    "necessary": "necesaria",
+    "protect": "proteger",
+    "public": "público",
+    "from": "de",
+    "potential": "potencial",
+    "misuse": "mal uso",
+    "dangerous": "peligrosas",
+    "capabilities": "capacidades",
+    "company": "empresa",
+    "proposed": "propuso",
+    "limiting": "limitar",
+    "advanced": "avanzada",
+    "research": "investigación",
+    "strictly": "estrictamente",
+    "facility": "instalaciones",
+    "similar": "similar",
+    "how": "cómo",
+    "nuclear": "nuclear",
+    "science": "ciencia",
+    "handled": "manejada",
+    "furthermore": "además",
+    "organization": "organización",
+    "suggested": "sugirió",
+    "cloud": "nube",
+    "computing": "informática",
+    "providers": "proveedores",
+    "must": "deben",
+    "carefully": "cuidadosamente",
+    "verify": "verificar",
+    "their": "sus",
+    "users": "usuarios",
+    "prevent": "prevenir",
+    "malicious": "maliciosa",
+    "activity": "actividad",
+    "these": "estas",
+    "recommendations": "recomendaciones",
+    "follow": "siguen",
+    "discoveries": "descubrimientos",
+    "modern": "modernos",
+    "systems": "sistemas",
+    "can": "pueden",
+    "weaken": "debilitar",
+    "vital": "vital",
+    "internet": "internet",
+    "security": "seguridad",
+    "encryption": "cifrado",
+    "methods": "métodos",
+    "used": "utilizados",
+    "financial": "financieras",
+    "transactions": "transacciones",
+    "private": "privados",
+    "data": "datos",
+    "protection": "protección",
+    "other": "otros",
+    "industry": "industria",
+    "figures": "figuras",
+    "have": "han",
+    "criticized": "criticado",
+    "plans": "planes",
+    "allow": "permiten",
+    "companies": "empresas",
+    "regulate": "regular",
+    "themselves": "sí mismas",
+    "independently": "de forma independiente",
+    "political": "políticos",
+    "changes": "cambios",
+    "technical": "técnicos",
+    "breakthroughs": "avances",
+    "created": "creado",
+    "renewed": "renovada",
+    "urgency": "urgencia",
+    "around": "en torno a",
+    "regulatory": "regulatorias",
+    "discussions": "discusiones",
+    "various": "varios",
+    "laboratories": "laboratorios",
+    "continue": "continúan",
+    "debate": "debatir",
+    "appropriate": "apropiadas",
+    "international": "internacionales",
+    "standards": "estándares",
+    "ensure": "garantizar",
+    "powerful": "poderosas",
+    "developed": "desarrolladas",
+    "responsibly": "responsablemente",
+    "this": "este",
+    "summary": "resumen",
+    "article": "artículo",
+    "based": "basado",
+    "news": "noticias",
+    "report": "reporte",
+    "published": "publicado",
+    "guardian": "the guardian"
+   },
+   "sources": [
+    {
+     "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ ",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+     "publisher": "The Guardian",
+     "date": "2026-12-08"
+    }
+   ],
+   "audio": "audio/2026-12-21-tech.mp3"
+  },
+  {
+   "id": "2026-12-21-logistics",
+   "date": "2026-12-21",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "news",
    "title": "Poll shows mixed views on new US Congress",
    "paras": [
     "A recent survey shows that citizens across the United States share deep concerns about high living costs and official corruption. Many people feel that past government actions have damaged their personal finances. Despite differing political backgrounds, most survey participants agree that lawmakers must focus urgently on key economic problems, including healthcare access and affordable housing. However, voters remain divided on whether their daily lives will actually improve.",

@@ -1,6 +1,816 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "articles": [
+  {
+   "id": "2026-12-22-finance",
+   "date": "2026-12-22",
+   "theme": "finance",
+   "group": "Corporate finance",
+   "kind": "news",
+   "title": "Thames Water Reports Lower Profits and Rising Pollution",
+   "paras": [
+    "Thames Water, the largest water provider in Britain, recently announced a significant drop in its profits. Between April and September, the company made nearly two-thirds less profit than it did during the same period in the previous year. This financial decline happened while the organization and its lenders tried to find a way to avoid government control due to massive debts.",
+    "The firm explained that hot summer weather and dry conditions caused serious problems for its infrastructure. Drought conditions moved the ground, which put pressure on pipes and caused many of them to break. Although overall pollution incidents decreased, serious spills connected to water supply and sewage treatment actually increased during these hot months.",
+    "Creditors who now control the company have proposed a major financial plan to save it from special administration. This plan includes billions in new capital and debt forgiveness to help repair old pipes and facilities. Fixing these problems will take many years and requires heavy investment from the company to handle extreme weather and population growth.",
+    "This summary article is based on a news report published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "provider",
+     "d": "a company that supplies a service",
+     "es": "proveedor"
+    },
+    {
+     "w": "significant",
+     "d": "important or noticeable",
+     "es": "significativo"
+    },
+    {
+     "w": "decline",
+     "d": "a reduction in quality or quantity",
+     "es": "disminución"
+    },
+    {
+     "w": "drought",
+     "d": "a long period with no rain",
+     "es": "sequía"
+    },
+    {
+     "w": "infrastructure",
+     "d": "the basic systems and structures of a company or country",
+     "es": "infraestructura"
+    },
+    {
+     "w": "creditors",
+     "d": "people or institutions that are owed money",
+     "es": "acreedores"
+    },
+    {
+     "w": "forgiveness",
+     "d": "the action or process of forgiving or canceling a debt",
+     "es": "condonación"
+    },
+    {
+     "w": "investment",
+     "d": "putting money into something to make it better or profitable",
+     "es": "inversión"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What happened to Thames Water's profits recently?",
+     "o": [
+      "They increased significantly",
+      "They dropped by nearly two-thirds",
+      "They remained completely stable"
+     ],
+     "a": 1,
+     "why": "The text states that the company made nearly two-thirds less profit than the previous year."
+    },
+    {
+     "q": "What caused extra pressure on the water pipes?",
+     "o": [
+      "Heavy winter snowstorms",
+      "Hot summer weather and dry drought conditions",
+      "Too many new buildings in the city"
+     ],
+     "a": 1,
+     "why": "The text mentions that hot summer weather and dry conditions caused ground movement that put pressure on pipes."
+    },
+    {
+     "q": "Which type of pollution incidents increased during the hot months?",
+     "o": [
+      "Serious spills related to water supply and sewage treatment",
+      "Air pollution from company vehicles",
+      "Plastic waste in the ocean"
+     ],
+     "a": 0,
+     "why": "The text states that serious spills connected to water supply and sewage treatment actually increased."
+    },
+    {
+     "q": "Who proposed a major financial plan to save the company?",
+     "o": [
+      "The government",
+      "Environmental campaigners",
+      "Creditors who now control the company"
+     ],
+     "a": 2,
+     "why": "The text says that creditors who now control the company proposed a major financial plan."
+    },
+    {
+     "q": "How long does the company say it will take to fix these problems?",
+     "o": [
+      "Just a few weeks",
+      "Many years",
+      "Exactly six months"
+     ],
+     "a": 1,
+     "why": "The text notes that fixing these problems will take many years."
+    },
+    {
+     "q": "In the sentence 'Fixing these problems will take many years and requires heavy investment from the company to handle extreme weather...', what grammatical role does 'Fixing' play?",
+     "o": [
+      "It is a gerund acting as the subject of the sentence",
+      "It is a present participle forming a continuous verb tense",
+      "It is an infinitive used to show purpose",
+      "It is an adjective describing the problems"
+     ],
+     "a": 0,
+     "t": "grammar",
+     "why": "'Fixing' is a gerund (-ing form of a verb) functioning as the noun subject of the clause."
+    },
+    {
+     "q": "In the phrase 'creditors who now control the company have proposed...', what type of clause is 'who now control the company'?",
+     "o": [
+      "A reduced adverbial clause",
+      "A defining relative clause",
+      "A non-defining relative clause",
+      "A noun clause"
+     ],
+     "a": 1,
+     "t": "grammar",
+     "why": "It is a defining relative clause introduced by 'who' that identifies which specific creditors proposed the plan."
+    }
+   ],
+   "gloss": {
+    "thames": "thames",
+    "water": "agua",
+    "the": "el",
+    "largest": "más grande",
+    "provider": "proveedor",
+    "in": "en",
+    "britain": "gran bretaña",
+    "recently": "recientemente",
+    "announced": "anunció",
+    "a": "una",
+    "significant": "significativo",
+    "drop": "caída",
+    "its": "sus",
+    "profits": "beneficios",
+    "between": "entre",
+    "april": "abril",
+    "and": "y",
+    "september": "septiembre",
+    "company": "empresa",
+    "made": "obtuvo",
+    "nearly": "casi",
+    "two-thirds": "dos tercios",
+    "less": "menos",
+    "profit": "beneficio",
+    "than": "que",
+    "it": "lo",
+    "did": "hizo",
+    "during": "durante",
+    "same": "mismo",
+    "period": "periodo",
+    "previous": "anterior",
+    "year": "año",
+    "financial": "financiero",
+    "decline": "declive",
+    "happened": "ocurrió",
+    "while": "mientras",
+    "organization": "organización",
+    "lenders": "prestamistas",
+    "tried": "intentaron",
+    "to": "a",
+    "find": "encontrar",
+    "way": "forma",
+    "avoid": "evitar",
+    "government": "gobierno",
+    "control": "controlan",
+    "due": "debido",
+    "massive": "masivas",
+    "debts": "deudas",
+    "firm": "firma",
+    "explained": "explicó",
+    "that": "que",
+    "hot": "caluroso",
+    "summer": "verano",
+    "weather": "clima",
+    "dry": "secas",
+    "conditions": "condiciones",
+    "caused": "causaron",
+    "serious": "graves",
+    "problems": "problemas",
+    "for": "para",
+    "infrastructure": "infraestructura",
+    "drought": "sequía",
+    "moved": "movió",
+    "ground": "suelo",
+    "which": "lo cual",
+    "put": "puso",
+    "pressure": "presión",
+    "on": "en",
+    "pipes": "tuberías",
+    "led": "provocó",
+    "many": "muchas",
+    "them": "ellas",
+    "break": "romperse",
+    "although": "aunque",
+    "overall": "general",
+    "pollution": "contaminación",
+    "incidents": "incidentes",
+    "decreased": "disminuyeron",
+    "spills": "vertidos",
+    "connected": "conectados",
+    "supply": "suministro",
+    "sewage": "aguas residuales",
+    "treatment": "tratamiento",
+    "actually": "en realidad",
+    "increased": "aumentaron",
+    "these": "estos",
+    "months": "meses",
+    "creditors": "acreedores",
+    "who": "que",
+    "now": "ahora",
+    "proposed": "propusieron",
+    "major": "importante",
+    "plan": "plan",
+    "save": "salvar",
+    "from": "de",
+    "special": "especial",
+    "administration": "administración",
+    "includes": "incluye",
+    "billions": "miles de millones",
+    "new": "nuevos",
+    "capital": "capital",
+    "debt": "deuda",
+    "forgiveness": "condonación",
+    "help": "ayudar",
+    "repair": "reparar",
+    "old": "antiguas",
+    "facilities": "instalaciones",
+    "fixing": "arreglar",
+    "take": "tomará",
+    "years": "años",
+    "requires": "requiere",
+    "heavy": "fuertes",
+    "investment": "inversión",
+    "handle": "manejar",
+    "extreme": "extremo",
+    "population": "población",
+    "growth": "crecimiento",
+    "summary": "resumen",
+    "article": "artículo",
+    "based": "basado",
+    "news": "noticia",
+    "report": "informe",
+    "published": "publicado",
+    "by": "por"
+   },
+   "sources": [
+    {
+     "title": "Thames Water reports rise in serious pollution at sewage works as heatwaves hit profits",
+     "url": "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
+     "publisher": "The Guardian",
+     "date": "2026-12-03"
+    }
+   ],
+   "audio": "audio/2026-12-22-finance.mp3"
+  },
+  {
+   "id": "2026-12-22-tech",
+   "date": "2026-12-22",
+   "theme": "tech",
+   "group": "Technology trends",
+   "kind": "news",
+   "title": "Artificial Intelligence Threatens Global Cybersecurity Systems",
+   "paras": [
+    "Recent cyber attacks have exposed the personal data of millions of people, causing major disruptions for online services. Cybersecurity experts point out that these incidents are driven by new technology. Specifically, attackers are using automated computer programs called agentic frameworks. These tools use artificial intelligence to find system weaknesses very quickly, moving at a speed that makes it hard for human response teams to protect internal data and identities.",
+    "Furthermore, major technology companies warn that future threats could break encryption technology. Encryption is a security method that scrambles information so that only authorized people can read it. While experts previously believed that quantum computers would be required to break these security codes, tech leaders now suggest that artificial intelligence could achieve this much sooner than expected. Consequently, businesses are urged to upgrade their cryptographic systems before the year 2030 to prevent severe data exposure.",
+    "Protecting organizations against these advanced threats requires strict security measures rather than simple quick-fix solutions. Experts recommend limiting access to sensitive systems, updating software, and removing outdated computer networks. Meanwhile, government leaders are discussing potential regulations and guardrails for artificial intelligence development. Although some American technology firms have already paused specific research projects to prevent risks, new legislation and stricter privacy laws are still being planned for the future.",
+    "This educational reading practice article is summarized and adapted from a news report published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "cyber",
+     "d": "relating to computers and computer networks",
+     "es": "informático"
+    },
+    {
+     "w": "breach",
+     "d": "an act of breaking a law or security system",
+     "es": "filtración"
+    },
+    {
+     "w": "encryption",
+     "d": "the process of converting data into code to prevent unauthorized access",
+     "es": "cifrado"
+    },
+    {
+     "w": "vulnerability",
+     "d": "a weakness that can be exploited by attackers",
+     "es": "vulnerabilidad"
+    },
+    {
+     "w": "cryptographic",
+     "d": "relating to the conversion of data into secret codes",
+     "es": "criptográfico"
+    },
+    {
+     "w": "algorithm",
+     "d": "a set of rules followed by a computer to solve a problem",
+     "es": "algoritmo"
+    },
+    {
+     "w": "regulation",
+     "d": "an official rule made by a government",
+     "es": "regulación"
+    },
+    {
+     "w": "legislation",
+     "d": "laws considered collectively",
+     "es": "legislación"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What tool are attackers using to find system weaknesses quickly?",
+     "o": [
+      "Agentic frameworks",
+      "Quantum computers",
+      "Privacy commissioners"
+     ],
+     "a": 0,
+     "why": "The text explains that attackers use agentic frameworks powered by AI to find vulnerabilities rapidly."
+    },
+    {
+     "q": "What does encryption do to information?",
+     "o": [
+      "Deletes it permanently",
+      "Scrambles it to keep it secure",
+      "Makes it public for everyone"
+     ],
+     "a": 1,
+     "why": "Encryption scrambles data so that only people with the proper key can read it."
+    },
+    {
+     "q": "When are businesses advised to have new cryptographic systems ready?",
+     "o": [
+      "By 2027",
+      "By 2030",
+      "By next week"
+     ],
+     "a": 1,
+     "why": "The text states that businesses should have new systems ready by 2030."
+    },
+    {
+     "q": "Which technology was previously thought necessary to break encryption?",
+     "o": [
+      "Quantum computing",
+      "Agentic frameworks",
+      "Outdated networks"
+     ],
+     "a": 0,
+     "why": "Experts previously believed quantum computing would break encryption methods."
+    },
+    {
+     "q": "What publisher is this article based on?",
+     "o": [
+      "The Guardian",
+      "The New York Times",
+      "BBC News"
+     ],
+     "a": 0,
+     "why": "The final paragraph states the article is based on a news report published by The Guardian."
+    },
+    {
+     "q": "Identify the passive voice construction in the following phrase: 'data of millions of people exposed'. What is its grammatical function here?",
+     "o": [
+      "To emphasize the action done to the data rather than who did it",
+      "To describe a future action performed by the subject",
+      "To command businesses to secure their systems",
+      "To indicate a continuous ongoing process"
+     ],
+     "a": 0,
+     "why": "Passive structures focus on the receiver of the action rather than the doer.",
+     "t": "grammar"
+    },
+    {
+     "q": "Look at this phrase from the text: 'Attacker are using automated computer programs called agentic frameworks.' What is the grammatical role of 'called agentic frameworks'?",
+     "o": [
+      "A relative clause with a relative pronoun",
+      "A reduced relative clause modifying programs",
+      "An infinitive phrase indicating purpose",
+      "A conditional clause expressing a hypothetical result"
+     ],
+     "a": 1,
+     "why": "It is a reduced relative clause (which are called) that modifies the noun programs.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "recent": "reciente",
+    "cyber": "cibernético",
+    "attacks": "ataques",
+    "exposed": "expuesto",
+    "personal": "personal",
+    "data": "datos",
+    "millions": "millones",
+    "people": "gente",
+    "causing": "causando",
+    "major": "importantes",
+    "disruptions": "interrupciones",
+    "online": "en línea",
+    "services": "servicios",
+    "cybersecurity": "seguridad informática",
+    "experts": "expertos",
+    "point": "señalan",
+    "out": "fuera",
+    "these": "estos",
+    "incidents": "incidentes",
+    "driven": "impulsados",
+    "by": "por",
+    "new": "nueva",
+    "technology": "tecnología",
+    "specifically": "específicamente",
+    "attackers": "atacantes",
+    "using": "utilizando",
+    "automated": "automatizado",
+    "computer": "computadora",
+    "programs": "programas",
+    "called": "llamados",
+    "agentic": "agénticos",
+    "frameworks": "marcos",
+    "tools": "herramientas",
+    "use": "usan",
+    "artificial": "artificial",
+    "intelligence": "inteligencia",
+    "find": "encontrar",
+    "system": "sistema",
+    "weaknesses": "debilidades",
+    "very": "muy",
+    "quickly": "rápidamente",
+    "moving": "moviendo",
+    "at": "a",
+    "speed": "velocidad",
+    "makes": "hace",
+    "it": "ello",
+    "hard": "difícil",
+    "human": "humano",
+    "response": "respuesta",
+    "teams": "equipos",
+    "protect": "proteger",
+    "internal": "interno",
+    "identities": "identidades",
+    "furthermore": "además",
+    "companies": "empresas",
+    "warn": "advierten",
+    "future": "futuro",
+    "threats": "amenazas",
+    "could": "podrían",
+    "break": "romper",
+    "encryption": "cifrado",
+    "security": "seguridad",
+    "method": "método",
+    "scrambles": "codifica",
+    "information": "información",
+    "so": "así",
+    "that": "que",
+    "only": "solo",
+    "authorized": "autorizado",
+    "read": "leer",
+    "whilst": "mientras",
+    "previously": "previamente",
+    "believed": "creía",
+    "quantum": "cuántico",
+    "computers": "computadoras",
+    "required": "requerido",
+    "codes": "códigos",
+    "tech": "tecnológico",
+    "leaders": "líderes",
+    "suggest": "sugieren",
+    "achieve": "lograr",
+    "much": "mucho",
+    "sooner": "antes",
+    "than": "de",
+    "expected": "esperado",
+    "consequently": "en consecuencia",
+    "businesses": "negocios",
+    "urged": "instados",
+    "upgrade": "actualizar",
+    "cryptographic": "criptográfico",
+    "systems": "sistemas",
+    "before": "antes",
+    "year": "año",
+    "prevent": "prevenir",
+    "severe": "grave",
+    "exposure": "exposición",
+    "protecting": "protegiendo",
+    "organizations": "organizaciones",
+    "against": "contra",
+    "advanced": "avanzado",
+    "requires": "requiere",
+    "strict": "estricto",
+    "measures": "medidas",
+    "rather": "en lugar",
+    "simple": "simple",
+    "quick-fix": "solución rápida",
+    "solutions": "soluciones",
+    "recommend": "recomiendan",
+    "limiting": "limitando",
+    "access": "acceso",
+    "sensitive": "sensible",
+    "updating": "actualizando",
+    "software": "software",
+    "removing": "eliminando",
+    "outdated": "obsoleto",
+    "networks": "redes",
+    "meanwhile": "mientras tanto",
+    "government": "gobierno",
+    "discussing": "discutiendo",
+    "potential": "potencial",
+    "regulations": "regulaciones",
+    "guardrails": "barreras de protección",
+    "development": "desarrollo",
+    "although": "aunque",
+    "some": "algunos",
+    "american": "estadounidense",
+    "firms": "firmas",
+    "already": "ya",
+    "paused": "pausado",
+    "specific": "específico",
+    "research": "investigación",
+    "projects": "proyectos",
+    "risks": "riesgos",
+    "legislation": "legislación",
+    "stricter": "más estrictas",
+    "privacy": "privacidad",
+    "laws": "leyes",
+    "still": "todavía",
+    "being": "siendo",
+    "planned": "planificado",
+    "educational": "educativo",
+    "reading": "lectura",
+    "practice": "práctica",
+    "article": "artículo",
+    "summarized": "resumido",
+    "adapted": "adaptado",
+    "from": "de",
+    "news": "noticia",
+    "report": "informe",
+    "published": "publicado",
+    "guardian": "Guardian"
+   },
+   "sources": [
+    {
+     "title": "As aggressive AI tech threatens to hack global systems, is the worst yet to come – and can we stop it?",
+     "url": "https://www.theguardian.com/technology/2026/dec/16/ai-hacking-australia-cyber-attacks-explained",
+     "publisher": "The Guardian",
+     "date": "2026-12-16"
+    }
+   ],
+   "audio": "audio/2026-12-22-tech.mp3"
+  },
+  {
+   "id": "2026-12-22-logistics",
+   "date": "2026-12-22",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "paper",
+   "title": "Warehouse Management and Logistics Trends in Hungary",
+   "paras": [
+    "Over the past ten years, the warehouse and logistics sector in Hungary has experienced significant changes. A recent study examines these developments by looking at economic data, industry statistics, and market trends. The research helps us understand how storage capacity and overall performance have shifted during this period.",
+    "To measure market concentration, the study uses specific mathematical tools like the Gini index and the Herfindahl-Hirschman index. These statistical methods show how business is distributed among companies. Furthermore, the paper highlights how new technology, automation, and digital tools are becoming much more common in modern warehouses.",
+    "External factors have also shaped the industry profoundly. The rapid growth of online shopping, known as e-commerce, combined with the effects of the global COVID-19 pandemic, changed how goods are stored and managed. The findings demonstrate that the sector is growing fast and becoming more competitive, while also pointing out ways to improve efficiency.",
+    "In summary, this article is based on a research paper abstract published in a thesis format, focusing on the economic and logistical status of Hungarian warehousing. Readers can explore the original work to learn more about supply chain dynamics and market concentration."
+   ],
+   "vocab": [
+    {
+     "w": "sector",
+     "d": "a specific area of economic activity",
+     "es": "sector"
+    },
+    {
+     "w": "capacity",
+     "d": "the maximum amount that something can hold or contain",
+     "es": "capacidad"
+    },
+    {
+     "w": "concentration",
+     "d": "the clustering of market share among fewer companies",
+     "es": "concentración"
+    },
+    {
+     "w": "automation",
+     "d": "the use of machines to do work automatically",
+     "es": "automatización"
+    },
+    {
+     "w": "pandemic",
+     "d": "a worldwide disease outbreak",
+     "es": "pandemia"
+    },
+    {
+     "w": "efficiency",
+     "d": "achieving maximum productivity with minimum wasted effort",
+     "es": "eficiencia"
+    },
+    {
+     "w": "competitive",
+     "d": "as good as or better than others",
+     "es": "competitivo"
+    },
+    {
+     "w": "summary",
+     "d": "a brief statement of main points",
+     "es": "resumen"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does the research focus on?",
+     "o": [
+      "The retail clothing industry in Spain",
+      "The warehouse and logistics sector in Hungary",
+      "Global shipping routes across oceans"
+     ],
+     "a": 1,
+     "why": "The text states the study examines the warehouse and logistics sector in Hungary."
+    },
+    {
+     "q": "Which mathematical tools are used to measure market concentration?",
+     "o": [
+      "The Gini index and Herfindahl-Hirschman index",
+      "Algebraic equations for weather forecasting",
+      "Geometry formulas for building storage units"
+     ],
+     "a": 0,
+     "why": "Paragraph two explicitly mentions statistical tools like the Gini index and the Herfindahl-Hirschman index."
+    },
+    {
+     "q": "What two external factors strongly affected warehouse management?",
+     "o": [
+      "Earthquakes and severe droughts",
+      "E-commerce growth and the COVID-19 pandemic",
+      "New labor laws and higher taxes"
+     ],
+     "a": 1,
+     "why": "Paragraph three mentions online shopping growth and the COVID-19 pandemic."
+    },
+    {
+     "q": "What is becoming much more common in modern warehouses according to the text?",
+     "o": [
+      "Manual paper record keeping",
+      "Automation and digital tools",
+      "Outdoor tent storage"
+     ],
+     "a": 1,
+     "why": "Paragraph two notes that digital tools and automation are becoming much more common."
+    },
+    {
+     "q": "What do the findings demonstrate about the sector?",
+     "o": [
+      "It is shrinking and losing money",
+      "It is growing fast and becoming more competitive",
+      "It is remaining completely unchanged"
+     ],
+     "a": 1,
+     "why": "Paragraph three states the sector is growing fast and becoming more competitive."
+    },
+    {
+     "q": "In the phrase \"The research helps us understand how storage capacity... have shifted\", what is the grammatical function of \"how storage capacity... have shifted\"?",
+     "o": [
+      "An indirect question acting as a noun clause object",
+      "A relative clause describing the research",
+      "A conditional clause showing a hypothesis",
+      "A reduced adverbial clause of time"
+     ],
+     "a": 0,
+     "t": "grammar",
+     "why": "The phrase \"how storage capacity... have shifted\" acts as a noun clause functioning as the direct object of the verb \"understand\"."
+    },
+    {
+     "q": "In the sentence \"...online shopping, known as e-commerce...\", what grammatical structure is \"known as e-commerce\"?",
+     "o": [
+      "A gerund phrase acting as a subject",
+      "A past participle phrase acting as a reduced relative clause",
+      "An infinitive phrase expressing purpose",
+      "A modal verb phrase indicating necessity"
+     ],
+     "a": 1,
+     "t": "grammar",
+     "why": "\"Known as e-commerce\" is a reduced relative clause (which is known as e-commerce) modifying online shopping using a past participle."
+    }
+   ],
+   "gloss": {
+    "past": "pasado",
+    "ten": "diez",
+    "years": "años",
+    "warehouse": "almacén",
+    "logistics": "logística",
+    "sector": "sector",
+    "hungary": "hungría",
+    "experienced": "experimentado",
+    "significant": "significativo",
+    "changes": "cambios",
+    "recent": "reciente",
+    "study": "estudio",
+    "examines": "examina",
+    "developments": "desarrollos",
+    "looking": "mirando",
+    "economic": "económico",
+    "data": "datos",
+    "industry": "industria",
+    "statistics": "estadísticas",
+    "market": "mercado",
+    "trends": "tendencias",
+    "research": "investigación",
+    "helps": "ayuda",
+    "understand": "entender",
+    "storage": "almacenamiento",
+    "capacity": "capacidad",
+    "overall": "general",
+    "performance": "rendimiento",
+    "shifted": "cambiado",
+    "period": "período",
+    "measure": "medir",
+    "concentration": "concentración",
+    "uses": "usa",
+    "specific": "específico",
+    "mathematical": "matemático",
+    "tools": "herramientas",
+    "gini": "gini",
+    "index": "índice",
+    "herfindahl-hirschman": "herfindahl-hirschman",
+    "statistical": "estadístico",
+    "methods": "métodos",
+    "show": "muestran",
+    "business": "negocio",
+    "distributed": "distribuido",
+    "among": "entre",
+    "companies": "empresas",
+    "furthermore": "además",
+    "paper": "documento",
+    "highlights": "destaca",
+    "new": "nuevo",
+    "technology": "tecnología",
+    "automation": "automatización",
+    "digital": "digital",
+    "becoming": "volviéndose",
+    "much": "mucho",
+    "common": "común",
+    "modern": "moderno",
+    "warehouses": "almacenes",
+    "external": "externo",
+    "factors": "factores",
+    "also": "también",
+    "shaped": "formado",
+    "deeply": "profundamente",
+    "rapid": "rápido",
+    "growth": "crecimiento",
+    "online": "en línea",
+    "shopping": "compras",
+    "known": "conocido",
+    "e-commerce": "comercio electrónico",
+    "combined": "combinado",
+    "effects": "efectos",
+    "global": "global",
+    "covid-19": "covid-19",
+    "pandemic": "pandemia",
+    "goods": "bienes",
+    "managed": "gestionados",
+    "findings": "hallazgos",
+    "demonstrate": "demuestran",
+    "growing": "creciendo",
+    "fast": "rápido",
+    "competitive": "competitivo",
+    "pointing": "señalando",
+    "out": "fuera",
+    "ways": "maneras",
+    "improve": "mejorar",
+    "efficiency": "eficiencia",
+    "summary": "resumen",
+    "article": "artículo",
+    "based": "basado",
+    "abstract": "resumen",
+    "published": "publicado",
+    "thesis": "tesis",
+    "format": "formato",
+    "focusing": "enfocándose",
+    "status": "estado",
+    "hungarian": "húngaro",
+    "warehousing": "almacenamiento",
+    "readers": "lectores",
+    "explore": "explorar",
+    "original": "original",
+    "work": "trabajo",
+    "learn": "aprender",
+    "more": "más",
+    "supply": "suministro",
+    "chain": "cadena",
+    "dynamics": "dinámicas"
+   },
+   "sources": [
+    {
+     "title": "Trends in the development of warehouse management and the role of logistics in the supply chain in Hungary over the past decade",
+     "url": "https://hdl.handle.net/2437/411133",
+     "publisher": "University of Debrecen Electronic Archive (University of Debrecen)",
+     "date": "2026-04-13"
+    }
+   ],
+   "audio": "audio/2026-12-22-logistics.mp3"
+  },
   {
    "id": "2026-12-21-logistics",
    "date": "2026-12-21",
@@ -10407,804 +11217,6 @@
     }
    ],
    "audio": "audio/2026-12-09-tech.mp3"
-  },
-  {
-   "id": "2026-12-08-tech",
-   "date": "2026-12-08",
-   "theme": "tech",
-   "group": "Technology trends",
-   "kind": "news",
-   "title": "How Artificial Intelligence is Changing the Modern Job Market",
-   "paras": [
-    "Artificial intelligence is currently transforming the way people look for employment and how companies hire workers. Job applications and hiring notices are increasingly written and filtered by automated systems. As a result, the recruitment process has become much more difficult and confusing for everyone involved.",
-    "Many candidates now use artificial intelligence to produce large numbers of tailored resumes and cover letters in order to stand out. At the same time, employers receive record-breaking volumes of responses for open positions. Because automated tools generate both the applications and the initial screenings, human managers struggle to identify truly qualified candidates.",
-    "To manage these massive volumes, companies have introduced new hurdles like one-way video interviews and automated assessments. However, these tools often frustrate applicants and raise concerns about unfair bias and discrimination. Consequently, personal recommendations and direct human networking have become more important than ever for job seekers.",
-    "This summary is based on a news article published by The Guardian."
-   ],
-   "vocab": [
-    {
-     "w": "recruitment",
-     "d": "the process of finding new people to join a company",
-     "es": "reclutamiento"
-    },
-    {
-     "w": "candidate",
-     "d": "a person who is applying for a job",
-     "es": "candidato"
-    },
-    {
-     "w": "automated",
-     "d": "operated by machines or computers",
-     "es": "automatizado"
-    },
-    {
-     "w": "employer",
-     "d": "a person or organization that pays people to work",
-     "es": "empleador"
-    },
-    {
-     "w": "resume",
-     "d": "a short document describing your education and work history",
-     "es": "curriculum"
-    },
-    {
-     "w": "screening",
-     "d": "testing or evaluating people to see if they are suitable",
-     "es": "filtrado"
-    },
-    {
-     "w": "assessment",
-     "d": "an evaluation or test of someone's skills",
-     "es": "evaluación"
-    },
-    {
-     "w": "networking",
-     "d": "interacting with others to exchange information and develop professional contacts",
-     "es": "red de contactos"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is changing the modern job market according to the text?",
-     "o": [
-      "Artificial intelligence",
-      "Higher taxes",
-      "Remote work policies"
-     ],
-     "a": 0,
-     "why": "The text explains how AI is distorting the jobs market for both seekers and recruiters."
-    },
-    {
-     "q": "Why do job seekers use AI tools?",
-     "o": [
-      "To write multiple tailored applications",
-      "To practice speaking skills",
-      "To avoid interviews completely"
-     ],
-     "a": 0,
-     "why": "Job seekers use AI to increase their application numbers and tailor their resumes."
-    },
-    {
-     "q": "How do companies initially handle the high volume of applications?",
-     "o": [
-      "By hiring more human staff",
-      "By using automated screening systems",
-      "By closing job listings early"
-     ],
-     "a": 1,
-     "why": "The text notes that applications get screened by AI and automated systems."
-    },
-    {
-     "q": "What is one new method companies use to test applicants?",
-     "o": [
-      "One-way video interviews",
-      "Written postal exams",
-      "Group travel tests"
-     ],
-     "a": 0,
-     "why": "One-way video interviews have become popular with employers to manage high volumes of applications."
-    },
-    {
-     "q": "What has become more important than ever for standing out?",
-     "o": [
-      "Personal recommendations and networking",
-      "Expensive degrees",
-      "Social media followers"
-     ],
-     "a": 0,
-     "why": "The text mentions that personal recommendations count more than ever to combat impersonal piles."
-    },
-    {
-     "q": "Which publisher is named as the source of the original article?",
-     "o": [
-      "The Guardian",
-      "BBC News",
-      "The New York Times",
-      "Reuters"
-     ],
-     "a": 0,
-     "why": "The last paragraph states the article is based on a news article from The Guardian.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the sentence 'Job applications and hiring notices are increasingly written and filtered by automated systems,' what grammatical structure is used?",
-     "o": [
-      "Passive voice",
-      "First conditional",
-      "Gerund phrase",
-      "Relative clause"
-     ],
-     "a": 0,
-     "why": "The sentence uses the passive voice ('are ... written and filtered by') to focus on the action done to the subject.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "artificial": "artificial",
-    "intelligence": "inteligencia",
-    "currently": "actualmente",
-    "transforming": "transformando",
-    "way": "sentido",
-    "people": "personas",
-    "look": "buscan",
-    "employment": "empleo",
-    "companies": "empresas",
-    "hire": "contratan",
-    "workers": "trabajadores",
-    "applications": "solicitudes",
-    "hiring": "contratación",
-    "notices": "avisos",
-    "increasingly": "cada vez más",
-    "written": "escritas",
-    "filtered": "filtradas",
-    "automated": "automatizados",
-    "systems": "sistemas",
-    "result": "resultado",
-    "process": "proceso",
-    "become": "vuelto",
-    "much": "muy",
-    "difficult": "difícil",
-    "confusing": "confuso",
-    "everyone": "todos",
-    "involved": "involucrados",
-    "many": "muchos",
-    "candidates": "candidatos",
-    "now": "ahora",
-    "use": "utilizan",
-    "produce": "producir",
-    "large": "grandes",
-    "numbers": "números",
-    "tailored": "adaptados",
-    "resumes": "currículums",
-    "cover": "carta",
-    "letters": "presentación",
-    "order": "orden",
-    "stand": "destacar",
-    "out": "fuera",
-    "same": "mismo",
-    "time": "tiempo",
-    "employers": "empleadores",
-    "receive": "reciben",
-    "record": "récord",
-    "breaking": "rompiendo",
-    "volumes": "volúmenes",
-    "responses": "respuestas",
-    "open": "abiertas",
-    "positions": "puestos",
-    "because": "porque",
-    "tools": "herramientas",
-    "generate": "generan",
-    "initial": "iniciales",
-    "screenings": "evaluaciones",
-    "human": "humanos",
-    "managers": "gerentes",
-    "struggle": "luchan",
-    "identify": "identificar",
-    "truly": "verdaderamente",
-    "qualified": "calificados",
-    "manage": "gestionar",
-    "massive": "masivos",
-    "introduced": "introducido",
-    "new": "nuevos",
-    "hurdles": "obstáculos",
-    "like": "como",
-    "one": "un",
-    "video": "vídeo",
-    "interviews": "entrevistas",
-    "assessments": "evaluaciones",
-    "however": "sin embargo",
-    "often": "a menudo",
-    "frustrate": "frustran",
-    "applicants": "solicitantes",
-    "raise": "plantean",
-    "concerns": "preocupaciones",
-    "unfair": "injusto",
-    "bias": "sesgo",
-    "discrimination": "discriminación",
-    "consequently": "en consecuencia",
-    "personal": "personales",
-    "recommendations": "recomendaciones",
-    "direct": "directo",
-    "networking": "contacto profesional",
-    "important": "importantes",
-    "ever": "jamás",
-    "seeker": "buscador",
-    "summary": "resumen",
-    "based": "basado",
-    "news": "noticias",
-    "article": "artículo",
-    "published": "publicado",
-    "guardian": "the guardian"
-   },
-   "sources": [
-    {
-     "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
-     "url": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
-     "publisher": "The Guardian",
-     "date": "2026-12-04"
-    }
-   ],
-   "audio": "audio/2026-12-08-tech.mp3"
-  },
-  {
-   "id": "2026-12-08-energy",
-   "date": "2026-12-08",
-   "theme": "energy",
-   "group": "Energy markets and renewables",
-   "kind": "news",
-   "title": "New US Environmental Law Divides Climate Groups and Democrats",
-   "paras": [
-    "The US Congress recently passed a major environmental permitting reform known as the Bipartisan American Affordability and Jobs Act, or Baaja. This legislation represents the most significant rewrite of American environmental laws in decades. Supporters within the Democratic Party accepted a difficult compromise to accelerate construction projects. They argued that faster approvals are essential to build renewable energy infrastructure like wind and solar farms. However, the law also makes it much easier to develop fossil fuel projects, oil pipelines, and polluting datacenters.",
-    "This situation has created a deep division among environmentalists and lawmakers. Many progressive Democrats and traditional conservation groups strongly oppose the bill, warning that it dismantles crucial environmental protections and benefits fossil fuel companies. They worry that President Donald Trump will use the new rules to favor polluting industries while blocking clean energy initiatives. Conversely, some newer climate organizations and moderate politicians support the legislation. They believe that modernizing the slow approval process is a necessary step to deploy clean energy quickly enough to combat global warming.",
-    "The success of this high-stakes gamble depends heavily on future political actions and market forces. Critics point out that the law might offer very modest climate benefits while encouraging more fossil fuel use alongside renewables. Furthermore, limiting the scope of historical environmental laws removes important legal tools that communities and conservationists have used for decades to protect wildlife habitats and stop harmful developments. As a result, green groups remain sharply divided over whether this legislative compromise is a practical solution or a dangerous mistake.",
-    "This short educational article summarizes key information and ideas from the news report titled \"The Baaja permit reform: a win for Trump – and a desperate gamble for some climate Democrats,\" published by The Guardian."
-   ],
-   "vocab": [
-    {
-     "w": "legislation",
-     "d": "a law or set of laws",
-     "es": "legislación"
-    },
-    {
-     "w": "compromise",
-     "d": "an agreement where both sides give up something",
-     "es": "compromiso"
-    },
-    {
-     "w": "infrastructure",
-     "d": "the basic systems and structures needed for a country to work",
-     "es": "infraestructura"
-    },
-    {
-     "w": "conservationists",
-     "d": "people who work to protect animals, plants, and natural resources",
-     "es": "conservacionistas"
-    },
-    {
-     "w": "legislation",
-     "d": "laws considered collectively",
-     "es": "ley"
-    },
-    {
-     "w": "modernize",
-     "d": "to make something modern or up to date",
-     "es": "modernizar"
-    },
-    {
-     "w": "gamble",
-     "d": "an action that has a risk of failure but a chance of success",
-     "es": "apuesta"
-    },
-    {
-     "w": "compromise",
-     "d": "agreement reached by mutual concession",
-     "es": "acuerdo"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is the main purpose of the new Baaja law?",
-     "o": [
-      "To ban all fossil fuels immediately",
-      "To speed up the approval and construction of various projects",
-      "To give complete control of Congress to the president"
-     ],
-     "a": 1,
-     "why": "The text states the law will speed up the building of solar and windfarms, oil pipelines, and other projects."
-    },
-    {
-     "q": "Why do some Democrats and climate groups oppose the bill?",
-     "o": [
-      "It removes important environmental protections and helps fossil fuels",
-      "It stops the building of all solar and wind energy",
-      "It increases taxes on average American families"
-     ],
-     "a": 0,
-     "why": "Critics argue it rolls back environmental protections and makes it easier to promote fossil fuel projects."
-    },
-    {
-     "q": "What argument do supporters of the bill make?",
-     "o": [
-      "Current environmental laws are too fast and efficient",
-      "The old approval process is too slow to build clean energy quickly",
-      "Fossil fuels are no longer being used in the United States"
-     ],
-     "a": 1,
-     "why": "Supporters argue that streamlining the slow system is necessary to build clean energy and meet climate goals."
-    },
-    {
-     "q": "What concern do critics have about future energy development?",
-     "o": [
-      "The president might block renewables while pushing fossil fuels",
-      "There is too much money available for public transport",
-      "Solar panels will become completely illegal"
-     ],
-     "a": 0,
-     "why": "The text mentions the bet rests on whether Trump will abide by the law rather than embedding fossil fuel projects."
-    },
-    {
-     "q": "What publisher originally released the article this text is based on?",
-     "o": [
-      "The New York Times",
-      "The Guardian",
-      "BBC News"
-     ],
-     "a": 1,
-     "why": "The final paragraph explicitly states the article is based on a news report from The Guardian."
-    },
-    {
-     "q": "Analyze this sentence from paragraph 2: \"This situation has created a deep division among environmentalists and lawmakers.\" What grammatical structure is used for \"has created\"?",
-     "o": [
-      "Present simple",
-      "Past continuous",
-      "Present perfect",
-      "Future perfect"
-     ],
-     "a": 2,
-     "why": "The structure 'has created' consists of the present tense of 'have' plus the past participle ('created'), which forms the present perfect tense.",
-     "t": "grammar"
-    },
-    {
-     "q": "Look at this phrase from paragraph 1: \"...projects like wind and solar farms.\" What is the grammatical function of \"wind and solar farms\" in this context?",
-     "o": [
-      "Subject of a relative clause",
-      "Object of a preposition",
-      "Gerund phrase",
-      "Adjective clause"
-     ],
-     "a": 1,
-     "why": "The phrase follows the preposition 'like' and acts as the object of that preposition.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "us": "estadounidense",
-    "congress": "congreso",
-    "recently": "recientemente",
-    "passed": "aprobó",
-    "major": "importante",
-    "environmental": "ambiental",
-    "permitting": "de permisos",
-    "reform": "reforma",
-    "known": "conocida",
-    "bipartisan": "bipartidista",
-    "american": "estadounidense",
-    "affordability": "asequibilidad",
-    "jobs": "empleos",
-    "act": "ley",
-    "representation": "representación",
-    "represents": "representa",
-    "most": "más",
-    "significant": "significativa",
-    "rewrite": "reescritura",
-    "decades": "décadas",
-    "supporters": "partidarios",
-    "within": "dentro",
-    "democratic": "demócrata",
-    "party": "partido",
-    "accepted": "aceptaron",
-    "difficult": "difícil",
-    "compromise": "compromiso",
-    "accelerate": "acelerar",
-    "construction": "construcción",
-    "projects": "proyectos",
-    "argued": "argumentaron",
-    "faster": "más rápidas",
-    "approvals": "aprobaciones",
-    "essential": "esenciales",
-    "build": "construir",
-    "renewable": "renovable",
-    "energy": "energía",
-    "infrastructure": "infraestructura",
-    "solar": "solar",
-    "wind": "eólica",
-    "farms": "granjas",
-    "however": "sin embargo",
-    "also": "también",
-    "makes": "hace",
-    "much": "mucho",
-    "easier": "más fácil",
-    "develop": "desarrollar",
-    "fossil": "fósil",
-    "fuel": "combustible",
-    "oil": "petróleo",
-    "pipelines": "gaseoductos",
-    "polluting": "contaminantes",
-    "datacenters": "centros de datos",
-    "situation": "situación",
-    "created": "creado",
-    "deep": "profunda",
-    "division": "división",
-    "among": "entre",
-    "environmentalists": "ecologistas",
-    "lawmakers": "legisladores",
-    "many": "muchos",
-    "progressive": "progresistas",
-    "democrats": "demócratas",
-    "traditional": "tradicionales",
-    "conservation": "conservación",
-    "groups": "grupos",
-    "strongly": "fuertemente",
-    "oppose": "se oponen",
-    "bill": "proyecto de ley",
-    "warning": "advirtiendo",
-    "dismantles": "desmantela",
-    "crucial": "cruciales",
-    "protections": "protecciones",
-    "benefits": "beneficia",
-    "companies": "empresas",
-    "worry": "preocupan",
-    "president": "presidente",
-    "donald": "donald",
-    "trump": "trump",
-    "use": "utilice",
-    "new": "nuevas",
-    "rules": "reglas",
-    "favor": "favorecer",
-    "industries": "industrias",
-    "blocking": "bloquear",
-    "clean": "limpia",
-    "initiatives": "iniciativas",
-    "conversely": "por el contrario",
-    "newer": "más nuevas",
-    "organizations": "organizaciones",
-    "moderate": "moderados",
-    "politicians": "políticos",
-    "support": "apoyan",
-    "legislation": "legislación",
-    "believe": "creen",
-    "modernizing": "modernizar",
-    "slow": "lento",
-    "approval": "aprobación",
-    "process": "proceso",
-    "necessary": "necesario",
-    "step": "paso",
-    "deploy": "desplegar",
-    "quickly": "rápidamente",
-    "enough": "suficiente",
-    "combat": "combatir",
-    "global": "global",
-    "warming": "calentamiento",
-    "success": "éxito",
-    "high": "alto",
-    "stakes": "riesgo",
-    "gamble": "apuesta",
-    "depends": "depende",
-    "heavily": "fuerte",
-    "future": "futuras",
-    "political": "políticas",
-    "actions": "acciones",
-    "market": "mercado",
-    "forces": "fuerzas",
-    "critics": "críticos",
-    "point": "señalan",
-    "out": "afuera",
-    "might": "podría",
-    "offer": "ofrecer",
-    "modest": "modestos",
-    "climate": "climáticos",
-    "encouraging": "alentando",
-    "alongside": "junto a",
-    "renewables": "renovables",
-    "furthermore": "además",
-    "limiting": "limitar",
-    "scope": "alcance",
-    "historical": "históricas",
-    "removes": "elimina",
-    "important": "importantes",
-    "legal": "legales",
-    "tools": "herramientas",
-    "communities": "comunidades",
-    "protect": "proteger",
-    "wildlife": "vida silvestre",
-    "habitats": "hábitats",
-    "stop": "detener",
-    "harmful": "dañinos",
-    "developments": "desarrollos",
-    "result": "resultado",
-    "remain": "permanecen",
-    "sharply": "fuertemente",
-    "divided": "divididos",
-    "whether": "si",
-    "practical": "práctica",
-    "solution": "solución",
-    "dangerous": "peligroso",
-    "mistake": "error",
-    "short": "corto",
-    "educational": "educativo",
-    "article": "artículo",
-    "summarizes": "resume",
-    "key": "clave",
-    "information": "información",
-    "ideas": "ideas",
-    "report": "informe",
-    "titled": "titulado",
-    "published": "publicado",
-    "guardian": "guardian"
-   },
-   "sources": [
-    {
-     "title": "The Baaja permit reform: a win for Trump – and a desperate gamble for some climate Democrats",
-     "url": "https://www.theguardian.com/environment/2026/dec/03/baaja-environment-permitting-bill-congress",
-     "publisher": "The Guardian",
-     "date": "2026-12-03"
-    }
-   ],
-   "audio": "audio/2026-12-08-energy.mp3"
-  },
-  {
-   "id": "2026-12-08-soft",
-   "date": "2026-12-08",
-   "theme": "soft",
-   "group": "Interpersonal skills",
-   "kind": "paper",
-   "title": "Building Strong Teams Through Constructive Leadership",
-   "paras": [
-    "Modern businesses need strong leaders who know how to build successful teams. This new study examines the idea of constructiveness, which means having a positive and helpful approach to work. Researchers want to understand how this quality helps young managers create better collaboration and improve their leadership abilities.",
-    "To explore this topic, the authors review existing books and articles about management, psychology, and organizational behavior. They study different ways people interact at work and look at conflict management techniques. By analyzing these models, the research shows how leaders can handle disagreements and support their workers effectively.",
-    "The findings show that constructive behavior creates transparent communication, trust, and open dialogue. When leaders use methods like compromise and problem solving, team cohesion and company performance improve significantly. Ultimately, constructiveness motivates employees, builds a positive environment, and ensures long-term growth, though real-world testing is still needed.",
-    "In summary, this article explains that constructiveness is a key skill linking emotional intelligence and strategic thinking to team success. This reading practice article is based on a research paper abstract published by the publisher or journal."
-   ],
-   "vocab": [
-    {
-     "w": "constructiveness",
-     "d": "the quality of being useful and positive",
-     "es": "constructividad"
-    },
-    {
-     "w": "collaboration",
-     "d": "working together with others",
-     "es": "colaboración"
-    },
-    {
-     "w": "behavior",
-     "d": "the way a person acts",
-     "es": "comportamiento"
-    },
-    {
-     "w": "cohesion",
-     "d": "the state of sticking together firmly",
-     "es": "cohesión"
-    },
-    {
-     "w": "performance",
-     "d": "how well someone does a job",
-     "es": "rendimiento"
-    },
-    {
-     "w": "environment",
-     "d": "the surroundings where people work",
-     "es": "entorno"
-    },
-    {
-     "w": "intelligence",
-     "d": "the ability to understand and learn",
-     "es": "inteligencia"
-    },
-    {
-     "w": "summary",
-     "d": "a brief statement of main points",
-     "es": "resumen"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is the main topic of the study?",
-     "o": [
-      "Constructiveness in leadership and teamwork",
-      "Financial management for large companies",
-      "History of business psychology"
-     ],
-     "a": 0,
-     "why": "The text states the study examines constructiveness in leadership and its role in fostering teamwork."
-    },
-    {
-     "q": "What research method did the authors use?",
-     "o": [
-      "A qualitative and theoretical literature analysis",
-      "Surveys of thousands of factory workers",
-      "Laboratory experiments with animals"
-     ],
-     "a": 0,
-     "why": "Paragraph two explains that the authors review existing literature in management, psychology, and organizational behavior."
-    },
-    {
-     "q": "What does constructive behavior promote?",
-     "o": [
-      "Strict rules and punishment",
-      "Transparent communication and trust",
-      "Competitive isolation among workers"
-     ],
-     "a": 1,
-     "why": "Paragraph three notes that constructiveness creates transparent communication, trust, and open dialogue."
-    },
-    {
-     "q": "What is still needed to test these ideas?",
-     "o": [
-      "Empirical validation in real-world scenarios",
-      "More funding from the government",
-      "New software programs"
-     ],
-     "a": 0,
-     "why": "Paragraph three mentions that real-world testing (empirical validation) is still needed."
-    },
-    {
-     "q": "Which skills are linked to team success in the final paragraph?",
-     "o": [
-      "Emotional intelligence and strategic thinking",
-      "Mathematical and engineering skills",
-      "Physical endurance and speed"
-     ],
-     "a": 0,
-     "why": "Paragraph four states that constructiveness links emotional intelligence and strategic thinking to team success."
-    },
-    {
-     "q": "In the sentence 'Modern businesses need strong leaders who know how to build successful teams,' what grammatical function does the relative pronoun 'who' serve?",
-     "o": [
-      "It introduces a relative clause modifying 'strong leaders'.",
-      "It acts as the main verb of the sentence.",
-      "It serves as a conditional conjunction.",
-      "It modifies the adverb 'strongly'."
-     ],
-     "a": 0,
-     "why": "'Who' starts a relative clause that gives extra defining information about the noun phrase 'strong leaders'.",
-     "t": "grammar"
-    },
-    {
-     "q": "Look at the phrase 'When leaders use methods like compromise and problem solving...' What is the grammatical form of the word 'solving'?",
-     "o": [
-      "A gerund functioning as part of a compound noun phrase after a preposition",
-      "A past participle acting as an adjective",
-      "A finite verb in the present tense",
-      "An infinitive verb expressing future intent"
-     ],
-     "a": 0,
-     "why": "'Solving' is a gerund (-ing form) used alongside 'compromise' to form the noun phrase object of the preposition 'like'.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "modern": "modernos",
-    "businesses": "negocios",
-    "need": "necesitan",
-    "strong": "fuertes",
-    "leaders": "líderes",
-    "know": "saben",
-    "how": "cómo",
-    "build": "construir",
-    "successful": "exitosos",
-    "teams": "equipos",
-    "new": "nuevo",
-    "study": "estudian",
-    "examines": "examina",
-    "idea": "idea",
-    "constructiveness": "constructividad",
-    "which": "el cual",
-    "means": "significa",
-    "having": "tener",
-    "positive": "positivo",
-    "helpful": "útil",
-    "approach": "enfoque",
-    "work": "trabajo",
-    "researchers": "investigadores",
-    "want": "quieren",
-    "understand": "entender",
-    "quality": "calidad",
-    "helps": "ayuda",
-    "young": "jóvenes",
-    "managers": "gerentes",
-    "create": "crear",
-    "better": "mejor",
-    "collaboration": "colaboración",
-    "improve": "mejorar",
-    "leadership": "liderazgo",
-    "abilities": "habilidades",
-    "explore": "explorar",
-    "topic": "tema",
-    "authors": "autores",
-    "review": "revisan",
-    "existing": "existentes",
-    "books": "libros",
-    "articles": "artículos",
-    "management": "gestión",
-    "psychology": "psicología",
-    "organizational": "organizacional",
-    "behavior": "comportamiento",
-    "different": "diferentes",
-    "ways": "formas",
-    "people": "personas",
-    "interact": "interactúan",
-    "look": "observan",
-    "conflict": "conflicto",
-    "techniques": "técnicas",
-    "analyzing": "analizando",
-    "models": "modelos",
-    "research": "investigación",
-    "shows": "muestra",
-    "handle": "manejar",
-    "disagreements": "desacuerdos",
-    "support": "apoyar",
-    "workers": "trabajadores",
-    "effectively": "eficazmente",
-    "findings": "hallazgos",
-    "show": "muestran",
-    "constructive": "constructivo",
-    "creates": "crea",
-    "transparent": "transparente",
-    "communication": "comunicación",
-    "trust": "confianza",
-    "open": "abierto",
-    "dialogue": "diálogo",
-    "use": "usan",
-    "methods": "métodos",
-    "like": "como",
-    "compromise": "compromiso",
-    "problem": "problema",
-    "solving": "resolución",
-    "cohesion": "cohesión",
-    "company": "empresa",
-    "performance": "rendimiento",
-    "significantly": "significativamente",
-    "ultimately": "en última instancia",
-    "motivates": "motiva",
-    "employees": "empleados",
-    "environment": "entorno",
-    "ensures": "garantiza",
-    "longterm": "a largo plazo",
-    "growth": "crecimiento",
-    "though": "aunque",
-    "realworld": "del mundo real",
-    "testing": "prueba",
-    "still": "todavía",
-    "needed": "necesaria",
-    "summary": "resumen",
-    "article": "artículo",
-    "explains": "explica",
-    "key": "clave",
-    "skill": "habilidad",
-    "linking": "que vincula",
-    "emotional": "emocional",
-    "intelligence": "inteligencia",
-    "strategic": "estratégico",
-    "thinking": "pensamiento",
-    "success": "éxito",
-    "practice": "práctica",
-    "based": "basado",
-    "paper": "documento",
-    "abstract": "resumen",
-    "published": "publicado",
-    "publisher": "editorial",
-    "journal": "revista"
-   },
-   "sources": [
-    {
-     "title": "The Concept of Constructiveness and its Fundamental Principles in Developing Teamwork Skills in Management",
-     "url": "https://doi.org/10.35912/gams.v2i4.4119",
-     "publisher": "Global Academy of Multidisciplinary Studies",
-     "date": "2026-04-17"
-    }
-   ],
-   "audio": "audio/2026-12-08-soft.mp3"
   }
  ]
 }

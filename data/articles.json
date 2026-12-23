@@ -1,6 +1,804 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "articles": [
+  {
+   "id": "2026-12-23-energy",
+   "date": "2026-12-23",
+   "theme": "energy",
+   "group": "Energy markets and renewables",
+   "kind": "news",
+   "title": "Trump Signs New US Energy Permitting Law",
+   "paras": [
+    "President Donald Trump recently signed a major law known as the Bipartisan American Affordability and Jobs Act, or Baaja. This new legislation changes federal rules to make the approval process much faster for building energy projects and public infrastructure across the United States. Lawmakers in both the House and the Senate approved the measure with bipartisan support. Major groups representing oil, gas, labor unions, and energy developers strongly support the plan because they believe it will deliver cheaper electricity and generate numerous jobs for American workers.",
+    "Supporters of the legislation argue that faster approvals will help modern technologies like datacenters connect to the electrical grid more efficiently. They also claim the law will encourage the development of renewable energy sources such as wind and solar farms. Proponents insist that the new rules will create thousands of good jobs while keeping essential environmental safeguards in place and improving communication with native communities.",
+    "However, critics strongly oppose the measure and warn that it creates serious risks for the country. Opponents include several environmental organizations, Native American tribal groups, and numerous Democratic lawmakers. These critics argue that the new law removes critical protections for clean water and public lands, reduces public participation, and harms tribal sovereignty. They also worry it will permanently lock in fossil-fuel projects that damage the environment.",
+    "Finally, this summary is based on a news article published by The Guardian.",
+    "This text provides a brief overview of the recent legislative changes regarding energy development in the United States."
+   ],
+   "vocab": [
+    {
+     "w": "legislation",
+     "d": "a law or a set of laws",
+     "es": "legislación"
+    },
+    {
+     "w": "infrastructure",
+     "d": "basic systems and services needed for a country to function",
+     "es": "infraestructura"
+    },
+    {
+     "w": "developer",
+     "d": "a person or company that builds things",
+     "es": "desarrollador"
+    },
+    {
+     "w": "grid",
+     "d": "a network for distributing electricity",
+     "es": "red eléctrica"
+    },
+    {
+     "w": "safeguard",
+     "d": "a rule or measure designed to protect something",
+     "es": "salvaguarda"
+    },
+    {
+     "w": "sovereignty",
+     "d": "the authority of a group to govern itself",
+     "es": "soberanía"
+    },
+    {
+     "w": "proponent",
+     "d": "a person who supports a plan or idea",
+     "es": "partidario"
+    },
+    {
+     "w": "critic",
+     "d": "a person who expresses disapproval of something",
+     "es": "crítico"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main purpose of the new Baaja law?",
+     "o": [
+      "To slow down energy projects",
+      "To speed up the approval process for energy and infrastructure projects",
+      "To ban all fossil fuels"
+     ],
+     "a": 1,
+     "why": "The text states the law aims at speeding up the process for building federal infrastructure and energy projects."
+    },
+    {
+     "q": "Which groups support the new legislation?",
+     "o": [
+      "Only environmental groups",
+      "Oil and gas groups, energy developers, and labor unions",
+      "Only Native American tribal organizations"
+     ],
+     "a": 1,
+     "why": "The text mentions the bill is backed by major oil and gas groups, energy developers, and labor unions."
+    },
+    {
+     "q": "What do supporters say the law will create?",
+     "o": [
+      "Thousands of good-paying American jobs",
+      "New national parks",
+      "Strict new environmental laws"
+     ],
+     "a": 0,
+     "why": "Proponents claim the law will create many good-paying American jobs."
+    },
+    {
+     "q": "What are some critics worried about?",
+     "o": [
+      "That electricity prices will rise immediately",
+      "That the law will weaken environmental protections and tribal sovereignty",
+      "That too many wind farms will be built"
+     ],
+     "a": 1,
+     "why": "Critics are concerned the bill will weaken environmental protections and undermine tribal sovereignty."
+    },
+    {
+     "q": "Which publisher is the original article from?",
+     "o": [
+      "The New York Times",
+      "The Guardian",
+      "BBC News"
+     ],
+     "a": 1,
+     "why": "The final paragraph states the article is based on news from The Guardian."
+    },
+    {
+     "q": "In the sentence 'President Donald Trump recently signed a major law known as the Bipartisan American Affordability and Jobs Act...', what is the grammatical function of 'known as the Bipartisan American Affordability and Jobs Act'?",
+     "o": [
+      "A relative clause",
+      "A reduced relative clause acting as an adjective phrase",
+      "An adverbial clause of time",
+      "A modal verb phrase"
+     ],
+     "a": 1,
+     "why": "It is a reduced relative clause ('which is known as...') describing the major law.",
+     "t": "grammar"
+    },
+    {
+     "q": "Look at the phrase 'to make the approval process much faster'. What grammar structure is 'to make'?",
+     "o": [
+      "A gerund acting as a subject",
+      "An infinitive of purpose",
+      "A modal verb",
+      "A passive voice verb"
+     ],
+     "a": 1,
+     "why": "The infinitive 'to make' is used here to express the purpose of the new legislation.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "president": "presidente",
+    "donald": "donald",
+    "trump": "trump",
+    "recently": "recientemente",
+    "signed": "firmó",
+    "major": "importante",
+    "law": "ley",
+    "known": "conocida",
+    "bipartisan": "bipartidista",
+    "american": "estadounidense",
+    "affordability": "accesibilidad",
+    "jobs": "empleos",
+    "act": "ley",
+    "baaja": "baaja",
+    "new": "nueva",
+    "legislation": "legislación",
+    "changes": "cambios",
+    "federal": "federales",
+    "rules": "reglas",
+    "make": "hacer",
+    "approval": "aprobación",
+    "process": "proceso",
+    "much": "mucho",
+    "faster": "más rápido",
+    "building": "construcción",
+    "energy": "energía",
+    "projects": "proyectos",
+    "infrastructure": "infraestructura",
+    "across": "a través de",
+    "united": "unidos",
+    "states": "estados",
+    "lawmakers": "legisladores",
+    "both": "ambos",
+    "house": "cámara",
+    "senate": "senado",
+    "approved": "aprobaron",
+    "measure": "medida",
+    "support": "apoyo",
+    "groups": "grupos",
+    "representing": "que representan",
+    "oil": "petróleo",
+    "gas": "gas",
+    "labor": "trabajo",
+    "unions": "sindicatos",
+    "developers": "desarrolladores",
+    "strongly": "firmemente",
+    "plan": "plan",
+    "because": "porque",
+    "believe": "creen",
+    "deliver": "entregar",
+    "cheaper": "más barata",
+    "electricity": "electricidad",
+    "generate": "generar",
+    "numerous": "numerosos",
+    "workers": "trabajadores",
+    "supporters": "partidarios",
+    "argue": "argumentan",
+    "help": "ayudar",
+    "modern": "modernas",
+    "technologies": "tecnologías",
+    "like": "como",
+    "datacenters": "centros de datos",
+    "connect": "conectar",
+    "electrical": "eléctrica",
+    "grid": "red",
+    "efficiently": "eficientemente",
+    "claim": "afirman",
+    "encourage": "incentivar",
+    "development": "desarrollo",
+    "renewable": "renovable",
+    "sources": "fuentes",
+    "such": "tales",
+    "wind": "eólica",
+    "solar": "solar",
+    "farms": "granjas",
+    "proponents": "defensores",
+    "insist": "insisten",
+    "create": "crear",
+    "thousands": "miles",
+    "good": "buenos",
+    "keeping": "manteniendo",
+    "essential": "esenciales",
+    "environmental": "ambientales",
+    "safeguards": "salvaguardas",
+    "place": "lugar",
+    "improving": "mejorando",
+    "communication": "comunicación",
+    "native": "nativas",
+    "communities": "comunidades",
+    "however": "sin embargo",
+    "critics": "críticos",
+    "oppose": "se oponen",
+    "warn": "advierten",
+    "creates": "crea",
+    "serious": "serios",
+    "risks": "riesgos",
+    "country": "país",
+    "opponents": "opositores",
+    "include": "incluyen",
+    "several": "varias",
+    "organizations": "organizaciones",
+    "tribal": "tribales",
+    "democratic": "demócratas",
+    "these": "estos",
+    "removes": "elimina",
+    "critical": "críticas",
+    "protections": "protecciones",
+    "clean": "limpia",
+    "water": "agua",
+    "public": "públicas",
+    "lands": "tierras",
+    "reduces": "reduce",
+    "participation": "participación",
+    "harms": "perjudica",
+    "sovereignty": "soberanía",
+    "worry": "preocupan",
+    "permanently": "permanentemente",
+    "lock": "asegurar",
+    "fossil": "fósiles",
+    "fuel": "combustible",
+    "damage": "dañan",
+    "environment": "medio ambiente",
+    "finally": "finalmente",
+    "summary": "resumen",
+    "based": "basado",
+    "published": "publicado",
+    "guardian": "guardian",
+    "text": "texto",
+    "provides": "proporciona",
+    "brief": "breve",
+    "overview": "descripción general",
+    "recent": "reciente",
+    "regarding": "respecto a"
+   },
+   "sources": [
+    {
+     "title": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
+     "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law",
+     "publisher": "The Guardian",
+     "date": "2026-12-03"
+    }
+   ],
+   "audio": "audio/2026-12-23-energy.mp3"
+  },
+  {
+   "id": "2026-12-23-logistics",
+   "date": "2026-12-23",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "paper",
+   "title": "Smart Supply Chains and Logistics Optimization",
+   "paras": [
+    "Modern supply chains and port operations face many difficult challenges today. These problems include uneven cargo distribution, unpredictable customer demand, and inefficient use of resources. Managers need better methods to handle these issues and improve overall efficiency.",
+    "To solve these problems, researchers analyzed secondary data from Indian ports using various business analytics tools. They examined historical cargo trends, regional performance, and customer behavior with software like Microsoft Excel and Power BI, along with different statistical methods.",
+    "The results showed that monthly cargo movement remains stable while yearly volume grows strongly. Furthermore, the analysis proved that higher cargo volume directly increases revenue. Predictive models also indicate that future demand will continue to rise.",
+    "In conclusion, using advanced data analysis helps ports improve strategic planning and resource management. This article is based on a research paper abstract published by Smart Supply Chains and Logistics Optimization through Business Analytics."
+   ],
+   "vocab": [
+    {
+     "w": "supply",
+     "d": "the amount of goods available",
+     "es": "suministro"
+    },
+    {
+     "w": "efficient",
+     "d": "working well without wasting time or money",
+     "es": "eficiente"
+    },
+    {
+     "w": "uneven",
+     "d": "not equal or uniform",
+     "es": "desigual"
+    },
+    {
+     "w": "forecast",
+     "d": "a prediction about future events",
+     "es": "pronostico"
+    },
+    {
+     "w": "revenue",
+     "d": "money that a business receives",
+     "es": "ingresos"
+    },
+    {
+     "w": "stable",
+     "d": "steady and not changing suddenly",
+     "es": "estable"
+    },
+    {
+     "w": "demand",
+     "d": "the desire of customers for products",
+     "es": "demanda"
+    },
+    {
+     "w": "strategic",
+     "d": "planned to achieve a long-term goal",
+     "es": "estrategico"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is one main challenge in port operations mentioned in the text?",
+     "o": [
+      "Stable monthly cargo",
+      "Uneven cargo distribution",
+      "Too many employees"
+     ],
+     "a": 1,
+     "why": "The text states that uneven cargo distribution is one of the growing challenges."
+    },
+    {
+     "q": "What type of data did the researchers use for the study?",
+     "o": [
+      "Primary interviews",
+      "Secondary quantitative data",
+      "Live video recordings"
+     ],
+     "a": 1,
+     "why": "The article mentions they used secondary quantitative data from reports and databases."
+    },
+    {
+     "q": "Which tools were used to analyze the data?",
+     "o": [
+      "Microsoft Excel and Power BI",
+      "Social media platforms",
+      "Graphic design software"
+     ],
+     "a": 0,
+     "why": "The text specifies tools like Microsoft Excel and Power BI."
+    },
+    {
+     "q": "What did regression analysis confirm about cargo throughput?",
+     "o": [
+      "It has no effect on money",
+      "It reduces total revenue",
+      "It has a strong positive impact on revenue"
+     ],
+     "a": 2,
+     "why": "The analysis confirmed that cargo throughput strongly and positively impacts revenue generation."
+    },
+    {
+     "q": "What do the forecasting results suggest for the future?",
+     "o": [
+      "Future cargo demand will decrease",
+      "Future cargo demand will increase",
+      "Demand will stay completely flat"
+     ],
+     "a": 1,
+     "why": "Forecasting results indicated increasing future cargo demand."
+    },
+    {
+     "t": "grammar",
+     "q": "In the phrase \"Modern supply chains and port operations face many difficult challenges today,\" what is the grammatical role of \"difficult\"?",
+     "o": [
+      "A noun acting as a subject",
+      "An adverb modifying the verb",
+      "An adjective modifying a noun",
+      "A prepositional phrase"
+     ],
+     "a": 2,
+     "why": "\"Difficult\" is an adjective describing the noun \"challenges\"."
+    },
+    {
+     "t": "grammar",
+     "q": "In the sentence \"To solve these problems, researchers analyzed secondary data...\", what does the infinitive phrase \"To solve these problems\" express?",
+     "o": [
+      "The purpose of the action",
+      "The subject of the sentence",
+      "A past completed action",
+      "A condition that might happen"
+     ],
+     "a": 0,
+     "why": "An infinitive phrase at the beginning of a sentence often expresses the purpose or reason for the main action."
+    }
+   ],
+   "gloss": {
+    "modern": "moderno",
+    "supply": "suministro",
+    "chains": "cadenas",
+    "port": "portuario",
+    "operations": "operaciones",
+    "face": "enfrentan",
+    "many": "muchos",
+    "difficult": "difíciles",
+    "challenges": "desafíos",
+    "today": "hoy",
+    "these": "estos",
+    "problems": "problemas",
+    "include": "incluyen",
+    "uneven": "desigual",
+    "cargo": "carga",
+    "distribution": "distribución",
+    "unpredictable": "impredecible",
+    "customer": "de los clientes",
+    "demand": "demanda",
+    "inefficient": "ineficiente",
+    "use": "uso",
+    "resources": "recursos",
+    "managers": "los administradores",
+    "need": "necesitan",
+    "better": "mejores",
+    "methods": "métodos",
+    "handle": "manejar",
+    "issues": "problemas",
+    "improve": "mejorar",
+    "overall": "general",
+    "efficiency": "eficiencia",
+    "solve": "resolver",
+    "researchers": "investigadores",
+    "analyzed": "analizaron",
+    "secondary": "secundarios",
+    "data": "datos",
+    "using": "utilizando",
+    "various": "varias",
+    "business": "de negocios",
+    "analytics": "analítica",
+    "tools": "herramientas",
+    "examined": "examinaron",
+    "historical": "históricos",
+    "trends": "tendencias",
+    "regional": "regional",
+    "performance": "rendimiento",
+    "behavior": "comportamiento",
+    "software": "programas",
+    "like": "como",
+    "microsoft": "microsoft",
+    "excel": "excel",
+    "power": "power",
+    "bi": "bi",
+    "along": "junto",
+    "different": "diferentes",
+    "statistical": "estadísticos",
+    "results": "resultados",
+    "showed": "mostraron",
+    "that": "que",
+    "monthly": "mensual",
+    "movement": "movimiento",
+    "remains": "permanece",
+    "stable": "estable",
+    "while": "mientras",
+    "yearly": "anual",
+    "volume": "volumen",
+    "grows": "crece",
+    "strongly": "fuertemente",
+    "furthermore": "además",
+    "analysis": "análisis",
+    "proved": "probó",
+    "higher": "mayor",
+    "directly": "directamente",
+    "increases": "aumenta",
+    "revenue": "ingresos",
+    "predictive": "predictivos",
+    "models": "modelos",
+    "also": "también",
+    "indicate": "indican",
+    "future": "futura",
+    "continue": "continuará",
+    "rise": "aumentar",
+    "conclusion": "conclusión",
+    "advanced": "avanzado",
+    "helps": "ayuda",
+    "ports": "puertos",
+    "strategic": "estratégica",
+    "planning": "planificación",
+    "management": "gestión",
+    "article": "artículo",
+    "based": "basado",
+    "research": "investigación",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado",
+    "by": "por",
+    "optimization": "optimización",
+    "through": "a través de"
+   },
+   "sources": [
+    {
+     "title": "Smart Supply Chains and Logistics Optimization through Business Analytics",
+     "url": "https://doi.org/10.62823/ijgrit/4.2(ii).9088",
+     "publisher": "International Journal of Global Research Innovations & Technology (IJGRIT)",
+     "date": "2026-06-30"
+    }
+   ],
+   "audio": "audio/2026-12-23-logistics.mp3"
+  },
+  {
+   "id": "2026-12-23-finance",
+   "date": "2026-12-23",
+   "theme": "finance",
+   "group": "Corporate finance",
+   "kind": "paper",
+   "title": "Understanding ESG and Corporate Finance Research",
+   "paras": [
+    "Sustainable investing focused on environmental, social, and governance factors has grown very fast recently. This rapid expansion created a large amount of research that often contains mixed and contradictory findings. To make sense of these studies, experts look at corporate finance literature through a specific lens. This framework divides company motivations into two main categories: financial performance and personal values.",
+    "Researchers agree that the current system of environmental and social ratings is very divided and inconsistent. Companies often use these practices mainly to reduce potential financial risks rather than to create extra investment returns. At the same time, many firms engage in false marketing or greenwashing. This means there is a big difference between what businesses promise the public and how they actually behave in reality.",
+    "Fortunately, outside pressure from stakeholders and new government disclosure rules are forcing companies to change. Firms are now altering their investments, financing methods, and daily operations to become truly responsible. This academic paper helps clarify important debates by mapping existing knowledge. It also suggests new directions for future studies to measure policy effectiveness and find clear causes.",
+    "This article summarizes the main ideas from a study titled A Review of Recent Developments in ESG and Corporate Finance. The original text reviews current literature and was published to help scholars understand sustainable business trends."
+   ],
+   "vocab": [
+    {
+     "w": "sustainable",
+     "d": "able to be maintained at a certain rate or level",
+     "es": "sostenible"
+    },
+    {
+     "w": "expansion",
+     "d": "the action of becoming larger or more extensive",
+     "es": "expansión"
+    },
+    {
+     "w": "framework",
+     "d": "a basic structure underlying a system",
+     "es": "marco de trabajo"
+    },
+    {
+     "w": "inconsistent",
+     "d": "not staying the same in quality or behavior",
+     "es": "inconsistente"
+    },
+    {
+     "w": "mitigation",
+     "d": "the reduction of the severity of something",
+     "es": "mitigación"
+    },
+    {
+     "w": "greenwashing",
+     "d": "misleading people about environmental practices",
+     "es": "ecopostureo"
+    },
+    {
+     "w": "stakeholders",
+     "d": "people with an interest or concern in a business",
+     "es": "partes interesadas"
+    },
+    {
+     "w": "scholars",
+     "d": "specialists in a particular branch of study",
+     "es": "académicos"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What has grown very fast recently according to the article?",
+     "o": [
+      "Sustainable investing",
+      "Government taxes",
+      "Traditional banking"
+     ],
+     "a": 0,
+     "why": "The text states that sustainable investing focused on environmental, social, and governance factors has grown very fast."
+    },
+    {
+     "q": "How does the analytical framework divide company motivations?",
+     "o": [
+      "Size and location",
+      "Financial performance and personal values",
+      "Public and private ownership"
+     ],
+     "a": 1,
+     "why": "The text explains that the framework divides motivations into financial performance and personal values."
+    },
+    {
+     "q": "What is the primary financial benefit of environmental and social practices?",
+     "o": [
+      "Creating extra investment returns",
+      "Reducing potential financial risks",
+      "Eliminating all company debt"
+     ],
+     "a": 1,
+     "why": "The article mentions that firms use these practices mainly to reduce potential financial risks."
+    },
+    {
+     "q": "What does greenwashing represent in business?",
+     "o": [
+      "A difference between promises and reality",
+      "An effective recycling program",
+      "A successful marketing strategy"
+     ],
+     "a": 0,
+     "why": "Greenwashing highlights a big difference between what businesses promise and how they actually behave."
+    },
+    {
+     "q": "What forces companies to change their daily operations?",
+     "o": [
+      "Lower consumer demand",
+      "Outside pressure and new disclosure rules",
+      "Decreased global competition"
+     ],
+     "a": 1,
+     "why": "Outside pressure from stakeholders and new government disclosure rules are forcing companies to change."
+    },
+    {
+     "q": "In the phrase 'has grown very fast recently', what grammar structure is used?",
+     "o": [
+      "Past simple",
+      "Present perfect simple",
+      "Future continuous",
+      "Past perfect"
+     ],
+     "a": 1,
+     "why": "'has grown' uses the auxiliary verb 'has' and the past participle 'grown', which forms the present perfect tense.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence 'Experts look at corporate finance literature through a specific lens', what is the function of the phrase 'through a specific lens'?",
+     "o": [
+      "Adverbial of manner or instrument",
+      "Direct object",
+      "Subject complement",
+      "Relative clause"
+     ],
+     "a": 0,
+     "why": "The prepositional phrase explains how or by what means experts look at the literature, acting as an adverbial.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "sustainable": "sostenibles",
+    "investing": "inversión",
+    "focused": "centrado",
+    "environmental": "ambiental",
+    "social": "social",
+    "governance": "gobernanza",
+    "factors": "factores",
+    "grown": "crecido",
+    "fast": "rápido",
+    "recently": "recientemente",
+    "rapid": "rápido",
+    "expansion": "expansión",
+    "created": "creado",
+    "large": "gran",
+    "amount": "cantidad",
+    "research": "investigación",
+    "often": "a menudo",
+    "contains": "contiene",
+    "mixed": "mixtos",
+    "contradictory": "contradictorios",
+    "findings": "hallazgos",
+    "make": "dar",
+    "sense": "sentido",
+    "studies": "estudios",
+    "experts": "expertos",
+    "look": "miran",
+    "corporate": "corporativas",
+    "finance": "finanzas",
+    "literature": "literatura",
+    "through": "a través de",
+    "specific": "específico",
+    "lens": "lente",
+    "framework": "marco",
+    "divides": "divide",
+    "company": "empresa",
+    "motivations": "motivaciones",
+    "two": "dos",
+    "main": "principales",
+    "categories": "categorías",
+    "performance": "rendimiento",
+    "personal": "personales",
+    "values": "valores",
+    "researchers": "investigadores",
+    "agree": "concuerdan",
+    "current": "actual",
+    "system": "sistema",
+    "ratings": "calificaciones",
+    "divided": "dividido",
+    "inconsistent": "inconsistente",
+    "companies": "empresas",
+    "use": "usan",
+    "practices": "prácticas",
+    "mainly": "principalmente",
+    "reduce": "reducir",
+    "potential": "potenciales",
+    "risks": "riesgos",
+    "rather": "en lugar",
+    "than": "de",
+    "create": "crear",
+    "extra": "extra",
+    "investment": "inversión",
+    "returns": "rendimientos",
+    "same": "mismo",
+    "time": "tiempo",
+    "many": "muchas",
+    "firms": "firmas",
+    "engage": "participan",
+    "false": "falsa",
+    "marketing": "mercadotecnia",
+    "greenwashing": "ecopostureo",
+    "means": "significa",
+    "big": "gran",
+    "difference": "diferencia",
+    "between": "entre",
+    "what": "lo que",
+    "businesses": "negocios",
+    "promise": "prometen",
+    "public": "público",
+    "how": "cómo",
+    "actually": "realmente",
+    "behave": "se comportan",
+    "reality": "realidad",
+    "fortunately": "afortunadamente",
+    "outside": "externa",
+    "pressure": "presión",
+    "stakeholders": "partes interesadas",
+    "new": "nuevas",
+    "government": "gubernamentales",
+    "disclosure": "divulgación",
+    "rules": "reglas",
+    "forcing": "forzando",
+    "change": "cambiar",
+    "now": "ahora",
+    "altering": "alterando",
+    "investments": "inversiones",
+    "financing": "financiación",
+    "methods": "métodos",
+    "daily": "diarias",
+    "operations": "operaciones",
+    "become": "volverse",
+    "truly": "verdaderamente",
+    "responsible": "responsables",
+    "academic": "académico",
+    "paper": "documento",
+    "helps": "ayuda",
+    "clarify": "clarificar",
+    "important": "importantes",
+    "debates": "debates",
+    "mapping": "mapeando",
+    "existing": "existente",
+    "knowledge": "conocimiento",
+    "suggests": "sugiere",
+    "directions": "direcciones",
+    "future": "futuras",
+    "measure": "medir",
+    "policy": "políticas",
+    "effectiveness": "efectividad",
+    "find": "encontrar",
+    "clear": "claras",
+    "causes": "causas",
+    "article": "artículo",
+    "summarizes": "resume",
+    "ideas": "ideas",
+    "study": "estudio",
+    "titled": "titulado",
+    "review": "Revisión",
+    "recent": "Recientes",
+    "developments": "Desarrollos",
+    "esg": "ASG",
+    "original": "original",
+    "text": "texto",
+    "published": "publicado",
+    "help": "ayudar",
+    "scholars": "académicos",
+    "understand": "entender",
+    "business": "negocios",
+    "trends": "tendencias"
+   },
+   "sources": [
+    {
+     "title": "A Review of Recent Developments in ESG and Corporate Finance",
+     "url": "https://doi.org/10.17323/j.jcfr.2073-0438.20.1.2026.6-22",
+     "publisher": "Journal of Corporate Finance Research / Корпоративные Финансы",
+     "date": "2026-04-26"
+    }
+   ],
+   "audio": "audio/2026-12-23-finance.mp3"
+  },
   {
    "id": "2026-12-22-finance",
    "date": "2026-12-22",
@@ -10444,779 +11242,6 @@
     }
    ],
    "audio": "audio/2026-12-10-logistics.mp3"
-  },
-  {
-   "id": "2026-12-09-logistics",
-   "date": "2026-12-09",
-   "theme": "logistics",
-   "group": "Logistics trends",
-   "kind": "news",
-   "title": "British Retail Sales Jump After Emergency Stockpile Warning",
-   "paras": [
-    "Retail sales in Great Britain increased significantly last month because citizens rushed to buy emergency products. The government had advised people to prepare supplies for severe weather, cyber attacks, or other crises. This official advice caused shoppers to purchase more long-life grocery items, such as tinned food and preserved milk, to last for three days.",
-    "This unexpected growth helped the retail sector recover after a weak previous month, which suffered from warm weather and poor clothing sales. Supermarkets experienced strong food sales growth as people prioritized essential goods. Additionally, clothing stores, art galleries, and sports shops also reported higher sales figures because the weather changed and encouraged more shopping trips.",
-    "However, experts warn that this surge in emergency preparation might not continue. People only need to buy these survival supplies once, so food sales could slow down soon. Furthermore, rising energy costs, inflation, and higher interest prices continue to create financial pressure for households, even though stores remain hopeful for the upcoming festive shopping season.",
-    "This summary article is based on a news report published by The Guardian."
-   ],
-   "vocab": [
-    {
-     "w": "surge",
-     "d": "a sudden and great increase",
-     "es": "aumento repentino"
-    },
-    {
-     "w": "emergency",
-     "d": "a serious and dangerous situation that needs immediate action",
-     "es": "emergencia"
-    },
-    {
-     "w": "supplies",
-     "d": "things such as food, equipment, etc. that are needed",
-     "es": "suministros"
-    },
-    {
-     "w": "grocery",
-     "d": "food and other goods sold by a food store",
-     "es": "comestibles"
-    },
-    {
-     "w": "recover",
-     "d": "to return to a normal state after a period of difficulty",
-     "es": "recuperarse"
-    },
-    {
-     "w": "prioritize",
-     "d": "to treat something as more important than other things",
-     "es": "priorizar"
-    },
-    {
-     "w": "inflation",
-     "d": "a general increase in prices over time",
-     "es": "inflación"
-    },
-    {
-     "w": "festive",
-     "d": "related to a festival or celebration period like Christmas",
-     "es": "festivo"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Why did British retail sales increase last month?",
-     "o": [
-      "The government lowered taxes.",
-      "People bought emergency supplies after a warning.",
-      "Prices dropped significantly across all supermarkets."
-     ],
-     "a": 1,
-     "why": "The text states that sales surged because citizens rushed to buy emergency products following a government warning."
-    },
-    {
-     "q": "What specific type of food items did shoppers buy more of?",
-     "o": [
-      "Fresh fruit and vegetables",
-      "Frozen meals and ice cream",
-      "Long-life grocery items like tinned food"
-     ],
-     "a": 2,
-     "why": "The article mentions shoppers purchased long-life items such as tinned food and preserved milk."
-    },
-    {
-     "q": "How long are people advised to hold survival supplies for?",
-     "o": [
-      "Three days",
-      "One week",
-      "One month"
-     ],
-     "a": 0,
-     "why": "The text mentions supplies to last for seventy-two hours, which is three days."
-    },
-    {
-     "q": "What caused the previous month's poor clothing sales?",
-     "o": [
-      "Strikes by transport workers",
-      "Unseasonably warm weather",
-      "A shortage of textile materials"
-     ],
-     "a": 1,
-     "why": "The summary notes that the weak previous month suffered from warm weather affecting clothing sales."
-    },
-    {
-     "q": "What do experts predict might happen to food sales soon?",
-     "o": [
-      "They will increase rapidly forever.",
-      "They could slow down because cupboards are already stocked.",
-      "They will completely stop."
-     ],
-     "a": 1,
-     "why": "Experts warn food sales could slow down because households only need to buy these survival supplies once."
-    },
-    {
-     "t": "grammar",
-     "q": "In the sentence 'The government had advised people to prepare supplies...', what is the grammatical function of 'to prepare'?",
-     "o": [
-      "A gerund acting as a subject",
-      "An infinitive clause functioning as the object complement",
-      "A relative clause modifying the noun people",
-      "A passive voice construction"
-     ],
-     "a": 1,
-     "why": "After verbs like 'advise' with an object ('people'), English uses a to-infinitive clause ('to prepare supplies') to express the action advised."
-    },
-    {
-     "t": "grammar",
-     "q": "Look at the phrase: '...after a weak previous month, which suffered from warm weather...'. What type of clause is 'which suffered from warm weather'?",
-     "o": [
-      "A defining relative clause identifying the month",
-      "A non-defining relative clause adding extra information",
-      "A conditional clause expressing a possibility",
-      "A reduced participle phrase"
-     ],
-     "a": 1,
-     "why": "It is a non-defining relative clause introduced by 'which', set off by a comma, providing extra information about the previous month."
-    }
-   ],
-   "gloss": {
-    "retail": "comercio al por menor",
-    "sales": "ventas",
-    "great": "gran",
-    "britain": "bretaña",
-    "increased": "aumentaron",
-    "significantly": "significativamente",
-    "last": "pasado",
-    "month": "mes",
-    "because": "porque",
-    "citizens": "ciudadanos",
-    "rushed": "se apresuraron",
-    "buy": "comprar",
-    "emergency": "emergencia",
-    "products": "productos",
-    "government": "gobierno",
-    "had": "había",
-    "advised": "aconsejado",
-    "people": "personas",
-    "prepare": "preparar",
-    "supplies": "suministros",
-    "severe": "severo",
-    "weather": "clima",
-    "cyber": "cibernéticos",
-    "attacks": "ataques",
-    "other": "otros",
-    "crises": "crisis",
-    "official": "oficial",
-    "advice": "aviso",
-    "caused": "provocó",
-    "shoppers": "compradores",
-    "purchase": "adquirir",
-    "more": "más",
-    "long-life": "larga duración",
-    "grocery": "comestibles",
-    "items": "artículos",
-    "such": "como",
-    "tinned": "enlatada",
-    "food": "comida",
-    "preserved": "conservada",
-    "milk": "leche",
-    "durante": "for",
-    "three": "tres",
-    "days": "días",
-    "unexpected": "inesperado",
-    "growth": "crecimiento",
-    "helped": "ayudó",
-    "sector": "sector",
-    "recover": "recuperarse",
-    "after": "tras",
-    "weak": "débil",
-    "previous": "anterior",
-    "suffered": "sufrió",
-    "warm": "cálido",
-    "poor": "escasas",
-    "clothing": "ropa",
-    "supermarkets": "supermercados",
-    "experienced": "experimentaron",
-    "strong": "fuerte",
-    "prioritized": "priorizaron",
-    "essential": "esenciales",
-    "goods": "bienes",
-    "additionally": "además",
-    "stores": "tiendas",
-    "art": "arte",
-    "galleries": "galerías",
-    "sports": "deportes",
-    "shops": "tiendas",
-    "also": "también",
-    "reported": "registraron",
-    "higher": "más altas",
-    "figures": "cifras",
-    "changed": "cambió",
-    "encouraged": "fomentó",
-    "trips": "salidas",
-    "however": "sin embargo",
-    "experts": "expertos",
-    "warn": "advierten",
-    "might": "podría",
-    "continue": "continúan",
-    "only": "solo",
-    "need": "necesitan",
-    "survival": "supervivencia",
-    "once": "una vez",
-    "soon": "pronto",
-    "furthermore": "además",
-    "rising": "crecientes",
-    "energy": "energía",
-    "costs": "costes",
-    "inflation": "inflación",
-    "interest": "interés",
-    "prices": "precios",
-    "create": "crear",
-    "financial": "financiera",
-    "pressure": "presión",
-    "households": "hogares",
-    "even": "incluso",
-    "though": "aunque",
-    "remain": "permanecen",
-    "hopeful": "optimistas",
-    "upcoming": "próxima",
-    "festive": "festiva",
-    "shopping": "compras",
-    "season": "temporada",
-    "summary": "resumen",
-    "article": "artículo",
-    "based": "basado",
-    "news": "noticia",
-    "report": "informe",
-    "published": "publicado",
-    "guardian": "the guardian"
-   },
-   "sources": [
-    {
-     "title": "Household rush to stockpile emergency supplies sends British retail sales soaring",
-     "url": "https://www.theguardian.com/world/2026/nov/20/rush-stockpile-emergency-supplies-sends-british-retail-sales-soaring",
-     "publisher": "The Guardian",
-     "date": "2026-11-20"
-    }
-   ],
-   "audio": "audio/2026-12-09-logistics.mp3"
-  },
-  {
-   "id": "2026-12-09-soft",
-   "date": "2026-12-09",
-   "theme": "soft",
-   "group": "Interpersonal skills",
-   "kind": "paper",
-   "title": "Developing Global Professional Skills Through International Programs",
-   "paras": [
-    "Service learning combines community work with academic study. While many business programs study local projects, international experiences remain less explored. This research studies how short international service programs help students build important workplace abilities.",
-    "The study uses Transformative Learning Theory to understand student growth. Researchers examined student journals and teacher notes from a three-week study abroad trip. This qualitative method helps explain how people change their perspectives through new experiences.",
-    "The analysis found four main skill areas that students develop during these trips. Participants improve their cross-cultural communication, intercultural competence, teamwork, and presentation skills. These results show that carefully planned global programs help students grow professionally through direct experience.",
-    "This article is based on a research paper abstract published by the Journal of Studies in International Education."
-   ],
-   "vocab": [
-    {
-     "w": "service",
-     "d": "work done to help others",
-     "es": "servicio"
-    },
-    {
-     "w": "learning",
-     "d": "the process of gaining knowledge or skills",
-     "es": "aprendizaje"
-    },
-    {
-     "w": "international",
-     "d": "involving multiple countries",
-     "es": "internacional"
-    },
-    {
-     "w": "research",
-     "d": "detailed study of a subject",
-     "es": "investigación"
-    },
-    {
-     "w": "students",
-     "d": "people who are studying at a school or university",
-     "es": "estudiantes"
-    },
-    {
-     "w": "skills",
-     "d": "abilities to do something well",
-     "es": "habilidades"
-    },
-    {
-     "w": "communication",
-     "d": "sharing information with others",
-     "es": "comunicación"
-    },
-    {
-     "w": "global",
-     "d": "relating to the whole world",
-     "es": "global"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What type of programs do most business studies examine?",
-     "o": [
-      "Local projects",
-      "Online courses",
-      "Space missions"
-     ],
-     "a": 0,
-     "why": "The text states that most research has examined domestic or local implementations."
-    },
-    {
-     "q": "How long was the study abroad program mentioned in the research?",
-     "o": [
-      "One week",
-      "Three weeks",
-      "Six months"
-     ],
-     "a": 1,
-     "why": "The text mentions a three-week study abroad trip."
-    },
-    {
-     "q": "Which theory frames the study?",
-     "o": [
-      "Transformative Learning Theory",
-      "Modern Economic Theory",
-      "Global Business Theory"
-     ],
-     "a": 0,
-     "why": "The article states the study uses Transformative Learning Theory."
-    },
-    {
-     "q": "How many main skill areas were found in the analysis?",
-     "o": [
-      "Two",
-      "Four",
-      "Ten"
-     ],
-     "a": 1,
-     "why": "The analysis found four main skill areas."
-    },
-    {
-     "q": "What data sources did the researchers examine?",
-     "o": [
-      "Exams and financial reports",
-      "Student journals and teacher notes",
-      "Medical records"
-     ],
-     "a": 1,
-     "why": "Researchers examined student journals and teacher notes."
-    },
-    {
-     "q": "In the sentence 'Service learning combines community work with academic study', what is the grammatical function of 'combines'?",
-     "o": [
-      "Main verb in the present simple tense",
-      "Past participle used as an adjective",
-      "Gerund acting as a subject",
-      "Modal verb expressing obligation"
-     ],
-     "a": 0,
-     "why": "Combines is the main verb of the sentence, conjugated in the present simple third-person singular.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the phrase 'carefully planned global programs', what is the role of the word 'carefully'?",
-     "o": [
-      "Adjective describing programs",
-      "Adverb modifying the participle planned",
-      "Noun indicating a process",
-      "Conjunction joining two clauses"
-     ],
-     "a": 1,
-     "why": "Carefully is an adverb that modifies the past participle 'planned' by describing how the programs were planned.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "service": "servicio",
-    "learning": "aprendizaje",
-    "combines": "combina",
-    "community": "comunidad",
-    "work": "trabajo",
-    "academic": "académico",
-    "study": "estudio",
-    "while": "mientras",
-    "many": "muchos",
-    "business": "negocios",
-    "programs": "programas",
-    "local": "local",
-    "projects": "proyectos",
-    "international": "internacional",
-    "experiences": "experiencias",
-    "remain": "permanecen",
-    "less": "menos",
-    "explored": "exploradas",
-    "this": "este",
-    "research": "investigación",
-    "studies": "estudios",
-    "how": "cómo",
-    "short": "corto",
-    "help": "ayudan",
-    "students": "estudiantes",
-    "build": "construir",
-    "important": "importantes",
-    "workplace": "lugar de trabajo",
-    "abilities": "habilidades",
-    "uses": "usa",
-    "transformative": "transformador",
-    "theory": "teoría",
-    "understand": "entender",
-    "student": "estudiantil",
-    "growth": "crecimiento",
-    "examined": "examinaron",
-    "journals": "diarios",
-    "teacher": "profesor",
-    "notes": "notas",
-    "three-week": "tres semanas",
-    "trip": "viaje",
-    "qualitative": "cualitativo",
-    "method": "método",
-    "helps": "ayuda",
-    "explain": "explicar",
-    "people": "personas",
-    "change": "cambian",
-    "perspectives": "perspectivas",
-    "through": "a través",
-    "new": "nuevas",
-    "analysis": "análisis",
-    "found": "encontró",
-    "four": "cuatro",
-    "main": "principales",
-    "skill": "habilidad",
-    "areas": "áreas",
-    "developed": "desarrolladas",
-    "during": "durante",
-    "these": "estos",
-    "trips": "viajes",
-    "participants": "participantes",
-    "improve": "mejoran",
-    "cross-cultural": "intercultural",
-    "communication": "comunicación",
-    "intercultural": "intercultural",
-    "competence": "competencia",
-    "teamwork": "trabajo en equipo",
-    "presentation": "presentación",
-    "skills": "habilidades",
-    "results": "resultados",
-    "show": "muestran",
-    "that": "que",
-    "carefully": "cuidadosamente",
-    "planned": "planificados",
-    "global": "global",
-    "directly": "directamente",
-    "article": "artículo",
-    "based": "basado",
-    "paper": "documento",
-    "abstract": "resumen",
-    "published": "publicado",
-    "journal": "revista"
-   },
-   "sources": [
-    {
-     "title": "The role of service-learning abroad in cultivating professional skills for the global workplace",
-     "url": "https://doi.org/10.1080/08832323.2026.2630169",
-     "publisher": "Journal of Education for Business",
-     "date": "2026-02-17"
-    }
-   ],
-   "audio": "audio/2026-12-09-soft.mp3"
-  },
-  {
-   "id": "2026-12-09-tech",
-   "date": "2026-12-09",
-   "theme": "tech",
-   "group": "Technology trends",
-   "kind": "paper",
-   "title": "How Digital Tools Are Transforming Modern Mathematics Education",
-   "paras": [
-    "Digital technology has deeply transformed how teachers teach and how students learn mathematics at all educational levels. A recent academic review analyzes studies published between 2020 and 2025. This review examines how digital tools affect academic achievement, student motivation, and classroom engagement. It also explores how the role of instructors continues to evolve in modern technological classrooms.",
-    "Specific digital software, including GeoGebra, Desmos, computer algebra systems, and intelligent tutoring systems, greatly improves conceptual understanding and problem-solving skills. Furthermore, emerging tools are making math lessons more interactive and personalized. These new approaches include artificial intelligence, virtual reality, augmented reality, gamified learning—which means using game elements in class—and learning analytics, which tracks student progress using educational data.",
-    "Despite these benefits, several major challenges still exist in education today. Many instructors do not receive adequate preparation or training to use new tools properly. Furthermore, schools often face digital inequality, inadequate infrastructure, and ethical concerns regarding artificial intelligence. Experts explain that technology must align with clear pedagogical practices, which means effective teaching methods, rather than simply replacing traditional instruction without a plan.",
-    "In conclusion, digital tools can make mathematics more engaging and inclusive when schools provide fair access and continuous teacher training. Technology alone cannot solve educational problems without thoughtful implementation. This article is based on the research paper abstract titled \"Technology in Mathematics Education: Effects and Emerging Trends,\" whose specific academic journal or publisher was not stated in the source text."
-   ],
-   "vocab": [
-    {
-     "w": "transformed",
-     "d": "completely changed the form, appearance, or character of something",
-     "es": "transformado"
-    },
-    {
-     "w": "achievement",
-     "d": "success reached through effort, skill, or hard work",
-     "es": "logro o rendimiento"
-    },
-    {
-     "w": "engagement",
-     "d": "active involvement, attention, and interest",
-     "es": "participación o compromiso"
-    },
-    {
-     "w": "emerging",
-     "d": "newly appearing, growing, or becoming known",
-     "es": "emergente"
-    },
-    {
-     "w": "adequate",
-     "d": "enough or satisfactory for a particular purpose",
-     "es": "adecuado o suficiente"
-    },
-    {
-     "w": "infrastructure",
-     "d": "the basic equipment and physical systems needed for functioning",
-     "es": "infraestructura"
-    },
-    {
-     "w": "ethical",
-     "d": "connected with beliefs about what is morally right and wrong",
-     "es": "ético"
-    },
-    {
-     "w": "inclusive",
-     "d": "open to everyone and treating all individuals fairly",
-     "es": "inclusivo"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is the main topic of the research review mentioned in the text?",
-     "o": [
-      "The history of traditional math instruction before 2020",
-      "The impact of digital technology on mathematics teaching and learning",
-      "The financial costs of buying computers for public schools"
-     ],
-     "a": 1,
-     "why": "Paragraph 1 explains that the review examines how digital tools affect achievement, motivation, and engagement in math."
-    },
-    {
-     "q": "According to the article, how do tools like GeoGebra and Desmos help students?",
-     "o": [
-      "They improve conceptual understanding and problem-solving skills.",
-      "They automatically do all homework without student effort.",
-      "They eliminate the need for classroom teachers completely."
-     ],
-     "a": 0,
-     "why": "Paragraph 2 states that these software tools greatly improve conceptual understanding and problem-solving skills."
-    },
-    {
-     "q": "What does 'gamified learning' mean in the context of the text?",
-     "o": [
-      "Playing professional video games during mathematics examinations",
-      "Replacing human teachers with computer game characters",
-      "Using game elements and mechanics in educational lessons"
-     ],
-     "a": 2,
-     "why": "Paragraph 2 defines gamified learning directly as 'using game elements in class'."
-    },
-    {
-     "q": "Which of the following is identified as a major challenge for schools?",
-     "o": [
-      "Students refusing to touch digital screens in class",
-      "Insufficient teacher preparation and digital inequality",
-      "The total disappearance of traditional mathematics concepts"
-     ],
-     "a": 1,
-     "why": "Paragraph 3 notes that instructors often lack adequate training and schools face digital inequality and inadequate infrastructure."
-    },
-    {
-     "q": "What does the text suggest is necessary for successful technology integration?",
-     "o": [
-      "Purchasing software without worrying about teaching methods",
-      "Stopping the use of artificial intelligence in all educational centers",
-      "Aligning tools with clear teaching practices and offering fair access"
-     ],
-     "a": 2,
-     "why": "Paragraphs 3 and 4 state that technology must align with pedagogical practices, teacher training, and fair access."
-    },
-    {
-     "q": "In the phrase '...learning analytics, which tracks student progress using educational data,' what is the grammatical function of 'which'?",
-     "o": [
-      "A relative pronoun introducing a non-defining relative clause",
-      "An interrogative pronoun asking for specific information",
-      "A demonstrative adjective modifying 'educational data'",
-      "A coordinating conjunction connecting two independent sentences"
-     ],
-     "a": 0,
-     "why": "The word 'which' is a relative pronoun referring back to 'learning analytics' to give extra, non-essential information.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the sentence 'Experts explain that technology must align with clear pedagogical practices,' the modal verb 'must' expresses:",
-     "o": [
-      "A past habitual action",
-      "A strong necessity or obligation",
-      "A polite request for permission",
-      "A distant future possibility"
-     ],
-     "a": 1,
-     "why": "The modal verb 'must' expresses strong necessity or requirement in academic English.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "digital": "digital",
-    "technology": "tecnología",
-    "deeply": "profundamente",
-    "transformed": "transformado",
-    "teachers": "profesores",
-    "teach": "enseñan",
-    "students": "estudiantes",
-    "learn": "aprenden",
-    "mathematics": "matemáticas",
-    "educational": "educativos",
-    "levels": "niveles",
-    "recent": "reciente",
-    "academic": "académico",
-    "review": "revisión",
-    "analyzes": "analiza",
-    "studies": "estudios",
-    "published": "publicados",
-    "between": "entre",
-    "examines": "examina",
-    "tools": "herramientas",
-    "affect": "afectan",
-    "achievement": "rendimiento",
-    "student": "estudiantil",
-    "motivation": "motivación",
-    "classroom": "aula",
-    "engagement": "participación",
-    "also": "también",
-    "explores": "explora",
-    "role": "rol",
-    "instructors": "instructores",
-    "continues": "continúa",
-    "evolve": "evolucionar",
-    "modern": "modernas",
-    "technological": "tecnológicas",
-    "classrooms": "aulas",
-    "specific": "específico",
-    "software": "software",
-    "including": "incluyendo",
-    "geogebra": "GeoGebra",
-    "desmos": "Desmos",
-    "computer": "computadora",
-    "algebra": "álgebra",
-    "systems": "sistemas",
-    "intelligent": "inteligentes",
-    "tutoring": "tutoría",
-    "greatly": "enormemente",
-    "improves": "mejora",
-    "conceptual": "conceptual",
-    "understanding": "comprensión",
-    "problem-solving": "resolución de problemas",
-    "skills": "habilidades",
-    "furthermore": "además",
-    "emerging": "emergentes",
-    "making": "haciendo",
-    "math": "matemáticas",
-    "lessons": "lecciones",
-    "more": "más",
-    "interactive": "interactivas",
-    "personalized": "personalizadas",
-    "new": "nuevos",
-    "approaches": "enfoques",
-    "include": "incluyen",
-    "artificial": "artificial",
-    "intelligence": "inteligencia",
-    "virtual": "virtual",
-    "reality": "realidad",
-    "augmented": "aumentada",
-    "gamified": "gamificado",
-    "learning": "aprendizaje",
-    "means": "significa",
-    "using": "usar",
-    "game": "juego",
-    "elements": "elementos",
-    "class": "clase",
-    "analytics": "analítica",
-    "tracks": "rastrea",
-    "progress": "progreso",
-    "data": "datos",
-    "despite": "a pesar de",
-    "benefits": "beneficios",
-    "several": "varios",
-    "major": "importantes",
-    "challenges": "desafíos",
-    "still": "todavía",
-    "exist": "existen",
-    "education": "educación",
-    "today": "hoy",
-    "many": "muchos",
-    "receive": "reciben",
-    "adequate": "adecuada",
-    "preparation": "preparación",
-    "training": "capacitación",
-    "use": "usar",
-    "properly": "adecuadamente",
-    "schools": "escuelas",
-    "often": "a menudo",
-    "face": "enfrentan",
-    "inequality": "desigualdad",
-    "inadequate": "inadecuada",
-    "infrastructure": "infraestructura",
-    "ethical": "éticas",
-    "concerns": "preocupaciones",
-    "regarding": "respecto a",
-    "experts": "expertos",
-    "explain": "explican",
-    "must": "debe",
-    "align": "alinearse",
-    "clear": "claras",
-    "pedagogical": "pedagógicas",
-    "practices": "prácticas",
-    "effective": "efectivos",
-    "teaching": "enseñanza",
-    "methods": "métodos",
-    "rather": "en lugar",
-    "than": "de",
-    "simply": "simplemente",
-    "replacing": "reemplazar",
-    "traditional": "tradicional",
-    "instruction": "instrucción",
-    "without": "sin",
-    "plan": "plan",
-    "conclusion": "conclusión",
-    "can": "pueden",
-    "make": "hacer",
-    "engaging": "atractivas",
-    "inclusive": "inclusivas",
-    "when": "cuando",
-    "provide": "proporcionan",
-    "fair": "justo",
-    "access": "acceso",
-    "continuous": "continua",
-    "teacher": "docente",
-    "alone": "sola",
-    "cannot": "no puede",
-    "solve": "resolver",
-    "problems": "problemas",
-    "thoughtful": "cuidadosa",
-    "implementation": "implementación",
-    "article": "artículo",
-    "based": "basado",
-    "research": "investigación",
-    "paper": "artículo",
-    "abstract": "resumen",
-    "titled": "titulado",
-    "effects": "efectos",
-    "trends": "tendencias",
-    "whose": "cuyo",
-    "journal": "revista",
-    "publisher": "editorial",
-    "stated": "indicado",
-    "source": "fuente",
-    "text": "texto"
-   },
-   "sources": [
-    {
-     "title": "Technology in Mathematics Education: Effects and Emerging Trends",
-     "url": "https://doi.org/10.5281/zenodo.17559070",
-     "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
-     "date": "2025-10-07"
-    }
-   ],
-   "audio": "audio/2026-12-09-tech.mp3"
   }
  ]
 }

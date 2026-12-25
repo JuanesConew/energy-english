@@ -7,6 +7,806 @@
    "theme": "soft",
    "group": "Interpersonal skills",
    "kind": "paper",
+   "title": "Developing Work Readiness in Midwifery Students",
+   "paras": [
+    "Healthcare education increasingly values employability skills, yet past research shows mixed results about how teamwork and problem-solving affect professional preparation. Researchers also rarely studied how personal qualities influence these factors among specific midwifery students. This study examines these relationships to understand better how students prepare for professional environments.",
+    "To conduct the research, experts used an explanatory quantitative design with a group of one hundred seventy midwifery students. Participants completed an online questionnaire, and the team analyzed the collected information using advanced statistical modeling techniques to evaluate hypotheses.",
+    "The results indicate that teamwork, problem-solving abilities, and personal traits all directly improve work readiness. However, personal qualities do not act as a moderating mechanism connecting teamwork or problem-solving to job preparation. Instead, personal traits serve as an independent predictor of success.",
+    "This article is based on a research paper abstract published by the source journal, providing useful evidence for educators and policymakers to improve graduate readiness through collaborative learning and clinical practice."
+   ],
+   "vocab": [
+    {
+     "w": "employability",
+     "d": "skills that make someone suitable for a job",
+     "es": "empleabilidad"
+    },
+    {
+     "w": "inconsistent",
+     "d": "not staying the same",
+     "es": "inconsistente"
+    },
+    {
+     "w": "evaluating",
+     "d": "judging the value or condition of something",
+     "es": "evaluando"
+    },
+    {
+     "w": "moderating",
+     "d": "influencing the strength of a relationship between variables",
+     "es": "moderador"
+    },
+    {
+     "w": "independent",
+     "d": "free from outside control or influence",
+     "es": "independiente"
+    },
+    {
+     "w": "predictor",
+     "d": "something that helps show what will happen",
+     "es": "predictor"
+    },
+    {
+     "w": "policymakers",
+     "d": "people who make rules and plans for organizations",
+     "es": "legisladores"
+    },
+    {
+     "w": "collaborative",
+     "d": "involving people working together",
+     "es": "colaborativo"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did past studies report about teamwork and work readiness?",
+     "o": [
+      "Inconsistent findings",
+      "Clear and stable results",
+      "No relationship at all"
+     ],
+     "a": 0,
+     "why": "The text states that previous studies reported inconsistent findings regarding these effects."
+    },
+    {
+     "q": "How many midwifery students participated in the study?",
+     "o": [
+      "One hundred fifty",
+      "One hundred seventy",
+      "Two hundred"
+     ],
+     "a": 1,
+     "why": "The research used a sample of 170 Diploma III Midwifery students."
+    },
+    {
+     "q": "What tool was used to collect data?",
+     "o": [
+      "An online questionnaire",
+      "A face-to-face interview",
+      "Paper exams"
+     ],
+     "a": 0,
+     "why": "Data were collected using an online questionnaire."
+    },
+    {
+     "q": "How do personal qualities function according to the findings?",
+     "o": [
+      "As a moderating mechanism",
+      "As an independent predictor",
+      "As an unimportant factor"
+     ],
+     "a": 1,
+     "why": "The results demonstrate that personal qualities function as an independent predictor."
+    },
+    {
+     "q": "Who can use these findings to improve curricula?",
+     "o": [
+      "Only students",
+      "Higher education institutions and policymakers",
+      "Hospital patients"
+     ],
+     "a": 1,
+     "why": "The text mentions higher education institutions, curriculum developers, and policymakers."
+    },
+    {
+     "q": "In the sentence \"Healthcare education increasingly values employability skills, yet past research shows mixed results...\", what is the grammatical function of the connecting word \"yet\"?",
+     "o": [
+      "It introduces a result",
+      "It shows contrast between two clauses",
+      "It indicates time order",
+      "It expresses a condition"
+     ],
+     "a": 1,
+     "t": "grammar",
+     "why": "\"Yet\" is a coordinating conjunction used here to contrast the two clauses."
+    },
+    {
+     "q": "In the phrase \"Researchers also rarely studied how personal qualities influence these factors...\", what part of speech is the word \"rarely\"?",
+     "o": [
+      "Adjective modifying factors",
+      "Adverb modifying the verb studied",
+      "Noun representing frequency",
+      "Preposition showing place"
+     ],
+     "a": 1,
+     "t": "grammar",
+     "why": "\"Rarely\" is an adverb that describes how often the action of the verb \"studied\" was performed."
+    }
+   ],
+   "gloss": {
+    "healthcare": "atención médica",
+    "education": "educación",
+    "increasingly": "cada vez más",
+    "values": "valora",
+    "employability": "empleabilidad",
+    "skills": "habilidades",
+    "yet": "sin embargo",
+    "past": "pasado",
+    "research": "investigación",
+    "shows": "muestra",
+    "mixed": "mixtos",
+    "results": "resultados",
+    "teamwork": "trabajo en equipo",
+    "problem-solving": "resolución de problemas",
+    "affect": "afectan",
+    "professional": "profesional",
+    "preparation": "preparación",
+    "researchers": "investigadores",
+    "also": "también",
+    "rarely": "raramente",
+    "studied": "estudiado",
+    "personal": "personales",
+    "qualities": "cualidades",
+    "influence": "influyen",
+    "factors": "factores",
+    "among": "entre",
+    "specific": "específicos",
+    "midwifery": "matronería",
+    "students": "estudiantes",
+    "study": "estudio",
+    "examines": "examina",
+    "relationships": "relaciones",
+    "understand": "entender",
+    "better": "mejor",
+    "how": "cómo",
+    "prepare": "preparan",
+    "environments": "entornos",
+    "conduct": "realizar",
+    "experts": "expertos",
+    "used": "utilizaron",
+    "explanatory": "explicativo",
+    "quantitative": "cuantitativo",
+    "design": "diseño",
+    "group": "grupo",
+    "one": "uno",
+    "seventy": "setenta",
+    "participants": "participantes",
+    "completed": "completaron",
+    "online": "en línea",
+    "questionnaire": "cuestionario",
+    "team": "equipo",
+    "analyzed": "analizó",
+    "collected": "recopilada",
+    "information": "información",
+    "using": "utilizando",
+    "advanced": "avanzadas",
+    "statistical": "estadísticas",
+    "modeling": "modelado",
+    "techniques": "técnicas",
+    "evaluate": "evaluar",
+    "hypotheses": "hipótesis",
+    "indicate": "indican",
+    "abilities": "habilidades",
+    "traits": "rasgos",
+    "directly": "directamente",
+    "improve": "mejoran",
+    "work": "laboral",
+    "readiness": "preparación",
+    "however": "sin embargo",
+    "act": "actúan",
+    "moderating": "moderador",
+    "mechanism": "mecanismo",
+    "connecting": "conectando",
+    "job": "empleo",
+    "instead": "en su lugar",
+    "serve": "sirven",
+    "independent": "independiente",
+    "predictor": "predictor",
+    "success": "éxito",
+    "article": "artículo",
+    "based": "basado",
+    "paper": "artículo",
+    "abstract": "resumen",
+    "published": "publicado",
+    "source": "fuente",
+    "journal": "revista",
+    "providing": "proporcionando",
+    "useful": "útil",
+    "evidence": "evidencia",
+    "educators": "educadores",
+    "policymakers": "legisladores",
+    "collaborative": "colaborativo",
+    "learning": "aprendizaje",
+    "clinical": "clínica",
+    "practice": "práctica"
+   },
+   "sources": [
+    {
+     "title": "Building work readiness through teamwork and problem solving skills",
+     "url": "https://www.ijafibs.pelnus.ac.id/index.php/ijafibs/article/view/524",
+     "publisher": "International Journal of Applied Finance and Business Studies",
+     "date": "2026-09-30"
+    }
+   ],
+   "audio": "audio/2026-12-25-soft.mp3"
+  },
+  {
+   "id": "2026-12-25-tech",
+   "date": "2026-12-25",
+   "theme": "tech",
+   "group": "Technology trends",
+   "kind": "news",
+   "title": "Australia Faces Major Wave of Cyber-Attacks",
+   "paras": [
+    "Australia recently suffered a severe wave of digital attacks affecting numerous major companies, banks, government departments, and millions of citizens. Essential services, supermarkets, and financial institutions experienced major disruptions after hackers breached their systems. Prime minister Anthony Albanese described the situation as an active conflict, noting that malicious incidents occur very frequently. Security officials reported that criminals are exploiting digital weaknesses much faster than before.",
+    "The rapid development of artificial intelligence has greatly increased the speed and capability of bad actors. Experts explained that criminals are using advanced tools to find system vulnerabilities in minutes instead of years. Furthermore, outdated privacy laws in the country have left organizations exposed. Critics argued that businesses collected too much consumer data without proper protection, and many leaders ignored previous warnings about system security.",
+    "Major companies suffered massive data compromises affecting large portions of the population. For instance, a major supermarket chain had to suspend online retail operations for several days during a busy holiday period after millions of customer accounts were exposed. Other organizations, including postal services and health providers, also reported stolen personal and financial information. Legal experts are now considering lawsuits against companies for failing to protect consumer data adequately.",
+    "This summary article is based on a news article published by The Guardian.",
+    "This text is based on a news report from The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "cyber-attacks",
+     "d": "illegal digital attacks on computer systems",
+     "es": "ciberataques"
+    },
+    {
+     "w": "encryption",
+     "d": "the process of protecting information by turning it into a secret code",
+     "es": "cifrado"
+    },
+    {
+     "w": "vulnerabilities",
+     "d": "weaknesses that can be attacked or harmed",
+     "es": "vulnerabilidades"
+    },
+    {
+     "w": "compromised",
+     "d": "exposed to danger or unauthorized access",
+     "es": "comprometidos"
+    },
+    {
+     "w": "retailer",
+     "d": "a business that sells goods directly to consumers",
+     "es": "minorista"
+    },
+    {
+     "w": "consequences",
+     "d": "results or effects of an action, often bad",
+     "es": "consecuencias"
+    },
+    {
+     "w": "privacy",
+     "d": "the state of being free from public attention or having personal information kept secret",
+     "es": "privacidad"
+    },
+    {
+     "w": "operations",
+     "d": "organized activities of a business",
+     "es": "operaciones"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What major Australian bank was forced offline for several hours?",
+     "o": [
+      "National Australia Bank",
+      "Commonwealth Bank",
+      "ANZ Bank"
+     ],
+     "a": 0,
+     "why": "The text states that National Australia Bank was forced offline for several hours."
+    },
+    {
+     "q": "How did Prime Minister Anthony Albanese describe the situation in Australia?",
+     "o": [
+      "A peaceful period",
+      "An active conflict",
+      "A minor technical glitch"
+     ],
+     "a": 1,
+     "why": "Albanese told reporters that Australia was in an active conflict."
+    },
+    {
+     "q": "What technology did experts say is increasing the speed of cyber-attacks?",
+     "o": [
+      "Quantum computing",
+      "Artificial intelligence",
+      "Blockchain technology"
+     ],
+     "a": 1,
+     "why": "The article explains that artificial intelligence is increasing the pace and capability of bad actors."
+    },
+    {
+     "q": "What specific problem did critics mention regarding Australian companies?",
+     "o": [
+      "Outdated privacy laws",
+      "High employee turnover",
+      "Lack of financial funding"
+     ],
+     "a": 0,
+     "why": "Experts noted that outdated privacy laws are partially to blame for vulnerabilities."
+    },
+    {
+     "q": "What did a major supermarket chain have to suspend?",
+     "o": [
+      "In-store shopping",
+      "Online retail services",
+      "Food deliveries entirely"
+     ],
+     "a": 1,
+     "why": "The supermarket suspended online services for more than four days."
+    },
+    {
+     "q": "In the sentence 'Australia recently suffered a severe wave of digital attacks affecting numerous major companies...', what is the grammatical function of 'affecting numerous major companies'?",
+     "o": [
+      "A relative clause modifying attacks",
+      "A present participle phrase acting as a reduced relative clause",
+      "An infinitive phrase expressing purpose",
+      "A gerund phrase acting as the subject"
+     ],
+     "a": 1,
+     "why": "The phrase 'affecting numerous major companies' is a present participle phrase derived from 'which affected', acting as a reduced relative clause.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the phrase 'experts explained that criminals are using advanced tools to find system vulnerabilities', what type of clause is 'that criminals are using advanced tools to find system vulnerabilities'?",
+     "o": [
+      "A noun clause acting as the direct object",
+      "An adjective clause describing experts",
+      "An adverb clause showing time",
+      "A conditional clause"
+     ],
+     "a": 0,
+     "why": "The 'that' clause functions as a noun clause serving as the direct object of the verb 'explained'.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "australia": "Australia",
+    "recently": "recientemente",
+    "suffered": "sufrió",
+    "severe": "grave",
+    "wave": "ola",
+    "digital": "digital",
+    "attacks": "ataques",
+    "affecting": "que afectan",
+    "numerous": "numerosas",
+    "major": "principales",
+    "companies": "empresas",
+    "banks": "bancos",
+    "government": "gubernamentales",
+    "departments": "departamentos",
+    "millions": "millones",
+    "citizens": "ciudadanos",
+    "essential": "esenciales",
+    "services": "servicios",
+    "supermarkets": "supermercados",
+    "financial": "financieras",
+    "institutions": "instituciones",
+    "experienced": "experimentaron",
+    "disruptions": "interrupciones",
+    "after": "después de que",
+    "hackers": "piratas informáticos",
+    "breached": "vulneraron",
+    "systems": "sistemas",
+    "prime": "primer",
+    "minister": "ministro",
+    "anthony": "Anthony",
+    "albanese": "Albanese",
+    "described": "describió",
+    "situation": "situación",
+    "as": "como",
+    "active": "activo",
+    "conflict": "conflicto",
+    "noting": "señalando",
+    "malicious": "maliciosos",
+    "incidents": "incidentes",
+    "occur": "ocurren",
+    "very": "muy",
+    "frequently": "frecuentemente",
+    "security": "seguridad",
+    "officials": "funcionarios",
+    "reported": "informaron",
+    "that": "que",
+    "criminals": "delincuentes",
+    "are": "están",
+    "exploting": "explotando",
+    "weaknesses": "debilidades",
+    "much": "mucho",
+    "faster": "más rápido",
+    "than": "que",
+    "before": "antes",
+    "rapid": "rápido",
+    "development": "desarrollo",
+    "artificial": "artificial",
+    "intelligence": "inteligencia",
+    "has": "ha",
+    "greatly": "gran medida",
+    "increased": "aumentado",
+    "speed": "velocidad",
+    "capability": "capacidad",
+    "bad": "malos",
+    "actors": "actores",
+    "experts": "expertos",
+    "explained": "explicaron",
+    "using": "utilizando",
+    "advanced": "avanzadas",
+    "tools": "herramientas",
+    "find": "encontrar",
+    "system": "del sistema",
+    "vulnerabilities": "vulnerabilidades",
+    "minutes": "minutos",
+    "instead": "en lugar",
+    "years": "años",
+    "furthermore": "además",
+    "outdated": "obsoleto",
+    "privacy": "privacidad",
+    "laws": "leyes",
+    "country": "país",
+    "left": "dejado",
+    "organizations": "organizaciones",
+    "exposed": "expuestas",
+    "critics": "críticos",
+    "argued": "argumentaron",
+    "businesses": "empresas",
+    "collected": "recopilado",
+    "too": "demasiado",
+    "consumer": "consumidor",
+    "data": "datos",
+    "proper": "adecuada",
+    "protection": "protección",
+    "many": "muchos",
+    "leaders": "líderes",
+    "ignored": "ignoraron",
+    "previous": "previas",
+    "warnings": "advertencias",
+    "about": "sobre",
+    "matched": "coincidió",
+    "massive": "masiva",
+    "compromises": "compromisos",
+    "large": "gran",
+    "portions": "porciones",
+    "population": "población",
+    "instance": "ejemplo",
+    "chain": "cadena",
+    "had": "tuvo",
+    "suspend": "suspender",
+    "online": "en línea",
+    "retail": "minoristas",
+    "operations": "operaciones",
+    "some": "algunos",
+    "days": "días",
+    "during": "durante",
+    "busy": "ocupado",
+    "holiday": "festivo",
+    "period": "periodo",
+    "accounts": "cuentas",
+    "other": "otras",
+    "including": "incluyendo",
+    "postal": "postales",
+    "health": "salud",
+    "providers": "proveedores",
+    "also": "también",
+    "stolen": "robada",
+    "personal": "personal",
+    "legal": "legales",
+    "now": "ahora",
+    "considering": "considerando",
+    "lawsuits": "demandas",
+    "failing": "fallar",
+    "adequately": "adecuadamente",
+    "summary": "resumen",
+    "article": "artículo",
+    "based": "basado",
+    "news": "noticia",
+    "published": "publicado",
+    "guardian": "The Guardian",
+    "text": "texto"
+   },
+   "sources": [
+    {
+     "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
+     "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
+     "publisher": "The Guardian",
+     "date": "2026-12-11"
+    }
+   ],
+   "audio": "audio/2026-12-25-tech.mp3"
+  },
+  {
+   "id": "2026-12-25-finance",
+   "date": "2026-12-25",
+   "theme": "finance",
+   "group": "Corporate finance",
+   "kind": "news",
+   "title": "Oil Prices Fall Due To Hopes For Peace",
+   "paras": [
+    "Crude oil prices recently dropped to their lowest point since August. This decrease happened because people hope the conflict involving Iran might end soon. Political changes in the United States and Israel created optimism about peace. Specifically, the US House of Representatives approved a resolution to stop military actions unless Congress gives formal permission. Meanwhile, Israel swore in a new prime minister who promised to unite the country and change its political direction.",
+    "Experts warn that markets are reacting to the possibility of peace rather than a guaranteed settlement. The Strait of Hormuz is a crucial route for energy shipments, and normal oil flow is not yet assured. Despite political shifts, total victory has not occurred. However, investors believe that recent changes might help ease global energy supplies and reduce tension in the region.",
+    "At the same time, global stock markets declined due to different economic worries. Central banks in the United States and other regions raised interest rates to control inflation. Furthermore, investors grew nervous about excessive spending in the artificial intelligence sector. Major stock indexes fell in places like South Korea, Japan, and the United Kingdom after these financial announcements.",
+    "This summary article is based on a news report published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "crude",
+     "d": "natural oil in its raw state before being refined",
+     "es": "crudo"
+    },
+    {
+     "w": "conflict",
+     "d": "a serious disagreement or armed struggle",
+     "es": "conflicto"
+    },
+    {
+     "w": "resolution",
+     "d": "a formal decision voted on by an organization",
+     "es": "resolución"
+    },
+    {
+     "w": "permission",
+     "d": "allowing someone to do something",
+     "es": "permiso"
+    },
+    {
+     "w": "settlement",
+     "d": "an official agreement that ends a dispute",
+     "es": "acuerdo"
+    },
+    {
+     "w": "supplies",
+     "d": "stocks of goods or materials available for use",
+     "es": "suministros"
+    },
+    {
+     "w": "inflation",
+     "d": "a general increase in prices over time",
+     "es": "inflación"
+    },
+    {
+     "w": "excessive",
+     "d": "more than is necessary or normal",
+     "es": "excesivo"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why did crude oil prices fall to their lowest point since August?",
+     "o": [
+      "Because of new oil discoveries",
+      "Because of hopes for peace in the Iran conflict",
+      "Because demand for energy disappeared completely"
+     ],
+     "a": 1,
+     "why": "The text states that prices dropped on hopes of a de-escalation of the conflict."
+    },
+    {
+     "q": "What action did the US House of Representatives take?",
+     "o": [
+      "They approved a resolution to stop military actions without congressional permission",
+      "They declared a new trade agreement",
+      "They increased taxes on oil companies"
+     ],
+     "a": 0,
+     "why": "The article mentions they approved a resolution seeking to stop the war unless Congress authorizes hostilities."
+    },
+    {
+     "q": "What did Israel's new prime minister promise to do?",
+     "o": [
+      "Expand military strikes",
+      "Unite the country and change its political direction",
+      "Close the Strait of Hormuz"
+     ],
+     "a": 1,
+     "why": "The text explains he promised to heal national division and begin a new chapter."
+    },
+    {
+     "q": "Why did global stock markets decline at the same time?",
+     "o": [
+      "Because of weather disasters",
+      "Due to interest rate hikes and worries about artificial intelligence spending",
+      "Because companies stopped selling products"
+     ],
+     "a": 1,
+     "why": "The summary notes concerns over rising interest rates and AI overspending."
+    },
+    {
+     "q": "Which publisher provided the original news article?",
+     "o": [
+      "The Guardian",
+      "BBC News",
+      "Reuters"
+     ],
+     "a": 0,
+     "why": "The final paragraph explicitly states the article is based on a report by The Guardian."
+    },
+    {
+     "q": "In the sentence 'This decrease happened because people hope the conflict involving Iran might end soon,' what is the grammar structure of 'involving Iran'?",
+     "o": [
+      "A relative clause",
+      "A reduced relative clause / participial phrase",
+      "A passive voice verb",
+      "A conditional clause"
+     ],
+     "a": 1,
+     "why": "The phrase 'involving Iran' acts as a participial phrase modifying 'conflict', functioning similarly to a reduced relative clause ('that involves Iran').",
+     "t": "grammar"
+    },
+    {
+     "q": "Consider the phrase: 'Central banks in the United States and other regions raised interest rates to control inflation.' What is the grammatical function of 'to control inflation'?",
+     "o": [
+      "An infinitive phrase expressing purpose",
+      "A gerund acting as a subject",
+      "A comparative adjective",
+      "A defining relative clause"
+     ],
+     "a": 0,
+     "why": "The infinitive 'to control' is used here to explain the reason or purpose behind why the central banks raised rates.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "crude": "crudo",
+    "oil": "petróleo",
+    "prices": "precios",
+    "recently": "recientemente",
+    "dropped": "cayeron",
+    "lowest": "más bajo",
+    "point": "punto",
+    "since": "desde",
+    "august": "agosto",
+    "decrease": "disminución",
+    "happened": "ocurrió",
+    "because": "porque",
+    "people": "personas",
+    "hope": "esperan",
+    "conflict": "conflicto",
+    "involving": "que involucra",
+    "iran": "Irán",
+    "might": "podría",
+    "end": "terminar",
+    "soon": "pronto",
+    "political": "políticos",
+    "changes": "cambios",
+    "united": "Estados Unidos",
+    "states": "Unidos",
+    "israel": "Israel",
+    "created": "crearon",
+    "optimism": "optimismo",
+    "about": "sobre",
+    "peace": "paz",
+    "specifically": "específicamente",
+    "house": "Cámara",
+    "representatives": "Representantes",
+    "approved": "aprobó",
+    "resolution": "resolución",
+    "stop": "detener",
+    "military": "militares",
+    "actions": "acciones",
+    "unless": "a menos que",
+    "congress": "Congreso",
+    "gives": "da",
+    "formal": "formal",
+    "permission": "permiso",
+    "meanwhile": "mientras tanto",
+    "swore": "juramentó",
+    "new": "nuevo",
+    "prime": "primer",
+    "minister": "ministro",
+    "promised": "prometió",
+    "unite": "unir",
+    "country": "país",
+    "change": "cambiar",
+    "its": "su",
+    "direction": "dirección",
+    "experts": "expertos",
+    "warn": "advierten",
+    "markets": "mercados",
+    "are": "están",
+    "reacting": "reaccionando",
+    "possibility": "posibilidad",
+    "rather": "más que",
+    "than": "que",
+    "guaranteed": "garantizado",
+    "settlement": "acuerdo",
+    "strait": "Estrecho",
+    "hormuz": "Ormuz",
+    "crucial": "crucial",
+    "route": "ruta",
+    "energy": "energéticos",
+    "shipments": "envíos",
+    "normal": "normal",
+    "flow": "flujo",
+    "not": "no",
+    "yet": "todavía",
+    "assured": "asegurado",
+    "despite": "a pesar de",
+    "shifts": "cambios",
+    "total": "total",
+    "victory": "victoria",
+    "has": "ha",
+    "occurred": "ocurrido",
+    "however": "sin embargo",
+    "investors": "inversores",
+    "believe": "creen",
+    "help": "ayudar",
+    "ease": "aliviar",
+    "global": "globales",
+    "supplies": "suministros",
+    "reduce": "reducir",
+    "tension": "tensión",
+    "region": "región",
+    "same": "mismo",
+    "time": "tiempo",
+    "stock": "acciones",
+    "declined": "cayeron",
+    "due": "debido",
+    "different": "diferentes",
+    "economic": "económicas",
+    "worries": "preocupaciones",
+    "central": "bancos centrales",
+    "banks": "bancos",
+    "other": "otros",
+    "regions": "regiones",
+    "raised": "subieron",
+    "interest": "interés",
+    "rates": "tasas",
+    "control": "controlar",
+    "inflation": "inflación",
+    "furthermore": "además",
+    "grew": "crecieron",
+    "nervous": "nerviosos",
+    "excessive": "excesivo",
+    "spending": "gasto",
+    "artificial": "artificial",
+    "intelligence": "inteligencia",
+    "sector": "sector",
+    "major": "principales",
+    "indexes": "índices",
+    "fell": "cayeron",
+    "places": "lugares",
+    "like": "como",
+    "south": "Corea del Sur",
+    "korea": "Corea",
+    "japan": "Japón",
+    "united kingdom": "Reino Unido",
+    "kingdom": "Reino",
+    "after": "después",
+    "these": "estos",
+    "financial": "financieros",
+    "announcements": "anuncios",
+    "summary": "resumen",
+    "article": "artículo",
+    "based": "basado",
+    "report": "informe",
+    "published": "publicado",
+    "guardian": "The Guardian"
+   },
+   "sources": [
+    {
+     "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+     "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+     "publisher": "The Guardian",
+     "date": "2026-12-11"
+    }
+   ],
+   "audio": "audio/2026-12-25-finance.mp3"
+  },
+  {
+   "id": "2026-12-25-soft",
+   "date": "2026-12-25",
+   "theme": "soft",
+   "group": "Interpersonal skills",
+   "kind": "paper",
    "title": "Learning English Builds Essential Life and Work Skills",
    "paras": [
     "Today, having good communication abilities and personal traits is very important for school and jobs. These personal traits are known as soft skills, which include teamwork, leadership, and a positive attitude. Many schools want to know how students can build these abilities effectively. This text explores how studying English helps learners grow both personally and professionally.",

@@ -1,6 +1,768 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "articles": [
+  {
+   "id": "2026-12-26-logistics",
+   "date": "2026-12-26",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "paper",
+   "title": "Digital Transformation in MENA Shipping and Logistics",
+   "paras": [
+    "The shipping and logistics sector in the Middle East and North Africa is experiencing major changes. Global trade demands, higher customer needs, and supply chain problems are pushing companies to modernize their daily work. Technology helps make these networks stronger and more adaptable.",
+    "Modern tools like artificial intelligence, robotics, and cloud computing are changing port activities and transport methods. However, companies face several problems during adoption. These difficulties include high expenses, cybersecurity threats, poor infrastructure, different laws, a shortage of trained workers, and internal resistance to change.",
+    "To succeed, organizations need a complete strategy that improves technology, human workers, and regional cooperation. Digital changes do more than just raise productivity. They also create flexible networks that can easily handle unexpected problems in global trade.",
+    "This article is based on a research paper abstract published under the title Automation and digital transformation in shipping and logistics: Trends, challenges, and impacts on supply chain resilience in the MENA region."
+   ],
+   "vocab": [
+    {
+     "w": "shipping",
+     "d": "the business of sending goods by sea or transport",
+     "es": "transporte marítimo"
+    },
+    {
+     "w": "modernize",
+     "d": "to make something modern with new methods",
+     "es": "modernizar"
+    },
+    {
+     "w": "robotics",
+     "d": "the use of robots to perform tasks",
+     "es": "robótica"
+    },
+    {
+     "w": "expenses",
+     "d": "the money spent on something",
+     "es": "costos"
+    },
+    {
+     "w": "threats",
+     "d": "things that may cause harm or danger",
+     "es": "amenazas"
+    },
+    {
+     "w": "productivity",
+     "d": "the rate at which goods are produced",
+     "es": "productividad"
+    },
+    {
+     "w": "flexible",
+     "d": "able to change easily according to the situation",
+     "es": "flexible"
+    },
+    {
+     "w": "cooperation",
+     "d": "working together for the same goal",
+     "es": "cooperación"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is pushing companies in the MENA region to modernize?",
+     "o": [
+      "Lower customer expectations",
+      "Global trade demands and supply chain problems",
+      "A decrease in international shipping"
+     ],
+     "a": 1,
+     "why": "The text states that global trade demands and supply chain problems push companies to modernize."
+    },
+    {
+     "q": "Which technology is mentioned as part of the digital change?",
+     "o": [
+      "Artificial intelligence",
+      "Electric cars",
+      "Paper records"
+     ],
+     "a": 0,
+     "why": "Artificial intelligence is explicitly mentioned as a modern tool being used."
+    },
+    {
+     "q": "What is one of the problems companies face when adopting new tech?",
+     "o": [
+      "Too many trained workers",
+      "High expenses",
+      "Zero cybersecurity risks"
+     ],
+     "a": 1,
+     "why": "High expenses are listed among the difficulties of digital adoption."
+    },
+    {
+     "q": "What do digital changes create besides higher productivity?",
+     "o": [
+      "Rigid networks",
+      "Flexible networks",
+      "Slower transport"
+     ],
+     "a": 1,
+     "why": "The article highlights that digital transformation creates flexible networks."
+    },
+    {
+     "q": "What kind of strategy do organizations need to succeed?",
+     "o": [
+      "A complete strategy",
+      "A temporary plan",
+      "An isolated strategy"
+     ],
+     "a": 0,
+     "why": "The text states organizations need a complete strategy."
+    },
+    {
+     "t": "grammar",
+     "q": "In the sentence 'Technology helps make these networks stronger...', what is the grammatical function of the verb 'make'?",
+     "o": [
+      "A gerund acting as a subject",
+      "A bare infinitive following help",
+      "A past participle showing passive voice",
+      "A modal verb expressing necessity"
+     ],
+     "a": 1,
+     "why": "The verb 'help' can be followed directly by an infinitive without 'to', known as a bare infinitive.",
+     "o_len": 4
+    },
+    {
+     "t": "grammar",
+     "q": "In the phrase '...companies face several problems during adoption', what type of word is 'several'?",
+     "o": [
+      "An indefinite determiner/quantifier",
+      "A superlative adjective",
+      "A relative pronoun",
+      "A coordinating conjunction"
+     ],
+     "a": 0,
+     "why": "'Several' functions as a quantifier indicating an indefinite number greater than two.",
+     "o_len": 4
+    }
+   ],
+   "gloss": {
+    "shipping": "transporte marítimo",
+    "sector": "sector",
+    "middle": "oriente",
+    "east": "medio",
+    "north": "norte",
+    "africa": "áfrica",
+    "experiencing": "experimentando",
+    "major": "importantes",
+    "changes": "cambios",
+    "global": "global",
+    "trade": "comercio",
+    "demands": "exigencias",
+    "higher": "mayores",
+    "customer": "clientes",
+    "needs": "necesidades",
+    "supply": "suministro",
+    "chain": "cadena",
+    "problems": "problemas",
+    "pushing": "impulsando",
+    "companies": "empresas",
+    "modernize": "modernizar",
+    "daily": "diario",
+    "work": "trabajo",
+    "technology": "tecnología",
+    "helps": "ayuda",
+    "make": "hacer",
+    "networks": "redes",
+    "stronger": "más fuertes",
+    "adaptable": "adaptables",
+    "modern": "modernas",
+    "tools": "herramientas",
+    "like": "como",
+    "artificial": "artificial",
+    "intelligence": "inteligencia",
+    "robotics": "robótica",
+    "cloud": "nube",
+    "computing": "computación",
+    "changing": "cambiando",
+    "port": "puerto",
+    "activities": "actividades",
+    "transport": "transporte",
+    "methods": "métodos",
+    "however": "sin embargo",
+    "face": "enfrentan",
+    "several": "varios",
+    "during": "durante",
+    "adoption": "adopción",
+    "difficulties": "dificultades",
+    "include": "incluyen",
+    "high": "altos",
+    "expenses": "costos",
+    "cybersecurity": "ciberseguridad",
+    "threats": "amenazas",
+    "poor": "deficiente",
+    "infrastructure": "infraestructura",
+    "different": "diferentes",
+    "laws": "leyes",
+    "shortage": "escasez",
+    "trained": "capacitados",
+    "workers": "trabajadores",
+    "internal": "interna",
+    "resistance": "resistencia",
+    "succeed": "tener éxito",
+    "organizations": "organizaciones",
+    "complete": "completa",
+    "strategy": "estrategia",
+    "improves": "mejora",
+    "human": "humanos",
+    "regional": "regional",
+    "cooperation": "cooperación",
+    "digital": "digitales",
+    "productivity": "productividad",
+    "create": "crean",
+    "flexible": "flexibles",
+    "easily": "fácilmente",
+    "handle": "manejar",
+    "unexpected": "inesperados",
+    "article": "artículo",
+    "based": "basado",
+    "research": "investigación",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado",
+    "title": "título"
+   },
+   "sources": [
+    {
+     "title": "AUTOMATION AND DIGITAL TRANSFORMATION IN SHIPPING AND LOGISTICS: TRENDS, CHALLENGES, AND IMPACTS ON SUPPLY CHAIN RESILIENCE IN THE MENA REGION",
+     "url": "https://doi.org/10.62441/actainnovations.vi.3771",
+     "publisher": "Acta Innovations",
+     "date": "2026-11-07"
+    }
+   ],
+   "audio": "audio/2026-12-26-logistics.mp3"
+  },
+  {
+   "id": "2026-12-26-soft",
+   "date": "2026-12-26",
+   "theme": "soft",
+   "group": "Interpersonal skills",
+   "kind": "paper",
+   "title": "Building Soft Skills for Future Technology Careers",
+   "paras": [
+    "Modern information technology demands that vocational school students learn more than just technical abilities. They also need strong interpersonal skills to communicate well and work together in the workplace. A recent project aimed to improve these vital social abilities among young learners. The program focused on teaching concepts like inclusivity, active listening, teamwork, and digital manners.",
+    "To achieve this goal, organizers used several interactive methods at a vocational school in Bekasi. Students participated in group talks, hands-on simulations, and problem-solving activities based on real situations. The training taught them how to create safe psychological spaces, show empathy in groups, and solve conflicts in technology projects. These practical exercises helped learners understand how to behave professionally both in person and online.",
+    "The results showed that participants stayed very active and showed a deeper understanding of good communication. Learners successfully recognized inclusive practices and used empathy techniques during the sessions. Furthermore, the program motivated students to think carefully about their own actions in team settings. These improvements help prepare young people for professional environments where strong teamwork is crucial.",
+    "This short article is based on a research paper abstract about a community service activity, and it was published by the journal or publisher associated with the original study."
+   ],
+   "vocab": [
+    {
+     "w": "demands",
+     "d": "requires or asks for something strongly",
+     "es": "exige"
+    },
+    {
+     "w": "abilities",
+     "d": "skills or talents to do something well",
+     "es": "habilidades"
+    },
+    {
+     "w": "vital",
+     "d": "extremely important or necessary",
+     "es": "vital"
+    },
+    {
+     "w": "organizers",
+     "d": "people who plan and execute an event",
+     "es": "organizadores"
+    },
+    {
+     "w": "simulations",
+     "d": "imitations of real situations for training",
+     "es": "simulaciones"
+    },
+    {
+     "w": "participants",
+     "d": "people who take part in an activity",
+     "es": "participantes"
+    },
+    {
+     "w": "environments",
+     "d": "surroundings or conditions where people work",
+     "es": "entornos"
+    },
+    {
+     "w": "crucial",
+     "d": "very important or essential",
+     "es": "crucial"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What do modern technology jobs require besides technical abilities?",
+     "o": [
+      "Strong interpersonal skills",
+      "Advanced math knowledge",
+      "Only computer programming"
+     ],
+     "a": 0,
+     "why": "The text states that students need interpersonal skills to communicate well and work together."
+    },
+    {
+     "q": "Where did this training activity take place?",
+     "o": [
+      "At a university in Madrid",
+      "At a vocational school in Bekasi",
+      "At a technology company in London"
+     ],
+     "a": 1,
+     "why": "The text mentions it was implemented at a vocational school in Bekasi."
+    },
+    {
+     "q": "Which method was NOT used during the training?",
+     "o": [
+      "Group talks",
+      "Written essay exams",
+      "Problem-solving activities"
+     ],
+     "a": 1,
+     "why": "The text lists group talks, simulations, and problem-solving activities, but not essay exams."
+    },
+    {
+     "q": "How did the students react to the program?",
+     "o": [
+      "They were bored and left early",
+      "They stayed very active and learned",
+      "They refused to participate"
+     ],
+     "a": 1,
+     "why": "The results showed participants stayed very active and showed a deeper understanding."
+    },
+    {
+     "q": "What is the main purpose of these soft skills?",
+     "o": [
+      "To prepare students for professional environments",
+      "To help them pass history tests",
+      "To teach them how to build computers"
+     ],
+     "a": 0,
+     "why": "The text concludes that these improvements help prepare young people for professional environments."
+    },
+    {
+     "q": "Which option correctly identifies the grammar of the passive voice used in this sentence from paragraph 2: 'To achieve this goal, organizers used several interactive methods at a vocational school in Bekasi.'?",
+     "o": [
+      "Present simple passive",
+      "Active voice sentence",
+      "Future passive tense"
+     ],
+     "q_options": [
+      "Present simple passive",
+      "Active voice sentence",
+      "Future passive tense",
+      "Past continuous passive"
+     ],
+     "a": 1,
+     "t": "grammar",
+     "why": "The sentence is in the active voice because the subject (organizers) performs the action (used)."
+    },
+    {
+     "q": "In the sentence from paragraph 4 ('This short article is based on a research paper...'), what grammatical structure is 'is based on'?",
+     "o": [
+      "Modal verb with infinitive",
+      "Passive voice structure",
+      "Gerund phrase",
+      "Conditional clause"
+     ],
+     "q_options": [
+      "Modal verb with infinitive",
+      "Passive voice structure",
+      "Gerund phrase",
+      "Conditional clause"
+     ],
+     "a": 1,
+     "t": "grammar",
+     "why": "'Is based on' uses the verb 'to be' plus a past participle, forming the passive voice in the present simple tense."
+    }
+   ],
+   "gloss": {
+    "modern": "moderno",
+    "information": "información",
+    "technology": "tecnología",
+    "demands": "exige",
+    "that": "que",
+    "vocational": "vocacional",
+    "school": "escuela",
+    "students": "estudiantes",
+    "learn": "aprender",
+    "more": "más",
+    "than": "que",
+    "just": "solo",
+    "technical": "técnicas",
+    "abilities": "habilidades",
+    "they": "ellos",
+    "also": "también",
+    "need": "necesitan",
+    "strong": "fuertes",
+    "interpersonal": "interpersonales",
+    "skills": "habilidades",
+    "communicate": "comunicarse",
+    "well": "bien",
+    "work": "trabajar",
+    "together": "juntos",
+    "workplace": "lugar de trabajo",
+    "recent": "reciente",
+    "project": "proyecto",
+    "aimed": "tuvo como objetivo",
+    "improve": "mejorar",
+    "these": "estas",
+    "vital": "vitales",
+    "social": "sociales",
+    "among": "entre",
+    "young": "jóvenes",
+    "learners": "estudiantes",
+    "program": "programa",
+    "focused": "se centró",
+    "teaching": "enseñar",
+    "concepts": "conceptos",
+    "like": "como",
+    "inclusivity": "inclusión",
+    "active": "activos",
+    "listening": "escucha",
+    "teamwork": "trabajo en equipo",
+    "digital": "digitales",
+    "manners": "modales",
+    "achieve": "lograr",
+    "goal": "objetivo",
+    "organizers": "organizadores",
+    "used": "utilizaron",
+    "several": "varios",
+    "interactive": "interactivos",
+    "methods": "métodos",
+    "bekasi": "Bekasi",
+    "participated": "participaron",
+    "group": "grupo",
+    "talks": "charlas",
+    "hands-on": "prácticas",
+    "simulations": "simulaciones",
+    "problem-solving": "resolución de problemas",
+    "activities": "actividades",
+    "based": "basadas",
+    "real": "reales",
+    "situations": "situaciones",
+    "training": "capacitación",
+    "taught": "enseñó",
+    "them": "a ellos",
+    "how": "cómo",
+    "create": "crear",
+    "safe": "seguros",
+    "psychological": "psicológicos",
+    "spaces": "espacios",
+    "show": "mostrar",
+    "empathy": "empatía",
+    "groups": "grupos",
+    "solve": "resolver",
+    "conflicts": "conflictos",
+    "projects": "proyectos",
+    "practical": "prácticos",
+    "exercises": "ejercicios",
+    "helped": "ayudaron",
+    "understand": "entender",
+    "behave": "comportarse",
+    "professionally": "profesionalmente",
+    "both": "tanto",
+    "person": "persona",
+    "online": "en línea",
+    "results": "resultados",
+    "showed": "mostraron",
+    "participants": "participantes",
+    "stayed": "se mantuvieron",
+    "very": "muy",
+    "deeper": "más profundo",
+    "understanding": "comprensión",
+    "good": "buena",
+    "communication": "comunicación",
+    "successfully": "con éxito",
+    "recognized": "reconocieron",
+    "inclusive": "inclusivas",
+    "practices": "prácticas",
+    "techniques": "técnicas",
+    "during": "durante",
+    "sessions": "sesiones",
+    "furthermore": "además",
+    "motivated": "motivó",
+    "think": "pensar",
+    "carefully": "cuidadosamente",
+    "about": "sobre",
+    "own": "propias",
+    "actions": "acciones",
+    "settings": "entornos",
+    "improvements": "mejoras",
+    "help": "ayudan",
+    "prepare": "preparar",
+    "people": "personas",
+    "environments": "entornos",
+    "crucial": "crucial",
+    "short": "corto",
+    "article": "artículo",
+    "research": "investigación",
+    "paper": "documento",
+    "abstract": "resumen",
+    "community": "comunidad",
+    "service": "servicio",
+    "activity": "actividad",
+    "published": "publicado",
+    "journal": "revista",
+    "publisher": "editorial",
+    "associated": "asociada",
+    "original": "original",
+    "study": "estudio"
+   },
+   "sources": [
+    {
+     "title": "Interpersonal Skills to Build Inclusive Collaboration at Telesandi Communication Vocational School Bekasi",
+     "url": "https://doi.org/10.25157/ag.v8i2.25507",
+     "publisher": "Abdimas Galuh",
+     "date": "2026-09-30"
+    }
+   ],
+   "audio": "audio/2026-12-26-soft.mp3"
+  },
+  {
+   "id": "2026-12-26-finance",
+   "date": "2026-12-26",
+   "theme": "finance",
+   "group": "Corporate finance",
+   "kind": "paper",
+   "title": "Supply Chain Relationships and Corporate Finance",
+   "paras": [
+    "Global markets and business competition have made the connection between supply chain relationships and corporate finance very important today. Researchers and business experts study how companies work together with their suppliers and customers. This interaction affects many areas of business, including how firms invest money, secure funding, run daily operations, and achieve overall financial performance.",
+    "Academic studies use different theories to explain why companies connect in these ways. For example, agency theory looks at contracts and control, stakeholder theory examines groups affected by business actions, and co-opetition game theory studies how firms both compete and cooperate. Additionally, practical studies focus on four main angles: competition and cooperation, signal transmission, spillover effects, and information transfer between businesses.",
+    "Even though much research exists, some controversies and gaps remain in current studies. Scholars want to solve these disagreements and find missing information to guide future investigations. Clearer theories help experts understand how supply chain connections truly influence company finance and market success.",
+    "This short article summarizes the main ideas from a research paper abstract published in the academic literature."
+   ],
+   "vocab": [
+    {
+     "w": "connection",
+     "d": "a relationship or link between things",
+     "es": "conexion"
+    },
+    {
+     "w": "invest",
+     "d": "to put money into something to make a profit",
+     "es": "invertir"
+    },
+    {
+     "w": "funding",
+     "d": "money provided for a purpose",
+     "es": "financiamiento"
+    },
+    {
+     "w": "cooperate",
+     "d": "to work together toward a shared goal",
+     "es": "cooperar"
+    },
+    {
+     "w": "controversy",
+     "d": "a public disagreement or debate",
+     "es": "controversia"
+    },
+    {
+     "w": "investigation",
+     "d": "a formal inquiry or study",
+     "es": "investigacion"
+    },
+    {
+     "w": "influence",
+     "d": "the power to affect people or things",
+     "es": "influenciar"
+    },
+    {
+     "w": "literature",
+     "d": "written works on a particular subject",
+     "es": "literatura"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What two forces make supply chain relationships very important today?",
+     "o": [
+      "Global markets and business competition",
+      "Local taxes and government laws",
+      "New technology and lower wages"
+     ],
+     "a": 0,
+     "why": "The text states that global markets and business competition make these connections very important."
+    },
+    {
+     "q": "Which theory examines contracts and control?",
+     "o": [
+      "Stakeholder theory",
+      "Agency theory",
+      "Co-opetition game theory"
+     ],
+     "a": 1,
+     "why": "The text explains that agency theory looks at contracts and control."
+    },
+    {
+     "q": "How many practical study angles are mentioned in the text?",
+     "o": [
+      "Two",
+      "Three",
+      "Four"
+     ],
+     "a": 2,
+     "why": "The text mentions four core angles of practical study."
+    },
+    {
+     "q": "What do scholars hope to find by identifying missing information?",
+     "o": [
+      "Guide future investigations",
+      "Lower product prices",
+      "Increase employee salaries"
+     ],
+     "a": 0,
+     "why": "The text notes that scholars want to solve disagreements and find missing information to guide future investigations."
+    },
+    {
+     "q": "What is the basis of this short article?",
+     "o": [
+      "A newspaper report",
+      "A research paper abstract",
+      "A business textbook"
+     ],
+     "a": 1,
+     "why": "The final paragraph explicitly states the article is based on a research paper abstract."
+    },
+    {
+     "q": "In the sentence 'Researchers and business experts study how companies work together with their suppliers and customers.', what is the grammatical function of the relative clause or embedded question 'how companies work together with their suppliers and customers'?",
+     "o": [
+      "Subject of the sentence",
+      "Object of the verb 'study'",
+      "Adjective describing experts",
+      "Adverb of time"
+     ],
+     "a": 1,
+     "why": "The clause acts as a noun clause functioning as the direct object of the verb study.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence 'Scholar want to solve these disagreements and find missing information to guide future investigations.', identify the grammatical role of 'to guide future investigations'.",
+     "o": [
+      "Infinitive of purpose showing why they want to find missing information",
+      "Gerund acting as the main subject",
+      "Relative clause modifying information",
+      "Conditional clause"
+     ],
+     "a": 0,
+     "why": "An infinitive phrase ('to + verb') is commonly used to express the purpose or reason for an action.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "global": "globales",
+    "markets": "mercados",
+    "business": "de negocios",
+    "competition": "competencia",
+    "connection": "conexion",
+    "supply": "de suministro",
+    "chain": "cadena",
+    "relationships": "relaciones",
+    "corporate": "corporativas",
+    "finance": "finanzas",
+    "important": "importante",
+    "today": "hoy",
+    "researchers": "investigadores",
+    "experts": "expertos",
+    "study": "estudian",
+    "companies": "empresas",
+    "work": "trabajan",
+    "together": "juntas",
+    "suppliers": "proveedores",
+    "customers": "clientes",
+    "interaction": "interaccion",
+    "affects": "afecta",
+    "areas": "areas",
+    "including": "incluyendo",
+    "firms": "firmas",
+    "invest": "invierten",
+    "money": "dinero",
+    "secure": "asegurar",
+    "funding": "financiamiento",
+    "run": "dirigir",
+    "daily": "diarias",
+    "operations": "operaciones",
+    "achieve": "lograr",
+    "overall": "general",
+    "performance": "rendimiento",
+    "academic": "academicos",
+    "studies": "estudios",
+    "different": "diferentes",
+    "theories": "teorias",
+    "explain": "explicar",
+    "why": "por que",
+    "connect": "se conectan",
+    "ways": "maneras",
+    "example": "ejemplo",
+    "agency": "de agencia",
+    "theory": "teoria",
+    "looks": "mira",
+    "contracts": "contratos",
+    "control": "control",
+    "stakeholder": "de partes interesadas",
+    "examines": "examina",
+    "groups": "grupos",
+    "affected": "afectados",
+    "actions": "acciones",
+    "coopetition": "coopeticion",
+    "game": "de juegos",
+    "both": "ambos",
+    "compete": "compiten",
+    "cooperate": "cooperan",
+    "additionally": "adicionalmente",
+    "practical": "practicos",
+    "focus": "se enfocan",
+    "four": "cuatro",
+    "main": "principales",
+    "angles": "angulos",
+    "signal": "senal",
+    "transmission": "transmision",
+    "spillover": "de derrame",
+    "effects": "efectos",
+    "information": "informacion",
+    "transfer": "transferencia",
+    "between": "entre",
+    "businesses": "negocios",
+    "even": "incluso",
+    "though": "aunque",
+    "much": "mucho",
+    "exists": "existe",
+    "controversies": "controversias",
+    "gap": "vacios",
+    "remain": "permanecen",
+    "current": "actuales",
+    "scholars": "academicos",
+    "want": "quieren",
+    "solve": "resolver",
+    "disagreements": "desacuerdos",
+    "find": "encontrar",
+    "missing": "faltante",
+    "guide": "guiar",
+    "future": "futuras",
+    "investigations": "investigaciones",
+    "clearer": "mas claras",
+    "help": "ayudan",
+    "truly": "verdaderamente",
+    "influence": "influenciar",
+    "company": "de la empresa",
+    "market": "de mercado",
+    "success": "exito",
+    "short": "corto",
+    "article": "articulo",
+    "summarizes": "resume",
+    "ideas": "ideas",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado",
+    "literature": "literatura"
+   },
+   "sources": [
+    {
+     "title": "A Review of the Research on Supply Chain Relationships and Corporate Finance",
+     "url": "https://doi.org/10.26689/pbes.v8i5.11835",
+     "publisher": "Proceedings of Business and Economic Studies",
+     "date": "2025-10-13"
+    }
+   ],
+   "audio": "audio/2026-12-26-finance.mp3"
+  },
   {
    "id": "2026-12-25-soft",
    "date": "2026-12-25",
@@ -10920,810 +11682,6 @@
     }
    ],
    "audio": "audio/2026-12-13-soft.mp3"
-  },
-  {
-   "id": "2026-12-12-soft",
-   "date": "2026-12-12",
-   "theme": "soft",
-   "group": "Interpersonal skills",
-   "kind": "paper",
-   "title": "Understanding Teamwork During Emergency Resuscitation",
-   "paras": [
-    "Teamwork is critical for patient survival during emergency medical resuscitation. While training programs often teach teamwork, researchers still need to understand how medical staff actually apply these skills in real hospital settings. This study aims to explore the personal views of emergency department clinicians regarding teamwork during critical life-saving procedures.",
-    "To gather information, researchers interviewed fifteen doctors and nurses working in two different emergency departments in Hong Kong. These interviews focused on how staff perform teamwork, as well as the helpful factors and difficulties they experience. The researchers then analyzed the interview data to find common topics and major themes.",
-    "The study results revealed five main areas: leadership qualities, communication methods, task coordination, teamwork challenges, and performance improvement strategies. Good leaders remain calm and knowledgeable while prioritizing patients. Effective communication and coordinated care directly improve patient health. However, staff face barriers such as limited emergency experience, busy workloads, and negative emotions. Creating a strong workplace culture helps overcome these obstacles.",
-    "In conclusion, this article explores various aspects of medical teamwork and highlights ways to boost resuscitation performance. Readers can find these findings in the published research paper abstract from the emergency department study journal."
-   ],
-   "vocab": [
-    {
-     "w": "resuscitation",
-     "d": "medical procedure to revive someone",
-     "es": "resucitación"
-    },
-    {
-     "w": "clinicians",
-     "d": "medical doctors and nurses",
-     "es": "médicos y enfermeros"
-    },
-    {
-     "w": "qualitative",
-     "d": "descriptive research based on opinions",
-     "es": "cualitativo"
-    },
-    {
-     "w": "interviews",
-     "d": "formal meetings to ask questions",
-     "es": "entrevistas"
-    },
-    {
-     "w": "barriers",
-     "d": "obstacles that block progress",
-     "es": "barreras"
-    },
-    {
-     "w": "coordination",
-     "d": "organizing work to run smoothly",
-     "es": "coordinación"
-    },
-    {
-     "w": "prioritizing",
-     "d": "treating something as most important",
-     "es": "priorizando"
-    },
-    {
-     "w": "obstacles",
-     "d": "things that make success difficult",
-     "es": "obstáculos"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is the main goal of this study?",
-     "o": [
-      "To test new medicine",
-      "To explore clinicians' views on teamwork",
-      "To train new hospital directors"
-     ],
-     "a": 1,
-     "why": "The text states the study aims to explore the personal views of emergency department clinicians regarding teamwork."
-    },
-    {
-     "q": "How many participants were interviewed in the study?",
-     "o": [
-      "5",
-      "10",
-      "15"
-     ],
-     "a": 2,
-     "why": "The text specifies that researchers interviewed fifteen doctors and nurses."
-    },
-    {
-     "q": "Where did the study take place?",
-     "o": [
-      "In Hong Kong",
-      "In London",
-      "In New York"
-     ],
-     "a": 0,
-     "why": "The text mentions staff working in two different emergency departments in Hong Kong."
-    },
-    {
-     "q": "Which of the following is a barrier mentioned by staff?",
-     "o": [
-      "Too much free time",
-      "Limited emergency experience",
-      "Having no leaders"
-     ],
-     "a": 1,
-     "why": "The text states that staff face barriers such as limited emergency experience, busy workloads, and negative emotions."
-    },
-    {
-     "q": "What helps overcome teamwork obstacles in the workplace?",
-     "o": [
-      "Creating a strong workplace culture",
-      "Working longer hours",
-      "Ignoring negative emotions"
-     ],
-     "a": 0,
-     "why": "The text concludes that creating a strong workplace culture helps overcome these obstacles."
-    },
-    {
-     "q": "In the sentence 'While training programs often teach teamwork, researchers still need to understand how medical staff actually apply these skills...', what is the grammatical function of 'While'?",
-     "o": [
-      "A preposition showing time",
-      "A coordinating conjunction for contrast",
-      "A subordinating conjunction of concession",
-      "A relative pronoun"
-     ],
-     "a": 2,
-     "why": "t: grammar",
-     "o_full": [
-      "A preposition showing time",
-      "A coordinating conjunction for contrast",
-      "A subordinating conjunction of concession",
-      "A relative pronoun"
-     ],
-     "t": "grammar"
-    },
-    {
-     "q": "In the phrase '...how medical staff actually apply these skills...', what part of speech is 'actually'?",
-     "o": [
-      "An adjective",
-      "An adverb",
-      "A noun",
-      "A verb"
-     ],
-     "a": 1,
-     "why": "t: grammar",
-     "o_full": [
-      "An adjective",
-      "An adverb",
-      "A noun",
-      "A verb"
-     ],
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "teamwork": "trabajo en equipo",
-    "critical": "crítica",
-    "patient": "paciente",
-    "survival": "supervivencia",
-    "during": "durante",
-    "emergency": "de emergencia",
-    "medical": "médica",
-    "resuscitation": "resucitación",
-    "while": "mientras",
-    "training": "capacitación",
-    "programs": "programas",
-    "often": "a menudo",
-    "teach": "enseñan",
-    "researchers": "investigadores",
-    "still": "aún",
-    "need": "necesitan",
-    "understand": "entender",
-    "how": "cómo",
-    "staff": "personal",
-    "actually": "realmente",
-    "apply": "aplican",
-    "these": "estas",
-    "skills": "habilidades",
-    "real": "reales",
-    "hospital": "hospitalarias",
-    "settings": "entornos",
-    "study": "estudio",
-    "aims": "tiene como objetivo",
-    "explore": "explorar",
-    "personal": "personales",
-    "views": "puntos de vista",
-    "department": "departamento",
-    "clinicians": "clínicos",
-    "regarding": "respecto a",
-    "procedures": "procedimientos",
-    "gather": "recopilar",
-    "information": "información",
-    "interviewed": "entrevistaron",
-    "fifteen": "quince",
-    "doctors": "médicos",
-    "nurses": "enfermeros",
-    "working": "que trabajan",
-    "two": "dos",
-    "different": "diferentes",
-    "hong": "hong",
-    "kong": "kong",
-    "focused": "se centraron",
-    "perform": "realizan",
-    "well": "bien",
-    "helpful": "útiles",
-    "factors": "factores",
-    "difficulties": "dificultades",
-    "experience": "experimentan",
-    "analyzed": "analizaron",
-    "data": "datos",
-    "find": "encontrar",
-    "common": "comunes",
-    "topics": "temas",
-    "major": "principales",
-    "results": "resultados",
-    "revealed": "revelaron",
-    "five": "cinco",
-    "main": "principales",
-    "areas": "áreas",
-    "leadership": "liderazgo",
-    "qualities": "cualidades",
-    "communication": "comunicación",
-    "methods": "métodos",
-    "task": "de tareas",
-    "coordination": "coordinación",
-    "challenges": "desafíos",
-    "performance": "rendimiento",
-    "improvement": "mejora",
-    "strategies": "estrategias",
-    "good": "buenos",
-    "leaders": "líderes",
-    "remain": "permanecen",
-    "calm": "tranquilos",
-    "knowledgeable": "bien informados",
-    "prioritizing": "priorizando",
-    "patients": "pacientes",
-    "effective": "efectiva",
-    "directly": "directamente",
-    "improve": "mejoran",
-    "health": "salud",
-    "however": "sin embargo",
-    "face": "enfrentan",
-    "barriers": "barreras",
-    "such": "como",
-    "limited": "limitada",
-    "busy": "ocupadas",
-    "workloads": "cargas de trabajo",
-    "negative": "negativas",
-    "emotions": "emociones",
-    "creating": "crear",
-    "strong": "fuerte",
-    "workplace": "laboral",
-    "culture": "cultura",
-    "helps": "ayuda",
-    "overcome": "superar",
-    "obstacles": "obstáculos",
-    "conclusion": "conclusión",
-    "article": "artículo",
-    "various": "varios",
-    "aspects": "aspectos",
-    "highlights": "destaca",
-    "ways": "maneras",
-    "boost": "impulsar",
-    "readers": "lectores",
-    "can": "pueden",
-    "findings": "hallazgos",
-    "published": "publicado",
-    "research": "investigación",
-    "paper": "documento",
-    "abstract": "resumen",
-    "journal": "revista"
-   },
-   "sources": [
-    {
-     "title": "Perceptions of teamwork during resuscitation among emergency department clinicians: A qualitative study",
-     "url": "https://doi.org/10.1002/hkj2.70148",
-     "publisher": "Hong Kong Journal of Emergency Medicine",
-     "date": "2026-11-06"
-    }
-   ],
-   "audio": "audio/2026-12-12-soft.mp3"
-  },
-  {
-   "id": "2026-12-12-energy",
-   "date": "2026-12-12",
-   "theme": "energy",
-   "group": "Energy markets and renewables",
-   "kind": "paper",
-   "title": "Predicting Market Risk in Green Finance",
-   "paras": [
-    "Modern sustainable financial markets experience complex risk transmission. Green bonds, carbon markets, and renewable energy assets face frequent price changes. Financial experts need advanced tools to understand how market instability moves between different sustainable investments over time.",
-    "Researchers developed a new hybrid method to study and predict these market movements. This approach combines a mathematical connectedness model with deep learning networks. The system works in two stages to measure dynamic risk connections and forecast future systemic stability.",
-    "Daily market data from recent years show clear patterns. Renewable energy stocks act as the main transmitters of market instability, affecting green bonds and other sustainable products. Furthermore, this advanced forecasting framework performs much better than traditional economic models and standard machine learning techniques, lowering prediction errors significantly.",
-    "Better predictions help investors lower their portfolio risk and protect their assets more effectively. Carbon pricing and clear bond certification also help reduce market instability. This text is based on a research paper abstract published in a green finance study."
-   ],
-   "vocab": [
-    {
-     "w": "sustainable",
-     "d": "able to continue without damaging the environment",
-     "es": "sostenible"
-    },
-    {
-     "w": "instability",
-     "d": "the state of being unpredictable or unstable",
-     "es": "inestabilidad"
-    },
-    {
-     "w": "investments",
-     "d": "money put into financial schemes with the expectation of profit",
-     "es": "inversiones"
-    },
-    {
-     "w": "hybrid",
-     "d": "something made by combining two different elements",
-     "es": "híbrido"
-    },
-    {
-     "w": "forecast",
-     "d": "to predict or estimate a future event",
-     "es": "pronosticar"
-    },
-    {
-     "w": "transmitters",
-     "d": "things that pass something on to others",
-     "es": "transmisores"
-    },
-    {
-     "w": "errors",
-     "d": "mistakes or deviations in calculations",
-     "es": "errores"
-    },
-    {
-     "w": "certification",
-     "d": "an official document proving a standard is met",
-     "es": "certificación"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What do modern sustainable financial markets experience?",
-     "o": [
-      "Simple and stable prices",
-      "Complex risk transmission",
-      "Decreasing investments"
-     ],
-     "a": 1,
-     "why": "The text states that modern sustainable financial markets experience complex risk transmission."
-    },
-    {
-     "q": "How many stages does the new hybrid method use?",
-     "o": [
-      "Two stages",
-      "Four stages",
-      "One stage"
-     ],
-     "a": 0,
-     "why": "The article mentions that the approach works in two stages."
-    },
-    {
-     "q": "Which assets act as the main transmitters of market instability?",
-     "o": [
-      "Carbon markets",
-      "Green bonds",
-      "Renewable energy stocks"
-     ],
-     "a": 2,
-     "why": "The article states that renewable energy stocks act as the main transmitters of market instability."
-    },
-    {
-     "q": "How does the hybrid framework compare to traditional models?",
-     "o": [
-      "It performs much better",
-      "It performs worse",
-      "It performs the same"
-     ],
-     "a": 0,
-     "why": "The text explains that the framework performs much better than traditional economic models."
-    },
-    {
-     "q": "What helps reduce market instability according to the final paragraph?",
-     "o": [
-      "Higher taxes",
-      "Carbon pricing and bond certification",
-      "Stopping all investments"
-     ],
-     "a": 1,
-     "why": "The text notes that carbon pricing and clear bond certification help reduce market instability."
-    },
-    {
-     "q": "In the sentence 'Financial experts need advanced tools to understand how market instability moves...', what grammatical structure is 'to understand'?",
-     "o": [
-      "An infinitive of purpose",
-      "A gerund subject",
-      "A relative clause",
-      "A modal verb phrase"
-     ],
-     "a": 0,
-     "why": "The infinitive 'to understand' explains the purpose of why experts need advanced tools.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the sentence 'Renewable energy stocks act as the main transmitters...', what is the function of 'main'?",
-     "o": [
-      "An adverb modifying the verb",
-      "A relative pronoun",
-      "An attributive adjective modifying a noun",
-      "A prepositional phrase"
-     ],
-     "a": 2,
-     "why": "'Main' is an adjective placed before the noun 'transmitters' to describe it.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "modern": "moderno",
-    "sustainable": "sostenible",
-    "financial": "financiero",
-    "markets": "mercados",
-    "experience": "experimentan",
-    "complex": "complejo",
-    "risk": "riesgo",
-    "transmission": "transmisión",
-    "green": "verde",
-    "bonds": "bonos",
-    "carbon": "carbono",
-    "renewable": "renovable",
-    "energy": "energía",
-    "assets": "activos",
-    "face": "enfrentan",
-    "frequent": "frecuente",
-    "price": "precio",
-    "changes": "cambios",
-    "experts": "expertos",
-    "need": "necesitan",
-    "advanced": "avanzado",
-    "tools": "herramientas",
-    "understand": "entender",
-    "instability": "inestabilidad",
-    "moves": "se mueve",
-    "between": "entre",
-    "different": "diferente",
-    "investments": "inversiones",
-    "over": "sobre",
-    "time": "tiempo",
-    "researchers": "investigadores",
-    "developed": "desarrollaron",
-    "new": "nuevo",
-    "hybrid": "híbrido",
-    "method": "método",
-    "study": "estudiar",
-    "predict": "predecir",
-    "movement": "movimiento",
-    "movements": "movimientos",
-    "approach": "enfoque",
-    "combines": "combina",
-    "mathematical": "matemático",
-    "connectedness": "conectividad",
-    "model": "modelo",
-    "deep": "profundo",
-    "learning": "aprendizaje",
-    "networks": "redes",
-    "system": "sistema",
-    "works": "funciona",
-    "two": "dos",
-    "stages": "etapas",
-    "measure": "medir",
-    "dynamic": "dinámico",
-    "connections": "conexiones",
-    "forecast": "pronosticar",
-    "future": "futuro",
-    "systemic": "sistémico",
-    "stability": "estabilidad",
-    "daily": "diario",
-    "data": "datos",
-    "recent": "reciente",
-    "years": "años",
-    "show": "muestran",
-    "clear": "claro",
-    "patterns": "patrones",
-    "stocks": "acciones",
-    "act": "actúan",
-    "main": "principal",
-    "transmitters": "transmisores",
-    "affecting": "afectando",
-    "other": "otro",
-    "products": "productos",
-    "furthermore": "además",
-    "framework": "marco",
-    "performs": "se desempeña",
-    "much": "mucho",
-    "better": "mejor",
-    "than": "que",
-    "traditional": "tradicional",
-    "economic": "económico",
-    "models": "modelos",
-    "standard": "estándar",
-    "machine": "máquina",
-    "techniques": "técnicas",
-    "lowering": "reduciendo",
-    "prediction": "predicción",
-    "errors": "errores",
-    "significantly": "significativamente",
-    "predictions": "predicciones",
-    "help": "ayudan",
-    "investors": "inversionistas",
-    "lower": "reducir",
-    "portfolio": "cartera",
-    "protect": "proteger",
-    "effectively": "eficazmente",
-    "pricing": "fijación de precios",
-    "certification": "certificación",
-    "reduce": "reducir",
-    "text": "texto",
-    "based": "basado",
-    "paper": "documento",
-    "abstract": "resumen",
-    "published": "publicado"
-   },
-   "sources": [
-    {
-     "title": "A Hybrid Mathematical and Deep Learning Framework for Forecasting Volatility Spillovers in Green Finance and Renewable Energy Markets",
-     "url": "https://doi.org/10.3390/math14142497",
-     "publisher": "Mathematics",
-     "date": "2026-07-10"
-    }
-   ],
-   "audio": "audio/2026-12-12-energy.mp3"
-  },
-  {
-   "id": "2026-12-12-logistics",
-   "date": "2026-12-12",
-   "theme": "logistics",
-   "group": "Logistics trends",
-   "kind": "paper",
-   "title": "Global Trends in Logistics and Supply Chain Research",
-   "paras": [
-    "This study examines recent academic publications about logistics and supply chain management. The authors used data from a large database called OpenAlex to look at more than sixty-three thousand documents published between twenty twenty and twenty twenty-four. A bibliometric analysis is a research method that uses statistical tools to study large numbers of scientific documents and find major patterns.",
-    "The findings show a large increase in scientific papers during this four-year period. Researchers focused heavily on modern topics like digital transformation, smart factory technologies known as Industry 4.0, green practices, and managing risks. These important themes grew significantly because of worldwide disruptions like the COVID-19 pandemic. Furthermore, China, Iran, and India produced the highest number of studies, backed by strong financial support from their governments.",
-    "The report also highlights how researchers share their findings. More than half of all studies were made freely available to the public, which means science is becoming more open. Among individual contributors, Dmitry Ivanov was recognized as the most influential writer based on citation scores. Meanwhile, the Journal of Cleaner Production published the greatest volume of papers and had the highest academic impact.",
-    "In conclusion, this short article is based on a research paper abstract published by the publisher or journal in twenty twenty-five. Academic studies like this help experts understand how global supply networks continue to adapt and change during difficult times."
-   ],
-   "vocab": [
-    {
-     "w": "study",
-     "d": "a detailed investigation of a subject",
-     "es": "estudio"
-    },
-    {
-     "w": "database",
-     "d": "an organized set of data stored in a computer",
-     "es": "base de datos"
-    },
-    {
-     "w": "trend",
-     "d": "a general direction in which something is developing",
-     "es": "tendencia"
-    },
-    {
-     "w": "digital",
-     "d": "involving computer technology",
-     "es": "digital"
-    },
-    {
-     "w": "sustainability",
-     "d": "avoiding the depletion of natural resources",
-     "es": "sostenibilidad"
-    },
-    {
-     "w": "pandemic",
-     "d": "a disease prevalent over a whole country or the world",
-     "es": "pandemia"
-    },
-    {
-     "w": "funding",
-     "d": "money provided for a particular purpose",
-     "es": "financiamiento"
-    },
-    {
-     "w": "impact",
-     "d": "a marked effect or influence",
-     "es": "impacto"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What database was used to collect the publication data?",
-     "o": [
-      "OpenAlex",
-      "Google Scholar",
-      "PubMed"
-     ],
-     "a": 0,
-     "why": "The text states that the authors used data retrieved from the OpenAlex scholarly database."
-    },
-    {
-     "q": "Between which years were the publications examined?",
-     "o": [
-      "2015 to 2019",
-      "2020 to 2024",
-      "2021 to 2025"
-     ],
-     "a": 1,
-     "why": "The article mentions documents published between twenty twenty and twenty twenty-four."
-    },
-    {
-     "q": "Which countries emerged as the top contributing nations?",
-     "o": [
-      "USA, UK, and Germany",
-      "China, Iran, and India",
-      "France, Japan, and Brazil"
-     ],
-     "a": 1,
-     "why": "The text explicitly names China, Iran, and India as the top contributing countries."
-    },
-    {
-     "q": "Who was identified as the most influential author?",
-     "o": [
-      "Dmitry Ivanov",
-      "OpenAlex",
-      "Industry 4.0"
-     ],
-     "a": 0,
-     "why": "Dmitry Ivanov was recognized as the most influential writer based on citation scores."
-    },
-    {
-     "q": "What proportion of the publications were open access?",
-     "o": [
-      "Less than a quarter",
-      "Exactly half",
-      "More than half"
-     ],
-     "a": 2,
-     "why": "The article states that more than half of all studies were freely available to the public."
-    },
-    {
-     "q": "In the sentence 'More than half of all studies were made freely available...', what is the grammatical function of the main verb phrase?",
-     "o": [
-      "Active past tense",
-      "Passive past tense",
-      "Present continuous",
-      "Future conditional"
-     ],
-     "a": 1,
-     "why": "The structure 'were made' is the past tense of the passive voice, focusing on the action done to the studies.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the phrase 'smart factory technologies known as Industry 4.0', what type of grammatical structure is 'known as Industry 4.0'?",
-     "o": [
-      "A relative clause",
-      "A reduced relative clause",
-      "A gerund phrase",
-      "An infinitive phrase"
-     ],
-     "a": 1,
-     "why": "It is a reduced relative clause (which are known as Industry 4.0) used here as a post-modifier for technologies.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "this": "este",
-    "study": "estudiar",
-    "examines": "examina",
-    "recent": "reciente",
-    "academic": "académicos",
-    "publications": "publicaciones",
-    "about": "sobre",
-    "logistics": "logística",
-    "and": "y",
-    "supply": "suministro",
-    "chain": "cadena",
-    "management": "gestión",
-    "authors": "autores",
-    "used": "utilizaron",
-    "data": "datos",
-    "from": "de",
-    "large": "grande",
-    "database": "base de datos",
-    "called": "llamada",
-    "openalex": "openalex",
-    "look": "observar",
-    "at": "en",
-    "more": "más",
-    "than": "que",
-    "sixty-three": "sesenta y tres",
-    "thousand": "mil",
-    "documents": "documentos",
-    "published": "publicados",
-    "between": "entre",
-    "twenty": "veinte",
-    "twenty-four": "veinticuatro",
-    "bibliometric": "bibliométrico",
-    "analysis": "análisis",
-    "is": "es",
-    "research": "investigación",
-    "method": "método",
-    "that": "que",
-    "uses": "utiliza",
-    "statistical": "estadísticas",
-    "tools": "herramientas",
-    "numbers": "números",
-    "scientific": "científicos",
-    "finds": "encuentra",
-    "major": "principales",
-    "patterns": "patrones",
-    "findings": "hallazgos",
-    "show": "muestran",
-    "increase": "aumento",
-    "papers": "artículos",
-    "period": "período",
-    "researchers": "investigadores",
-    "focused": "centraron",
-    "heavily": "fuertemente",
-    "modern": "modernos",
-    "topics": "temas",
-    "like": "como",
-    "digital": "digital",
-    "transformation": "transformación",
-    "smart": "inteligentes",
-    "factory": "fábrica",
-    "technologies": "tecnologías",
-    "known": "conocidas",
-    "industry": "industria",
-    "green": "verdes",
-    "practices": "prácticas",
-    "managing": "gestión",
-    "risks": "riesgos",
-    "these": "estos",
-    "important": "importantes",
-    "themes": "temas",
-    "grew": "crecieron",
-    "significantly": "significativamente",
-    "because": "debido",
-    "worldwide": "mundiales",
-    "disruptions": "interrupciones",
-    "covid-19": "covid-19",
-    "pandemic": "pandemia",
-    "furthermore": "además",
-    "china": "china",
-    "iran": "irán",
-    "india": "india",
-    "produced": "produjeron",
-    "highest": "más alto",
-    "number": "número",
-    "studies": "estudios",
-    "backed": "respaldados",
-    "strong": "fuerte",
-    "financial": "financiero",
-    "support": "apoyo",
-    "their": "sus",
-    "governments": "gobiernos",
-    "report": "informe",
-    "also": "también",
-    "highlights": "destaca",
-    "how": "cómo",
-    "share": "comparten",
-    "half": "mitad",
-    "all": "todos",
-    "made": "hechos",
-    "freely": "libremente",
-    "available": "disponibles",
-    "public": "público",
-    "which": "lo cual",
-    "means": "significa",
-    "science": "ciencia",
-    "becoming": "volviendo",
-    "open": "abierta",
-    "among": "entre",
-    "individual": "individuales",
-    "contributors": "colaboradores",
-    "dmitry": "dmitry",
-    "ivanov": "ivanov",
-    "recognized": "reconocido",
-    "most": "más",
-    "influential": "influyente",
-    "writer": "escritor",
-    "based": "basado",
-    "citation": "citación",
-    "scores": "puntuaciones",
-    "meanwhile": "mientras tanto",
-    "journal": "revista",
-    "cleaner": "más limpia",
-    "production": "producción",
-    "greatest": "mayor",
-    "volume": "volumen",
-    "had": "tuvo",
-    "conclusion": "conclusión",
-    "short": "corto",
-    "article": "artículo",
-    "paper": "documento",
-    "abstract": "resumen",
-    "publisher": "editorial",
-    "twenty-five": "veinticinco",
-    "help": "ayudan",
-    "experts": "expertos",
-    "understand": "entender",
-    "global": "globales",
-    "networks": "redes",
-    "continue": "continúan",
-    "adapt": "adaptarse",
-    "change": "cambiar",
-    "during": "durante",
-    "difficult": "difíciles",
-    "times": "tiempos"
-   },
-   "sources": [
-    {
-     "title": "Bibliometric analysis of logistics and supply chain research (2020–2024)",
-     "url": "https://doi.org/10.21622/ibl.2025.05.1.1308",
-     "publisher": "International Business Logistics",
-     "date": "2025-06-24"
-    }
-   ],
-   "audio": "audio/2026-12-12-logistics.mp3"
   }
  ]
 }

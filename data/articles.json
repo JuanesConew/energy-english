@@ -1,6 +1,842 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "articles": [
+  {
+   "id": "2026-12-27-finance",
+   "date": "2026-12-27",
+   "theme": "finance",
+   "group": "Corporate finance",
+   "kind": "news",
+   "title": "US Stocks Drop Due to Inflation and Interest Rates",
+   "paras": [
+    "American financial markets experienced a major decline recently. Stock values dropped significantly because investors worried about high costs for artificial intelligence technology and rising borrowing expenses. This negative reaction happened after new government reports showed that consumer prices remained high in November, creating serious concerns across the country.",
+    "The official consumer price index, which tracks the cost of common goods and services, showed an annual price increase of 3.7 percent. Although certain energy expenses like gasoline and heating oil decreased slightly last month, grocery bills and other essential costs continued to rise quickly. Furthermore, price increases grew faster than worker earnings for the eighth consecutive month.",
+    "In response to persistent inflation, the central bank decided to increase interest rates by a quarter of a point. This monetary policy makes borrowing money more expensive, which caused home loan rates to climb and existing property sales to drop to their lowest level in sixteen years. Political leaders and central bankers acknowledged that controlling these high prices will take a long time.",
+    "This summary article is based on a news report published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "stocks",
+     "d": "shares of ownership in a company",
+     "es": "acciones"
+    },
+    {
+     "w": "inflation",
+     "d": "a general increase in prices over time",
+     "es": "inflación"
+    },
+    {
+     "w": "investors",
+     "d": "people who put money into financial markets to make a profit",
+     "es": "inversores"
+    },
+    {
+     "w": "grocery",
+     "d": "food and household supplies sold at a store",
+     "es": "comestibles"
+    },
+    {
+     "w": "earnings",
+     "d": "money received as wages or profit",
+     "es": "ganancias"
+    },
+    {
+     "w": "interest",
+     "d": "the cost of borrowing money expressed as a percentage",
+     "es": "interés"
+    },
+    {
+     "w": "loans",
+     "d": "amounts of money borrowed that must be paid back",
+     "es": "préstamos"
+    },
+    {
+     "w": "property",
+     "d": "buildings and land available for purchase",
+     "es": "propiedad"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why did American financial markets experience a major decline?",
+     "o": [
+      "Because of worries about AI costs and rising borrowing expenses",
+      "Because the government lowered taxes too much",
+      "Because all businesses closed down completely"
+     ],
+     "a": 0,
+     "why": "The text states that stock values dropped because investors worried about high costs for artificial intelligence and rising borrowing expenses."
+    },
+    {
+     "q": "What was the annual price increase according to the consumer price index?",
+     "o": [
+      "1.5 percent",
+      "3.7 percent",
+      "7.2 percent"
+     ],
+     "a": 1,
+     "why": "The official consumer price index showed an annual price increase of 3.7 percent."
+    },
+    {
+     "q": "Which specific costs continued to rise quickly despite some energy expenses dropping?",
+     "o": [
+      "Clothing and entertainment",
+      "Grocery bills and other essential costs",
+      "Computer hardware and software"
+     ],
+     "a": 1,
+     "why": "The text explains that grocery bills and other essential costs continued to rise quickly."
+    },
+    {
+     "q": "How did the central bank respond to persistent inflation?",
+     "o": [
+      "By printing more paper money",
+      "By increasing interest rates by a quarter of a point",
+      "By stopping all banking operations"
+     ],
+     "a": 1,
+     "why": "The central bank decided to increase interest rates by a quarter of a point."
+    },
+    {
+     "q": "What happened to existing property sales as a result of higher loan rates?",
+     "o": [
+      "They reached their lowest level in sixteen years",
+      "They doubled within a single week",
+      "They remained completely unchanged"
+     ],
+     "a": 0,
+     "why": "Higher loan rates caused existing property sales to drop to their lowest level in sixteen years."
+    },
+    {
+     "q": "\"This monetary policy makes borrowing money more expensive, which caused home loan rates to climb...\" What is the grammatical function of the relative pronoun 'which' in this sentence?",
+     "o": [
+      "It introduces a defining relative clause that identifies a specific loan.",
+      "It introduces a non-defining relative clause referring to the whole preceding clause.",
+      "It acts as the direct object of the verb 'makes'.",
+      "It functions as a prepositional complement."
+     ],
+     "a": 1,
+     "why": "The word 'which' introduces a non-defining relative clause (set off by a comma) that refers back to the entire preceding action or idea.",
+     "t": "grammar"
+    },
+    {
+     "q": "\"Furthermore, price increases grew faster than worker earnings for the eighth consecutive month.\" What structure is used in the phrase 'faster than'?",
+     "o": [
+      "Superlative adjective",
+      "Comparative adverb with than",
+      "Equality structure with as...as",
+      "Passive voice construction"
+     ],
+     "a": 1,
+     "why": "'Faster than' is a comparative form of the adverb 'fast' used with 'than' to compare two rates of growth.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "american": "estadounidenses",
+    "financial": "financieros",
+    "markets": "mercados",
+    "experienced": "experimentaron",
+    "major": "importante",
+    "decline": "caída",
+    "recently": "recientemente",
+    "stock": "de acciones",
+    "values": "valores",
+    "dropped": "cayeron",
+    "significantly": "significativamente",
+    "because": "porque",
+    "investors": "inversores",
+    "worried": "se preocuparon",
+    "about": "sobre",
+    "high": "altos",
+    "costs": "costos",
+    "artificial": "artificial",
+    "intelligence": "inteligencia",
+    "technology": "tecnología",
+    "rising": "crecientes",
+    "borrowing": "de préstamos",
+    "expenses": "gastos",
+    "negative": "negativa",
+    "reaction": "reacción",
+    "happened": "ocurrió",
+    "after": "después de",
+    "new": "nuevos",
+    "government": "gubernamentales",
+    "reports": "informes",
+    "showed": "mostraron",
+    "that": "que",
+    "consumer": "al consumidor",
+    "prices": "precios",
+    "remained": "permanecieron",
+    "november": "noviembre",
+    "creating": "creando",
+    "serious": "serias",
+    "concerns": "preocupaciones",
+    "across": "en todo",
+    "country": "país",
+    "official": "oficial",
+    "index": "índice",
+    "tracks": "rastrea",
+    "cost": "costo",
+    "common": "comunes",
+    "goods": "bienes",
+    "services": "servicios",
+    "annual": "anual",
+    "increase": "aumentar",
+    "3.7": "3,7",
+    "percent": "por ciento",
+    "although": "aunque",
+    "certain": "ciertos",
+    "energy": "energía",
+    "like": "como",
+    "gasoline": "gasolina",
+    "heating": "calefacción",
+    "oil": "combustible",
+    "decreased": "disminuyeron",
+    "slightly": "levemente",
+    "last": "el último",
+    "month": "mes",
+    "grocery": "de comestibles",
+    "bills": "facturas",
+    "other": "otros",
+    "essential": "esenciales",
+    "continued": "continuaron",
+    "rise": "subir",
+    "quickly": "rápidamente",
+    "furthermore": "además",
+    "grew": "crecieron",
+    "faster": "más rápido",
+    "than": "que",
+    "worker": "de los trabajadores",
+    "earnings": "ganancias",
+    "eighth": "octavo",
+    "consecutive": "consecutivo",
+    "response": "en respuesta",
+    "persistent": "persistente",
+    "inflation": "inflación",
+    "central": "central",
+    "bank": "banco",
+    "decided": "decidió",
+    "interest": "de interés",
+    "rates": "tasas",
+    "quarter": "un cuarto",
+    "point": "de punto",
+    "monetary": "monetaria",
+    "policy": "política",
+    "makes": "hace",
+    "money": "dinero",
+    "more": "más",
+    "expensive": "costoso",
+    "which": "lo cual",
+    "caused": "provocó",
+    "home": "de vivienda",
+    "loan": "hipotecarios",
+    "climb": "subir",
+    "existing": "existentes",
+    "property": "inmobiliarias",
+    "sales": "ventas",
+    "drop": "caer",
+    "lowest": "nivel más bajo",
+    "level": "nivel",
+    "sixteen": "dieciséis",
+    "years": "años",
+    "political": "políticos",
+    "leaders": "líderes",
+    "bankers": "banqueros",
+    "acknowledged": "reconocieron",
+    "controlling": "controlar",
+    "these": "estos",
+    "take": "tomará",
+    "long": "largo",
+    "time": "tiempo",
+    "summary": "resumen",
+    "article": "artículo",
+    "based": "está basado",
+    "news": "noticias",
+    "report": "informe",
+    "published": "publicado",
+    "the": "el",
+    "guardian": "Guardian"
+   },
+   "sources": [
+    {
+     "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+     "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+     "publisher": "The Guardian",
+     "date": "2026-12-10"
+    }
+   ],
+   "audio": "audio/2026-12-27-finance.mp3"
+  },
+  {
+   "id": "2026-12-27-energy",
+   "date": "2026-12-27",
+   "theme": "energy",
+   "group": "Energy markets and renewables",
+   "kind": "paper",
+   "title": "Evaluating European Union Environmental Policies and Renewable Energy",
+   "paras": [
+    "European Union countries face an urgent need to stop carbon lock-in, which means getting trapped in high-carbon systems. To prevent this, researchers study how renewable energy sources and different environmental strategies affect greenhouse gas emissions, also known as harmful gases that warm the planet. The study looks closely at economic output and specific policy tools used across member nations.",
+    "Researchers apply advanced statistical methods to analyze the data carefully and ensure reliable conclusions. These technical tests help control hidden economic factors and check for patterns over time. By using these modern mathematical techniques, the authors can measure the exact impact of each policy type across countries with different total pollution levels.",
+    "The findings show that renewable energy always helps lower emissions, although this helpful effect becomes smaller in countries that already emit very high amounts. Market-based instruments, which are financial tools like pollution taxes, work best for reducing emissions at low and medium levels. Meanwhile, non-market-based instruments, such as direct government regulations, work better at medium and high emission levels and become more powerful as pollution increases.",
+    "Ultimately, the study highlights that governments must tailor their environmental rules to the specific pollution levels of each nation for the best results. This short reading practice article is based on a research paper abstract published in the journal Heliyon."
+   ],
+   "vocab": [
+    {
+     "w": "transition",
+     "d": "the process of changing from one state to another",
+     "es": "transición"
+    },
+    {
+     "w": "crucial",
+     "d": "very important or necessary",
+     "es": "crucial"
+    },
+    {
+     "w": "strategy",
+     "d": "a careful plan or method to achieve a goal",
+     "es": "estrategia"
+    },
+    {
+     "w": "statistical",
+     "d": "relating to the use of numbers and data",
+     "es": "estadístico"
+    },
+    {
+     "w": "reliable",
+     "d": "trustworthy and dependable",
+     "es": "confiable"
+    },
+    {
+     "w": "emit",
+     "d": "to send out gas, light, or heat into the air",
+     "es": "emitir"
+    },
+    {
+     "w": "financial",
+     "d": "relating to money",
+     "es": "financiero"
+    },
+    {
+     "w": "tailor",
+     "d": "to adjust or adapt something for a specific purpose",
+     "es": "adaptar"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main goal of studying renewable energy and policies in this research?",
+     "o": [
+      "To increase economic output in the European Union",
+      "To prevent carbon lock-in and reduce greenhouse gases",
+      "To create new financial taxes for citizens"
+     ],
+     "a": 1,
+     "why": "The text states that the study examines renewable energy and environmental strategies to prevent carbon lock-in and reduce emissions."
+    },
+    {
+     "q": "How does renewable energy affect countries with very high emission levels?",
+     "o": [
+      "It has no impact at all",
+      "It increases pollution",
+      "Its helpful effect becomes smaller"
+     ],
+     "a": 2,
+     "why": "The article notes that the negative effect of renewable energy is weaker at high emission levels."
+    },
+    {
+     "q": "What are market-based instruments compared to in the text?",
+     "o": [
+      "Financial tools like pollution taxes",
+      "Direct government regulations",
+      "Advanced statistical methods"
+     ],
+     "a": 0,
+     "why": "The article defines market-based instruments as financial tools like pollution taxes."
+    },
+    {
+     "q": "When do non-market-based instruments work most effectively?",
+     "o": [
+      "Only at very low emission levels",
+      "At medium and high emission levels",
+      "Before any economic activity starts"
+     ],
+     "a": 1,
+     "why": "The text states that non-market-based instruments work at medium and high levels of emissions."
+    },
+    {
+     "q": "What is the final recommendation of the study?",
+     "o": [
+      "Governments must apply the exact same rules everywhere",
+      "Environmental rules must match specific national pollution levels",
+      "Renewable energy should be replaced by taxes"
+     ],
+     "a": 1,
+     "why": "The article concludes that governments must tailor their environmental rules to the specific pollution levels of each nation."
+    },
+    {
+     "q": "In the phrase \"To prevent this, researchers study how renewable energy sources...\", what grammatical structure is \"To prevent this\"?",
+     "o": [
+      "An infinitive phrase of purpose",
+      "A relative clause",
+      "A passive voice verb",
+      "A conditional clause"
+     ],
+     "a": 0,
+     "why": "t: grammar. 'To prevent this' uses the to-infinitive to explain the goal or purpose of an action.",
+     "o_len": 4,
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence \"Meanwhile, non-market-based instruments... become more powerful as pollution increases.\", what is the grammatical function of \"more powerful\"?",
+     "o": [
+      "A superlative adjective",
+      "A comparative adjective",
+      "An adverb of manner",
+      "A modal verb phrase"
+     ],
+     "a": 1,
+     "why": "t: grammar. 'More powerful' is a comparative adjective used to compare the strength of the instruments as conditions change.",
+     "o_len": 4,
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "european": "europeos",
+    "union": "unión",
+    "countries": "países",
+    "face": "enfrentan",
+    "urgent": "urgente",
+    "need": "necesidad",
+    "stop": "detener",
+    "carbon": "carbono",
+    "lock-in": "bloqueo",
+    "means": "significa",
+    "getting": "quedando",
+    "trapped": "atrapados",
+    "high-carbon": "alto en carbono",
+    "systems": "sistemas",
+    "prevent": "prevenir",
+    "this": "esto",
+    "researchers": "investigadores",
+    "study": "estudian",
+    "how": "cómo",
+    "renewable": "renovable",
+    "energy": "energía",
+    "sources": "fuentes",
+    "different": "diferentes",
+    "environmental": "ambientales",
+    "strategies": "estrategias",
+    "affect": "afectan",
+    "greenhouse": "invernadero",
+    "gas": "gas",
+    "emissions": "emisiones",
+    "also": "también",
+    "known": "conocidos",
+    "harmful": "dañinos",
+    "gases": "gases",
+    "warm": "calientan",
+    "planet": "planeta",
+    "looks": "analiza",
+    "closely": "de cerca",
+    "economic": "económico",
+    "output": "rendimiento",
+    "specific": "específicas",
+    "policy": "políticas",
+    "tools": "herramientas",
+    "used": "utilizadas",
+    "across": "en",
+    "member": "miembros",
+    "nations": "naciones",
+    "apply": "aplican",
+    "advanced": "avanzados",
+    "statistical": "estadísticos",
+    "methods": "métodos",
+    "analyze": "analizar",
+    "data": "datos",
+    "carefully": "cuidadosamente",
+    "ensure": "garantizar",
+    "reliable": "confiables",
+    "conclusions": "conclusiones",
+    "technical": "técnicas",
+    "tests": "pruebas",
+    "help": "ayudan",
+    "control": "controlar",
+    "hidden": "ocultos",
+    "factors": "factores",
+    "check": "verificar",
+    "patterns": "patrones",
+    "over": "con el",
+    "time": "tiempo",
+    "using": "usando",
+    "modern": "modernas",
+    "mathematical": "matemáticas",
+    "techniques": "técnicas",
+    "authors": "autores",
+    "measure": "medir",
+    "exact": "exacto",
+    "impact": "impacto",
+    "each": "cada",
+    "type": "tipo",
+    "total": "totales",
+    "pollution": "contaminación",
+    "levels": "niveles",
+    "findings": "hallazgos",
+    "show": "muestran",
+    "that": "que",
+    "always": "siempre",
+    "helps": "ayuda",
+    "lower": "reducir",
+    "although": "aunque",
+    "helpful": "útil",
+    "effect": "efecto",
+    "becomes": "se vuelve",
+    "smaller": "menor",
+    "already": "ya",
+    "emit": "emiten",
+    "very": "muy",
+    "high": "altas",
+    "amounts": "cantidades",
+    "market-based": "basados en el mercado",
+    "instruments": "instrumentos",
+    "which": "los cuales",
+    "financial": "financieras",
+    "like": "como",
+    "taxes": "impuestos",
+    "work": "funcionan",
+    "best": "mejor",
+    "low": "bajos",
+    "medium": "medianos",
+    "meanwhile": "mientras tanto",
+    "non-market-based": "no basados en el mercado",
+    "such": "como",
+    "direct": "directas",
+    "government": "gubernamentales",
+    "regulations": "regulaciones",
+    "better": "mejor",
+    "more": "más",
+    "powerful": "poderosas",
+    "increases": "aumenta",
+    "ultimately": "en última instancia",
+    "highlights": "destaca",
+    "governments": "gobiernos",
+    "must": "deben",
+    "tailor": "adaptar",
+    "rules": "normas",
+    "optimal": "óptimos",
+    "results": "resultados",
+    "short": "corto",
+    "reading": "lectura",
+    "practice": "práctica",
+    "article": "artículo",
+    "based": "basado",
+    "research": "investigación",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado",
+    "journal": "revista",
+    "heliyon": "heliyon"
+   },
+   "sources": [
+    {
+     "title": "Assessing the effectiveness of renewable energies, market-based, and non-market-based policies in reducing greenhouse gas emissions in European Union countries",
+     "url": "https://doi.org/10.1007/s44274-026-01194-1",
+     "publisher": "Discover Environment",
+     "date": "2026-11-06"
+    }
+   ],
+   "audio": "audio/2026-12-27-energy.mp3"
+  },
+  {
+   "id": "2026-12-27-tech",
+   "date": "2026-12-27",
+   "theme": "tech",
+   "group": "Technology trends",
+   "kind": "paper",
+   "title": "The Evolution and Future of Modern Drone Technology",
+   "paras": [
+    "Unmanned aerial vehicles, commonly known as drones, have evolved from simple remote-controlled toys into advanced autonomous flying systems. These modern devices now feature intelligent navigation software, strong communication tools, and specialized sensors that allow them to operate independently. Because of these improvements, many different sectors rely on drones today. Industries such as agriculture, emergency response, security, and delivery services use these flying machines to perform daily tasks more efficiently and safely than before.",
+    "A recent academic study explores the core hardware and software that make these modern aircraft work. The research highlights important equipment like GPS navigation, multispectral sensors, and laser scanning tools known as LiDAR. Furthermore, modern communication networks, including satellite links and fifth-generation cellular technology, help connect these systems. Drones also utilize artificial intelligence to make independent decisions, avoid obstacles, and adapt their flight paths in real time during difficult missions.",
+    "Despite rapid progress, the industry still faces several serious challenges. Operating these vehicles requires overcoming strict legal rules, managing crowded airspaces, and protecting systems from cybersecurity threats. Furthermore, technical limits such as short battery life and restricted weight capacity remain major concerns. Researchers are actively working to solve these problems by improving battery power, upgrading sensor combination methods, and developing stronger communication networks for future missions.",
+    "This short article is based on a research paper abstract published by Emerging Trends and Core Technologies in Drone Technology. The study provides a complete overview of current drone capabilities and future possibilities. As technology continues to improve, drones will likely become even more useful in dynamic environments across the world."
+   ],
+   "vocab": [
+    {
+     "w": "unmanned",
+     "d": "operating without a human crew on board",
+     "es": "sin tripulación"
+    },
+    {
+     "w": "autonomous",
+     "d": "able to operate independently without human control",
+     "es": "autónomo"
+    },
+    {
+     "w": "sector",
+     "d": "an area of economy or industry",
+     "es": "sector"
+    },
+    {
+     "w": "hardware",
+     "d": "physical components of a computer or machine",
+     "es": "hardware"
+    },
+    {
+     "w": "cellular",
+     "d": "relating to mobile phone networks",
+     "es": "celular"
+    },
+    {
+     "w": "obstacle",
+     "d": "something that blocks your way",
+     "es": "obstáculo"
+    },
+    {
+     "w": "airspace",
+     "d": "the portion of the atmosphere controlled by a country",
+     "es": "espacio aéreo"
+    },
+    {
+     "w": "dynamic",
+     "d": "characterized by constant change or activity",
+     "es": "dinámico"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What were drones like in the past?",
+     "o": [
+      "Advanced autonomous systems",
+      "Simple remote-controlled toys",
+      "Satellite communication links"
+     ],
+     "a": 1,
+     "why": "The text states that drones evolved from basic remote-controlled devices."
+    },
+    {
+     "q": "Which industry is mentioned as a user of drones?",
+     "o": [
+      "Agriculture",
+      "Traditional banking",
+      "Textile manufacturing"
+     ],
+     "a": 0,
+     "why": "The text explicitly mentions agriculture as an industry that uses drones."
+    },
+    {
+     "q": "What technology helps drones make independent decisions?",
+     "o": [
+      "Artificial intelligence",
+      "Laser scanning",
+      "Battery power"
+     ],
+     "a": 0,
+     "why": "The text explains that artificial intelligence enables autonomous decision-making."
+    },
+    {
+     "q": "What is one of the technical limits mentioned in the text?",
+     "o": [
+      "Too many pilots",
+      "Short battery life",
+      "Excessive weight capacity"
+     ],
+     "a": 1,
+     "why": "The text lists limited battery life as a prevailing challenge."
+    },
+    {
+     "q": "What are researchers trying to improve?",
+     "o": [
+      "Toy manufacturing",
+      "Battery technologies",
+      "Television screens"
+     ],
+     "a": 1,
+     "why": "The text outlines prospective research aimed at advancing battery technologies."
+    },
+    {
+     "q": "In the phrase \"drones that allow them to operate independently\", what is the grammatical function of the relative clause?",
+     "o": [
+      "It modifies the noun phrases by giving essential information",
+      "It serves as the main verb of the sentence",
+      "It acts as a prepositional phrase showing time",
+      "It introduces a direct question about the subject"
+     ],
+     "a": 0,
+     "why": "The clause 'that allow them to operate independently' defines and modifies the preceding noun.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence \"Researchers are actively working to solve these problems\", what is the grammatical structure of \"to solve\"?",
+     "o": [
+      "An infinitive of purpose",
+      "A gerund acting as a subject",
+      "A modal verb construction",
+      "A past participle adjective"
+     ],
+     "a": 0,
+     "why": "The infinitive 'to solve' explains the purpose of the researchers' work.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "unmanned": "sin tripulación",
+    "aerial": "aéreos",
+    "vehicles": "vehículos",
+    "commonly": "comúnmente",
+    "known": "conocidas",
+    "drones": "drones",
+    "evolved": "evolucionado",
+    "simple": "simples",
+    "remotecontrolled": "control remotos",
+    "toys": "juguetes",
+    "advanced": "avanzados",
+    "autonomous": "autónomos",
+    "flying": "voladores",
+    "systems": "sistemas",
+    "modern": "modernos",
+    "devices": "dispositivos",
+    "feature": "presentan",
+    "intelligent": "inteligentes",
+    "navigation": "navegación",
+    "software": "software",
+    "strong": "fuertes",
+    "communication": "comunicación",
+    "tools": "herramientas",
+    "specialized": "especializados",
+    "sensors": "sensores",
+    "allow": "permiten",
+    "operate": "operar",
+    "independently": "independientemente",
+    "improvements": "mejoras",
+    "sectors": "sectores",
+    "rely": "dependen",
+    "today": "hoy",
+    "industries": "industrias",
+    "agriculture": "agricultura",
+    "emergency": "emergencia",
+    "response": "respuesta",
+    "security": "seguridad",
+    "delivery": "entrega",
+    "services": "servicios",
+    "machines": "máquinas",
+    "perform": "realizar",
+    "daily": "diarias",
+    "tasks": "tareas",
+    "efficiently": "eficientemente",
+    "safely": "seguramente",
+    "before": "antes",
+    "recent": "reciente",
+    "academic": "académico",
+    "study": "estudio",
+    "explores": "explora",
+    "core": "central",
+    "hardware": "hardware",
+    "aircraft": "aeronaves",
+    "work": "funcionar",
+    "research": "investigación",
+    "highlights": "destaca",
+    "important": "importantes",
+    "equipment": "equipamiento",
+    "gps": "gps",
+    "multispectral": "multis espectrales",
+    "laser": "láser",
+    "scanning": "escaneo",
+    "lidar": "lidar",
+    "furthermore": "además",
+    "networks": "redes",
+    "including": "incluyendo",
+    "satellite": "satelitales",
+    "links": "enlaces",
+    "fifthgeneration": "quinta generación",
+    "cellular": "celular",
+    "technology": "tecnología",
+    "help": "ayudan",
+    "connect": "conectar",
+    "utilize": "utilizan",
+    "artificial": "artificial",
+    "intelligence": "inteligencia",
+    "independent": "independientes",
+    "decisions": "decisiones",
+    "avoid": "evitar",
+    "obstacles": "obstáculos",
+    "adapt": "adaptar",
+    "flight": "vuelo",
+    "paths": "trayectorias",
+    "real": "real",
+    "time": "tiempo",
+    "difficult": "difíciles",
+    "missions": "misiones",
+    "despite": "a pesar de",
+    "rapid": "rápido",
+    "progress": "progreso",
+    "industry": "industria",
+    "faces": "enfrenta",
+    "several": "varios",
+    "serious": "serios",
+    "challenges": "desafíos",
+    "requires": "requiere",
+    "overcoming": "superar",
+    "strict": "estrictas",
+    "legal": "legales",
+    "rules": "reglas",
+    "managing": "gestionar",
+    "crowded": "congestionados",
+    "airspaces": "espacios aéreos",
+    "protecting": "proteger",
+    "cybersecurity": "ciberseguridad",
+    "threats": "amenazas",
+    "technical": "técnicos",
+    "limits": "límites",
+    "short": "corto",
+    "battery": "batería",
+    "life": "vida",
+    "restricted": "restringida",
+    "weight": "peso",
+    "capacity": "capacidad",
+    "remain": "siguen",
+    "major": "principales",
+    "concerns": "preocupaciones",
+    "researchers": "investigadores",
+    "actively": "activamente",
+    "working": "trabajando",
+    "solve": "resolver",
+    "problems": "problemas",
+    "improving": "mejorando",
+    "power": "energía",
+    "upgrading": "actualizando",
+    "combination": "combinación",
+    "methods": "métodos",
+    "developing": "desarrollando",
+    "stronger": "más fuertes",
+    "future": "futuras",
+    "article": "artículo",
+    "based": "basado",
+    "paper": "artículo",
+    "abstract": "resumen",
+    "published": "publicado",
+    "emerging": "emergentes",
+    "trends": "tendencias",
+    "capabilities": "capacidades",
+    "possibilities": "posibilidades",
+    "continues": "continúa",
+    "improve": "mejorar",
+    "likely": "probablemente",
+    "become": "convertirse",
+    "useful": "útiles",
+    "dynamic": "dinámicos",
+    "environments": "entornos",
+    "world": "mundo"
+   },
+   "sources": [
+    {
+     "title": "Emerging Trends and Core Technologies in Drone Technology",
+     "url": "https://doi.org/10.5281/zenodo.17810938",
+     "publisher": "International Journal of Science, Engineering and Technology",
+     "date": "2025-12-04"
+    }
+   ],
+   "audio": "audio/2026-12-27-tech.mp3"
+  },
   {
    "id": "2026-12-26-logistics",
    "date": "2026-12-26",
@@ -10922,766 +11758,6 @@
     }
    ],
    "audio": "audio/2026-12-15-soft.mp3"
-  },
-  {
-   "id": "2026-12-13-finance",
-   "date": "2026-12-13",
-   "theme": "finance",
-   "group": "Corporate finance",
-   "kind": "news",
-   "title": "Trump Aide Pressures Federal Reserve on Interest Rates",
-   "paras": [
-    "An administrative assistant to the American president recently contacted officials at the Federal Reserve, which is the country's central bank that controls monetary policy and borrowing costs, to demand a reduction in interest rates. This message arrived shortly before a scheduled vote by the bank regarding financial rates. Observers note this action represents a continuing pattern of political pressure from the government directed at the officially independent financial institution.",
-    "Media reports indicate the assistant's written message mirrored a public social media statement published by the president earlier in the week. The president argued that current financial rates were unfair and complicated government efforts to pay down national debt, while also asserting that consumer price inflation did not exist. Official economic data showed inflation remained well above the bank's target level during the same period.",
-    "This event forms part of a broader history of tension between the executive administration and monetary leaders. Previous conflicts involved legal investigations into central bank officials and disagreements regarding independent financial policies. Meanwhile, financial authorities in other global regions are similarly adjusting their own monetary policies to address rising costs and economic pressures.",
-    "The information presented in this reading practice text is based on a recent news report originally published by The Guardian.",
-    "This text provides information about political pressure on central banks."
-   ],
-   "vocab": [
-    {
-     "w": "assistant",
-     "d": "a person who helps someone in a more important position",
-     "es": "asistente"
-    },
-    {
-     "w": "central",
-     "d": "main or most important",
-     "es": "central"
-    },
-    {
-     "w": "bank",
-     "d": "an organization that keeps and manages money",
-     "es": "banco"
-    },
-    {
-     "w": "policy",
-     "d": "a set of ideas or a plan of what to do in particular situations",
-     "es": "política"
-    },
-    {
-     "w": "costs",
-     "d": "the amount of money needed to pay for something",
-     "es": "costos"
-    },
-    {
-     "w": "financial",
-     "d": "relating to money or the management of money",
-     "es": "financiero"
-    },
-    {
-     "w": "institution",
-     "d": "a large and important organization",
-     "es": "institución"
-    },
-    {
-     "w": "inflation",
-     "d": "a general increase in prices and fall in the purchasing value of money",
-     "es": "inflación"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Who contacted the Federal Reserve officials?",
-     "o": [
-      "The president",
-      "An administrative assistant",
-      "A bank governor"
-     ],
-     "a": 1,
-     "why": "The text states that an administrative assistant to the president contacted the officials."
-    },
-    {
-     "q": "What did the message ask the bank to do?",
-     "o": [
-      "Increase interest rates",
-      "Reduce interest rates",
-      "Stop all meetings"
-     ],
-     "a": 1,
-     "why": "The assistant wrote to demand a reduction in interest rates."
-    },
-    {
-     "q": "How does the text describe the Federal Reserve?",
-     "o": [
-      "An officially independent financial institution",
-      "A department of the executive branch",
-      "A private company owned by the president"
-     ],
-     "a": 0,
-     "why": "The text calls it an officially independent financial institution."
-    },
-    {
-     "q": "What did the president claim about inflation in his statement?",
-     "o": [
-      "It was at its highest point ever",
-      "It did not exist",
-      "It matched the bank's target"
-     ],
-     "a": 1,
-     "why": "The text notes that the president asserted that consumer price inflation did not exist."
-    },
-    {
-     "q": "According to the last paragraph, which publisher originally printed the news article?",
-     "o": [
-      "The New York Times",
-      "The Guardian",
-      "CNBC"
-     ],
-     "a": 1,
-     "why": "The text states it is based on a report published by The Guardian."
-    },
-    {
-     "q": "Which grammar structure is used in the phrase: 'which is the country's central bank that controls monetary policy and borrowing costs'?",
-     "o": [
-      "Conditional sentences",
-      "Relative clauses",
-      "Passive voice",
-      "Gerunds and infinitives"
-     ],
-     "a": 1,
-     "t": "grammar",
-     "why": "The sentence uses 'which' and 'that' to introduce relative clauses giving extra information about the Federal Reserve."
-    },
-    {
-     "q": "Analyze the grammar of the sentence: 'Media reports indicate the assistant's written message mirrored a public social media statement...'",
-     "o": [
-      "It uses a reduced relative clause after the noun 'message'",
-      "It uses the passive voice with modal verbs",
-      "It uses a gerund as the main subject",
-      "It uses a zero conditional structure"
-     ],
-     "a": 0,
-     "t": "grammar",
-     "why": "The past participle 'written' acts as an adjective before the noun, functioning as a reduced relative clause."
-    }
-   ],
-   "gloss": {
-    "administrative": "administrativa",
-    "assistant": "asistente",
-    "american": "estadounidense",
-    "president": "presidente",
-    "recently": "recientemente",
-    "contacted": "contactó",
-    "officials": "funcionarios",
-    "federal": "federal",
-    "reserve": "reserva",
-    "country's": "del país",
-    "central": "central",
-    "bank": "banco",
-    "controls": "controla",
-    "monetary": "monetaria",
-    "policy": "política",
-    "borrowing": "préstamo",
-    "costs": "costos",
-    "demand": "exigir",
-    "reduction": "reducción",
-    "interest": "interés",
-    "rates": "tasas",
-    "message": "mensaje",
-    "arrived": "llegó",
-    "shortly": "poco",
-    "before": "antes",
-    "scheduled": "programada",
-    "vote": "votación",
-    "regarding": "respecto",
-    "financial": "financieros",
-    "observers": "observadores",
-    "note": "señalan",
-    "action": "acción",
-    "represents": "representa",
-    "continuing": "continuo",
-    "pattern": "patrón",
-    "political": "política",
-    "pressure": "presión",
-    "government": "gobierno",
-    "directed": "dirigida",
-    "officially": "oficialmente",
-    "independent": "independiente",
-    "institution": "institución",
-    "media": "medios",
-    "reports": "informes",
-    "indicate": "indican",
-    "written": "escrito",
-    "mirrored": "reflejó",
-    "public": "pública",
-    "social": "social",
-    "statement": "declaración",
-    "published": "publicada",
-    "earlier": "anteriormente",
-    "week": "semana",
-    "argued": "argumentó",
-    "current": "actuales",
-    "unfair": "injustas",
-    "complicated": "complicaban",
-    "efforts": "esfuerzos",
-    "pay": "pagar",
-    "down": "abajo",
-    "national": "nacional",
-    "debt": "deuda",
-    "asserting": "afirmando",
-    "consumer": "consumidor",
-    "price": "precio",
-    "inflation": "inflación",
-    "exist": "existía",
-    "official": "oficial",
-    "economic": "económicos",
-    "data": "datos",
-    "showed": "mostraron",
-    "remained": "permaneció",
-    "well": "bien",
-    "above": "por encima",
-    "target": "objetivo",
-    "level": "nivel",
-    "period": "período",
-    "event": "evento",
-    "forms": "forma",
-    "broader": "amplia",
-    "history": "historia",
-    "tension": "tensión",
-    "between": "entre",
-    "executive": "ejecutiva",
-    "administration": "administración",
-    "leaders": "líderes",
-    "previous": "anteriores",
-    "conflicts": "conflictos",
-    "involved": "involucraron",
-    "legal": "legales",
-    "investigations": "investigaciones",
-    "disagreements": "desacuerdos",
-    "meanwhile": "mientras tanto",
-    "authorities": "autoridades",
-    "other": "otras",
-    "global": "globales",
-    "regions": "regiones",
-    "similarly": "similarmente",
-    "adjusting": "ajustando",
-    "address": "abordar",
-    "rising": "crecientes",
-    "pressures": "presiones",
-    "information": "información",
-    "presented": "presentada",
-    "reading": "lectura",
-    "practice": "práctica",
-    "text": "texto",
-    "based": "basado",
-    "news": "noticias",
-    "report": "reporte",
-    "originally": "originalmente",
-    "guardian": "the guardian"
-   },
-   "sources": [
-    {
-     "title": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
-     "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
-     "publisher": "The Guardian",
-     "date": "2026-12-09"
-    }
-   ],
-   "audio": "audio/2026-12-13-finance.mp3"
-  },
-  {
-   "id": "2026-12-13-logistics",
-   "date": "2026-12-13",
-   "theme": "logistics",
-   "group": "Logistics trends",
-   "kind": "paper",
-   "title": "Automation and Competitiveness in Supply Chain Logistics",
-   "paras": [
-    "A recent scientific study examined how automated customs logistics affects supply chain competitiveness. The researchers used a bibliometric evaluation, which is a statistical method to analyze research documents, covering the years from 2001 to 2025 using a major database named Scopus.",
-    "The methodology included two phases. The first phase reviewed 252 studies, while the second phase looked closely at ten selected articles using both numbers and descriptive methods. Publication output increased by 37.3 percent between 2021 and 2024, with the United States producing the most papers at 9.7 percent. Business, management, and accounting were the most common academic categories.",
-    "The findings show clear signs of scientific progress, seen through diverse topics, international teamwork, and open data access. Furthermore, the systematic review indicates that careful implementation is essential to achieve the full benefits of automated customs and supply chain efficiency.",
-    "Finally, this text provides a review of previous literature and creates a foundation for future academic studies. This short article is based on a research paper abstract published by Scopus."
-   ],
-   "vocab": [
-    {
-     "w": "automation",
-     "d": "using machines or computers to do tasks",
-     "es": "automatización"
-    },
-    {
-     "w": "customs",
-     "d": "government department that checks goods entering a country",
-     "es": "aduanas"
-    },
-    {
-     "w": "logistics",
-     "d": "the detailed coordination of a complex operation",
-     "es": "logística"
-    },
-    {
-     "w": "competitiveness",
-     "d": "ability to compete successfully against others",
-     "es": "competitividad"
-    },
-    {
-     "w": "database",
-     "d": "an organized collection of data stored electronically",
-     "es": "base de datos"
-    },
-    {
-     "w": "methodology",
-     "d": "a system of methods used in a particular area",
-     "es": "metodología"
-    },
-    {
-     "w": "implementation",
-     "d": "the process of putting a plan or system into action",
-     "es": "implementación"
-    },
-    {
-     "w": "foundation",
-     "d": "an underlying basis or principle for something",
-     "es": "fundación"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What years did the research cover?",
-     "o": [
-      "2001 to 2025",
-      "2021 to 2024",
-      "2010 to 2020"
-     ],
-     "a": 0,
-     "why": "The text states the study covered the years from 2001 to 2025."
-    },
-    {
-     "q": "How many studies were included in the first phase?",
-     "o": [
-      "10 studies",
-      "252 studies",
-      "37 studies"
-     ],
-     "a": 1,
-     "why": "The first phase reviewed 252 studies."
-    },
-    {
-     "q": "Which country led the group with the most publications?",
-     "o": [
-      "United Kingdom",
-      "United States",
-      "Spain"
-     ],
-     "a": 1,
-     "why": "The United States led the group with 9.7 percent of publications."
-    },
-    {
-     "q": "What was the most common thematic area?",
-     "o": [
-      "Management, business, and accounting",
-      "Computer science and engineering",
-      "Medicine and biology"
-     ],
-     "a": 0,
-     "why": "The most relevant thematic areas were management, business, and accounting."
-    },
-    {
-     "q": "What is necessary for the advantages of automation to materialize?",
-     "o": [
-      "Higher taxes",
-      "Careful implementation",
-      "More workers"
-     ],
-     "a": 1,
-     "why": "The text mentions that careful implementation is essential to achieve full benefits."
-    },
-    {
-     "q": "In the sentence 'A recent scientific study examined how automated customs logistics affects supply chain competitiveness', what grammatical structure is 'examined'?",
-     "o": [
-      "Present simple active",
-      "Past simple active",
-      "Past participle",
-      "Present continuous"
-     ],
-     "a": 1,
-     "why": "'Examined' is the past simple tense in the active voice describing a completed past action.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the phrase 'Publication output increased by 37.3 percent between 2021 and 2024', what is the function of the prepositional phrase 'between 2021 and 2024'?",
-     "o": [
-      "Adverbial of time",
-      "Adjectival modifier of output",
-      "Direct object",
-      "Subject complement"
-     ],
-     "a": 0,
-     "why": "'Between 2021 and 2024' functions as an adverbial indicating the specific timeframe when the increase occurred.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "recent": "reciente",
-    "scientific": "científico",
-    "study": "estudio",
-    "examined": "examinó",
-    "how": "cómo",
-    "automated": "automatizado",
-    "customs": "aduanas",
-    "logistics": "logística",
-    "affects": "afecta",
-    "supply": "de suministro",
-    "chain": "cadena",
-    "competitiveness": "competitividad",
-    "researchers": "investigadores",
-    "used": "utilizaron",
-    "bibliometric": "bibliométrico",
-    "evaluation": "evaluación",
-    "which": "el cual",
-    "statistical": "estadístico",
-    "method": "método",
-    "analyze": "analizar",
-    "research": "investigación",
-    "documents": "documentos",
-    "covering": "que abarca",
-    "years": "años",
-    "from": "desde",
-    "major": "principal",
-    "database": "base de datos",
-    "named": "llamada",
-    "methodology": "metodología",
-    "included": "incluyó",
-    "two": "dos",
-    "phases": "fases",
-    "first": "primera",
-    "phase": "fase",
-    "reviewed": "revisó",
-    "studies": "estudios",
-    "while": "mientras que",
-    "second": "segunda",
-    "looked": "analizó",
-    "closely": "detalladamente",
-    "ten": "diez",
-    "selected": "seleccionados",
-    "articles": "artículos",
-    "using": "utilizando",
-    "both": "ambos",
-    "numbers": "números",
-    "descriptive": "descriptivos",
-    "methods": "métodos",
-    "publication": "publicación",
-    "output": "producción",
-    "increased": "aumentó",
-    "percent": "por ciento",
-    "between": "entre",
-    "with": "con",
-    "united": "unidos",
-    "states": "estados",
-    "producing": "produciendo",
-    "most": "más",
-    "papers": "documentos",
-    "business": "negocios",
-    "management": "gestión",
-    "accounting": "contabilidad",
-    "common": "comunes",
-    "academic": "académicas",
-    "categories": "categorías",
-    "findings": "hallazgos",
-    "show": "muestran",
-    "clear": "claros",
-    "signs": "signos",
-    "progress": "progreso",
-    "seen": "visto",
-    "through": "a través de",
-    "diverse": "diversos",
-    "topics": "temas",
-    "international": "internacional",
-    "teamwork": "trabajo en equipo",
-    "open": "abierto",
-    "data": "datos",
-    "access": "acceso",
-    "furthermore": "además",
-    "systematic": "sistemática",
-    "review": "revisión",
-    "indicates": "indica",
-    "that": "que",
-    "careful": "cuidadosa",
-    "implementation": "implementación",
-    "essential": "esencial",
-    "achieve": "lograr",
-    "full": "plenos",
-    "benefits": "beneficios",
-    "efficiency": "eficiencia",
-    "finally": "finalmente",
-    "text": "texto",
-    "provides": "proporciona",
-    "previous": "previa",
-    "literature": "literatura",
-    "creates": "crea",
-    "foundation": "base",
-    "future": "futuras",
-    "short": "corto",
-    "article": "artículo",
-    "based": "basado",
-    "paper": "documento",
-    "abstract": "resumen",
-    "published": "publicado",
-    "scopus": "Scopus"
-   },
-   "sources": [
-    {
-     "title": "Automation of customs logistics and competitiveness in the supply chain: Bibliometric trends and literature review",
-     "url": "https://doi.org/10.5267/j.jpm.2026.7.010",
-     "publisher": "Journal of Project Management",
-     "date": "2026-01-01"
-    }
-   ],
-   "audio": "audio/2026-12-13-logistics.mp3"
-  },
-  {
-   "id": "2026-12-13-soft",
-   "date": "2026-12-13",
-   "theme": "soft",
-   "group": "Interpersonal skills",
-   "kind": "paper",
-   "title": "The Power of School Communication",
-   "paras": [
-    "Good communication in schools is much more than simply sharing facts. It acts as a vital tool to inspire staff, encourage motivation, and coordinate daily tasks properly. When leaders and teachers speak clearly, everyone understands their specific goals and duties. This process helps build strong trust and creates a pleasant climate where people enjoy working together as a team.",
-    "Furthermore, open dialogue makes it much easier to accept helpful feedback and exchange creative ideas. These shared thoughts help improve the overall quality of educational programs. When disagreements happen inside a school group, people can resolve them wisely through honest conversation. Such discussions keep the workplace peaceful and ensure the environment remains supportive for both teaching and learning.",
-    "Ultimately, strong communication abilities are necessary to build effective leadership and solid teamwork within educational institutions. Without clear messages, coordinating group activities becomes difficult and trust can fade. Leaders who master this skill help their schools grow successfully.",
-    "This short article is based on a research paper abstract published in The Role of Communication in Developing Leadership and Teamwork in Schools."
-   ],
-   "vocab": [
-    {
-     "w": "tool",
-     "d": "an instrument used to do a job",
-     "es": "herramienta"
-    },
-    {
-     "w": "convey",
-     "d": "to communicate or express information",
-     "es": "transmitir"
-    },
-    {
-     "w": "trust",
-     "d": "firm belief in the reliability of someone",
-     "es": "confianza"
-    },
-    {
-     "w": "feedback",
-     "d": "helpful information about previous work",
-     "es": "retroalimentación"
-    },
-    {
-     "w": "disagreements",
-     "d": "arguments or conflicts between people",
-     "es": "desacuerdos"
-    },
-    {
-     "w": "peaceful",
-     "d": "free from disturbance or calm",
-     "es": "pacífico"
-    },
-    {
-     "w": "abilities",
-     "d": "talents or skills to do something well",
-     "es": "habilidades"
-    },
-    {
-     "w": "institutions",
-     "d": "large established organizations",
-     "es": "instituciones"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is the primary role of communication in schools besides sharing facts?",
-     "o": [
-      "To inspire and motivate staff",
-      "To increase working hours",
-      "To punish teachers"
-     ],
-     "a": 0,
-     "why": "The text states that communication serves to inspire, motivate, and coordinate activities."
-    },
-    {
-     "q": "How does clear communication affect school goals?",
-     "o": [
-      "It confuses staff members",
-      "It ensures everyone understands goals and duties",
-      "It makes goals secret"
-     ],
-     "a": 1,
-     "why": "The text mentions that clear communication helps every team member understand goals and tasks."
-    },
-    {
-     "q": "What benefit does open dialogue provide regarding creative ideas?",
-     "o": [
-      "It stops new ideas completely",
-      "It hides innovative concepts",
-      "It allows sharing ideas to improve programs"
-     ],
-     "a": 2,
-     "why": "Open communication facilitates sharing innovative ideas to improve educational quality."
-    },
-    {
-     "q": "How should team conflicts be handled according to the text?",
-     "o": [
-      "Through wise and open dialogue",
-      "By ignoring them completely",
-      "By punishing the workers"
-     ],
-     "a": 0,
-     "why": "The text states that conflicts can be managed wisely through dialogic and open communication."
-    },
-    {
-     "q": "What are strong communication skills essential for?",
-     "o": [
-      "Only personal hobbies",
-      "Effective leadership and solid teamwork",
-      "Writing long books"
-     ],
-     "a": 1,
-     "why": "Good communication skills are essential for developing effective leadership and solid teamwork."
-    },
-    {
-     "q": "In the phrase 'Good communication in schools is much more than simply sharing facts', what grammatical structure does 'much more than' represent?",
-     "o": [
-      "A superlative adjective",
-      "A comparative structure with an intensifier",
-      "A passive voice verb",
-      "A modal verb of obligation"
-     ],
-     "a": 1,
-     "why": "'Much more than' is a comparative structure where 'much' acts as an intensifier.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the sentence 'When leaders and teachers speak clearly, everyone understands their specific goals', what type of clause is 'When leaders and teachers speak clearly'?",
-     "o": [
-      "A relative clause",
-      "A time/conditional adverbial clause",
-      "A reduced participle clause",
-      "A noun clause"
-     ],
-     "a": 1,
-     "why": "It is an adverbial clause of time/condition introduced by 'When'.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "good": "buen",
-    "communication": "comunicación",
-    "schools": "escuelas",
-    "much": "mucho",
-    "more": "más",
-    "than": "que",
-    "simply": "simplemente",
-    "sharing": "compartir",
-    "facts": "hechos",
-    "acts": "acta",
-    "as": "como",
-    "vital": "vital",
-    "tool": "herramienta",
-    "inspire": "inspirar",
-    "staff": "personal",
-    "encourage": "alentar",
-    "motivation": "motivación",
-    "coordinate": "coordinar",
-    "daily": "diario",
-    "tasks": "tareas",
-    "properly": "adecuadamente",
-    "when": "cuando",
-    "leaders": "líderes",
-    "teachers": "profesores",
-    "speak": "hablan",
-    "clearly": "claramente",
-    "everyone": "todos",
-    "understands": "entienden",
-    "specific": "específicos",
-    "goals": "metas",
-    "process": "proceso",
-    "helps": "ayuda",
-    "builds": "construye",
-    "strong": "fuerte",
-    "trust": "confianza",
-    "creates": "crea",
-    "pleasant": "agradable",
-    "climate": "clima",
-    "where": "donde",
-    "people": "personas",
-    "enjoy": "disfrutan",
-    "working": "trabajando",
-    "together": "juntos",
-    "team": "equipo",
-    "furthermore": "además",
-    "open": "abierto",
-    "dialogue": "diálogo",
-    "makes": "hace",
-    "it": "ello",
-    "easier": "más fácil",
-    "accept": "aceptar",
-    "helpful": "útil",
-    "feedback": "retroalimentación",
-    "exchange": "intercambiar",
-    "creative": "creativas",
-    "ideas": "ideas",
-    "shared": "compartidos",
-    "thoughts": "pensamientos",
-    "improve": "mejorar",
-    "overall": "general",
-    "quality": "calidad",
-    "educational": "educativos",
-    "programs": "programas",
-    "disagreements": "desacuerdos",
-    "happen": "ocurren",
-    "inside": "dentro",
-    "group": "grupo",
-    "resolve": "resolver",
-    "wisely": "sabiamente",
-    "through": "a través",
-    "honest": "honesta",
-    "conversation": "conversación",
-    "such": "dichas",
-    "discussions": "discusiones",
-    "keep": "mantienen",
-    "workplace": "lugar de trabajo",
-    "peaceful": "pacífico",
-    "ensure": "aseguran",
-    "environment": "entorno",
-    "remains": "permanece",
-    "supportive": "de apoyo",
-    "both": "ambos",
-    "teaching": "enseñanza",
-    "learning": "aprendizaje",
-    "ultimately": "en última instancia",
-    "abilities": "habilidades",
-    "necessary": "necesarias",
-    "effective": "eficaces",
-    "leadership": "liderazgo",
-    "solid": "sólido",
-    "teamwork": "trabajo en equipo",
-    "within": "dentro",
-    "institutions": "instituciones",
-    "without": "sin",
-    "messages": "mensajes",
-    "becomes": "se vuelve",
-    "difficult": "difícil",
-    "fade": "desvanecerse",
-    "who": "quienes",
-    "master": "dominan",
-    "skill": "habilidad",
-    "grow": "crecer",
-    "successfully": "con éxito",
-    "short": "corto",
-    "article": "artículo",
-    "based": "basado",
-    "research": "investigación",
-    "paper": "documento",
-    "abstract": "resumen",
-    "published": "publicado",
-    "role": "papel",
-    "developing": "desarrollo"
-   },
-   "sources": [
-    {
-     "title": "THE ROLE OF COMMUNICATION IN DEVELOPING LEADERSHIP AND TEAMWORK IN SCHOOLS",
-     "url": "https://felifa.net/index.php/INJOE/article/view/238",
-     "publisher": "Indonesian Journal of Education (INJOE)",
-     "date": "2025-11-20"
-    }
-   ],
-   "audio": "audio/2026-12-13-soft.mp3"
   }
  ]
 }

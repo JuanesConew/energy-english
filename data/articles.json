@@ -1,6 +1,841 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "articles": [
+  {
+   "id": "2026-12-28-soft",
+   "date": "2026-12-28",
+   "theme": "soft",
+   "group": "Interpersonal skills",
+   "kind": "paper",
+   "title": "Soft Skills Gap in India's Startup Ecosystem",
+   "paras": [
+    "India has become a major global leader in startup growth. New government programs help promote innovation in these new business workplaces. Even though the country produces many technically skilled graduates every year, a large problem remains. Young workers often lack important personal abilities like communication, teamwork, and leadership.",
+    "Startups require workers to do many different tasks and make quick choices. Employees must also work well with diverse teams. However, the current school system focuses mostly on memorization and tests. This traditional method ignores vital social and personal skills. Because of this, a serious gap exists between academic knowledge and real workplace needs.",
+    "Some government efforts, such as the National Education Policy 2020, try to fix this issue by supporting broader learning methods. Still, applying these policies in real schools is inconsistent, particularly outside major cities. Graduates often perform very well in their studies, but they struggle in high pressure and collaborative startup environments.",
+    "This article is based on a research paper abstract published by The Role of Soft Skills in the Startup Ecosystem: Are Indian Graduates Ready for Entrepreneurial Workplaces?. The text emphasizes the urgent need for educational changes. Better training will help students succeed in modern business environments."
+   ],
+   "vocab": [
+    {
+     "w": "ecosystem",
+     "d": "a complex network or community",
+     "es": "ecosistema"
+    },
+    {
+     "w": "readiness",
+     "d": "the state of being prepared",
+     "es": "preparacion"
+    },
+    {
+     "w": "surplus",
+     "d": "an amount that is more than needed",
+     "es": "excedente"
+    },
+    {
+     "w": "memorization",
+     "d": "learning something by repeating it",
+     "es": "memorizacion"
+    },
+    {
+     "w": "multidisciplinary",
+     "d": "involving several different subjects",
+     "es": "multidisciplinario"
+    },
+    {
+     "w": "inconsistent",
+     "d": "not staying the same",
+     "es": "inconsistente"
+    },
+    {
+     "w": "collaborative",
+     "d": "involving people working together",
+     "es": "colaborativo"
+    },
+    {
+     "w": "reform",
+     "d": "making changes to improve something",
+     "es": "reforma"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is happening in India's startup sector?",
+     "o": [
+      "It is declining rapidly",
+      "It is growing to become a global leader",
+      "It is closing down completely"
+     ],
+     "a": 1,
+     "why": "The text states that India has emerged as a global leader in startup growth."
+    },
+    {
+     "q": "What do startups demand from employees?",
+     "o": [
+      "Multifaceted roles and quick decisions",
+      "Only technical computer skills",
+      "Strict following of old rules"
+     ],
+     "a": 0,
+     "why": "Startups require workers to assume multifaceted roles and make real-time decisions."
+    },
+    {
+     "q": "What does the traditional school system focus on?",
+     "o": [
+      "Practical leadership training",
+      "Rote learning and tests",
+      "Multidisciplinary arts"
+     ],
+     "a": 1,
+     "why": "The text notes the school system emphasizes rote learning and examination performance."
+    },
+    {
+     "q": "Why do graduates struggle in startups?",
+     "o": [
+      "They lack essential soft skills",
+      "They cannot speak English",
+      "They refuse to work hard"
+     ],
+     "a": 0,
+     "why": "Graduates often lack soft skills like communication, teamwork, and leadership."
+    },
+    {
+     "q": "What is the goal of the National Education Policy 2020?",
+     "o": [
+      "To close schools entirely",
+      "To support a holistic and multidisciplinary approach",
+      "To increase exam memorization"
+     ],
+     "a": 1,
+     "why": "The policy advocates for a more holistic, multidisciplinary approach to learning."
+    },
+    {
+     "q": "Which sentence structure is used in: \"India has become a major global leader in startup growth.\"",
+     "o": [
+      "Present perfect tense",
+      "Past continuous tense",
+      "Future simple tense",
+      "Passive voice"
+     ],
+     "a": 0,
+     "why": "Has become uses have/has plus a past participle, which forms the present perfect tense.",
+     "t": "grammar"
+    },
+    {
+     "q": "Identify the grammar structure of the phrase: \"to fix this issue by supporting broader learning methods.\"",
+     "o": [
+      "A modal verb phrase",
+      "A gerund acting as the object of a preposition",
+      "A conditional clause",
+      "A relative clause"
+     ],
+     "a": 1,
+     "why": "Supporting is a gerund that follows the preposition by.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "india": "India",
+    "has": "ha",
+    "become": "convertido",
+    "major": "principales",
+    "global": "global",
+    "leader": "lider",
+    "startup": "emergente",
+    "growth": "crecimiento",
+    "new": "nuevos",
+    "government": "gobierno",
+    "programs": "programas",
+    "help": "ayudar",
+    "promote": "promover",
+    "innovation": "innovacion",
+    "these": "estos",
+    "business": "negocios",
+    "workplaces": "lugares de trabajo",
+    "even": "incluso",
+    "though": "aunque",
+    "country": "pais",
+    "produces": "produce",
+    "many": "muchos",
+    "technically": "tecnicamente",
+    "skilled": "capacitados",
+    "graduates": "graduados",
+    "every": "cada",
+    "year": "ano",
+    "large": "gran",
+    "problem": "problema",
+    "remains": "persiste",
+    "young": "jovenes",
+    "workers": "trabajadores",
+    "often": "a menudo",
+    "lack": "carecen",
+    "important": "importantes",
+    "personal": "personales",
+    "abilities": "habilidades",
+    "like": "como",
+    "communication": "comunicacion",
+    "teamwork": "trabajo en equipo",
+    "leadership": "liderazgo",
+    "startups": "empresas emergentes",
+    "require": "requieren",
+    "do": "hacer",
+    "different": "diferentes",
+    "tasks": "tareas",
+    "quick": "rapidas",
+    "choices": "decisiones",
+    "employees": "empleados",
+    "must": "deben",
+    "also": "tambien",
+    "work": "trabajar",
+    "well": "bien",
+    "diverse": "diversos",
+    "teams": "equipos",
+    "current": "actual",
+    "school": "escolar",
+    "system": "sistema",
+    "focuses": "se enfoca",
+    "mostly": "principalmente",
+    "memorization": "memorizacion",
+    "tests": "examenes",
+    "traditional": "tradicional",
+    "method": "metodo",
+    "ignores": "ignora",
+    "vital": "vitales",
+    "social": "sociales",
+    "because": "debido a esto",
+    "this": "esto",
+    "serious": "grave",
+    "gap": "brecha",
+    "exists": "existe",
+    "between": "entre",
+    "academic": "academico",
+    "knowledge": "conocimiento",
+    "real": "real",
+    "needs": "necesidades",
+    "some": "algunos",
+    "efforts": "esfuerzos",
+    "such": "como",
+    "national": "nacional",
+    "education": "educacion",
+    "policy": "politica",
+    "try": "intentan",
+    "fix": "solucionar",
+    "issue": "problema",
+    "supporting": "apoyar",
+    "broader": "amplios",
+    "learning": "aprendizaje",
+    "methods": "metodos",
+    "still": "aun",
+    "applying": "aplicar",
+    "policies": "politicas",
+    "schools": "escuelas",
+    "inconsistent": "inconsistente",
+    "particularly": "particularmente",
+    "outside": "fuera",
+    "cities": "ciudades",
+    "perform": "se desenvuelven",
+    "very": "muy",
+    "studies": "estudios",
+    "struggle": "luchan",
+    "high": "alta",
+    "pressure": "presion",
+    "collaborative": "colaborativo",
+    "environments": "entornos",
+    "article": "articulo",
+    "based": "basado",
+    "research": "investigacion",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado",
+    "role": "papel",
+    "soft": "blandas",
+    "skills": "habilidades",
+    "ecosystemare": "ecosistema",
+    "indian": "indios",
+    "ready": "listos",
+    "entrepreneurial": "emprendedor",
+    "text": "texto",
+    "emphasizes": "enfatiza",
+    "urgent": "urgente",
+    "need": "necesidad",
+    "changes": "cambios",
+    "better": "mejor",
+    "training": "capacitacion",
+    "will": "van a",
+    "students": "estudiantes",
+    "succeed": "tener exito",
+    "modern": "modernos"
+   },
+   "sources": [
+    {
+     "title": "The Role of Soft Skills in the Startup Ecosystem: Are Indian Graduates Ready for Entrepreneurial Workplaces?",
+     "url": "https://doi.org/10.38124/ijisrt/25jul830",
+     "publisher": "Academic journal",
+     "date": "2025-07-22"
+    }
+   ],
+   "audio": "audio/2026-12-28-soft.mp3"
+  },
+  {
+   "id": "2026-12-28-finance",
+   "date": "2026-12-28",
+   "theme": "finance",
+   "group": "Corporate finance",
+   "kind": "paper",
+   "title": "China's Anti-Corruption Campaign and Corporate Finance",
+   "paras": [
+    "A recent study explores how the ongoing anti-corruption campaign in China affects business finance. The researchers conducted a thorough review of existing academic literature to understand these relationships. They also looked at how crimes are prevented and detected inside companies. Finally, they compared these findings with data from other nations to provide a broader global context.",
+    "The review reveals that the government's anti-corruption efforts lead to positive improvements in specific financial areas. For instance, companies show better financing policies and higher investment efficiency. Yet, the impact on overall financial performance and firm value is mixed or sometimes negative. These outcomes often depend on the ownership structure of the business, meaning state-owned companies and private firms react differently to the new rules.",
+    "Furthermore, the authors explain the hidden mechanisms connecting anti-corruption policies to corporate finance. Viewed through a criminological lens, strong state regulation changes the environment for financial crimes. It helps reduce illegal acts like bribery and graft inside organizations by limiting opportunities for corruption. The paper also suggests new ideas for future research and offers practical policy recommendations.",
+    "This short article is based on a research paper abstract published by Emerald Publishing Limited. The study delivers the first complete survey connecting corporate finance changes with crime prevention strategies inside firms."
+   ],
+   "vocab": [
+    {
+     "w": "campaign",
+     "d": "an organized series of actions to achieve a goal",
+     "es": "campaña"
+    },
+    {
+     "w": "review",
+     "d": "a careful examination of previous studies or information",
+     "es": "revisión"
+    },
+    {
+     "w": "efficient",
+     "d": "working well without wasting time or resources",
+     "es": "eficiente"
+    },
+    {
+     "w": "performance",
+     "d": "how well someone or something does a job",
+     "es": "rendimiento"
+    },
+    {
+     "w": "ownership",
+     "d": "the state or fact of owning something",
+     "es": "propiedad"
+    },
+    {
+     "w": "environment",
+     "d": "the surroundings or conditions in which people operate",
+     "es": "entorno"
+    },
+    {
+     "w": "bribery",
+     "d": "the crime of giving money to influence someone's actions",
+     "es": "soborno"
+    },
+    {
+     "w": "strategy",
+     "d": "a detailed plan to achieve a long-term goal",
+     "es": "estrategia"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main topic of the research paper?",
+     "o": [
+      "China's anti-corruption campaign and corporate finance",
+      "Global educational reforms and student performance",
+      "Private banking strategies in Western countries"
+     ],
+     "a": 0,
+     "why": "The text states the study explores how China's anti-corruption campaign affects business finance."
+    },
+    {
+     "q": "How does the campaign affect financing policies and investment efficiency?",
+     "o": [
+      "It has negative effects only",
+      "It produces positive changes",
+      "It causes companies to close down"
+     ],
+     "a": 1,
+     "why": "The text mentions positive improvements in financing policies and investment efficiency."
+    },
+    {
+     "q": "What did the authors discover about financial performance and firm value?",
+     "o": [
+      "The impact is mixed or negative",
+      "It always increases significantly",
+      "There is no connection whatsoever"
+     ],
+     "a": 0,
+     "why": "The article explains that the impact on financial performance and firm value appears negative or mixed."
+    },
+    {
+     "q": "Why do responses to the campaign vary among businesses?",
+     "o": [
+      "Because of different company sizes",
+      "Because of varying ownership structures",
+      "Because of geographic locations"
+     ],
+     "a": 1,
+     "why": "The text notes that effects vary by ownership structure, causing distinct outcomes."
+    },
+    {
+     "q": "Which publisher released the research paper mentioned in the final paragraph?",
+     "o": [
+      "Oxford University Press",
+      "Emerald Publishing Limited",
+      "Cambridge Academic Journals"
+     ],
+     "a": 1,
+     "why": "The last paragraph explicitly mentions Emerald Publishing Limited."
+    },
+    {
+     "q": "Which structure is used in the phrase 'The review reveals that the government's anti-corruption efforts lead to positive improvements...'?",
+     "o": [
+      "Passive voice",
+      "A noun clause acting as an object",
+      "A conditional sentence",
+      "A relative clause"
+     ],
+     "a": 1,
+     "why": "The phrase 'that the government's...' acts as a noun clause functioning as the direct object of the verb 'reveals'.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence 'The researchers conducted a thorough review...', what grammar structure is used?",
+     "o": [
+      "Present continuous tense",
+      "Passive voice",
+      "Simple past tense",
+      "Future perfect tense"
+     ],
+     "a": 2,
+     "why": "The verb 'conducted' is in the simple past tense, showing a completed action in the past.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "recent": "reciente",
+    "study": "estudio",
+    "explores": "explora",
+    "ongoing": "en curso",
+    "anti-corruption": "anticorrupción",
+    "campaign": "campaña",
+    "china": "china",
+    "affects": "afecta",
+    "business": "empresarial",
+    "finance": "finanzas",
+    "researchers": "investigadores",
+    "conducted": "realizaron",
+    "thorough": "exhaustiva",
+    "review": "revisión",
+    "existing": "existente",
+    "academic": "académica",
+    "literature": "literatura",
+    "understand": "entender",
+    "relationships": "relaciones",
+    "looked": "observaron",
+    "crimes": "delitos",
+    "prevented": "previenen",
+    "detected": "detectan",
+    "inside": "dentro",
+    "companies": "empresas",
+    "finally": "finalmente",
+    "compared": "compararon",
+    "findings": "hallazgos",
+    "data": "datos",
+    "nations": "naciones",
+    "provide": "proporcionar",
+    "broader": "amplio",
+    "global": "global",
+    "context": "contexto",
+    "reveals": "revela",
+    "government": "gobierno",
+    "efforts": "esfuerzos",
+    "lead": "conducen",
+    "positive": "positivos",
+    "improvements": "mejoras",
+    "specific": "específicos",
+    "financial": "financieros",
+    "areas": "áreas",
+    "instance": "ejemplo",
+    "show": "muestran",
+    "better": "mejores",
+    "policies": "políticas",
+    "higher": "mayor",
+    "investment": "inversión",
+    "efficiency": "eficiencia",
+    "yet": "sin embargo",
+    "impact": "impacto",
+    "overall": "general",
+    "performance": "rendimiento",
+    "firm": "empresa",
+    "value": "valor",
+    "mixed": "mixto",
+    "sometimes": "a veces",
+    "negative": "negativo",
+    "outcomes": "resultados",
+    "depend": "dependen",
+    "ownership": "propiedad",
+    "structure": "estructura",
+    "meaning": "significa",
+    "state-owned": "estatales",
+    "private": "privadas",
+    "firms": "firmas",
+    "react": "reaccionan",
+    "differently": "diferente",
+    "new": "nuevas",
+    "rules": "reglas",
+    "furthermore": "además",
+    "authors": "autores",
+    "explain": "explican",
+    "hidden": "ocultos",
+    "mechanisms": "mecanismos",
+    "connecting": "conectan",
+    "viewed": "visto",
+    "through": "a través",
+    "criminological": "criminológica",
+    "lens": "lente",
+    "strong": "fuerte",
+    "regulation": "regulación",
+    "changes": "cambia",
+    "environment": "entorno",
+    "helps": "ayuda",
+    "reduce": "reducir",
+    "illegal": "ilegales",
+    "acts": "actos",
+    "bribery": "soborno",
+    "graft": "corrupción",
+    "organizations": "organizaciones",
+    "limiting": "limitando",
+    "opportunities": "oportunidades",
+    "paper": "documento",
+    "suggests": "sugiere",
+    "ideas": "ideas",
+    "future": "futura",
+    "practical": "prácticas",
+    "recommendations": "recomendaciones",
+    "short": "corto",
+    "article": "artículo",
+    "based": "basado",
+    "published": "publicado",
+    "emerald": "emerald",
+    "publishing": "publishing",
+    "limited": "limited",
+    "delivers": "ofrece",
+    "first": "primera",
+    "complete": "completa",
+    "survey": "encuesta",
+    "strategies": "estrategias"
+   },
+   "sources": [
+    {
+     "title": "Anti-corruption campaign in China and corporate finance",
+     "url": "https://doi.org/10.1108/jfc-03-2025-0066",
+     "publisher": "Journal of Financial Crime",
+     "date": "2026-03-06"
+    }
+   ],
+   "audio": "audio/2026-12-28-finance.mp3"
+  },
+  {
+   "id": "2026-12-28-energy",
+   "date": "2026-12-28",
+   "theme": "energy",
+   "group": "Energy markets and renewables",
+   "kind": "news",
+   "title": "British Power Grid Operator Faces Financial and Leadership Challenges",
+   "paras": [
+    "The organization that manages Great Britain's power grid has warned that it might need more money soon. The National Energy System Operator stated in its annual report that rising expenses could force it to ask the government for additional funds or increase fees for energy companies before April. This request for extra working capital follows a recent government decision to raise the available amount from seven hundred million pounds to one point seven billion pounds.",
+    "This financial pressure comes shortly after the abrupt resignation of the organization's chief executive. The former boss stepped down immediately when investigations revealed that the country faced a higher risk of summer power failures than previously reported. An external law firm also discovered significant management problems while looking into complaints from insiders. Although the firm did not confirm all allegations, top leaders chose to give up their bonuses as a response to the controversy.",
+    "Managing the electricity network is becoming more expensive because renewable energy depends heavily on the weather. When windfarms produce too much electricity, the operator must pay them to turn off because existing transmission wires cannot move all the power south. Conversely, during cloudy or still weather, the operator must pay high prices for backup gas or biomass power stations to produce electricity, which increases overall operational costs.",
+    "These rising expenses directly affect consumers because the operational costs of the network are added to household electricity bills. Leaders acknowledge that the organization needs major cultural changes to adapt to modern energy demands. This summary article is based on a news report published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "operator",
+     "d": "a person or company that runs a business or equipment",
+     "es": "operador"
+    },
+    {
+     "w": "liquidity",
+     "d": "availability of liquid cash or money",
+     "es": "liquidez"
+    },
+    {
+     "w": "resignation",
+     "d": "the act of giving up a job",
+     "es": "dimision"
+    },
+    {
+     "w": "allegations",
+     "d": "claims that someone has done something wrong",
+     "es": "alegaciones"
+    },
+    {
+     "w": "renewable",
+     "d": "energy from a source that does not run out",
+     "es": "renovable"
+    },
+    {
+     "w": "transmission",
+     "d": "the process of sending electricity through wires",
+     "es": "transmision"
+    },
+    {
+     "w": "backup",
+     "d": "extra help or equipment kept in reserve",
+     "es": "de reserva"
+    },
+    {
+     "w": "operational",
+     "d": "connected with the way a business is run",
+     "es": "operativo"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did the National Energy System Operator state in its annual report?",
+     "o": [
+      "It has too much money.",
+      "It might need more money soon.",
+      "It plans to close down."
+     ],
+     "a": 1,
+     "why": "The text states that the operator warned it might need more cash due to rising expenses."
+    },
+    {
+     "q": "Why must the operator sometimes pay windfarms to turn off?",
+     "o": [
+      "They produce too much electricity.",
+      "They are too expensive to run.",
+      "They damage the environment."
+     ],
+     "a": 0,
+     "why": "The text explains that operators pay windfarms to switch off when too much electricity is generated because wires cannot move all the power."
+    },
+    {
+     "q": "What happened to the organization's chief executive?",
+     "o": [
+      "He received a large bonus.",
+      "He resigned abruptly.",
+      "He was promoted."
+     ],
+     "a": 1,
+     "why": "The text notes that the chief executive stepped down abruptly after investigations into blackout risks."
+    },
+    {
+     "q": "How do these operational costs affect ordinary people?",
+     "o": [
+      "They are added to household electricity bills.",
+      "They reduce household taxes.",
+      "They provide free electricity."
+     ],
+     "a": 0,
+     "why": "The text states that the costs of the operation are added to energy bills."
+    },
+    {
+     "q": "Which publisher is the source of this article?",
+     "o": [
+      "The BBC",
+      "The Guardian",
+      "The Times"
+     ],
+     "a": 1,
+     "why": "The final paragraph explicitly states the article is based on a report by The Guardian."
+    },
+    {
+     "q": "In the sentence \"The organization that manages Great Britain's power grid has warned that it might need more money soon,\" what is the grammatical function of \"that manages Great Britain's power grid\"?",
+     "o": [
+      "A relative clause defining the organization",
+      "An adverbial clause of time",
+      "A conditional clause",
+      "A passive voice verb phrase"
+     ],
+     "a": 0,
+     "why": "The phrase begins with the relative pronoun 'that' and defines the noun 'organization', making it a defining relative clause.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence \"When windfarms produce too much electricity, the operator must pay them to turn off,\" which grammar structure is \"must pay\"?",
+     "o": [
+      "Past continuous tense",
+      "Modal verb for obligation or necessity",
+      "Passive voice",
+      "Gerund phrase"
+     ],
+     "a": 1,
+     "why": "'Must' is a modal verb used here to express a strong requirement or necessity in the present.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "organization": "la organizacion",
+    "manages": "gestiona",
+    "great": "gran",
+    "britain's": "de gran bretaña",
+    "power": "electrica",
+    "grid": "red",
+    "has": "ha",
+    "warned": "advertido",
+    "that": "que",
+    "it": "ello",
+    "might": "podria",
+    "need": "necesitar",
+    "more": "mas",
+    "money": "dinero",
+    "soon": "pronto",
+    "national": "nacional",
+    "energy": "energia",
+    "system": "sistema",
+    "operator": "operador",
+    "stated": "afirmo",
+    "in": "en",
+    "annual": "anual",
+    "report": "informe",
+    "rising": "crecientes",
+    "expenses": "gastos",
+    "could": "podrian",
+    "force": "obligar",
+    "ask": "pedir",
+    "government": "gobierno",
+    "additional": "adicionales",
+    "funds": "fondos",
+    "or": "o",
+    "increase": "aumentar",
+    "fees": "tarifas",
+    "companies": "empresas",
+    "before": "antes",
+    "april": "abril",
+    "this": "esta",
+    "request": "solicitud",
+    "extra": "extra",
+    "working": "de trabajo",
+    "capital": "capital",
+    "follows": "sigue",
+    "recent": "reciente",
+    "decision": "decision",
+    "raise": "elevar",
+    "available": "disponible",
+    "amount": "cantidad",
+    "from": "de",
+    "seven": "siete",
+    "hundred": "ciento",
+    "million": "millones",
+    "pounds": "libras",
+    "one": "uno",
+    "point": "punto",
+    "billion": "mil millones",
+    "financial": "financiera",
+    "pressure": "presion",
+    "comes": "llega",
+    "shortly": "poco",
+    "after": "despues",
+    "abrupt": "abrupta",
+    "resignation": "dimision",
+    "organization's": "de la organizacion",
+    "chief": "principal",
+    "executive": "ejecutivo",
+    "former": "anterior",
+    "boss": "jefe",
+    "stepped": "dejo",
+    "down": "su cargo",
+    "immediately": "inmediatamente",
+    "when": "cuando",
+    "investigations": "investigaciones",
+    "revealed": "revelaron",
+    "country": "pais",
+    "faced": "enfrento",
+    "higher": "mayor",
+    "risk": "riesgo",
+    "summer": "verano",
+    "failures": "fallos",
+    "than": "que",
+    "previously": "previamente",
+    "reported": "informado",
+    "external": "externo",
+    "law": "legal",
+    "firm": "firma",
+    "also": "tambien",
+    "discovered": "descubrio",
+    "significant": "significativos",
+    "management": "gestion",
+    "problems": "problemas",
+    "looking": "analizando",
+    "into": "sobre",
+    "complaints": "quejas",
+    "insiders": "internos",
+    "although": "aunque",
+    "did": "hizo",
+    "not": "no",
+    "confirm": "confirmar",
+    "all": "todas",
+    "allegations": "alegaciones",
+    "top": "altos",
+    "leaders": "lideres",
+    "chose": "eligieron",
+    "give": "renunciar",
+    "up": "a",
+    "their": "sus",
+    "bonuses": "primas",
+    "as": "como",
+    "response": "respuesta",
+    "controversy": "controversia",
+    "managing": "gestionar",
+    "electricity": "electricidad",
+    "network": "red",
+    "is": "esta",
+    "becoming": "volviendo",
+    "expensive": "cara",
+    "because": "porque",
+    "renewable": "renovable",
+    "depends": "depende",
+    "heavily": "fuertemente",
+    "weather": "tiempo",
+    "windfarms": "parques eolicos",
+    "produce": "producen",
+    "too": "demasiado",
+    "must": "debe",
+    "pay": "pagar",
+    "them": "a ellos",
+    "turn": "apagar",
+    "off": "desconectar",
+    "existing": "existentes",
+    "transmission": "transmision",
+    "wires": "cables",
+    "cannot": "no pueden",
+    "move": "mover",
+    "conversely": "en cambio",
+    "during": "durante",
+    "cloudy": "nublado",
+    "still": "calmado",
+    "backup": "respaldo",
+    "gas": "gas",
+    "biomass": "biomasa",
+    "stations": "centrales",
+    "overall": "generales",
+    "operational": "operativos",
+    "directly": "directamente",
+    "affect": "afectan",
+    "consumers": "consumidores",
+    "costs": "costes",
+    "added": "añadidos",
+    "household": "domesticas",
+    "bills": "facturas",
+    "acknowledge": "reconocen",
+    "major": "importantes",
+    "changes": "cambios",
+    "adapt": "adaptarse",
+    "modern": "modernas",
+    "demands": "exigencias",
+    "summary": "resumen",
+    "article": "articulo",
+    "based": "basado",
+    "news": "noticias",
+    "published": "publicado",
+    "by": "por"
+   },
+   "sources": [
+    {
+     "title": "UK grid operator says it may need more cash as balancing costs rise",
+     "url": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
+     "publisher": "The Guardian",
+     "date": "2026-12-22"
+    }
+   ],
+   "audio": "audio/2026-12-28-energy.mp3"
+  },
   {
    "id": "2026-12-27-finance",
    "date": "2026-12-27",

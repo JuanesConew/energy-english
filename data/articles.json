@@ -1,6 +1,784 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "articles": [
+  {
+   "id": "2026-12-29-energy",
+   "date": "2026-12-29",
+   "theme": "energy",
+   "group": "Energy markets and renewables",
+   "kind": "paper",
+   "title": "How Market Power Affects Renewable Energy Trade",
+   "paras": [
+    "Modern energy systems are moving toward green energy and cross-border trade, but the effects of dominant companies in these markets remain unclear. Researchers studied a theoretical model involving two regions. The home region uses storable hydropower and features a powerful company competing against smaller firms. Meanwhile, the foreign region relies on wind power, which changes constantly based on weather, and has competitive pricing.",
+    "When both regions trade electricity and wind conditions create high prices first and low prices later, the large home company changes its production strategy. It shifts more energy output to the low-price period. This deliberate action increases domestic prices. Furthermore, when transmission lines have limited capacity, this behavior removes bottlenecks during cheaper periods, which creates practical market integration between the two areas.",
+    "Surprisingly, expanding production or transmission limits can actually drive domestic prices up because the dominant company strategically holds back energy supplies. Although market power increases profits for this big firm, it can also help local consumers. This outcome proves that adding more competition does not always improve overall social welfare.",
+    "Ultimately, this study shows that powerful companies make the consequences of grid integration much harder to predict when renewable energy and major price swings are present. This text is a summary based on a research paper abstract published in Elsevier."
+   ],
+   "vocab": [
+    {
+     "w": "renewable",
+     "d": "energy that comes from natural sources that do not run out",
+     "es": "renovable"
+    },
+    {
+     "w": "dominant",
+     "d": "most important, powerful, or influential",
+     "es": "dominante"
+    },
+    {
+     "w": "intermittent",
+     "d": "occurring at irregular intervals; not continuous",
+     "es": "intermitente"
+    },
+    {
+     "w": "reallocate",
+     "d": "distribute something differently",
+     "es": "reasignar"
+    },
+    {
+     "w": "bottleneck",
+     "d": "a situation that stops progress or causes a delay",
+     "es": "cuello de botella"
+    },
+    {
+     "w": "paradoxically",
+     "d": "in a way that seems impossible or expresses two opposite things",
+     "es": "paradójicamente"
+    },
+    {
+     "w": "welfare",
+     "d": "the health and happiness of people",
+     "es": "bienestar"
+    },
+    {
+     "w": "consequences",
+     "d": "results or effects of an action",
+     "es": "consecuencias"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What type of energy does the home region mainly rely on?",
+     "o": [
+      "Storable hydropower",
+      "Intermittent wind power",
+      "Solar power"
+     ],
+     "a": 0,
+     "why": "The text states the home region relies on storable hydropower."
+    },
+    {
+     "q": "What does the dominant company do during the low-price period?",
+     "o": [
+      "It reduces all energy output completely.",
+      "It shifts more energy production to that period.",
+      "It stops trading with the foreign region."
+     ],
+     "a": 1,
+     "why": "The article explains that the company shifts energy production to the low-price period."
+    },
+    {
+     "q": "What happens when transmission capacity is limited?",
+     "o": [
+      "It completely stops all electricity trade.",
+      "It removes the bottleneck in the low-price period.",
+      "It lowers corporate profits immediately."
+     ],
+     "a": 1,
+     "why": "The text notes that constrained transmission can remove the bottleneck in the low-price period."
+    },
+    {
+     "q": "Why might increasing production capacity raise domestic prices?",
+     "o": [
+      "Because of strategic energy withholding",
+      "Because wind power becomes too expensive",
+      "Because consumers demand more electricity"
+     ],
+     "a": 0,
+     "why": "The article states prices may rise due to strategic withholding."
+    },
+    {
+     "q": "What does the study suggest about adding more competition?",
+     "o": [
+      "It always improves overall welfare.",
+      "It does not always improve welfare.",
+      "It completely eliminates high energy prices."
+     ],
+     "a": 1,
+     "why": "The text concludes that more competition does not always improve welfare."
+    },
+    {
+     "q": "Which phrase from the text uses a modal verb to express possibility?",
+     "o": [
+      "Modern energy systems are moving",
+      "it can also help local consumers",
+      "Researchers studied a theoretical model"
+     ],
+     "a": 1,
+     "why": "t: grammar. The modal verb 'can' is used here to express possibility.",
+     "o_full": [
+      "Modern energy systems are moving",
+      "it can also help local consumers",
+      "Researchers studied a theoretical model",
+      "The home region uses storgable hydropower"
+     ],
+     "t": "grammar"
+    },
+    {
+     "q": "Which sentence from the text uses a comparative structure?",
+     "o": [
+      "power markets are shifting toward renewable sources",
+      "this study shows that powerful companies make the consequences of grid integration much harder to predict",
+      "the foreign region relies on wind power"
+     ],
+     "a": 1,
+     "why": "t: grammar. The phrase 'much harder' uses the comparative form of the adjective hard modified by 'much'.",
+     "o_full": [
+      "power markets are shifting toward renewable sources",
+      "this study shows that powerful companies make the consequences of grid integration much harder to predict",
+      "the foreign region relies on wind power",
+      "two regions trade electricity"
+     ],
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "modern": "modernos",
+    "energy": "energía",
+    "systems": "sistemas",
+    "moving": "moviendo",
+    "toward": "hacia",
+    "green": "verde",
+    "cross-border": "transfronteriza",
+    "trade": "comercio",
+    "effects": "efectos",
+    "dominant": "dominantes",
+    "companies": "empresas",
+    "markets": "mercados",
+    "remain": "permanecen",
+    "unclear": "poco claros",
+    "researchers": "investigadores",
+    "studied": "estudiaron",
+    "theoretical": "teórico",
+    "model": "modelo",
+    "involving": "que involucra",
+    "two": "dos",
+    "regions": "regiones",
+    "home": "nacional",
+    "uses": "utiliza",
+    "storable": "almacenable",
+    "hydropower": "energía hidroeléctrica",
+    "features": "presenta",
+    "powerful": "poderosas",
+    "company": "empresa",
+    "competing": "compitiendo",
+    "against": "contra",
+    "smaller": "más pequeñas",
+    "firms": "firmas",
+    "meanwhile": "mientras tanto",
+    "foreign": "extranjera",
+    "relies": "depende",
+    "wind": "eólica",
+    "power": "energía",
+    "changes": "cambia",
+    "constantly": "constantemente",
+    "based": "basado",
+    "weather": "clima",
+    "competitive": "competitivos",
+    "pricing": "precios",
+    "both": "ambas",
+    "electricity": "electricidad",
+    "conditions": "condiciones",
+    "create": "crean",
+    "high": "altos",
+    "prices": "precios",
+    "first": "primer",
+    "low": "bajos",
+    "later": "después",
+    "large": "grande",
+    "production": "producción",
+    "strategy": "estrategia",
+    "shifts": "desplaza",
+    "output": "producción",
+    "period": "período",
+    "deliberate": "deliberada",
+    "action": "acción",
+    "increases": "aumenta",
+    "domestic": "domésticos",
+    "furthermore": "además",
+    "transmission": "transmisión",
+    "lines": "líneas",
+    "limited": "limitada",
+    "capacity": "capacidad",
+    "behavior": "comportamiento",
+    "removes": "elimina",
+    "bottlenecks": "cuellos de botella",
+    "cheaper": "más baratos",
+    "creates": "crea",
+    "practical": "práctica",
+    "integration": "integración",
+    "between": "entre",
+    "areas": "áreas",
+    "surprisingly": "sorprendentemente",
+    "expanding": "expandir",
+    "limits": "límites",
+    "actually": "realmente",
+    "drive": "impulsar",
+    "up": "hacia arriba",
+    "strategic": "estratégica",
+    "holding": "reteniendo",
+    "back": "atrás",
+    "supplies": "suministros",
+    "although": "aunque",
+    "profits": "ganancias",
+    "big": "grande",
+    "firm": "firma",
+    "help": "ayudar",
+    "local": "locales",
+    "consumers": "consumidores",
+    "outcome": "resultado",
+    "proves": "prueba",
+    "adding": "agregar",
+    "always": "siempre",
+    "improve": "mejorar",
+    "overall": "general",
+    "social": "social",
+    "welfare": "bienestar",
+    "ultimately": "en última instancia",
+    "study": "estudio",
+    "shows": "muestra",
+    "consequences": "consecuencias",
+    "grid": "red",
+    "much": "mucho",
+    "harder": "más difícil",
+    "predict": "predecir",
+    "when": "cuando",
+    "major": "principales",
+    "swings": "fluctuaciones",
+    "present": "presentes",
+    "text": "texto",
+    "summary": "resumen",
+    "research": "investigación",
+    "paper": "artículo",
+    "abstract": "resumen",
+    "published": "publicado",
+    "elsevier": "elsevier"
+   },
+   "sources": [
+    {
+     "title": "Trade, renewable energy, and market power in power markets",
+     "url": "https://doi.org/10.1016/j.eneco.2025.108763",
+     "publisher": "Energy Economics",
+     "date": "2025-09-29"
+    }
+   ],
+   "audio": "audio/2026-12-29-energy.mp3"
+  },
+  {
+   "id": "2026-12-29-logistics",
+   "date": "2026-12-29",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "news",
+   "title": "Great Britain Faces Electricity Supply Alerts",
+   "paras": [
+    "Great Britain experienced electricity supply warnings for two consecutive days recently. The national grid operator, known as Neso, requested power generators to provide extra energy because of anticipated shortages. Technical terms like shortfall mean that the available electricity supply is lower than what people need. Neso cancelled these alerts later after power plant owners agreed to produce more electricity.",
+    "To solve the shortages, power plant owners received very high payments in exchange for generating more energy. Gas-fired plants and other facilities helped supply the necessary power during cold weather conditions. Industry experts noted that balancing the energy system is becoming more difficult because weather affects renewable sources like wind power significantly.",
+    "These supply alerts have become more frequent in recent months, raising questions about energy security. The recent resignation of Neso's chief executive has also brought more attention to the organization. However, energy analysts explain that overall winter capacity remains normal compared to past years, and tight supply periods do not automatically mean the energy market is failing.",
+    "This summary article is based on a news report published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "consecutive",
+     "d": "following one after another without interruption",
+     "es": "consecutivo"
+    },
+    {
+     "w": "shortfall",
+     "d": "a deficit or lack of something needed",
+     "es": "déficit"
+    },
+    {
+     "w": "generator",
+     "d": "a machine or organization that produces electricity",
+     "es": "generador"
+    },
+    {
+     "w": "cancel",
+     "d": "to decide that something planned will not happen",
+     "es": "cancelar"
+    },
+    {
+     "w": "payment",
+     "d": "an amount of money paid for goods or services",
+     "es": "pago"
+    },
+    {
+     "w": "weather",
+     "d": "the state of the atmosphere at a place and time",
+     "es": "clima"
+    },
+    {
+     "w": "frequent",
+     "d": "happening often",
+     "es": "frecuente"
+    },
+    {
+     "w": "capacity",
+     "d": "the maximum amount that something can contain or produce",
+     "es": "capacidad"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How many consecutive days did Great Britain face electricity supply warnings?",
+     "o": [
+      "One day",
+      "Two days",
+      "Three days"
+     ],
+     "a": 1,
+     "why": "The text states that Great Britain experienced warnings for two consecutive days."
+    },
+    {
+     "q": "What does the term 'shortfall' mean in the article?",
+     "o": [
+      "An excess of electricity",
+      "A low electricity supply",
+      "A low price for power"
+     ],
+     "a": 1,
+     "why": "A shortfall means the available supply is lower than what is needed."
+    },
+    {
+     "q": "Why did power plant owners agree to produce more electricity?",
+     "o": [
+      "In exchange for very high payments",
+      "Because the government forced them for free",
+      "To win a public prize"
+     ],
+     "a": 0,
+     "why": "The article explains they produced more power in exchange for very high payments."
+    },
+    {
+     "q": "What factor makes balancing the energy system increasingly difficult?",
+     "o": [
+      "The weather affecting power sources",
+      "The lack of any power plants",
+      "Too many electric cars"
+     ],
+     "a": 0,
+     "why": "Experts noted that weather affects renewable sources, making balancing harder."
+    },
+    {
+     "q": "Which publisher is the source article based on?",
+     "o": [
+      "BBC News",
+      "The Guardian",
+      "Reuters"
+     ],
+     "a": 1,
+     "why": "The final paragraph states the article is based on a news report by The Guardian."
+    },
+    {
+     "t": "grammar",
+     "q": "In the sentence 'Neso cancelled these alerts later after power plant owners agreed to produce more electricity,' what is the grammatical function of 'to produce'?",
+     "o": [
+      "An infinitive expressing purpose or following a verb",
+      "A gerund acting as the subject of the clause",
+      "A relative clause modifying the owners",
+      "A passive voice construction"
+     ],
+     "a": 0,
+     "why": "'to produce' is an infinitive used after the verb 'agreed'."
+    },
+    {
+     "t": "grammar",
+     "q": "Look at the phrase: 'balancing the energy system is becoming more difficult'. What grammar structure is 'balancing' in this context?",
+     "o": [
+      "A present participle forming a continuous tense",
+      "A gerund acting as the subject of the sentence",
+      "An adjective describing the system",
+      "A past participle indicating a completed action"
+     ],
+     "a": 1,
+     "why": "'balancing' is a gerund (verb + ing) functioning as the subject noun phrase of the sentence."
+    }
+   ],
+   "gloss": {
+    "great": "gran",
+    "britain": "bretaña",
+    "experienced": "experimentó",
+    "electricity": "electricidad",
+    "supply": "suministro",
+    "warnings": "advertencias",
+    "for": "durante",
+    "two": "dos",
+    "consecutive": "consecutivos",
+    "days": "días",
+    "recently": "recientemente",
+    "national": "nacional",
+    "grid": "red",
+    "operator": "operador",
+    "known": "conocido",
+    "neso": "neso",
+    "requested": "solicitó",
+    "power": "energía",
+    "generators": "generadores",
+    "provide": "proveer",
+    "extra": "extra",
+    "energy": "energía",
+    "because": "debido",
+    "anticipated": "previstos",
+    "shortages": "déficits",
+    "technical": "técnicos",
+    "terms": "términos",
+    "like": "como",
+    "shortfall": "déficit",
+    "mean": "significan",
+    "that": "que",
+    "available": "disponible",
+    "lower": "menor",
+    "what": "lo que",
+    "people": "la gente",
+    "need": "necesita",
+    "cancelled": "canceló",
+    "these": "estas",
+    "alerts": "alertas",
+    "later": "más tarde",
+    "after": "después",
+    "plant": "central",
+    "owners": "propietarios",
+    "agreed": "acordaron",
+    "produce": "producir",
+    "more": "más",
+    "solve": "resolver",
+    "received": "recibieron",
+    "very": "muy",
+    "high": "altos",
+    "payments": "pagos",
+    "exchange": "intercambio",
+    "generating": "generar",
+    "gas-fired": "de gas",
+    "plants": "centrales",
+    "other": "otras",
+    "facilities": "instalaciones",
+    "helped": "ayudaron",
+    "necessary": "necesaria",
+    "during": "durante",
+    "cold": "frío",
+    "weather": "clima",
+    "conditions": "condiciones",
+    "industry": "industria",
+    "experts": "expertos",
+    "noted": "notaron",
+    "balancing": "equilibrar",
+    "system": "sistema",
+    "becoming": "volviéndose",
+    "difficult": "difícil",
+    "effects": "afecta",
+    "renewable": "renovables",
+    "sources": "fuentes",
+    "wind": "eólica",
+    "significantly": "significativamente",
+    "become": "se han vuelto",
+    "frequent": "frecuentes",
+    "months": "meses",
+    "raising": "planteando",
+    "questions": "preguntas",
+    "about": "sobre",
+    "security": "seguridad",
+    "resignation": "renuncia",
+    "chief": "principal",
+    "executive": "ejecutivo",
+    "also": "también",
+    "brought": "traído",
+    "attention": "atención",
+    "organization": "organización",
+    "however": "sin embargo",
+    "analysts": "analistas",
+    "explain": "explican",
+    "overall": "general",
+    "winter": "invierno",
+    "capacity": "capacidad",
+    "remains": "permanece",
+    "normal": "normal",
+    "compared": "comparado",
+    "past": "pasados",
+    "years": "años",
+    "tight": "limitados",
+    "periods": "periodos",
+    "automatically": "automáticamente",
+    "market": "mercado",
+    "failing": "fallando",
+    "summary": "resumen",
+    "article": "artículo",
+    "based": "basado",
+    "news": "noticias",
+    "report": "reporte",
+    "published": "publicado",
+    "by": "por",
+    "guardian": "the guardian"
+   },
+   "sources": [
+    {
+     "title": "Grid operator issues power supply alert in Great Britain for second day in a row",
+     "url": "https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain",
+     "publisher": "The Guardian",
+     "date": "2026-12-08"
+    }
+   ],
+   "audio": "audio/2026-12-29-logistics.mp3"
+  },
+  {
+   "id": "2026-12-29-soft",
+   "date": "2026-12-29",
+   "theme": "soft",
+   "group": "Interpersonal skills",
+   "kind": "paper",
+   "title": "Soft Skills and Graduate Employability in Modern Workplaces",
+   "paras": [
+    "Modern workplaces expect new graduates to possess strong interpersonal and personal abilities, often called soft skills. These non-technical attributes are vital for securing jobs and building successful careers today. Educational institutions need to understand how these abilities help students meet the expectations of employers and succeed in the professional world.",
+    "Research shows that these personal skills improve job search confidence and support long-term professional growth. Employers constantly look for specific qualities, such as effective communication, teamwork, leadership, problem-solving, and critical thinking. Having these competencies ensures that workers stay relevant and capable of adapting to changing demands in the twenty-first century.",
+    "To help students develop these important abilities, schools can use several effective strategies. These methods include self-directed learning, engaging in activities outside the classroom, and creating strong partnerships between industries and universities. Mentorship programs and work-based learning opportunities also give learners valuable practical experience before they graduate.",
+    "This article is based on a research paper abstract published by The role of soft skills in enhancing graduates’ employability: A literature review."
+   ],
+   "vocab": [
+    {
+     "w": "workplaces",
+     "d": "places where people do their jobs",
+     "es": "lugares de trabajo"
+    },
+    {
+     "w": "graduates",
+     "d": "people who finished university",
+     "es": "graduados"
+    },
+    {
+     "w": "abilities",
+     "d": "skills or talents to do something",
+     "es": "habilidades"
+    },
+    {
+     "w": "employability",
+     "d": "ability to find and keep a job",
+     "es": "empleabilidad"
+    },
+    {
+     "w": "confidence",
+     "d": "feeling sure of oneself",
+     "es": "confianza"
+    },
+    {
+     "w": "growth",
+     "d": "process of increasing or developing",
+     "es": "crecimiento"
+    },
+    {
+     "w": "strategies",
+     "d": "plans designed to achieve a goal",
+     "es": "estrategias"
+    },
+    {
+     "w": "partnerships",
+     "d": "collaborative business relationships",
+     "es": "asociaciones"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What do modern workplaces expect new graduates to have?",
+     "o": [
+      "Only technical degrees",
+      "Strong interpersonal and personal abilities",
+      "Years of management experience"
+     ],
+     "a": 1,
+     "why": "The text states that modern workplaces expect new graduates to possess strong interpersonal and personal abilities."
+    },
+    {
+     "q": "Which of the following is mentioned as a key skill employers look for?",
+     "o": [
+      "Advanced computer programming",
+      "Effective communication",
+      "Financial accounting"
+     ],
+     "a": 1,
+     "why": "The article explicitly lists effective communication as one of the key qualities employers seek."
+    },
+    {
+     "q": "How can schools help students develop these important abilities?",
+     "o": [
+      "By eliminating extracurricular activities",
+      "Through industry-university partnerships",
+      "By reducing practical experience"
+     ],
+     "a": 1,
+     "why": "The text mentions creating strong partnerships between industries and universities as a strategy."
+    },
+    {
+     "q": "What do these personal skills improve according to the research?",
+     "o": [
+      "Job search confidence",
+      "Physical fitness",
+      "Foreign language fluency"
+     ],
+     "a": 0,
+     "why": "Research shows that these personal skills improve job search confidence and support growth."
+    },
+    {
+     "q": "What type of learning opportunity is recommended for students?",
+     "o": [
+      "Work-based learning",
+      "Online gaming",
+      "Theoretical lectures only"
+     ],
+     "a": 0,
+     "why": "Work-based learning opportunities are noted as giving learners valuable practical experience."
+    },
+    {
+     "q": "In the sentence 'Modern workplaces expect new graduates to possess strong interpersonal and personal abilities...', what is the grammatical function of 'to possess'?",
+     "o": [
+      "A gerund acting as a subject",
+      "An infinitive following the verb expect",
+      "A relative clause modifying workplaces",
+      "A passive voice verb"
+     ],
+     "a": 1,
+     "why": "The verb 'expect' is followed by an object and an infinitive with 'to' ('to possess').",
+     "t": "grammar"
+    },
+    {
+     "q": "In the phrase '...abilities, often called soft skills', what grammatical structure is used?",
+     "o": [
+      "A conditional clause",
+      "A reduced relative clause",
+      "A modal verb phrase",
+      "A comparative adjective"
+     ],
+     "a": 1,
+     "why": "'often called soft skills' is a reduced relative clause meaning 'which are often called soft skills'.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "modern": "modernos",
+    "workplaces": "lugares de trabajo",
+    "expect": "esperan",
+    "new": "nuevos",
+    "graduates": "graduados",
+    "possess": "poseer",
+    "strong": "fuertes",
+    "interpersonal": "interpersonales",
+    "personal": "personales",
+    "abilities": "habilidades",
+    "often": "a menudo",
+    "called": "llamadas",
+    "soft": "blandas",
+    "skills": "competencias",
+    "non-technical": "no técnicas",
+    "attributes": "atributos",
+    "vital": "vitales",
+    "securing": "conseguir",
+    "jobs": "trabajos",
+    "building": "construir",
+    "successful": "exitosas",
+    "careers": "carreras",
+    "today": "hoy",
+    "educational": "educativas",
+    "institutions": "instituciones",
+    "need": "necesitan",
+    "understand": "entender",
+    "how": "cómo",
+    "help": "ayudan",
+    "students": "estudiantes",
+    "meet": "satisfacer",
+    "expectations": "expectativas",
+    "employers": "empleadores",
+    "succeed": "tener éxito",
+    "professional": "profesional",
+    "world": "mundo",
+    "research": "investigación",
+    "shows": "muestra",
+    "improve": "mejoran",
+    "job": "laboral",
+    "search": "búsqueda",
+    "confidence": "confianza",
+    "support": "apoyan",
+    "long-term": "largo plazo",
+    "growth": "crecimiento",
+    "constantly": "constantemente",
+    "look": "buscan",
+    "specific": "específicas",
+    "qualities": "cualidades",
+    "such": "como",
+    "effective": "efectiva",
+    "communication": "comunicación",
+    "teamwork": "trabajo en equipo",
+    "leadership": "liderazgo",
+    "problem-solving": "resolución de problemas",
+    "critical": "crítico",
+    "thinking": "pensamiento",
+    "having": "tener",
+    "competencies": "competencias",
+    "ensures": "asegura",
+    "workers": "trabajadores",
+    "stay": "permanecen",
+    "relevant": "relevantes",
+    "capable": "capaces",
+    "adapting": "adaptarse",
+    "changing": "cambiantes",
+    "demands": "exigencias",
+    "century": "siglo",
+    "develop": "desarrollar",
+    "important": "importantes",
+    "schools": "escuelas",
+    "use": "usar",
+    "several": "varias",
+    "strategies": "estrategias",
+    "methods": "métodos",
+    "include": "incluyen",
+    "self-directed": "autodirigido",
+    "learning": "aprendizaje",
+    "engaging": "participar",
+    "activities": "actividades",
+    "outside": "fuera",
+    "classroom": "aula",
+    "creating": "crear",
+    "partnerships": "asociaciones",
+    "between": "entre",
+    "industries": "industrias",
+    "universities": "universidades",
+    "mentorship": "mentoría",
+    "programs": "programas",
+    "work-based": "basado en trabajo",
+    "opportunities": "oportunidades",
+    "give": "dan",
+    "learners": "aprendices",
+    "valuable": "valiosa",
+    "practical": "práctica",
+    "experience": "experiencia",
+    "before": "antes",
+    "article": "artículo",
+    "based": "basado",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado",
+    "role": "papel",
+    "enhancing": "mejorar",
+    "employability": "empleabilidad",
+    "literature": "literatura"
+   },
+   "sources": [
+    {
+     "title": "The role of soft skills in enhancing graduates’ employability: A literature review",
+     "url": "https://doi.org/10.62037/cjer.2025.05.02.04",
+     "publisher": "Cambodian Journal of Educational Research",
+     "date": "2025-12-30"
+    }
+   ],
+   "audio": "audio/2026-12-29-soft.mp3"
+  },
   {
    "id": "2026-12-28-soft",
    "date": "2026-12-28",
@@ -11825,774 +12603,6 @@
     }
    ],
    "audio": "audio/2026-12-16-tech.mp3"
-  },
-  {
-   "id": "2026-12-15-tech",
-   "date": "2026-12-15",
-   "theme": "tech",
-   "group": "Technology trends",
-   "kind": "news",
-   "title": "AI Leader Named Time Person of the Year",
-   "paras": [
-    "Time magazine has selected Dario Amodei, the creator of the artificial intelligence company Anthropic, as its Person of the Year. The publication praised his historic contributions to the technology sector. Anthropic is responsible for creating the popular chatbot Claude, which functions across various sectors such as medicine, science, and education. The startup recently became a public company with a massive initial public offering, making Amodei extremely wealthy with a large net worth.",
-    "Despite his success, Amodei is often viewed as a reluctant prophet because he frequently warns about the dangers of artificial intelligence. Unlike some of his major rivals, he actively encourages governments to create strict rules and regulations for the industry. He believes that society needs to understand these powerful systems so that people can make informed decisions about their future, even though his own company continues building advanced models.",
-    "The rapid growth of the technology has also generated significant public concern and political debate. Many citizens worry about the environmental impact of datacenters and the potential risks to humanity. This growing backlash has influenced recent elections, with politicians promising to slow down technology development and control the industry. Amodei himself has acknowledged that these powerful systems could potentially threaten human survival.",
-    "This summary of recent events and public reactions is based on a news article published by Time magazine. Readers can learn more about how major media outlets select prominent figures who significantly influence our global society each year."
-   ],
-   "vocab": [
-    {
-     "w": "selected",
-     "d": "chosen from a group",
-     "es": "seleccionado"
-    },
-    {
-     "w": "creator",
-     "d": "a person who makes something new",
-     "es": "creador"
-    },
-    {
-     "w": "chatbot",
-     "d": "a computer program designed to talk with people",
-     "es": "chatbot"
-    },
-    {
-     "w": "wealthy",
-     "d": "having a lot of money",
-     "es": "adinerado"
-    },
-    {
-     "w": "regulations",
-     "d": "official rules that control how something is done",
-     "es": "regulaciones"
-    },
-    {
-     "w": "survive",
-     "d": "to continue to live or exist",
-     "es": "sobrevivir"
-    },
-    {
-     "w": "concern",
-     "d": "a feeling of worry about something important",
-     "es": "preocupación"
-    },
-    {
-     "w": "prominent",
-     "d": "important and well-known",
-     "es": "destacado"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Who was named Person of the Year by Time magazine?",
-     "o": [
-      "A leader from Google",
-      "Dario Amodei from Anthropic",
-      "A politician from the Democrats"
-     ],
-     "a": 1,
-     "why": "The text states that Dario Amodei, creator of Anthropic, received this title."
-    },
-    {
-     "q": "What is the name of the chatbot created by Anthropic?",
-     "o": [
-      "Claude",
-      "Time",
-      "Google"
-     ],
-     "a": 0,
-     "why": "The article mentions that Anthropic is responsible for creating Claude."
-    },
-    {
-     "q": "What does Amodei encourage governments to do regarding artificial intelligence?",
-     "o": [
-      "Ignore the technology completely",
-      "Create strict rules and regulations",
-      "Stop using datacenters"
-     ],
-     "a": 1,
-     "why": "He actively encourages governments to create strict rules and regulations for the industry."
-    },
-    {
-     "q": "How do many citizens feel about the rapid growth of the technology?",
-     "o": [
-      "They have no opinion",
-      "They feel very excited without worries",
-      "They feel significant public concern"
-     ],
-     "a": 2,
-     "why": "The text notes that the growth has generated significant public concern."
-    },
-    {
-     "q": "Where does this article get its information from?",
-     "o": [
-      "Time magazine",
-      "A science fiction book",
-      "An election report"
-     ],
-     "a": 0,
-     "why": "The final paragraph states the article is based on a news report by Time magazine."
-    },
-    {
-     "q": "Identify the grammar structure in this sentence from paragraph 2: 'Unlike some of his major rivals, he actively encourages governments to create strict rules...'",
-     "o": [
-      "Passive voice with an auxiliary verb",
-      "A gerund phrase acting as a subject",
-      "An infinitive phrase acting as the object of the verb 'encourage'",
-      "A first conditional sentence"
-     ],
-     "a": 2,
-     "t": "grammar",
-     "why": "The phrase 'to create' is an infinitive used as the object complement after the verb 'encourage'."
-    },
-    {
-     "q": "Analyze the relative or modifying structure in this phrase from paragraph 4: '...based on a news article published by Time magazine.'",
-     "o": [
-      "A reduced relative clause functioning as an adjective",
-      "A modal verb expressing strong obligation",
-      "A superlative comparison",
-      "A present continuous tense verb"
-     ],
-     "a": 0,
-     "t": "grammar",
-     "why": "'published by Time magazine' is a reduced relative clause (meaning 'which was published by...') modifying 'news article'."
-    }
-   ],
-   "gloss": {
-    "time": "tiempo",
-    "magazine": "revista",
-    "has": "ha",
-    "selected": "seleccionado",
-    "dario": "dario",
-    "amodei": "amodei",
-    "creator": "creador",
-    "artificial": "artificial",
-    "intelligence": "inteligencia",
-    "company": "empresa",
-    "anthropic": "anthropic",
-    "person": "persona",
-    "year": "año",
-    "publication": "publicación",
-    "praised": "elogió",
-    "historic": "histórico",
-    "contributions": "contribuciones",
-    "technology": "tecnología",
-    "sector": "sector",
-    "responsible": "responsable",
-    "creating": "crear",
-    "popular": "popular",
-    "chatbot": "chat",
-    "claude": "claude",
-    "functions": "funciona",
-    "across": "en",
-    "various": "varios",
-    "sectors": "sectores",
-    "such": "como",
-    "medicine": "medicina",
-    "science": "ciencia",
-    "education": "educación",
-    "startup": "empresa emergente",
-    "recently": "recientemente",
-    "became": "se convirtió",
-    "public": "pública",
-    "massive": "masiva",
-    "initial": "inicial",
-    "offering": "oferta",
-    "making": "haciendo",
-    "extremely": "extremadamente",
-    "wealthy": "adinerado",
-    "large": "gran",
-    "net": "neto",
-    "worth": "valor",
-    "despite": "a pesar de",
-    "success": "éxito",
-    "often": "a menudo",
-    "viewed": "visto",
-    "reluctant": "renuente",
-    "prophet": "profeta",
-    "frequently": "frecuentemente",
-    "warns": "advierte",
-    "dangers": "peligros",
-    "unlike": "a diferencia de",
-    "major": "principales",
-    "rivals": "rivales",
-    "actively": "activamente",
-    "encourages": "alienta",
-    "governments": "gobiernos",
-    "create": "crear",
-    "strict": "estrictas",
-    "rules": "reglas",
-    "regulations": "regulaciones",
-    "industry": "industria",
-    "believes": "cree",
-    "society": "sociedad",
-    "needs": "necesita",
-    "understand": "entender",
-    "these": "estos",
-    "powerful": "poderosos",
-    "systems": "sistemas",
-    "people": "personas",
-    "can": "pueden",
-    "make": "tomar",
-    "informed": "informadas",
-    "decisions": "decisiones",
-    "about": "sobre",
-    "future": "futuro",
-    "even": "incluso",
-    "though": "aunque",
-    "own": "propia",
-    "continues": "continúa",
-    "building": "construyendo",
-    "advanced": "avanzados",
-    "models": "modelos",
-    "rapid": "rápido",
-    "growth": "crecimiento",
-    "also": "también",
-    "generated": "generado",
-    "significant": "significativa",
-    "concern": "preocupación",
-    "political": "político",
-    "debate": "debate",
-    "citizens": "ciudadanos",
-    "worry": "preocupan",
-    "environmental": "ambiental",
-    "impact": "impacto",
-    "datacenters": "centros de datos",
-    "potential": "potenciales",
-    "risks": "riesgos",
-    "humanity": "humanidad",
-    "growing": "creciente",
-    "backlash": "reacción negativa",
-    "influenced": "influenciado",
-    "recent": "recientes",
-    "elections": "elecciones",
-    "politicians": "políticos",
-    "promising": "prometiendo",
-    "slow": "frenar",
-    "down": "el",
-    "control": "controlar",
-    "himself": "él mismo",
-    "acknowledged": "reconoció",
-    "could": "podrían",
-    "potentially": "potencialmente",
-    "threaten": "amenazar",
-    "human": "humana",
-    "survival": "supervivencia",
-    "summary": "resumen",
-    "events": "eventos",
-    "reactions": "reacciones",
-    "based": "basado",
-    "news": "noticia",
-    "article": "artículo",
-    "published": "publicado",
-    "readers": "lectores",
-    "learn": "aprender",
-    "more": "más",
-    "how": "cómo",
-    "media": "medios",
-    "outlets": "medios",
-    "select": "seleccionan",
-    "prominent": "destacados",
-    "figures": "figuras",
-    "significantly": "significativamente",
-    "influence": "influyen",
-    "global": "global",
-    "every": "cada"
-   },
-   "sources": [
-    {
-     "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
-     "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
-     "publisher": "The Guardian",
-     "date": "2026-12-10"
-    }
-   ],
-   "audio": "audio/2026-12-15-tech.mp3"
-  },
-  {
-   "id": "2026-12-15-energy",
-   "date": "2026-12-15",
-   "theme": "energy",
-   "group": "Energy markets and renewables",
-   "kind": "paper",
-   "title": "Managing Revenue Risk in Renewable Energy Markets",
-   "paras": [
-    "Clean energy producers face a complex financial danger known as shape risk. This danger comes from changing electricity prices, total production amounts, and how these two factors move together over time. As solar and wind power become more common in local grids, managing this revenue uncertainty grows increasingly important for operators.",
-    "This study investigates whether a specific metric called the Quality Factor index can help reduce this risk. The index measures the actual market value of generated power compared to average prices. Researchers built daily and weekly indices for solar power in Japan and wind power in Texas to test potential financial contracts.",
-    "The findings demonstrate that using this index in risk management strategies can successfully lower financial exposure. The benefits vary depending on the specific energy technology and the timeframe used. Solar power in Japan showed improvements at both daily and weekly levels, while wind power in Texas mainly improved over weekly periods. Advanced statistical models also helped forecast future index values and price derivatives.",
-    "Ultimately, these results suggest that Quality Factor indices could play a valuable role in future renewable energy risk management. This short article is based on a research paper abstract published by Elsevier."
-   ],
-   "vocab": [
-    {
-     "w": "revenue",
-     "d": "money that a company receives from its business activities",
-     "es": "ingresos"
-    },
-    {
-     "w": "uncertainty",
-     "d": "a state of having doubt about what will happen",
-     "es": "incertidumbre"
-    },
-    {
-     "w": "metric",
-     "d": "a standard of measurement",
-     "es": "métrica"
-    },
-    {
-     "w": "exposure",
-     "d": "being in a situation where financial loss is possible",
-     "es": "exposición"
-    },
-    {
-     "w": "timeframe",
-     "d": "a period of time during which something happens",
-     "es": "plazo"
-    },
-    {
-     "w": "forecast",
-     "d": "to predict or calculate future events",
-     "es": "pronosticar"
-    },
-    {
-     "w": "derivatives",
-     "d": "financial contracts whose value depends on an underlying asset",
-     "es": "derivados"
-    },
-    {
-     "w": "publisher",
-     "d": "a company that prepares and issues books or research papers",
-     "es": "editorial"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is shape risk?",
-     "o": [
-      "A danger related to prices, production amounts, and their movement over time",
-      "The physical damage to solar panels caused by storms",
-      "The risk of running out of fossil fuels completely"
-     ],
-     "a": 0,
-     "why": "The text states that shape risk comes from changing electricity prices, total production amounts, and how they move together over time."
-    },
-    {
-     "q": "What index did the researchers evaluate?",
-     "o": [
-      "The Quality Factor index",
-      "The Global Weather index",
-      "The Carbon Emission index"
-     ],
-     "a": 0,
-     "why": "The study investigates whether the Quality Factor index can help reduce revenue risk."
-    },
-    {
-     "q": "Where was the wind power data collected?",
-     "o": [
-      "Kyushu, Japan",
-      "ERCOT, Texas",
-      "London, United Kingdom"
-     ],
-     "a": 1,
-     "why": "The text mentions researchers tested solar power in Japan and wind power in Texas."
-    },
-    {
-     "q": "How did wind power in Texas benefit from the index?",
-     "o": [
-      "It improved mainly at weekly horizons",
-      "It showed no improvement at all",
-      "It improved only at daily horizons"
-     ],
-     "a": 0,
-     "why": "The article states that wind power in Texas mainly improved over weekly periods."
-    },
-    {
-     "q": "Who published the research paper abstract?",
-     "o": [
-      "Springer",
-      "Elsevier",
-      "Wiley"
-     ],
-     "a": 1,
-     "why": "The final paragraph explicitly states the paper was published by Elsevier."
-    },
-    {
-     "q": "In the sentence 'This study investigates whether a specific metric called the Quality Factor index can help reduce this risk,' what grammatical role does the phrase 'called the Quality Factor index' play?",
-     "o": [
-      "A reduced relative clause acting as an adjective to modify 'metric'",
-      "An independent main clause explaining a new idea",
-      "A conditional clause expressing a future possibility",
-      "A prepositional phrase indicating location"
-     ],
-     "a": 0,
-     "why": "The phrase 'called the Quality Factor index' is a reduced relative clause (which is called) modifying the noun 'metric'.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the sentence 'Advanced statistical models also helped forecast future index values,' which grammatical structure follows the verb 'helped'?",
-     "o": [
-      "A gerund with a preposition",
-      "A bare infinitive without 'to'",
-      "A passive participle",
-      "A relative pronoun"
-     ],
-     "a": 1,
-     "why": "The verb 'help' can be followed directly by an infinitive without 'to' (forecast), which is a bare infinitive.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "clean": "limpio",
-    "energy": "energía",
-    "producers": "productores",
-    "face": "enfrentan",
-    "complex": "complejo",
-    "financial": "financiero",
-    "danger": "peligro",
-    "known": "conocido",
-    "shape": "de forma",
-    "risk": "riesgo",
-    "comes": "proviene",
-    "changing": "cambiantes",
-    "electricity": "electricidad",
-    "prices": "precios",
-    "total": "total",
-    "production": "producción",
-    "amounts": "cantidades",
-    "how": "cómo",
-    "these": "estos",
-    "two": "dos",
-    "factors": "factores",
-    "move": "se mueven",
-    "together": "juntos",
-    "over": "con el",
-    "time": "tiempo",
-    "solar": "solar",
-    "wind": "eólica",
-    "power": "energía",
-    "become": "se vuelven",
-    "more": "más",
-    "common": "comunes",
-    "local": "locales",
-    "grids": "redes",
-    "managing": "gestionar",
-    "revenue": "ingresos",
-    "uncertainty": "incertidumbre",
-    "grows": "crece",
-    "increasingly": "cada vez",
-    "important": "importante",
-    "operators": "operadores",
-    "study": "estudio",
-    "investigates": "investiga",
-    "whether": "si",
-    "specific": "específico",
-    "metric": "métrica",
-    "called": "llamado",
-    "quality": "de calidad",
-    "factor": "factor",
-    "index": "índice",
-    "help": "ayudar",
-    "reduce": "reducir",
-    "this": "este",
-    "measures": "mide",
-    "actual": "real",
-    "market": "de mercado",
-    "value": "valor",
-    "generated": "generada",
-    "compared": "comparado",
-    "average": "promedio",
-    "researchers": "investigadores",
-    "built": "construyeron",
-    "daily": "diarios",
-    "weekly": "semanales",
-    "indices": "índices",
-    "japan": "japón",
-    "texas": "texas",
-    "test": "probar",
-    "potential": "potenciales",
-    "contracts": "contratos",
-    "findings": "hallazgos",
-    "demonstrate": "demuestran",
-    "using": "utilizar",
-    "strategies": "estrategias",
-    "can": "pueden",
-    "successfully": "exitosamente",
-    "lower": "reducir",
-    "exposure": "exposición",
-    "benefits": "beneficios",
-    "vary": "varían",
-    "depending": "dependiendo",
-    "technology": "tecnología",
-    "timeframe": "plazo",
-    "used": "utilizado",
-    "showed": "mostró",
-    "improvements": "mejoras",
-    "both": "ambos",
-    "levels": "niveles",
-    "while": "mientras",
-    "mainly": "principalmente",
-    "improved": "mejoró",
-    "periods": "períodos",
-    "advanced": "avanzados",
-    "statistical": "estadísticos",
-    "models": "modelos",
-    "also": "también",
-    "helped": "ayudaron",
-    "forecast": "pronosticar",
-    "future": "futuros",
-    "values": "valores",
-    "derivatives": "derivados",
-    "ultimately": "en última instancia",
-    "results": "resultados",
-    "suggest": "sugieren",
-    "could": "podrían",
-    "play": "desempeñar",
-    "valuable": "valioso",
-    "role": "papel",
-    "short": "corto",
-    "article": "artículo",
-    "based": "basado",
-    "research": "de investigación",
-    "paper": "documento",
-    "abstract": "resumen",
-    "published": "publicado",
-    "elsevier": "elsevier"
-   },
-   "sources": [
-    {
-     "title": "Hedging Shape Risk in Renewable Energy Markets: Empirical Evidence on Hedging Effectiveness Using the Quality Factor (QF) Index",
-     "url": "https://doi.org/10.3390/en19133044",
-     "publisher": "Energies",
-     "date": "2026-06-27"
-    }
-   ],
-   "audio": "audio/2026-12-15-energy.mp3"
-  },
-  {
-   "id": "2026-12-15-soft",
-   "date": "2026-12-15",
-   "theme": "soft",
-   "group": "Interpersonal skills",
-   "kind": "paper",
-   "title": "How Inclusion and Teamwork Build Stronger Employee Loyalty",
-   "paras": [
-    "Modern workplaces often try to create environments where every worker feels valued and treated fairly. This research explores how these inclusive practices connect to worker dedication and company loyalty. Specifically, the study looks at how teamwork helps connect an inclusive workplace to stronger employee commitment.",
-    "To understand this dynamic, researchers gathered data from workers in both government and private companies. They used a detailed questionnaire to collect responses from 382 participants. Then, they applied a statistical method called structural equation modelling to analyze the connections between inclusion, teamwork, and loyalty.",
-    "The results show that making workers feel included has a very positive effect on collaboration and dedication. Good teamwork also boosts loyalty on its own and partially connects inclusion to commitment. In short, when companies build collaborative and welcoming spaces, workers feel much more loyal and cooperative.",
-    "This short article is based on a research paper abstract published in the journal that examines inclusive workplace practices and organisational commitment, mediated by teamwork."
-   ],
-   "vocab": [
-    {
-     "w": "workplace",
-     "d": "the office or building where people do their jobs",
-     "es": "lugar de trabajo"
-    },
-    {
-     "w": "fairly",
-     "d": "in a way that is right and treats everyone equally",
-     "es": "equitativamente"
-    },
-    {
-     "w": "dedication",
-     "d": "hard work and loyalty given to something",
-     "es": "dedicación"
-    },
-    {
-     "w": "questionnaire",
-     "d": "a list of written questions used to gather information",
-     "es": "cuestionario"
-    },
-    {
-     "w": "statistical",
-     "d": "relating to the use of numbers and data",
-     "es": "estadístico"
-    },
-    {
-     "w": "collaboration",
-     "d": "working together with others to achieve a goal",
-     "es": "colaboración"
-    },
-    {
-     "w": "welcoming",
-     "d": "friendly and making people feel comfortable",
-     "es": "acogedor"
-    },
-    {
-     "w": "journal",
-     "d": "an academic magazine that publishes research papers",
-     "es": "revista académica"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What two main sectors did the study include?",
-     "o": [
-      "Government and private companies",
-      "Schools and hospitals",
-      "Small and large factories"
-     ],
-     "a": 0,
-     "why": "The text states that researchers gathered data from workers in both government and private companies."
-    },
-    {
-     "q": "How many valid responses did the researchers analyze?",
-     "o": [
-      "182 responses",
-      "282 responses",
-      "382 responses"
-     ],
-     "a": 2,
-     "why": "The text explicitly mentions that they collected responses from 382 participants."
-    },
-    {
-     "q": "What statistical method did the researchers use?",
-     "o": [
-      "Structural equation modelling",
-      "Random sampling theory",
-      "Linear regression analysis"
-     ],
-     "a": 0,
-     "why": "The second paragraph explains that they used a statistical method called structural equation modelling."
-    },
-    {
-     "q": "What did the results reveal about inclusive practices?",
-     "o": [
-      "They have a negative effect on collaboration.",
-      "They have a very positive effect on collaboration and dedication.",
-      "They have no impact on worker loyalty."
-     ],
-     "a": 1,
-     "why": "Paragraph three states that making workers feel included has a very positive effect on collaboration and dedication."
-    },
-    {
-     "q": "What helps connect inclusion to employee commitment?",
-     "o": [
-      "Higher salaries",
-      "Good teamwork",
-      "Longer working hours"
-     ],
-     "a": 1,
-     "why": "The text explains that teamwork helps connect an inclusive workplace to stronger employee commitment."
-    },
-    {
-     "q": "In the phrase \"where every worker feels valued\", what type of clause is \"where every worker feels valued\"?",
-     "o": [
-      "An adverbial clause",
-      "A relative clause",
-      "A noun clause",
-      "A conditional clause"
-     ],
-     "a": 1,
-     "t": "grammar",
-     "why": "The relative adverb 'where' introduces a relative clause that modifies the noun phrase 'environments'."
-    },
-    {
-     "q": "In the sentence \"Researchers gathered data from workers in both government and private companies\", which word functions as a coordinating correlative conjunction pair?",
-     "o": [
-      "gathered ... from",
-      "workers ... in",
-      "both ... and",
-      "private ... companies"
-     ],
-     "a": 2,
-     "t": "grammar",
-     "why": "The structure 'both ... and' is a correlative conjunction used to join two parallel elements (government and private companies)."
-    }
-   ],
-   "gloss": {
-    "modern": "moderno",
-    "workplaces": "lugares de trabajo",
-    "often": "a menudo",
-    "try": "intentan",
-    "create": "crear",
-    "environments": "entornos",
-    "where": "donde",
-    "every": "cada",
-    "worker": "trabajador",
-    "feels": "siente",
-    "valued": "valorado",
-    "treated": "tratado",
-    "fairly": "equitativamente",
-    "this": "esta",
-    "research": "investigación",
-    "explores": "explora",
-    "how": "cómo",
-    "these": "estas",
-    "inclusive": "inclusivas",
-    "practices": "prácticas",
-    "connect": "conectan",
-    "dedication": "dedicación",
-    "company": "empresa",
-    "loyalty": "lealtad",
-    "specifically": "específicamente",
-    "study": "estudio",
-    "looks": "analiza",
-    "teamwork": "trabajo en equipo",
-    "helps": "ayuda",
-    "stronger": "más fuerte",
-    "employee": "empleado",
-    "commitment": "compromiso",
-    "understand": "entender",
-    "dynamic": "dinámica",
-    "researchers": "investigadores",
-    "gathered": "recolectaron",
-    "data": "datos",
-    "workers": "trabajadores",
-    "both": "ambos",
-    "government": "gobierno",
-    "private": "privadas",
-    "companies": "empresas",
-    "used": "utilizaron",
-    "detailed": "detallado",
-    "questionnaire": "cuestionario",
-    "collect": "recopilar",
-    "responses": "respuestas",
-    "participants": "participantes",
-    "then": "luego",
-    "applied": "aplicaron",
-    "statistical": "estadístico",
-    "method": "método",
-    "called": "llamado",
-    "structural": "estructural",
-    "equation": "ecuación",
-    "modelling": "modelado",
-    "analyze": "analizar",
-    "connections": "conexiones",
-    "results": "resultados",
-    "show": "muestran",
-    "making": "hacer que",
-    "included": "incluido",
-    "very": "muy",
-    "positive": "positivo",
-    "effect": "efecto",
-    "collaboration": "colaboración",
-    "good": "buen",
-    "also": "también",
-    "boosts": "impulsa",
-    "own": "propio",
-    "partially": "parcialmente",
-    "short": "corto",
-    "build": "construyen",
-    "welcoming": "acogedores",
-    "spaces": "espacios",
-    "much": "mucho",
-    "cooperative": "cooperativos",
-    "article": "artículo",
-    "based": "basado",
-    "paper": "documento",
-    "abstract": "resumen",
-    "published": "publicado",
-    "journal": "revista",
-    "examines": "examina",
-    "mediated": "mediado"
-   },
-   "sources": [
-    {
-     "title": "Inclusive Workplace Practices and Organisational Commitment: The Mediating Influence of Teamwork",
-     "url": "https://doi.org/10.51583/ijltemas.2026.150500215",
-     "publisher": "International Journal of Latest Technology in Engineering Management & Applied Science",
-     "date": "2026-06-16"
-    }
-   ],
-   "audio": "audio/2026-12-15-soft.mp3"
   }
  ]
 }

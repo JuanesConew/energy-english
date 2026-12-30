@@ -1,6 +1,530 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "articles": [
+  {
+   "id": "2026-12-30-tech",
+   "date": "2026-12-30",
+   "theme": "tech",
+   "group": "Technology trends",
+   "kind": "paper",
+   "title": "New Trends Shaping Modern Operational Technology and Industrial Systems",
+   "paras": [
+    "Operational Technology, which controls industrial machines, is changing very fast. Traditional industrial systems now connect with Information Technology, creating smart networks. A recent academic review examines the major technology trends currently altering industrial environments. These trends affect how factories and plants are built, operated, and protected against digital threats.",
+    "The review gathers information from various academic and industry sources to identify eight key areas. These areas include edge computing, artificial intelligence, digital twins, and strict cybersecurity models known as Zero Trust. Other important topics are advanced wireless networks like fifth-generation mobile technology, flexible software platforms, and virtual controllers. Together, these modern tools create an integrated system that enables real-time decisions and strong operational resilience.",
+    "However, this technological transformation brings several serious challenges. Industrial facilities face greater cybersecurity risks because connected networks have larger attack surfaces. Other obstacles include poor data quality, a shortage of skilled workers, and difficulties in making different vendor products work together. The study notes that achieving a fully autonomous and secure future requires better coordination among industrial standards, proper governance, and human collaboration.",
+    "Ultimately, this article is based on a research paper abstract published under the title The Convergence of Intelligence and Infrastructure: A Review of Emerging Technology Trends Reshaping Modern Operational Technology (OT) Ecosystems. The document was issued in a peer-reviewed academic journal."
+   ],
+   "vocab": [
+    {
+     "w": "operational",
+     "d": "relating to the way a business or machine works",
+     "es": "operativo"
+    },
+    {
+     "w": "technology",
+     "d": "methods and machinery used in industry",
+     "es": "tecnología"
+    },
+    {
+     "w": "networks",
+     "d": "connected systems of computers or devices",
+     "es": "redes"
+    },
+    {
+     "w": "review",
+     "d": "a formal evaluation of published studies",
+     "es": "estudio"
+    },
+    {
+     "w": "environments",
+     "d": "surrounding conditions where activities take place",
+     "es": "entornos"
+    },
+    {
+     "w": "cybersecurity",
+     "d": "protection of computer systems from theft or damage",
+     "es": "ciberseguridad"
+    },
+    {
+     "w": "autonomous",
+     "d": "acting independently without human control",
+     "es": "autónomo"
+    },
+    {
+     "w": "coordination",
+     "d": "the organization of different elements to work together",
+     "es": "coordinación"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What two types of systems are now converging in industrial environments?",
+     "o": [
+      "Operational Technology and Information Technology",
+      "Agriculture Technology and Information Systems",
+      "Digital Networks and Mechanical Hardware"
+     ],
+     "a": 0,
+     "why": "The text states that traditional industrial systems now connect with Information Technology."
+    },
+    {
+     "q": "How many key technology areas does the review identify?",
+     "o": [
+      "Five",
+      "Eight",
+      "Ten"
+     ],
+     "a": 1,
+     "why": "The text mentions that the review identifies eight key areas."
+    },
+    {
+     "q": "What is one major challenge mentioned in the article?",
+     "o": [
+      "A surplus of skilled workers",
+      "Decreased network connection speeds",
+      "Greater cybersecurity risks from larger attack surfaces"
+     ],
+     "a": 2,
+     "why": "The text states that industrial facilities face greater cybersecurity risks because connected networks have larger attack surfaces."
+    },
+    {
+     "q": "What helps enable real-time decisions in modern industrial systems?",
+     "o": [
+      "An integrated system of modern tools",
+      "Older mechanical controllers",
+      "Isolated computers without internet"
+     ],
+     "a": 0,
+     "why": "The text explains that these modern tools create an integrated system that enables real-time decisions."
+    },
+    {
+     "q": "What is needed to achieve a fully autonomous future?",
+     "o": [
+      "Removing all human workers completely",
+      "Better coordination among standards, governance, and collaboration",
+      "Using only wireless networks"
+     ],
+     "a": 1,
+     "why": "The text notes that achieving a fully autonomous and secure future requires better coordination among industrial standards, proper governance, and human collaboration."
+    },
+    {
+     "q": "In the sentence 'Traditional industrial systems now connect with Information Technology, creating smart networks.', what is the grammatical role of 'creating'?",
+     "o": [
+      "A present participle used in a reduced clause showing result",
+      "A main verb in the simple present tense",
+      "An infinitive verb expressing purpose",
+      "A gerund acting as the subject of the sentence"
+     ],
+     "a": 0,
+     "why": "The word 'creating' is a present participle forming a participial clause that describes the resulting action of the connection.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the phrase 'achieving a fully autonomous and secure future requires better coordination', what grammatical role does 'achieving' play?",
+     "o": [
+      "An adjective modifying the future",
+      "A gerund acting as the subject of the sentence",
+      "A past participle describing coordination",
+      "An adverb modifying the verb requires"
+     ],
+     "a": 1,
+     "why": "The verb form ending in -ing ('achieving') functions as a gerund, serving as the subject noun phrase of the verb 'requires'.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "operational": "operativo",
+    "technology": "tecnología",
+    "controls": "controla",
+    "industrial": "industrial",
+    "machines": "máquinas",
+    "changing": "cambiando",
+    "fast": "rápido",
+    "traditional": "tradicional",
+    "systems": "sistemas",
+    "now": "ahora",
+    "connect": "conectan",
+    "information": "información",
+    "creating": "creando",
+    "smart": "inteligentes",
+    "networks": "redes",
+    "recent": "reciente",
+    "academic": "académico",
+    "review": "estudio",
+    "examines": "examina",
+    "major": "principales",
+    "trends": "tendencias",
+    "currently": "actualmente",
+    "altering": "alterando",
+    "environments": "entornos",
+    "affect": "afectan",
+    "how": "cómo",
+    "factories": "fábricas",
+    "plants": "plantas",
+    "built": "construidas",
+    "operated": "operadas",
+    "protected": "protegidas",
+    "against": "contra",
+    "digital": "digitales",
+    "threats": "amenazas",
+    "gathers": "reúne",
+    "data": "datos",
+    "various": "varios",
+    "sources": "fuentes",
+    "identify": "identificar",
+    "eight": "ocho",
+    "key": "clave",
+    "areas": "áreas",
+    "include": "incluyen",
+    "edge": "periférica",
+    "computing": "computación",
+    "artificial": "artificial",
+    "intelligence": "inteligencia",
+    "twins": "gemelos",
+    "strict": "estrictos",
+    "cybersecurity": "ciberseguridad",
+    "models": "modelos",
+    "known": "conocidos",
+    "zero": "cero",
+    "trust": "confianza",
+    "other": "otras",
+    "important": "importantes",
+    "topics": "temas",
+    "advanced": "avanzadas",
+    "wireless": "inalámbricas",
+    "mobile": "móvil",
+    "flexible": "flexibles",
+    "software": "software",
+    "platforms": "plataformas",
+    "virtual": "virtuales",
+    "controllers": "controladores",
+    "together": "juntas",
+    "modern": "modernas",
+    "tools": "herramientas",
+    "integrated": "integrado",
+    "enables": "permite",
+    "real": "tiempo real",
+    "decisions": "decisiones",
+    "strong": "fuerte",
+    "resilience": "resiliencia",
+    "however": "sin embargo",
+    "technological": "tecnológica",
+    "transformation": "transformación",
+    "brings": "trae",
+    "several": "varios",
+    "serious": "serios",
+    "challenges": "retos",
+    "facilities": "instalaciones",
+    "face": "enfrentan",
+    "greater": "mayores",
+    "risks": "riesgos",
+    "because": "porque",
+    "larger": "más grandes",
+    "attack": "ataque",
+    "surfaces": "superficies",
+    "obstacles": "obstáculos",
+    "poor": "mala",
+    "quality": "calidad",
+    "shortage": "escasez",
+    "skilled": "calificados",
+    "workers": "trabajadores",
+    "difficulties": "dificultades",
+    "making": "hacer",
+    "different": "diferentes",
+    "vendor": "proveedor",
+    "products": "productos",
+    "work": "funcionar",
+    "study": "estudio",
+    "notes": "nota",
+    "achieving": "lograr",
+    "fully": "completamente",
+    "autonomous": "autónomo",
+    "secure": "seguro",
+    "future": "futuro",
+    "requires": "requiere",
+    "better": "mejor",
+    "coordination": "coordinación",
+    "among": "entre",
+    "standards": "estándares",
+    "proper": "adecuada",
+    "governance": "gobernanza",
+    "human": "humana",
+    "collaboration": "colaboración",
+    "ultimately": "en última instancia",
+    "article": "artículo",
+    "based": "basado",
+    "research": "investigación",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado",
+    "under": "bajo",
+    "title": "título",
+    "convergence": "convergencia",
+    "infrastructure": "infraestructura",
+    "emerging": "emergentes",
+    "resupining": "remodelando",
+    "ecosystems": "ecosistemas",
+    "document": "documento",
+    "issued": "emitido",
+    "peer": "revisado por pares",
+    "journal": "revista científica"
+   },
+   "sources": [
+    {
+     "title": "The Convergence of Intelligence and Infrastructure: A Review of Emerging Technology Trends Reshaping Modern Operational Technology (OT) Ecosystems",
+     "url": "https://doi.org/10.5281/zenodo.20353281",
+     "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+     "date": "2026-05-25"
+    }
+   ],
+   "audio": "audio/2026-12-30-tech.mp3"
+  },
+  {
+   "id": "2026-12-30-energy",
+   "date": "2026-12-30",
+   "theme": "energy",
+   "group": "Energy markets and renewables",
+   "kind": "news",
+   "title": "Severe Weather and Power Outages Hit Victoria and Australia",
+   "paras": [
+    "A sudden weather change brought very strong winds and high temperatures to southern Australia, causing widespread damage and power cuts. Many homes and businesses lost electricity after strong gusts knocked down trees and damaged power lines. Emergency services received hundreds of calls for help related to fallen trees and structural damage in several towns.",
+    "The extreme weather followed extremely hot conditions and high fire dangers across the region. Power companies explained that safety settings and damaged networks made it difficult to restore electricity quickly, leaving many holiday areas without power. Meanwhile, active bushfires remained a serious concern under dangerous fire ratings.",
+    "Experts noted that hot air moved across the country, creating high temperatures and very strong winds that increased the risk of fires and thunderstorms. Residents in affected areas were advised to prepare for long power interruptions, and some locals decided to leave their homes due to the high risks.",
+    "This summary article is based on a news report published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "weather",
+     "d": "the state of the atmosphere",
+     "es": "clima"
+    },
+    {
+     "w": "damage",
+     "d": "harm or injury",
+     "es": "daño"
+    },
+    {
+     "w": "power",
+     "d": "electricity supply",
+     "es": "energía"
+    },
+    {
+     "w": "trees",
+     "d": "large woody plants",
+     "es": "árboles"
+    },
+    {
+     "w": "fires",
+     "d": "destructive burning",
+     "es": "incendios"
+    },
+    {
+     "w": "winds",
+     "d": "moving air",
+     "es": "vientos"
+    },
+    {
+     "w": "hot",
+     "d": "having a high temperature",
+     "es": "caliente"
+    },
+    {
+     "w": "residents",
+     "d": "people living in a place",
+     "es": "residentes"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What caused the power outages in Victoria?",
+     "o": [
+      "Heavy rain and floods",
+      "Strong winds and fallen trees",
+      "Earthquakes and landslides"
+     ],
+     "a": 1,
+     "why": "The text states that strong gusts knocked down trees and damaged power lines, causing power cuts."
+    },
+    {
+     "q": "How did emergency services respond?",
+     "o": [
+      "They received hundreds of calls for help",
+      "They evacuated the whole state",
+      "They ignored the emergency calls"
+     ],
+     "a": 0,
+     "why": "Emergency services received hundreds of calls regarding fallen trees and structural damage."
+    },
+    {
+     "q": "What preceded the severe winds?",
+     "o": [
+      "Heavy snow",
+      "Extremely hot conditions",
+      "Constant freezing rain"
+     ],
+     "a": 1,
+     "why": "The extreme weather followed very hot conditions and high fire dangers."
+    },
+    {
+     "q": "Why was restoring electricity difficult?",
+     "o": [
+      "Because workers were on strike",
+      "Because of safety settings and damaged networks",
+      "Because there was no equipment left"
+     ],
+     "a": 1,
+     "why": "Power companies explained that safety settings and damaged networks slowed down restoration."
+    },
+    {
+     "q": "What did some local residents decide to do?",
+     "o": [
+      "Leave their homes due to risks",
+      "Build large walls",
+      "Start new fires"
+     ],
+     "a": 0,
+     "why": "Some locals decided to leave their homes because of the high risks."
+    },
+    {
+     "t": "grammar",
+     "q": "In the sentence 'A sudden weather change brought very strong winds and high temperatures to southern Australia, causing widespread damage and power cuts,' what is the grammar role of 'causing'?",
+     "o": [
+      "A relative clause",
+      "A present participle phrase showing result",
+      "A modal verb phrase",
+      "A conditional clause"
+     ],
+     "a": 1,
+     "why": "The phrase starting with 'causing' is a participial phrase used to express the result of the main clause."
+    },
+    {
+     "t": "grammar",
+     "q": "In the sentence 'Power companies explained that safety settings and damaged networks made it difficult to restore electricity quickly,' what grammar structure is 'to restore'?",
+     "o": [
+      "A gerund acting as a subject",
+      "An infinitive of purpose or complement",
+      "A passive voice verb",
+      "A comparative adjective"
+     ],
+     "a": 1,
+     "why": "'To restore' is an infinitive used here as part of the object complement structure with 'made it difficult'."
+    }
+   ],
+   "gloss": {
+    "a": "un",
+    "sudden": "repentino",
+    "weather": "clima",
+    "change": "cambio",
+    "brought": "trajo",
+    "very": "muy",
+    "strong": "fuertes",
+    "winds": "vientos",
+    "and": "y",
+    "high": "altas",
+    "temperatures": "temperaturas",
+    "to": "a",
+    "southern": "del sur",
+    "australia": "australia",
+    "causing": "causando",
+    "widespread": "generalizado",
+    "damage": "daño",
+    "power": "energía",
+    "cuts": "cortes",
+    "many": "muchos",
+    "homes": "hogares",
+    "businesses": "negocios",
+    "lost": "perdieron",
+    "electricity": "electricidad",
+    "after": "después de",
+    "gusts": "ráfagas",
+    "knocked": "derribaron",
+    "down": "abajo",
+    "trees": "árboles",
+    "damaged": "dañadas",
+    "lines": "líneas",
+    "emergency": "de emergencia",
+    "services": "servicios",
+    "received": "recibieron",
+    "hundreds": "cientos",
+    "of": "de",
+    "calls": "llamadas",
+    "for": "para",
+    "help": "ayuda",
+    "related": "relacionado",
+    "fallen": "caídos",
+    "structural": "estructural",
+    "several": "varios",
+    "towns": "pueblos",
+    "the": "el",
+    "extreme": "extremo",
+    "followed": "siguió",
+    "conditions": "condiciones",
+    "fire": "fuego",
+    "dangers": "peligros",
+    "across": "a través de",
+    "region": "región",
+    "companies": "empresas",
+    "explained": "explicaron",
+    "that": "que",
+    "safety": "seguridad",
+    "settings": "configuraciones",
+    "networks": "redes",
+    "made": "hizo",
+    "it": "ello",
+    "difficult": "difícil",
+    "restore": "restaurar",
+    "quickly": "rápidamente",
+    "leaving": "dejando",
+    "holiday": "vacacionales",
+    "without": "sin",
+    "meanwhile": "mientras tanto",
+    "active": "activos",
+    "bushfires": "incendios forestales",
+    "remained": "permanecieron",
+    "serious": "serio",
+    "concern": "preocupación",
+    "under": "bajo",
+    "ratings": "clasificaciones",
+    "experts": "expertos",
+    "noted": "señalaron",
+    "hot": "caliente",
+    "air": "aire",
+    "moved": "se movió",
+    "creating": "creando",
+    "increased": "incrementó",
+    "risk": "riesgo",
+    "thunderstorms": "tormentas eléctricas",
+    "residents": "residentes",
+    "affected": "afectadas",
+    "areas": "áreas",
+    "advised": "aconsejados",
+    "prepare": "preparar",
+    "long": "largas",
+    "interruptions": "interrupciones",
+    "some": "algunos",
+    "locals": "locales",
+    "decided": "decidieron",
+    "leave": "dejar",
+    "due": "debido",
+    "risks": "riesgos",
+    "summary": "resumen",
+    "article": "artículo",
+    "based": "basado",
+    "news": "noticias",
+    "report": "informe",
+    "published": "publicado",
+    "by": "por"
+   },
+   "sources": [
+    {
+     "title": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
+     "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+     "publisher": "The Guardian",
+     "date": "2026-12-29"
+    }
+   ],
+   "audio": "audio/2026-12-30-energy.mp3"
+  },
   {
    "id": "2026-12-29-energy",
    "date": "2026-12-29",
@@ -11784,825 +12308,6 @@
     }
    ],
    "audio": "audio/2026-12-17-energy.mp3"
-  },
-  {
-   "id": "2026-12-16-logistics",
-   "date": "2026-12-16",
-   "theme": "logistics",
-   "group": "Logistics trends",
-   "kind": "news",
-   "title": "UK Supermarkets Slash Christmas Dinner Prices",
-   "paras": [
-    "Major British supermarkets are offering holiday meals for about one pound per person. A price war has caused stores to lower the cost of festive ingredients like turkeys and vegetables. Aldi offers the cheapest meal at one pound and three pence per person. Other large stores like Tesco and Sainsbury also offer big discounts for their loyal shoppers.",
-    "The winter holiday period is the most profitable time of the year for food stores. Experts expect shoppers to spend billions of pounds during these weeks. Retailers lower prices to attract buyers into their shops for their large holiday grocery purchases. These promotions make holiday food cheaper than normal chicken, even though general food bills are rising.",
-    "However, food producers and independent butchers are unhappy with these cheap prices. They argue that selling turkeys and vegetables for pennies creates unfair competition. Small local shops cannot lose money like large chains do, which makes their normal prices look too high. Farmers and organic food sellers say that massive discounts do not reflect the real cost of growing food.",
-    "The major supermarkets state that they absorb the promotional costs themselves. They explain that farmers still receive their normal payments despite the cheap retail prices. This summary is based on a news article published by The Guardian."
-   ],
-   "vocab": [
-    {
-     "w": "supermarket",
-     "d": "a large self-service shop selling foods and household goods",
-     "es": "supermercado"
-    },
-    {
-     "w": "discount",
-     "d": "a reduction in the usual price",
-     "es": "descuento"
-    },
-    {
-     "w": "ingredient",
-     "d": "any of the foods or substances that are combined to make a particular dish",
-     "es": "ingrediente"
-    },
-    {
-     "w": "shopper",
-     "d": "a person who is shopping",
-     "es": "comprador"
-    },
-    {
-     "w": "profitable",
-     "d": "yielding profit or financial gain",
-     "es": "rentable"
-    },
-    {
-     "w": "producer",
-     "d": "a person, company, or country that makes, grows, or supplies goods",
-     "es": "productor"
-    },
-    {
-     "w": "competition",
-     "d": "the activity or condition of competing",
-     "es": "competencia"
-    },
-    {
-     "w": "retailer",
-     "d": "a person or business that sells goods to the public",
-     "es": "comerciante"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "How much does Aldi's holiday meal cost per person?",
-     "o": [
-      "One pound and three pence",
-      "One pound and six pence",
-      "One pound and fifteen pence"
-     ],
-     "a": 0,
-     "why": "The text states that Aldi's promotion adds up to one pound and three pence a person."
-    },
-    {
-     "q": "Which stores offer loyalty card discounts mentioned in the text alongside Aldi?",
-     "o": [
-      "Asda and Morrisons",
-      "Tesco and Sainsbury",
-      "Riverford and KellyBronze"
-     ],
-     "a": 1,
-     "why": "The text mentions loyalty card discounts offered at Tesco and Sainsbury."
-    },
-    {
-     "q": "Why do supermarkets lower their prices before the holiday?",
-     "o": [
-      "To help local farmers earn more money",
-      "To attract buyers for their large holiday grocery purchases",
-      "To obey new government laws"
-     ],
-     "a": 1,
-     "why": "Retailers lower prices to tempt buyers into their shops for their large holiday grocery shopping."
-    },
-    {
-     "q": "How do independent butchers feel about the supermarket discounts?",
-     "o": [
-      "They are happy to lower their prices too",
-      "They think it makes their normal prices look too high",
-      "They want to sell organic vegetables"
-     ],
-     "a": 1,
-     "why": "Small shops cannot lose money like large chains do, which makes their normal prices look expensive."
-    },
-    {
-     "q": "What do major supermarkets say about payments to farmers during promotions?",
-     "o": [
-      "Farmers still receive their normal payments",
-      "Farmers must pay for the discounts",
-      "Farmers stop growing vegetables"
-     ],
-     "a": 0,
-     "why": "The supermarkets state that they absorb the costs and prices paid to farmers remain the same."
-    },
-    {
-     "q": "In the sentence 'Major British supermarkets are offering holiday meals for about one pound per person', what is the grammatical function of the verb phrase?",
-     "o": [
-      "Present simple for habitual actions",
-      "Present continuous for current trends or temporary actions",
-      "Past continuous for past background actions",
-      "Future simple for predictions"
-     ],
-     "a": 1,
-     "why": "The present continuous ('are offering') is used here to describe an ongoing trend happening around the holiday season.",
-     "t": "grammar"
-    },
-    {
-     "q": "Look at the sentence: 'Small local shops cannot lose money like large chains do'. What is the grammatical role of the modal verb 'cannot'?",
-     "o": [
-      "To express a past ability",
-      "To express future possibility",
-      "To express present impossibility or inability",
-      "To give advice"
-     ],
-     "a": 2,
-     "why": "'Cannot' is a modal verb used here to express that something is impossible or beyond the ability of small shops in the present situation.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "major": "principales",
-    "british": "británicos",
-    "supermarkets": "supermercados",
-    "are": "están",
-    "offering": "ofreciendo",
-    "holiday": "festivas",
-    "meals": "comidas",
-    "for": "por",
-    "about": "alrededor de",
-    "one": "una",
-    "pound": "libra",
-    "per": "por",
-    "person": "persona",
-    "price": "guerra de precios",
-    "war": "guerra",
-    "has": "ha",
-    "caused": "provocado",
-    "stores": "tiendas",
-    "to": "a",
-    "lower": "bajar",
-    "cost": "coste",
-    "festive": "festivos",
-    "ingredients": "ingredientes",
-    "like": "como",
-    "turkeys": "pavos",
-    "vegetables": "verduras",
-    "aldi": "aldi",
-    "offers": "ofrece",
-    "cheapest": "más barata",
-    "meal": "comida",
-    "at": "a",
-    "three": "tres",
-    "pence": "peniques",
-    "other": "otras",
-    "large": "grandes",
-    "tesco": "tesco",
-    "and": "y",
-    "sainsbury": "sainsbury",
-    "also": "también",
-    "big": "grandes",
-    "discounts": "descuentos",
-    "their": "sus",
-    "loyal": "leales",
-    "shoppers": "compradores",
-    "winter": "invierno",
-    "period": "periodo",
-    "most": "más",
-    "profitable": "rentable",
-    "time": "tiempo",
-    "year": "año",
-    "food": "comida",
-    "experts": "expertos",
-    "expect": "esperan",
-    "spend": "gastar",
-    "billions": "miles de millones",
-    "pounds": "libras",
-    "during": "durante",
-    "these": "estas",
-    "weeks": "semanas",
-    "retailers": "comerciantes",
-    "attract": "atraer",
-    "buyers": "compradores",
-    "into": "a",
-    "shops": "tiendas",
-    "grocery": "supermercado",
-    "purchases": "compras",
-    "promotions": "promociones",
-    "make": "hacen",
-    "cheaper": "más barata",
-    "than": "que",
-    "normal": "normal",
-    "chicken": "pollo",
-    "even": "incluso",
-    "though": "aunque",
-    "general": "general",
-    "bills": "facturas",
-    "rising": "subiendo",
-    "however": "sin embargo",
-    "producers": "productores",
-    "independent": "independientes",
-    "butchers": "carniceros",
-    "unhappy": "infelices",
-    "with": "con",
-    "they": "ellos",
-    "argue": "argumentan",
-    "that": "que",
-    "selling": "vender",
-    "creates": "crea",
-    "unfair": "injusta",
-    "competition": "competencia",
-    "small": "pequeñas",
-    "local": "locales",
-    "cannot": "no pueden",
-    "lose": "perder",
-    "money": "dinero",
-    "chains": "cadenas",
-    "do": "hacen",
-    "which": "lo cual",
-    "watch": "observa",
-    "makes": "hace",
-    "prices": "precios",
-    "look": "parecer",
-    "too": "demasiado",
-    "high": "altos",
-    "farmers": "agricultores",
-    "organic": "ecológicos",
-    "sellers": "vendedores",
-    "say": "dicen",
-    "not": "no",
-    "reflect": "reflejan",
-    "real": "real",
-    "growing": "cultivar",
-    "state": "afirman",
-    "absorb": "absorben",
-    "promotional": "promocionales",
-    "themselves": "ellos mismos",
-    "explain": "explican",
-    "still": "todavía",
-    "receive": "reciben",
-    "payments": "pagos",
-    "despite": "a pesar de",
-    "retail": "minorista",
-    "summary": "resumen",
-    "is": "está",
-    "based": "basado",
-    "news": "noticias",
-    "article": "artículo",
-    "published": "publicado",
-    "by": "por",
-    "guardian": "the guardian"
-   },
-   "sources": [
-    {
-     "title": "Price of supermarket Christmas dinner slashed to £1 as chains accused of ‘race to bottom’",
-     "url": "https://www.theguardian.com/business/2026/dec/11/uk-supermarket-christmas-dinner-price-cost-turkey-aldi",
-     "publisher": "The Guardian",
-     "date": "2026-12-11"
-    }
-   ],
-   "audio": "audio/2026-12-16-logistics.mp3"
-  },
-  {
-   "id": "2026-12-16-finance",
-   "date": "2026-12-16",
-   "theme": "finance",
-   "group": "Corporate finance",
-   "kind": "news",
-   "title": "Bank of England warns financial institutions may shift taxes",
-   "paras": [
-    "The head of the Bank of England stated that financial institutions might transfer the cost of a recent tax rise to their clients. The government recently raised the profit tax for banks temporarily. This policy aims to help families deal with financial pressure and high living costs. Officials collected billions through this measure to fund support programs for households facing expensive energy bills.",
-    "Major British banks have achieved huge financial gains recently. Following global economic changes and conflicts, these lenders increased loan rates faster than savings rates. Consequently, millions of homeowners face much higher monthly mortgage payments. Large banking corporations earned massive profits over the past few years while ordinary citizens struggled with rising expenses.",
-    "Financial leaders have already discussed methods to recover the lost money caused by the tax increase. Meanwhile, regular consumers continue to experience severe financial hardship. Utility prices are climbing significantly, and numerous potential buyers cannot afford to purchase property due to high interest rates. Millions of families must renew their home loans soon under much worse conditions.",
-    "This summary is based on a news article published by the Guardian, featuring warnings from the governor of the Bank of England about upcoming consumer costs."
-   ],
-   "vocab": [
-    {
-     "w": "financial",
-     "d": "relating to money and monetary management",
-     "es": "financiero"
-    },
-    {
-     "w": "profit",
-     "d": "financial gain or the money made in a business",
-     "es": "beneficio"
-    },
-    {
-     "w": "policy",
-     "d": "a course of action adopted by a government",
-     "es": "política"
-    },
-    {
-     "w": "support",
-     "d": "giving assistance or help to someone",
-     "es": "apoyo"
-    },
-    {
-     "w": "lenders",
-     "d": "organizations that lend money, such as banks",
-     "es": "prestamistas"
-    },
-    {
-     "w": "citizens",
-     "d": "inhabitants of a particular country",
-     "es": "ciudadanos"
-    },
-    {
-     "w": "hardship",
-     "d": "severe suffering or privation",
-     "es": "dificultad"
-    },
-    {
-     "w": "utility",
-     "d": "a service like gas or electricity provided to the public",
-     "es": "servicio público"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What might banks do to cover the cost of the new tax?",
-     "o": [
-      "Lower their loan rates",
-      "Transfer the cost to clients",
-      "Close their branches"
-     ],
-     "a": 1,
-     "why": "The text states that financial institutions might transfer the cost of the tax rise to their clients."
-    },
-    {
-     "q": "Why did the government raise taxes on banks?",
-     "o": [
-      "To help families with living costs",
-      "To buy new military equipment",
-      "To build more houses"
-     ],
-     "a": 0,
-     "why": "The policy aims to help families deal with financial pressure and high living costs."
-    },
-    {
-     "q": "How did major banks increase their earnings recently?",
-     "o": [
-      "By selling real estate",
-      "By raising loan rates faster than savings rates",
-      "By reducing staff members"
-     ],
-     "a": 1,
-     "why": "Lenders achieved huge financial gains because they increased loan rates faster than savings rates."
-    },
-    {
-     "q": "What problem are many homeowners facing?",
-     "o": [
-      "Higher monthly mortgage payments",
-      "Mandatory house renovations",
-      "Stricter government zoning laws"
-     ],
-     "a": 0,
-     "why": "Millions of homeowners face much higher monthly mortgage payments."
-    },
-    {
-     "q": "Which publisher originally printed the news article?",
-     "o": [
-      "The Guardian",
-      "The Times",
-      "The BBC"
-     ],
-     "a": 0,
-     "why": "The final paragraph explicitly states the article is based on a news report published by the Guardian."
-    },
-    {
-     "q": "Identify the grammar structure in this phrase: \"financial institutions might transfer the cost\".",
-     "o": [
-      "Past continuous tense",
-      "Modal verb for possibility",
-      "Conditional sentence type two",
-      "Passive voice structure"
-     ],
-     "a": 1,
-     "t": "grammar",
-     "why": "The word \"might\" is a modal verb used to express a possibility in the present or future."
-    },
-    {
-     "q": "Identify the grammar structure in this phrase: \"millions of homeowners face much higher monthly mortgage payments\".",
-     "o": [
-      "Comparative adjective modifying a noun phrase",
-      "Superlative form indicating the highest extreme",
-      "Gerund acting as the subject of the clause",
-      "Relative clause defining the homeowners"
-     ],
-     "a": 0,
-     "t": "grammar",
-     "why": "The phrase \"much higher\" uses the comparative adjective \"higher\" modified by \"much\" to show a comparison."
-    }
-   ],
-   "gloss": {
-    "head": "cabeza",
-    "bank": "banco",
-    "england": "inglaterra",
-    "stated": "afirmó",
-    "financial": "financiero",
-    "institutions": "instituciones",
-    "might": "podría",
-    "transfer": "trasladar",
-    "cost": "costo",
-    "recent": "reciente",
-    "tax": "impuesto",
-    "rise": "aumento",
-    "clients": "clientes",
-    "government": "gobierno",
-    "recently": "recientemente",
-    "raised": "subió",
-    "profit": "beneficio",
-    "banks": "bancos",
-    "temporarily": "temporalmente",
-    "policy": "política",
-    "aims": "apunta",
-    "help": "ayudar",
-    "families": "familias",
-    "deal": "lidiar",
-    "pressure": "presión",
-    "high": "altos",
-    "living": "vida",
-    "costs": "costos",
-    "officials": "funcionarios",
-    "collected": "recaudaron",
-    "billions": "miles de millones",
-    "through": "a través de",
-    "measure": "medida",
-    "fund": "financiar",
-    "support": "apoyo",
-    "programs": "programas",
-    "households": "hogares",
-    "facing": "enfrentando",
-    "expensive": "caros",
-    "energy": "energía",
-    "bills": "facturas",
-    "major": "principales",
-    "british": "británicos",
-    "achieved": "logrado",
-    "huge": "enormes",
-    "gains": "ganancias",
-    "following": "tras",
-    "global": "globales",
-    "economic": "económicos",
-    "changes": "cambios",
-    "conflicts": "conflictos",
-    "lenders": "prestamistas",
-    "increased": "incrementaron",
-    "loan": "préstamo",
-    "rates": "tasas",
-    "faster": "más rápido",
-    "than": "que",
-    "savings": "ahorros",
-    "consequently": "en consecuencia",
-    "millions": "millones",
-    "homeowners": "propietarios",
-    "much": "mucho",
-    "monthly": "mensuales",
-    "mortgage": "hipoteca",
-    "payments": "pagos",
-    "large": "grandes",
-    "banking": "bancarias",
-    "corporations": "corporaciones",
-    "earned": "ganaron",
-    "massive": "masivas",
-    "profits": "ganancias",
-    "over": "durante",
-    "past": "últimos",
-    "few": "pocos",
-    "years": "años",
-    "while": "mientras que",
-    "ordinary": "ordinarios",
-    "citizens": "ciudadanos",
-    "struggled": "lucharon",
-    "expenses": "gastos",
-    "leaders": "líderes",
-    "already": "ya",
-    "discussed": "discutido",
-    "methods": "métodos",
-    "recover": "recuperar",
-    "lost": "perdido",
-    "money": "dinero",
-    "caused": "causado",
-    "meanwhile": "mientras tanto",
-    "regular": "regulares",
-    "consumers": "consumidores",
-    "continue": "continúan",
-    "experience": "experimentando",
-    "severe": "severa",
-    "hardship": "dificultad",
-    "utility": "servicios públicos",
-    "pricing": "precios",
-    "climbing": "subiendo",
-    "significantly": "significativamente",
-    "numerous": "numerosos",
-    "potential": "potenciales",
-    "buyers": "compradores",
-    "cannot": "pueden",
-    "afford": "permitirse",
-    "purchase": "comprar",
-    "property": "propiedad",
-    "due": "debido",
-    "interest": "interés",
-    "must": "deben",
-    "renew": "renovar",
-    "home": "casa",
-    "loans": "préstamos",
-    "soon": "pronto",
-    "under": "bajo",
-    "worse": "peores",
-    "conditions": "condiciones",
-    "summary": "resumen",
-    "based": "basado",
-    "news": "noticias",
-    "article": "artículo",
-    "published": "publicado",
-    "guardian": "guardian",
-    "featuring": "presentando",
-    "warnings": "advertencias",
-    "governor": "gobernador",
-    "upcoming": "próximos",
-    "consumer": "consumidor"
-   },
-   "sources": [
-    {
-     "title": "Banks may pass on £1.5bn tax rise to customers, warns Bank of England chief",
-     "url": "https://www.theguardian.com/business/2026/nov/27/bank-tax-rise-customers-bank-of-england-andrew-bailey",
-     "publisher": "The Guardian",
-     "date": "2026-11-27"
-    }
-   ],
-   "audio": "audio/2026-12-16-finance.mp3"
-  },
-  {
-   "id": "2026-12-16-tech",
-   "date": "2026-12-16",
-   "theme": "tech",
-   "group": "Technology trends",
-   "kind": "news",
-   "title": "Nvidia CEO Faces Ongoing Lawmaker Scrutiny Over Spy Scandal",
-   "paras": [
-    "Nvidia chief executive Jensen Huang recently attended another closed-door hearing with US lawmakers regarding a global espionage scandal. This controversy involves his past relationship with a woman alleged to be a Chinese spy and questions about illegal chip smuggling. Investigators are trying to determine if China benefited from intelligence operations or obtained advanced technology that violates export laws. Although Huang admitted that his personal devices were left unsupervised at times, he denied believing his former partner was working as an intelligence agent.",
-    "The ongoing investigation also focuses on internal actions within Nvidia and whether other company leaders knew about the situation. Lawmakers have expressed doubt regarding Huang claims about his lack of awareness over certain operations. Furthermore, political scrutiny is increasing for commerce secretary Howard Lutnick, who faces upcoming questions about government oversight and whether officials ignored warnings regarding shipments to a cloud computing firm linked to the case.",
-    "Meanwhile, Nvidia is experiencing severe financial and legal pressures as its market value drops significantly. The company recently disclosed multiple investigations by federal authorities and warned investors about potential penalties. Lawmakers from both political parties have promised deeper inquiries into the matter, with some threatening possible legal consequences or perjury charges if wrongdoing is discovered during the official testimonies.",
-    "This educational reading practice article is based on a news report published by The Guardian detailing the parliamentary hearings and investigations surrounding Nvidia and its chief executive."
-   ],
-   "vocab": [
-    {
-     "w": "espionage",
-     "d": "the practice of spying or using spies to obtain political and military information",
-     "es": "espionaje"
-    },
-    {
-     "w": "smuggling",
-     "d": "the illegal movement of goods into or out of a country",
-     "es": "contrabando"
-    },
-    {
-     "w": "scrutiny",
-     "d": "critical observation or examination",
-     "es": "escrutinio"
-    },
-    {
-     "w": "investigation",
-     "d": "a formal inquiry or systematic study to uncover facts",
-     "es": "investigación"
-    },
-    {
-     "w": "unsupervised",
-     "d": "not being watched or guided by anyone",
-     "es": "sin supervisión"
-    },
-    {
-     "w": "oversight",
-     "d": "the action of overseeing something, supervision or regulatory control",
-     "es": "supervisión"
-    },
-    {
-     "w": "penalties",
-     "d": "punishments imposed for breaking a law, rule, or contract",
-     "es": "multas"
-    },
-    {
-     "w": "perjury",
-     "d": "the crime of telling a lie in court after promising to tell the truth",
-     "es": "perjurio"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is the main subject of the hearings involving Jensen Huang?",
-     "o": [
-      "A global espionage scandal and chip smuggling",
-      "The launch of a new product by Nvidia",
-      "Environmental policies for technology companies"
-     ],
-     "a": 0,
-     "why": "The text states that Huang faced questions on a global espionage scandal and illegal chip smuggling."
-    },
-    {
-     "q": "What did Jensen Huang admit about his personal devices?",
-     "o": [
-      "They were completely stolen by spies",
-      "They were left unsupervised at times",
-      "They never contained any secure information"
-     ],
-     "a": 1,
-     "why": "The text mentions that Huang admitted his devices were left unsupervised at times."
-    },
-    {
-     "q": "Who is Howard Lutnick, according to the text?",
-     "o": [
-      "The chief executive of Megaspeed",
-      "The US commerce secretary",
-      "A Republican senator from Louisiana"
-     ],
-     "a": 1,
-     "why": "The text identifies Howard Lutnick as the US commerce secretary."
-    },
-    {
-     "q": "How has Nvidia's financial situation been affected recently?",
-     "o": [
-      "Its market value has dropped significantly",
-      "It has experienced record profits with zero debt",
-      "It was bought by a foreign government"
-     ],
-     "a": 0,
-     "why": "The text notes that Nvidia's market value has dropped significantly and it faces federal investigations."
-    },
-    {
-     "q": "What publication is this article based on?",
-     "o": [
-      "The Guardian",
-      "The New York Times",
-      "CNN Business"
-     ],
-     "a": 0,
-     "why": "The final paragraph explicitly states the article is based on a news report published by The Guardian."
-    },
-    {
-     "t": "grammar",
-     "q": "In the sentence 'Investigators are trying to determine if China benefited from intelligence operations...', what grammar structure is used?",
-     "o": [
-      "Indirect yes/no question clause using 'if'",
-      "A third conditional sentence",
-      "The passive voice in past tense",
-      "A relative clause modifying China"
-     ],
-     "a": 0,
-     "why": "The conjunction 'if' is used here to introduce an embedded indirect question reporting a possibility."
-    },
-    {
-     "t": "grammar",
-     "q": "Look at the phrase '...whether officials ignored warnings regarding shipments to a cloud computing firm linked to the case.' What is the grammar function of 'linked to the case'?",
-     "o": [
-      "A reduced relative clause modifying the cloud computing firm",
-      "A gerund phrase acting as the subject",
-      "An adverbial clause of time",
-      "A modal verb phrase showing obligation"
-     ],
-     "a": 0,
-     "why": "The past participle phrase 'linked to the case' functions as a reduced relative clause meaning 'that is linked to the case'."
-    }
-   ],
-   "gloss": {
-    "nvidia": "Nvidia",
-    "chief": "principal",
-    "executive": "director ejecutivo",
-    "recently": "recientemente",
-    "attended": "asistió",
-    "another": "otra",
-    "closed-door": "a puerta cerrada",
-    "hearing": "audiencia",
-    "lawmakers": "legisladores",
-    "regarding": "sobre",
-    "global": "global",
-    "espionage": "espionaje",
-    "scandal": "escándalo",
-    "controversy": "controversia",
-    "involves": "involucra",
-    "past": "pasado",
-    "relationship": "relación",
-    "woman": "mujer",
-    "alleged": "supuesta",
-    "chinese": "china",
-    "spy": "espía",
-    "questions": "preguntas",
-    "illegal": "ilegal",
-    "chip": "microchip",
-    "smuggling": "contrabando",
-    "investigators": "investigadores",
-    "trying": "intentan",
-    "determine": "determinar",
-    "china": "China",
-    "benefited": "se benefició",
-    "intelligence": "inteligencia",
-    "operations": "operaciones",
-    "obtained": "obtuvo",
-    "advanced": "avanzada",
-    "technology": "tecnología",
-    "violates": "viola",
-    "export": "exportación",
-    "laws": "leyes",
-    "although": "aunque",
-    "huang": "Huang",
-    "admitted": "admitió",
-    "personal": "personales",
-    "devices": "dispositivos",
-    "left": "dejados",
-    "unsupervised": "sin supervisión",
-    "times": "veces",
-    "denied": "negó",
-    "believing": "creer",
-    "former": "ex",
-    "partner": "pareja",
-    "working": "trabajando",
-    "agent": "agente",
-    "ongoing": "en curso",
-    "investigation": "investigación",
-    "also": "también",
-    "focuses": "se centra",
-    "internal": "internas",
-    "actions": "acciones",
-    "within": "dentro",
-    "whether": "si",
-    "other": "otros",
-    "leaders": "líderes",
-    "knew": "sabían",
-    "situation": "situación",
-    "expressed": "expresado",
-    "doubt": "duda",
-    "claims": "afirmaciones",
-    "lack": "falta",
-    "awareness": "conciencia",
-    "certain": "ciertas",
-    "furthermore": "además",
-    "political": "político",
-    "scrutiny": "escrutinio",
-    "increasing": "aumentando",
-    "commerce": "comercio",
-    "secretary": "secretario",
-    "howard": "Howard",
-    "lutnick": "Lutnick",
-    "faces": "enfrenta",
-    "upcoming": "próximas",
-    "government": "gobierno",
-    "oversight": "supervisión",
-    "officials": "funcionarios",
-    "ignored": "ignoraron",
-    "warnings": "advertencias",
-    "shipments": "envíos",
-    "cloud": "nube",
-    "computing": "computación",
-    "firm": "empresa",
-    "linked": "vinculada",
-    "case": "caso",
-    "meanwhile": "mientras tanto",
-    "experiencing": "experimentando",
-    "severe": "graves",
-    "financial": "financieras",
-    "legal": "legales",
-    "pressures": "presiones",
-    "market": "mercado",
-    "value": "valor",
-    "drops": "cae",
-    "significantly": "significativamente",
-    "company": "empresa",
-    "disclosed": "reveló",
-    "multiple": "múltiples",
-    "authorities": "autoridades",
-    "warned": "advirtió",
-    "investors": "inversionistas",
-    "potential": "potenciales",
-    "penalties": "multas",
-    "parties": "partidos",
-    "promised": "prometido",
-    "deeper": "más profundas",
-    "inquiries": "investigaciones",
-    "matter": "asunto",
-    "some": "algunos",
-    "threatening": "amenazando",
-    "perjury": "perjurio",
-    "charges": "cargos",
-    "wrongdoing": "irregularidades",
-    "discovered": "descubiertas",
-    "official": "oficiales",
-    "testimonies": "testimonios",
-    "educational": "educativa",
-    "reading": "lectura",
-    "practice": "práctica",
-    "article": "artículo",
-    "based": "basado",
-    "news": "noticias",
-    "report": "reporte",
-    "published": "publicado",
-    "guardian": "Guardian",
-    "detailing": "detallando",
-    "parliamentary": "parlamentarias"
-   },
-   "sources": [
-    {
-     "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
-     "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
-     "publisher": "The Guardian",
-     "date": "2026-12-12"
-    }
-   ],
-   "audio": "audio/2026-12-16-tech.mp3"
   }
  ]
 }

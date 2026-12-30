@@ -2,6 +2,814 @@
  "updated": "2026-12-30",
  "articles": [
   {
+   "id": "2026-12-30-energy",
+   "date": "2026-12-30",
+   "theme": "energy",
+   "group": "Energy markets and renewables",
+   "kind": "paper",
+   "title": "New Pricing Models for Renewable Energy Contracts in California",
+   "paras": [
+    "Understanding the cost of green energy contracts is very important for modern power markets. A recent study introduces new financial tools to calculate fixed prices for renewable Power Purchase Agreements, known as PPAs, specifically in California. These special contracts are long-term agreements between energy producers and buyers. Traditional methods used simple cost calculations, but the new research uses advanced mathematical formulas to create better pricing systems.",
+    "The new models look at many important market factors to make better predictions. They consider expected future electricity spot prices, which are current market prices for immediate delivery. They also study how energy production connects with market prices and how data is distributed over time. The authors tested these models using real data from large solar and wind energy projects built between 2010 and 2019.",
+    "The results show that these advanced models work much better than old pricing methods. They offer a pricing approach that is fair, clear, and easy to repeat for future projects. Furthermore, the baseline model can be expanded to include multiple buyers, price limits, specific energy consumption patterns, and battery storage. This helps solve a major research problem by giving market participants and government regulators strong and reliable standards.",
+    "This short article is based on a research paper abstract about decoding renewable PPA prices in California's energy market. The original study highlights how these improved financial methods can increase the financial success and market competition of clean energy investments. Readers can find the complete study and further details through the publisher of this academic research."
+   ],
+   "vocab": [
+    {
+     "w": "contracts",
+     "d": "official legal agreements between people or groups",
+     "es": "contratos"
+    },
+    {
+     "w": "tools",
+     "d": "instruments or methods used to do a job",
+     "es": "herramientas"
+    },
+    {
+     "w": "producers",
+     "d": "people or companies that make or generate goods",
+     "es": "productores"
+    },
+    {
+     "w": "predictions",
+     "d": "guesses about what will happen in the future",
+     "es": "predicciones"
+    },
+    {
+     "w": "delivery",
+     "d": "the act of bringing goods to a destination",
+     "es": "entrega"
+    },
+    {
+     "w": "projects",
+     "d": "planned pieces of work that require effort",
+     "es": "proyectos"
+    },
+    {
+     "w": "limits",
+     "d": "maximum or minimum boundaries",
+     "es": "límites"
+    },
+    {
+     "w": "investments",
+     "d": "putting money into something to make a profit",
+     "es": "inversiones"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What do renewable PPAs stand for in this context?",
+     "o": [
+      "Power Purchase Agreements",
+      "Public Price Associations",
+      "Private Power Analyses"
+     ],
+     "a": 0,
+     "why": "The text states that PPAs are Power Purchase Agreements."
+    },
+    {
+     "q": "What region does the research focus on?",
+     "o": [
+      "Texas",
+      "California",
+      "New York"
+     ],
+     "a": 1,
+     "why": "The research specifically looks at California's energy market."
+    },
+    {
+     "q": "Which energy sources were tested in the empirical tests?",
+     "o": [
+      "Coal and gas",
+      "Solar and wind",
+      "Nuclear and hydro"
+     ],
+     "a": 1,
+     "why": "The text mentions tests on utility-scale solar and wind projects."
+    },
+    {
+     "q": "How do the new models compare to traditional approaches?",
+     "o": [
+      "They perform much worse",
+      "They perform much better",
+      "They cost significantly more"
+     ],
+     "a": 1,
+     "why": "The results show that the advanced models work much better than old methods."
+    },
+    {
+     "q": "What can the baseline model be expanded to include?",
+     "o": [
+      "Only single buyers",
+      "Battery storage and multi-buyers",
+      "Foil and plastic manufacturing"
+     ],
+     "a": 1,
+     "why": "The text states it can include multiple buyers, price limits, load profiles, and storage."
+    },
+    {
+     "q": "In the sentence 'These special contracts are long-term agreements between energy producers and buyers,' what is the grammatical function of 'long-term'?",
+     "o": [
+      "A compound adjective describing agreements",
+      "An adverb describing the verb are",
+      "A relative clause modifying contracts",
+      "A superlative noun phrase"
+     ],
+     "a": 0,
+     "t": "grammar",
+     "why": "Long-term is a compound adjective joined by a hyphen that modifies the noun agreements."
+    },
+    {
+     "q": "In the phrase 'models that are used to calculate fixed prices' (derived from the text's description), how can this relative clause be reduced?",
+     "o": [
+      "models used to calculate fixed prices",
+      "models using calculate fixed prices",
+      "models to calculate fixed prices",
+      "models calculated fixed prices"
+     ],
+     "a": 0,
+     "t": "grammar",
+     "why": "A passive relative clause with 'be' can be reduced by removing the relative pronoun and the verb 'be', leaving the past participle 'used'."
+    }
+   ],
+   "gloss": {
+    "understanding": "entendiendo",
+    "cost": "costo",
+    "green": "verde",
+    "energy": "energía",
+    "markets": "mercados",
+    "recent": "reciente",
+    "study": "estudian",
+    "introduces": "introduce",
+    "new": "nuevos",
+    "financial": "financieros",
+    "tools": "herramientas",
+    "calculate": "calcular",
+    "fixed": "fijos",
+    "prices": "precios",
+    "renewable": "renovable",
+    "power": "energía",
+    "purchase": "compra",
+    "agreements": "acuerdos",
+    "known": "conocidos",
+    "specifically": "específicamente",
+    "california": "california",
+    "special": "especiales",
+    "long-term": "largo plazo",
+    "between": "entre",
+    "producers": "productores",
+    "buyers": "compradores",
+    "traditional": "tradicionales",
+    "methods": "métodos",
+    "used": "utilizados",
+    "simple": "simples",
+    "calculations": "cálculos",
+    "research": "investigación",
+    "advanced": "avanzadas",
+    "mathematical": "matemáticas",
+    "formulas": "fórmulas",
+    "create": "crear",
+    "better": "mejores",
+    "pricing": "fijación de precios",
+    "systems": "sistemas",
+    "models": "modelos",
+    "look": "observan",
+    "many": "muchos",
+    "important": "importantes",
+    "market": "mercado",
+    "factors": "factores",
+    "make": "hacer",
+    "predictions": "predicciones",
+    "consider": "consideran",
+    "expected": "esperados",
+    "future": "futuros",
+    "electricity": "electricidad",
+    "spot": "al contado",
+    "current": "actuales",
+    "immediate": "inmediata",
+    "delivery": "entrega",
+    "also": "también",
+    "how": "cómo",
+    "production": "producción",
+    "connects": "conecta",
+    "data": "datos",
+    "distributed": "distribuyen",
+    "over": "sobre",
+    "time": "tiempo",
+    "authors": "autores",
+    "tested": "probaron",
+    "using": "usando",
+    "real": "real",
+    "large": "grandes",
+    "solar": "solar",
+    "wind": "eólica",
+    "projects": "proyectos",
+    "built": "construidos",
+    "results": "resultados",
+    "show": "muestran",
+    "work": "funcionan",
+    "much": "mucho",
+    "old": "antiguos",
+    "offer": "ofrecen",
+    "approach": "enfoque",
+    "fair": "justo",
+    "clear": "claro",
+    "easy": "fácil",
+    "repeat": "repetir",
+    "furthermore": "además",
+    "baseline": "base",
+    "expanded": "ampliado",
+    "include": "incluir",
+    "multiple": "múltiples",
+    "limits": "límites",
+    "specific": "específicos",
+    "consumption": "consumo",
+    "patterns": "patrones",
+    "battery": "batería",
+    "storage": "almacenamiento",
+    "helps": "ayuda",
+    "solve": "resolver",
+    "major": "principal",
+    "problem": "problema",
+    "giving": "dando",
+    "participants": "participantes",
+    "government": "gubernamentales",
+    "regulators": "reguladores",
+    "strong": "fuertes",
+    "reliable": "confiables",
+    "standards": "estándares",
+    "short": "corto",
+    "article": "artículo",
+    "based": "basado",
+    "paper": "documento",
+    "abstract": "resumen",
+    "decoding": "decodificación",
+    "original": "original",
+    "highlights": "destaca",
+    "improved": "mejorados",
+    "success": "éxito",
+    "competition": "competencia",
+    "clean": "limpia",
+    "investments": "inversiones",
+    "readers": "lectores",
+    "find": "encontrar",
+    "complete": "completo",
+    "further": "adicionales",
+    "details": "detalles",
+    "through": "a través de",
+    "publisher": "editor",
+    "academic": "académica"
+   },
+   "sources": [
+    {
+     "title": "Decoding renewable PPA prices in California's energy market",
+     "url": "https://doi.org/10.1016/j.renene.2025.125168",
+     "publisher": "Renewable Energy",
+     "date": "2026-01-07"
+    }
+   ],
+   "audio": "audio/2026-12-30-energy.mp3"
+  },
+  {
+   "id": "2026-12-30-logistics",
+   "date": "2026-12-30",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "paper",
+   "title": "Comparing Logistics Competency Frameworks in Indonesia and Europe",
+   "paras": [
+    "Global supply chains are changing quickly because of new digital tools, environmental rules, and complex market needs. These changes mean that logistics workers must learn new abilities to do their jobs well. A recent study compares the skills needed in the Indonesian logistics industry with current national standards and the European Logistics Association Qualifications Framework. Researchers looked at industry reports and literature from recent years to understand what companies expect from their workers today.",
+    "The findings show major differences between industry needs and official national guidelines across five main areas: digital, managerial, technical, soft, and green skills. While modern companies want workers who understand data, digital systems, agile management, and environmental protection, the current Indonesian framework focuses mostly on basic operational tasks and manual procedures. This mismatch creates a gap between what schools teach and what employers actually require in the modern workplace.",
+    "To solve this problem, the study suggests a new framework that combines all five skill areas to improve worker employability and readiness for future challenges. This model shows that updating educational programs and professional training is very important for the country. Modernizing these competency standards will help the local workforce compete globally and adapt better to worldwide supply chain trends.",
+    "In conclusion, this article is based on a research paper abstract about the comparison of Indonesian and European logistics competency frameworks, published in the study of supply chain competencies."
+   ],
+   "vocab": [
+    {
+     "w": "supply",
+     "d": "the system of providing goods",
+     "es": "suministro"
+    },
+    {
+     "w": "competency",
+     "d": "the ability to do something successfully",
+     "es": "competencia"
+    },
+    {
+     "w": "benchmarking",
+     "d": "comparing something against a standard",
+     "es": "comparación"
+    },
+    {
+     "w": "discrepancies",
+     "d": "differences between things that should match",
+     "es": "discrepancias"
+    },
+    {
+     "w": "proficiency",
+     "d": "a high level of skill or competence",
+     "es": "competencia"
+    },
+    {
+     "w": "framework",
+     "d": "a basic structure underlying a system",
+     "es": "marco"
+    },
+    {
+     "w": "employability",
+     "d": "the ability to gain and keep employment",
+     "es": "empleabilidad"
+    },
+    {
+     "w": "modernizing",
+     "d": "updating to meet modern needs",
+     "es": "modernizar"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What has changed global supply chains according to the text?",
+     "o": [
+      "Only new shipping methods",
+      "Digital tools, environmental rules, and complexity",
+      "Decreasing market needs"
+     ],
+     "a": 1,
+     "why": "The text states that digital technologies, sustainability pressures, and complexity reshaped the landscape."
+    },
+    {
+     "q": "What did researchers compare the Indonesian logistics sector against?",
+     "o": [
+      "American and Asian standards",
+      "National standards and European frameworks",
+      "Only local company rules"
+     ],
+     "a": 1,
+     "why": "The text mentions benchmarking against the national competency framework and the European framework."
+    },
+    {
+     "q": "How many critical skill domains were analyzed in the study?",
+     "o": [
+      "Three",
+      "Four",
+      "Five"
+     ],
+     "a": 2,
+     "why": "The text explicitly lists five domains: digital, managerial, technical, soft, and green skills."
+    },
+    {
+     "q": "What does the current Indonesian framework mostly focus on?",
+     "o": [
+      "Basic operational tasks and manual procedures",
+      "Advanced data analytics",
+      "Green energy production"
+     ],
+     "a": 0,
+     "why": "The text states that the national framework remains procedural, emphasizing manual tasks and basic functions."
+    },
+    {
+     "q": "What is the main goal of the proposed new framework?",
+     "o": [
+      "To reduce the number of workers",
+      "To improve worker employability and readiness",
+      "To replace European standards entirely"
+     ],
+     "a": 1,
+     "why": "The text explains the model enhances employability, workforce agility, and readiness for transformation."
+    },
+    {
+     "q": "In the sentence 'Global supply chains are changing quickly because of new digital tools...', what is the grammatical function of 'are changing'?",
+     "o": [
+      "Present simple for habits",
+      "Present continuous for ongoing action",
+      "Present perfect for past actions",
+      "Future tense for predictions"
+     ],
+     "a": 1,
+     "why": "'Are changing' uses the present continuous tense to describe an ongoing trend or temporary change happening now.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the phrase 'To solve this problem, the study suggests...', what grammatical structure is 'To solve this problem'?",
+     "o": [
+      "An infinitive clause of purpose",
+      "A gerund subject",
+      "A relative clause",
+      "A conditional clause"
+     ],
+     "a": 0,
+     "why": "The infinitive phrase 'To solve' at the beginning of the sentence explains the purpose or reason for the main action.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "global": "globales",
+    "supply": "de suministro",
+    "chains": "cadenas",
+    "are": "están",
+    "changing": "cambiando",
+    "quickly": "rápidamente",
+    "because": "debido",
+    "new": "nuevas",
+    "digital": "digitales",
+    "tools": "herramientas",
+    "environmental": "ambientales",
+    "rules": "reglas",
+    "complex": "complejas",
+    "market": "de mercado",
+    "needs": "necesidades",
+    "these": "estos",
+    "mean": "significan",
+    "that": "que",
+    "logistics": "logística",
+    "workers": "trabajadores",
+    "must": "deben",
+    "learn": "aprender",
+    "abilities": "habilidades",
+    "do": "hacer",
+    "their": "sus",
+    "jobs": "empleos",
+    "well": "bien",
+    "recent": "reciente",
+    "study": "estudio",
+    "compares": "compara",
+    "skills": "habilidades",
+    "needed": "necesarias",
+    "indonesian": "indonesia",
+    "industry": "industria",
+    "current": "actuales",
+    "national": "nacionales",
+    "standards": "estándares",
+    "european": "europea",
+    "association": "asociación",
+    "qualifications": "calificaciones",
+    "framework": "marco",
+    "researchers": "investigadores",
+    "looked": "examinaron",
+    "reports": "informes",
+    "from": "de",
+    "years": "años",
+    "understand": "entender",
+    "what": "lo que",
+    "companies": "empresas",
+    "expect": "esperan",
+    "empleados": "empleados",
+    "today": "hoy",
+    "findings": "hallazgos",
+    "show": "muestran",
+    "major": "principales",
+    "differences": "diferencias",
+    "between": "entre",
+    "official": "oficiales",
+    "guidelines": "pautas",
+    "across": "en",
+    "five": "cinco",
+    "main": "principales",
+    "areas": "áreas",
+    "managerial": "gerenciales",
+    "technical": "técnicas",
+    "soft": "sociales",
+    "green": "verdes",
+    "while": "mientras",
+    "modern": "modernas",
+    "want": "quieren",
+    "who": "que",
+    "data": "datos",
+    "systems": "sistemas",
+    "agile": "ágil",
+    "management": "gestión",
+    "protection": "protección",
+    "focus": "se centra",
+    "mostly": "principalmente",
+    "basic": "básicas",
+    "operational": "operativas",
+    "tasks": "tareas",
+    "manual": "manuales",
+    "procedures": "procedimientos",
+    "mismatch": "desajuste",
+    "creates": "crea",
+    "gap": "brecha",
+    "schools": "escuelas",
+    "teach": "enseñan",
+    "employers": "empleadores",
+    "actually": "realmente",
+    "require": "requieren",
+    "workplace": "lugar de trabajo",
+    "solve": "resolver",
+    "problem": "problema",
+    "suggests": "sugiere",
+    "combines": "combina",
+    "all": "todas",
+    "improve": "mejorar",
+    "worker": "del trabajador",
+    "employability": "empleabilidad",
+    "readiness": "preparación",
+    "future": "futuros",
+    "challenges": "desafíos",
+    "model": "modelo",
+    "shows": "muestra",
+    "updating": "actualizar",
+    "educational": "educativos",
+    "programs": "programas",
+    "professional": "profesional",
+    "training": "capacitación",
+    "very": "muy",
+    "important": "importante",
+    "country": "país",
+    "modernizing": "modernizar",
+    "competency": "competencia",
+    "help": "ayudará",
+    "local": "local",
+    "workforce": "fuerza laboral",
+    "compete": "competir",
+    "globally": "globalmente",
+    "adapt": "adaptarse",
+    "better": "mejor",
+    "worldwide": "mundial",
+    "trends": "tendencias",
+    "conclusion": "conclusión",
+    "article": "artículo",
+    "based": "basado",
+    "paper": "documento",
+    "abstract": "resumen",
+    "comparison": "comparación",
+    "published": "publicado"
+   },
+   "sources": [
+    {
+     "title": "Comparison of Indonesian and European Logistics Competency Frameworks in Supply Chain",
+     "url": "https://doi.org/10.47198/jnaker.v21i1.703",
+     "publisher": "Jurnal Ketenagakerjaan",
+     "date": "2026-05-05"
+    }
+   ],
+   "audio": "audio/2026-12-30-logistics.mp3"
+  },
+  {
+   "id": "2026-12-30-soft",
+   "date": "2026-12-30",
+   "theme": "soft",
+   "group": "Interpersonal skills",
+   "kind": "paper",
+   "title": "Teaching Soft Skills to English Learners in Saudi Arabia",
+   "paras": [
+    "Soft skills are personal traits that help employers choose between candidates who have the same professional qualifications. Modern workplaces require these abilities, making it important to understand how students develop them during their education. A recent study examined how teaching soft skills affects Saudi students who study English as a foreign language at Jouf University. The research focused on two main areas: how aware students are of these traits and how teachers introduce them in lessons.",
+    "During the study, one hundred six male and female university students answered a detailed questionnaire. This survey measured their understanding of soft skills and how well these abilities connect to future jobs. The results showed that students generally understand soft skills well. However, female participants demonstrated a higher level of awareness regarding this concept compared to male participants.",
+    "Teachers used various methods to practice these skills in class. The most popular activities focused on communication, leadership, teamwork, critical thinking, and flexibility. On the other hand, topics like time management, creativity, problem-solving, and values received less attention during lessons. This lower engagement is concerning because these neglected abilities remain essential for professional success after graduation.",
+    "This short article is based on a research paper abstract published by the English Language Department at Jouf University. Understanding these educational findings helps teachers improve professional preparation for language learners worldwide."
+   ],
+   "vocab": [
+    {
+     "w": "traits",
+     "d": "personal characteristics or qualities",
+     "es": "rasgos"
+    },
+    {
+     "w": "employers",
+     "d": "people or companies that hire workers",
+     "es": "empleadores"
+    },
+    {
+     "w": "qualifications",
+     "d": "official records of achievement or skills",
+     "es": "cualificaciones"
+    },
+    {
+     "w": "awareness",
+     "d": "knowledge or understanding of a subject",
+     "es": "conciencia"
+    },
+    {
+     "w": "questionnaire",
+     "d": "a list of written questions used to gather information",
+     "es": "cuestionario"
+    },
+    {
+     "w": "flexibility",
+     "d": "the ability to adapt to new conditions",
+     "es": "flexibilidad"
+    },
+    {
+     "w": "essential",
+     "d": "completely necessary or extremely important",
+     "es": "esencial"
+    },
+    {
+     "w": "graduation",
+     "d": "the successful completion of a course of study",
+     "es": "graduación"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What are soft skills according to the text?",
+     "o": [
+      "Technical computer programs",
+      "Personal traits that help employers choose candidates",
+      "Official university degrees"
+     ],
+     "a": 1,
+     "why": "The text states soft skills are personal traits that help employers choose between candidates with equal qualifications."
+    },
+    {
+     "q": "Where was the study conducted?",
+     "o": [
+      "Jouf University",
+      "A high school in Riyadh",
+      "An online language center"
+     ],
+     "a": 0,
+     "why": "The study examined students who study English at Jouf University."
+    },
+    {
+     "q": "Who showed a higher level of awareness about soft skills?",
+     "o": [
+      "Male students",
+      "Female students",
+      "Both groups equally"
+     ],
+     "a": 1,
+     "why": "The text notes that female participants demonstrated a higher level of awareness compared to male participants."
+    },
+    {
+     "q": "Which instructional practice was among the most popular in class?",
+     "o": [
+      "Time management",
+      "Creativity",
+      "Teamwork"
+     ],
+     "a": 2,
+     "why": "Teamwork is listed alongside communication, leadership, critical thinking, and flexibility as popular activities."
+    },
+    {
+     "q": "Why is the lower attention given to problem-solving concerning?",
+     "o": [
+      "Because this ability is essential for professional success",
+      "Because students failed their exams",
+      "Because teachers dislike the topic"
+     ],
+     "a": 0,
+     "why": "The text mentions that neglected abilities like problem-solving remain essential for professional success after graduation."
+    },
+    {
+     "q": "In the sentence 'A recent study examined how teaching soft skills affects Saudi students...', what is the grammatical function of 'teaching'?",
+     "o": [
+      "A present participle acting as an adjective",
+      "A gerund functioning as the head of the noun phrase 'teaching soft skills'",
+      "An infinitive verb in disguise",
+      "A conjugated main verb"
+     ],
+     "a": 1,
+     "why": "In this clause, 'teaching' is a gerund (an -ing form of a verb acting as a noun) that takes an object ('soft skills').",
+     "t": "grammar"
+    },
+    {
+     "q": "Consider the phrase '...students who study English as a foreign language...'. What type of clause is 'who study English as a foreign language'?",
+     "o": [
+      "An adverbial clause of time",
+      "A relative clause modifying 'students'",
+      "A noun clause acting as an object",
+      "A conditional clause"
+     ],
+     "a": 1,
+     "why": "The clause begins with the relative pronoun 'who' and gives more information about the noun 'students', making it a relative clause.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "soft": "blandas",
+    "skills": "habilidades",
+    "personal": "personales",
+    "traits": "rasgos",
+    "help": "ayudan",
+    "employers": "empleadores",
+    "choose": "elegir",
+    "between": "entre",
+    "candidates": "candidatos",
+    "have": "tienen",
+    "same": "mismas",
+    "professional": "profesionales",
+    "qualifications": "cualificaciones",
+    "modern": "modernos",
+    "workplaces": "lugares de trabajo",
+    "require": "requieren",
+    "abilities": "capacidades",
+    "making": "haciendo",
+    "important": "importante",
+    "understand": "entender",
+    "how": "cómo",
+    "students": "estudiantes",
+    "develop": "desarrollan",
+    "them": "ellas",
+    "during": "durante",
+    "education": "educación",
+    "recent": "reciente",
+    "study": "estudian",
+    "examined": "examinó",
+    "teaching": "enseñanza",
+    "affects": "afecta",
+    "saudi": "saudíes",
+    "who": "que",
+    "english": "inglés",
+    "as": "como",
+    "foreign": "extranjero",
+    "language": "idioma",
+    "jouf": "jouf",
+    "university": "universidad",
+    "research": "investigación",
+    "focused": "se centraron",
+    "two": "dos",
+    "main": "principales",
+    "areas": "áreas",
+    "aware": "conscientes",
+    "teachers": "profesores",
+    "introduce": "introducen",
+    "lessons": "lecciones",
+    "one": "uno",
+    "hundred": "ciento",
+    "six": "seis",
+    "male": "masculinos",
+    "female": "femeninos",
+    "answered": "respondieron",
+    "detailed": "detallado",
+    "questionnaire": "cuestionario",
+    "survey": "encuesta",
+    "measured": "midió",
+    "understanding": "comprensión",
+    "well": "bien",
+    "future": "futuros",
+    "jobs": "empleos",
+    "results": "resultados",
+    "showed": "mostraron",
+    "generally": "generalmente",
+    "however": "sin embargo",
+    "participants": "participantes",
+    "demonstrated": "demostraron",
+    "higher": "mayor",
+    "level": "nivel",
+    "awareness": "conciencia",
+    "regarding": "con respecto a",
+    "concept": "concepto",
+    "compared": "comparado",
+    "used": "usaron",
+    "various": "varios",
+    "methods": "métodos",
+    "practice": "practicar",
+    "class": "clase",
+    "popular": "populares",
+    "activities": "actividades",
+    "communication": "comunicación",
+    "leadership": "liderazgo",
+    "teamwork": "trabajo en equipo",
+    "critical": "crítico",
+    "thinking": "pensamiento",
+    "flexibility": "flexibilidad",
+    "other": "otro",
+    "hand": "mano",
+    "topics": "temas",
+    "like": "como",
+    "time": "tiempo",
+    "management": "gestión",
+    "creativity": "creatividad",
+    "problem": "problemas",
+    "solving": "resolución",
+    "values": "valores",
+    "received": "recibieron",
+    "less": "menos",
+    "attention": "atención",
+    "lower": "menor",
+    "engagement": "compromiso",
+    "concerning": "preocupante",
+    "because": "porque",
+    "neglected": "descuidadas",
+    "remain": "permanecen",
+    "essential": "esenciales",
+    "success": "éxito",
+    "after": "después",
+    "graduation": "graduación",
+    "short": "corto",
+    "article": "artículo",
+    "based": "basado",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado",
+    "department": "departamento",
+    "helps": "ayuda",
+    "improve": "mejorar",
+    "preparation": "preparación",
+    "learners": "aprendices",
+    "worldwide": "mundial"
+   },
+   "sources": [
+    {
+     "title": "The Impact of Teaching Soft Skills Awareness and Practice for Saudi EFL Students: Bridging the Classroom and Workplace",
+     "url": "https://doi.org/10.17507/tpls.1610.30",
+     "publisher": "Theory and Practice in Language Studies",
+     "date": "2026-10-02"
+    }
+   ],
+   "audio": "audio/2026-12-30-soft.mp3"
+  },
+  {
    "id": "2026-12-30-tech",
    "date": "2026-12-30",
    "theme": "tech",

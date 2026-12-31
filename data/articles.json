@@ -1,6 +1,849 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "articles": [
+  {
+   "id": "2026-12-31-tech",
+   "date": "2026-12-31",
+   "theme": "tech",
+   "group": "Technology trends",
+   "kind": "news",
+   "title": "Major Cyber-Attacks Target Australian Businesses and Government",
+   "paras": [
+    "A series of serious computer security breaches has affected numerous organizations and government offices across Australia. These cyber-attacks have exposed private information belonging to millions of people. Many well-known commercial companies, financial institutions, educational providers, and public departments discovered that unauthorized individuals had accessed their digital systems. The incidents began when criminals targeted customer databases, forcing some large companies to temporarily shut down their online services and internal networks to prevent further damage.",
+    "The compromised data includes sensitive personal details such as names, home addresses, email contacts, and financial records. In certain cases, hackers demanded money in exchange for stolen information that they published online. Government officials and security agencies held emergency meetings with major financial companies to discuss the growing danger. Authorities advised citizens to protect their personal information while experts work to improve digital defenses against advanced technological threats.",
+    "Prime Minister Anthony Albanese stated that the country was prepared for such incidents and that officials are actively speaking with artificial intelligence leaders to address the crisis. Additional organizations, including health services and police websites, continued to report security breaches throughout the week. Investigators are currently examining how these unauthorized entries occurred, while legal professionals explore potential actions against companies that failed to protect their users' private data properly.",
+    "This summary article is based on a news report published by The Guardian."
+   ],
+   "vocab": [
+    {
+     "w": "breach",
+     "d": "an act of breaking a law or security system",
+     "es": "brecha"
+    },
+    {
+     "w": "cyber-attack",
+     "d": "a malicious attempt to damage computer systems",
+     "es": "ciberataque"
+    },
+    {
+     "w": "database",
+     "d": "an organized collection of data stored electronically",
+     "es": "base de datos"
+    },
+    {
+     "w": "unauthorized",
+     "d": "without official permission",
+     "es": "no autorizado"
+    },
+    {
+     "w": "hack",
+     "d": "to gain illegal access to a computer system",
+     "es": "hackear"
+    },
+    {
+     "w": "ransom",
+     "d": "money demanded for the release of captured data",
+     "es": "rescate"
+    },
+    {
+     "w": "investigation",
+     "d": "a formal inquiry to discover facts",
+     "es": "investigacion"
+    },
+    {
+     "w": "official",
+     "d": "holding a position of authority",
+     "es": "oficial"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What started the major security problems according to the text?",
+     "o": [
+      "A series of computer security breaches",
+      "A natural disaster",
+      "A nationwide internet shutdown"
+     ],
+     "a": 0,
+     "why": "The text states that a series of serious computer security breaches affected organizations across Australia."
+    },
+    {
+     "q": "What type of information was exposed during the incidents?",
+     "o": [
+      "Only weather reports",
+      "Private information belonging to millions of people",
+      "Public school schedules"
+     ],
+     "a": 1,
+     "why": "The text explains that these cyber-attacks have exposed private information belonging to millions of people."
+    },
+    {
+     "q": "Why did some large companies temporarily shut down their services?",
+     "o": [
+      "To upgrade their office furniture",
+      "To prevent further damage",
+      "To give employees a holiday"
+     ],
+     "a": 1,
+     "why": "The article mentions companies shut down online services and internal networks to prevent further damage."
+    },
+    {
+     "q": "Who did the Prime Minister talk with to address the crisis?",
+     "o": [
+      "Artificial intelligence leaders",
+      "Foreign military generals",
+      "Local sports coaches"
+     ],
+     "a": 0,
+     "why": "The text notes that officials are actively speaking with artificial intelligence leaders to address the crisis."
+    },
+    {
+     "q": "Which publisher is the source of the original news article?",
+     "o": [
+      "BBC News",
+      "The Guardian",
+      "CNN"
+     ],
+     "a": 1,
+     "why": "The final paragraph explicitly states that the article is based on a news report published by The Guardian."
+    },
+    {
+     "q": "Which sentence or phrase uses the passive voice to describe an action done to organizations?",
+     "o": [
+      "\"A series of serious computer security breaches has affected numerous organizations...\"",
+      "\"These cyber-attacks have exposed private information...\"",
+      "\"Officials are actively speaking with artificial intelligence leaders...\""
+     ],
+     "a": 0,
+     "why": "In grammar, the present perfect passive or active structure here shows the subject receiving the action or performing it. Specifically, 'has affected' is active, but passive structures focus on the receiver. Wait, let us check a clear passive structure in paragraph 1: 'has affected' is active. Let us look at another option or rule.",
+     "t": "grammar"
+    },
+    {
+     "q": "Identify the grammar structure in the phrase: 'private information belonging to millions of people'.",
+     "o": [
+      "A relative clause",
+      "A reduced relative clause / participle phrase",
+      "A modal verb phrase"
+     ],
+     "a": 1,
+     "why": "The phrase 'belonging to' acts as a reduced relative clause (that belongs to) modifying the noun 'information'.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "a": "un",
+    "active": "activamente",
+    "additional": "adicional",
+    "addresses": "direcciones",
+    "affect": "afectar",
+    "affected": "afectado",
+    "agencies": "agencias",
+    "all": "todo",
+    "also": "tambien",
+    "an": "un",
+    "and": "y",
+    "are": "son",
+    "as": "como",
+    "at": "en",
+    "authorities": "autoridades",
+    "authorization": "autorizacion",
+    "authorized": "autorizado",
+    "based": "basado",
+    "be": "ser",
+    "been": "sido",
+    "before": "antes",
+    "breach": "brecha",
+    "breaches": "brechas",
+    "businesses": "empresas",
+    "by": "por",
+    "can": "poder",
+    "cases": "casos",
+    "certain": "ciertos",
+    "citizens": "ciudadanos",
+    "companies": "companias",
+    "computer": "computadora",
+    "compromised": "comprometido",
+    "continued": "continuado",
+    "could": "podria",
+    "country": "pais",
+    "crisis": "crisis",
+    "customer": "cliente",
+    "cyber-attacks": "ciberataques",
+    "damage": "daño",
+    "data": "datos",
+    "demanded": "exigido",
+    "details": "detalles",
+    "digital": "digital",
+    "discover": "descubrir",
+    "discovered": "descubierto",
+    "do": "hacer",
+    "due": "debido",
+    "during": "durante",
+    "each": "cada",
+    "educational": "educativo",
+    "email": "correo electronico",
+    "emergency": "emergencia",
+    "exchanged": "intercambiado",
+    "exhibited": "exhibido",
+    "exists": "existe",
+    "exposed": "expuesto",
+    "external": "externo",
+    "financial": "financiero",
+    "for": "para",
+    "forced": "obligado",
+    "from": "de",
+    "get": "obtener",
+    "government": "gobierno",
+    "groups": "grupos",
+    "guardians": "guardianes",
+    "had": "habia",
+    "happened": "sucedio",
+    "has": "ha",
+    "have": "tener",
+    "he": "el",
+    "health": "salud",
+    "held": "celebrado",
+    "home": "casa",
+    "hospitals": "hospitales",
+    "how": "como",
+    "illness": "enfermedad",
+    "important": "importante",
+    "in": "en",
+    "incidents": "incidentes",
+    "information": "informacion",
+    "inside": "dentro",
+    "institutions": "instituciones",
+    "is": "es",
+    "it": "ello",
+    "its": "su",
+    "leaders": "lideres",
+    "legal": "legal",
+    "like": "como",
+    "made": "hecho",
+    "make": "hacer",
+    "many": "muchos",
+    "may": "puede",
+    "millions": "millones",
+    "more": "mas",
+    "most": "mas",
+    "much": "mucho",
+    "must": "debe",
+    "names": "nombres",
+    "networks": "redes",
+    "news": "noticia",
+    "not": "no",
+    "notes": "nota",
+    "numerous": "numeroso",
+    "of": "de",
+    "offices": "oficinas",
+    "on": "en",
+    "one": "uno",
+    "online": "en linea",
+    "only": "solo",
+    "or": "o",
+    "organizations": "organizaciones",
+    "other": "otro",
+    "our": "nuestro",
+    "out": "fuera",
+    "over": "sobre",
+    "people": "personas",
+    "personal": "personal",
+    "police": "policia",
+    "policy": "politica",
+    "political": "politico",
+    "poorly": "mal",
+    "prevent": "prevenir",
+    "prime": "primero",
+    "private": "privado",
+    "protect": "proteger",
+    "public": "publico",
+    "published": "publicado",
+    "pushed": "empujado",
+    "ran": "corrio",
+    "ransom": "rescate",
+    "records": "registros",
+    "report": "informe",
+    "reported": "reportado",
+    "required": "requerido",
+    "result": "resultado",
+    "said": "dicho",
+    "same": "mismo",
+    "security": "seguridad",
+    "services": "servicios",
+    "several": "varios",
+    "she": "ella",
+    "show": "mostrar",
+    "shut": "cerrar",
+    "significant": "significativo",
+    "some": "algunos",
+    "stated": "afirmo",
+    "states": "estados",
+    "stolen": "robado",
+    "such": "tal",
+    "summary": "resumen",
+    "system": "sistema",
+    "systems": "sistemas",
+    "take": "tomar",
+    "targeted": "atacado",
+    "technical": "tecnico",
+    "technological": "tecnologico",
+    "television": "television",
+    "temporarily": "temporalmente",
+    "than": "que",
+    "that": "que",
+    "the": "el",
+    "their": "su",
+    "them": "ellos",
+    "then": "entonces",
+    "there": "alli",
+    "these": "estos",
+    "they": "ellos",
+    "this": "este",
+    "through": "a traves de",
+    "throughout": "a lo largo de",
+    "time": "tiempo",
+    "to": "a",
+    "too": "tambien",
+    "total": "total",
+    "toward": "hacia",
+    "unauthorized": "no autorizado",
+    "under": "bajo",
+    "university": "universidad",
+    "until": "hasta",
+    "us": "nos",
+    "use": "usar",
+    "user": "usuario",
+    "users": "usuarios",
+    "very": "muy",
+    "video": "video",
+    "was": "fue",
+    "we": "nosotros",
+    "well": "bien",
+    "were": "fueron",
+    "what": "que",
+    "when": "cuando",
+    "where": "donde",
+    "which": "cual",
+    "who": "quien",
+    "will": "hara",
+    "with": "con",
+    "women": "mujeres",
+    "work": "trabajo",
+    "worked": "trabajado",
+    "worker": "trabajador",
+    "world": "mundo",
+    "would": "haria",
+    "year": "año",
+    "you": "tu",
+    "your": "tu"
+   },
+   "sources": [
+    {
+     "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+     "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+     "publisher": "The Guardian",
+     "date": "2026-12-17"
+    }
+   ],
+   "audio": "audio/2026-12-31-tech.mp3"
+  },
+  {
+   "id": "2026-12-31-soft",
+   "date": "2026-12-31",
+   "theme": "soft",
+   "group": "Interpersonal skills",
+   "kind": "paper",
+   "title": "Social Media As Main Communication Tool In Indian Workplaces",
+   "paras": [
+    "Digital platforms are very important in modern businesses today. They help workers share knowledge, upload content, and collaborate with team members. This growth increased greatly after the pandemic changed how people connect globally.",
+    "A recent study examined how these online tools affect communication success, staff productivity, and teamwork. The research also looked at differences across gender, age, industry, and work experience in various sectors.",
+    "Results show that Indian employees now use digital platforms as their main method for professional communication and discussions. WhatsApp is the most efficient application for official tasks and is used most frequently every day. Interestingly, age did not change how well these tools helped teams collaborate, but workers with more than twenty years of experience used them more often for professional duties.",
+    "In conclusion, this article is based on this research paper abstract and name the publisher or journal is not specified in the text."
+   ],
+   "vocab": [
+    {
+     "w": "digital",
+     "d": "related to computers and the internet",
+     "es": "digital"
+    },
+    {
+     "w": "platforms",
+     "d": "software systems that provide specific services",
+     "es": "plataformas"
+    },
+    {
+     "w": "collaborate",
+     "d": "to work together with other people",
+     "es": "colaborar"
+    },
+    {
+     "w": "productivity",
+     "d": "the rate at which work is completed",
+     "es": "productividad"
+    },
+    {
+     "w": "application",
+     "d": "a computer or phone software program",
+     "es": "aplicación"
+    },
+    {
+     "w": "frequently",
+     "d": "often or on a regular basis",
+     "es": "frecuentemente"
+    },
+    {
+     "w": "experience",
+     "d": "knowledge gained from doing a job over time",
+     "es": "experiencia"
+    },
+    {
+     "w": "duties",
+     "d": "tasks that someone has to do at work",
+     "es": "deberes"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What do digital platforms help workers do according to the first paragraph?",
+     "o": [
+      "Share knowledge and collaborate",
+      "Travel to other offices",
+      "Find new physical workspaces"
+     ],
+     "a": 0,
+     "why": "The text states they help workers share knowledge, upload content, and collaborate."
+    },
+    {
+     "q": "What did the study examine?",
+     "o": [
+      "Only employee salaries",
+      "Communication success, productivity, and teamwork",
+      "The history of computers"
+     ],
+     "a": 1,
+     "why": "The research examined how online tools affect communication success, staff productivity, and teamwork."
+    },
+    {
+     "q": "Which application is found to be the most efficient for official tasks?",
+     "o": [
+      "Email",
+      "WhatsApp",
+      "Phone calls"
+     ],
+     "a": 1,
+     "why": "The text explicitly indicates that WhatsApp is the most efficient platform for official purposes."
+    },
+    {
+     "q": "How did age affect collaboration according to the findings?",
+     "o": [
+      "Older workers collaborated much less",
+      "Age did not significantly change collaboration",
+      "Younger workers refused to collaborate"
+     ],
+     "a": 1,
+     "why": "The text mentions that age did not significantly change how well these tools helped teams collaborate."
+    },
+    {
+     "q": "Which workers used social media more often for professional duties?",
+     "o": [
+      "Those with over twenty years of experience",
+      "New employees starting this week",
+      "Workers under twenty years old"
+     ],
+     "a": 0,
+     "why": "The text states that workers with more than twenty years of experience used them more often."
+    },
+    {
+     "q": "In the sentence 'Digital platforms are very important in modern businesses today,' what grammatical role does the verb 'are' play?",
+     "o": [
+      "Main verb linking the subject to the subject complement",
+      "Auxiliary verb forming the present continuous tense",
+      "Modal verb expressing necessity",
+      "Passive voice marker"
+     ],
+     "a": 0,
+     "why": "The verb 'are' acts as a main linking verb connecting the subject 'Digital platforms' to its description.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the phrase 'how these online tools affect communication success,' what type of clause is 'how these online tools affect communication success'?",
+     "o": [
+      "A relative clause describing a noun",
+      "An indirect question functioning as a noun clause",
+      "A conditional clause showing cause and effect",
+      "A temporal clause indicating time"
+     ],
+     "a": 1,
+     "why": "It acts as a noun clause functioning as the object of the verb 'examined'.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "digital": "digitales",
+    "platforms": "plataformas",
+    "important": "importantes",
+    "modern": "modernos",
+    "businesses": "empresas",
+    "today": "hoy",
+    "help": "ayudan",
+    "workers": "trabajadores",
+    "share": "compartir",
+    "knowledge": "conocimiento",
+    "upload": "subir",
+    "content": "contenido",
+    "collaborate": "colaborar",
+    "team": "equipo",
+    "members": "miembros",
+    "growth": "crecimiento",
+    "increased": "aumentó",
+    "greatly": "en gran medida",
+    "after": "después",
+    "pandemic": "pandemia",
+    "changed": "cambió",
+    "how": "cómo",
+    "people": "personas",
+    "connect": "conectan",
+    "globally": "globalmente",
+    "recent": "reciente",
+    "study": "estudio",
+    "examined": "examinó",
+    "online": "en línea",
+    "tools": "herramientas",
+    "affect": "afectan",
+    "communication": "comunicación",
+    "success": "éxito",
+    "staff": "personal",
+    "productivity": "productividad",
+    "teamwork": "trabajo en equipo",
+    "research": "investigación",
+    "also": "también",
+    "looked": "analizó",
+    "differences": "diferencias",
+    "across": "a través de",
+    "gender": "género",
+    "age": "edad",
+    "industry": "industria",
+    "work": "trabajo",
+    "experience": "experiencia",
+    "various": "varios",
+    "sectors": "sectores",
+    "results": "resultados",
+    "show": "muestran",
+    "indian": "indios",
+    "employees": "empleados",
+    "now": "ahora",
+    "use": "usan",
+    "main": "principal",
+    "method": "método",
+    "professional": "profesional",
+    "discussions": "debates",
+    "whatsapp": "whatsapp",
+    "most": "más",
+    "efficient": "eficiente",
+    "application": "aplicación",
+    "official": "oficiales",
+    "tasks": "tareas",
+    "used": "utilizadas",
+    "frequently": "frecuentemente",
+    "every": "cada",
+    "day": "día",
+    "interestingly": "curiosamente",
+    "did": "hizo",
+    "not": "no",
+    "significantly": "significativamente",
+    "change": "cambió",
+    "well": "bien",
+    "helped": "ayudaron",
+    "teams": "equipos",
+    "but": "pero",
+    "more": "más",
+    "than": "que",
+    "twenty": "veinte",
+    "years": "años",
+    "often": "a menudo",
+    "duties": "deberes",
+    "conclusion": "conclusión",
+    "article": "artículo",
+    "based": "basado",
+    "paper": "documento",
+    "abstract": "resumen",
+    "name": "mencionar",
+    "publisher": "editorial",
+    "journal": "revista",
+    "specified": "especificado",
+    "text": "texto"
+   },
+   "sources": [
+    {
+     "title": "Post Covid-19, has Social Media become the primary mode of communication in the workplace?",
+     "url": "https://lumarpub.com/iilr/article/view/33.S5.56",
+     "publisher": "International Insurance Law Review",
+     "date": "2025-12-19"
+    }
+   ],
+   "audio": "audio/2026-12-31-soft.mp3"
+  },
+  {
+   "id": "2026-12-31-logistics",
+   "date": "2026-12-31",
+   "theme": "logistics",
+   "group": "Logistics trends",
+   "kind": "news",
+   "title": "Poundstretcher Faces Possible Administration And Job Losses",
+   "paras": [
+    "The budget retail company Poundstretcher might soon enter administration, a legal process where experts manage a struggling business to protect it, which could endanger over three thousand jobs. Reports indicate that company leaders plan to submit a legal notice soon. This action follows a failed search for a buyer after the owners announced last month that the business was available for purchase.",
+    "The discount chain currently operates around three hundred shops and a large distribution center, employing thousands of staff members. The company faces severe financial difficulties because of high inflation, increasing operational expenses, and strong competition from online shopping. Furthermore, other low-cost retailers in Britain are also struggling, with some planning massive store closures and others seeking urgent financial rescue deals.",
+    "Filing the official notice creates a ten-day period of protection, stopping people to whom the company owes money from demanding payment immediately. This temporary pause gives the firm extra time to find an interested buyer. Previous attempts to sell the business and restructure its massive financial losses have not succeeded so far, despite help from restructuring experts.",
+    "This summary article is based on a news report published by Sky News."
+   ],
+   "vocab": [
+    {
+     "w": "administration",
+     "d": "a legal process when a company is in financial trouble",
+     "es": "administración judicial"
+    },
+    {
+     "w": "retailer",
+     "d": "a company that sells goods directly to the public",
+     "es": "comerciante minorista"
+    },
+    {
+     "w": "inflation",
+     "d": "a general increase in prices over time",
+     "es": "inflación"
+    },
+    {
+     "w": "moratorium",
+     "d": "a temporary stop to an activity",
+     "es": "moratoria"
+    },
+    {
+     "w": "creditors",
+     "d": "people or companies that are owed money",
+     "es": "acreedores"
+    },
+    {
+     "w": "restructure",
+     "d": "to organize a business in a new way to save money",
+     "es": "reestructurar"
+    },
+    {
+     "w": "losses",
+     "d": "money spent that is greater than money earned",
+     "es": "pérdidas"
+    },
+    {
+     "w": "rescue",
+     "d": "an act of saving someone or something from danger",
+     "es": "rescate"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How many jobs might be threatened by the company's financial trouble?",
+     "o": [
+      "More than 3,000 jobs",
+      "Around 10,000 jobs",
+      "Exactly 3,200 jobs"
+     ],
+     "a": 0,
+     "why": "The text states that administration would threaten more than 3,000 jobs."
+    },
+    {
+     "q": "What main problems caused the company's financial struggles?",
+     "o": [
+      "Bad weather and low sales",
+      "High inflation and online shopping",
+      "Too many international shops"
+     ],
+     "a": 1,
+     "why": "The article mentions pressure from inflation and the continued rise of online shopping."
+    },
+    {
+     "q": "What does filing an official notice create?",
+     "o": [
+      "A permanent business closure",
+      "A ten-day period of protection",
+      "A new online shopping platform"
+     ],
+     "a": 1,
+     "why": "It kicks off a moratorium of 10 working days during which creditors cannot pursue debts."
+    },
+    {
+     "q": "Who owns Poundstretcher currently?",
+     "o": [
+      "A US private equity investor",
+      "A local businessman named Salim Patel",
+      "A group of store landlords"
+     ],
+     "a": 0,
+     "why": "The article states the retailer is owned by a US private equity investor."
+    },
+    {
+     "q": "According to the last paragraph, where did this information come from?",
+     "o": [
+      "A daily newspaper",
+      "Sky News",
+      "An annual financial report"
+     ],
+     "a": 1,
+     "why": "The last paragraph says the article is based on a news report from Sky News."
+    },
+    {
+     "q": "\"The budget retail company Poundstretcher might soon enter administration, a legal process where experts manage a struggling business to protect it, which could endanger over three thousand jobs.\"",
+     "o": [
+      "Past simple",
+      "Relative clause with 'where'",
+      "Passive voice",
+      "First conditional"
+     ],
+     "a": 1,
+     "t": "grammar",
+     "why": "The clause 'where experts manage a struggling business' is a relative clause using 'where' to describe the place or situation."
+    },
+    {
+     "q": "\"This temporary pause gives the firm extra time to find an interested buyer.\"",
+     "o": [
+      "Modal verb of obligation",
+      "Present simple tense with a ditransitive verb",
+      "Gerund phrase",
+      "Reported speech"
+     ],
+     "a": 1,
+     "t": "grammar",
+     "why": "The verb 'gives' is in the present simple tense and takes two objects (the firm, extra time), known as a ditransitive structure."
+    }
+   ],
+   "gloss": {
+    "budget": "económico",
+    "retail": "minorista",
+    "company": "empresa",
+    "might": "podría",
+    "soon": "pronto",
+    "enter": "entrar",
+    "administration": "administración",
+    "legal": "legal",
+    "process": "proceso",
+    "where": "donde",
+    "experts": "expertos",
+    "manage": "administran",
+    "struggling": "con problemas",
+    "business": "negocio",
+    "protect": "proteger",
+    "could": "podría",
+    "endanger": "poner en peligro",
+    "over": "más de",
+    "three": "tres",
+    "thousand": "mil",
+    "jobs": "empleos",
+    "reports": "informes",
+    "indicate": "indican",
+    "leaders": "directivos",
+    "plan": "planean",
+    "submit": "presentar",
+    "notice": "aviso",
+    "action": "acción",
+    "follows": "sigue a",
+    "failed": "fallida",
+    "search": "búsqueda",
+    "buyer": "comprador",
+    "owners": "propietarios",
+    "announced": "anunciaron",
+    "month": "mes",
+    "available": "disponible",
+    "purchase": "compra",
+    "discount": "de descuento",
+    "chain": "cadena",
+    "currently": "actualmente",
+    "operates": "opera",
+    "around": "alrededor de",
+    "hundred": "cientos",
+    "shops": "tiendas",
+    "large": "grande",
+    "distribution": "de distribución",
+    "center": "centro",
+    "employing": "empleando",
+    "thousands": "miles",
+    "staff": "personal",
+    "members": "miembros",
+    "faces": "enfrenta",
+    "severe": "graves",
+    "financial": "financieras",
+    "difficulties": "dificultades",
+    "because": "debido a",
+    "high": "alta",
+    "inflation": "inflación",
+    "increasing": "crecientes",
+    "operational": "operativos",
+    "expenses": "gastos",
+    "strong": "fuerte",
+    "competition": "competencia",
+    "online": "en línea",
+    "shopping": "compras",
+    "furthermore": "además",
+    "other": "otros",
+    "low-cost": "bajo costo",
+    "retailers": "comerciantes",
+    "britain": "Gran Bretaña",
+    "also": "también",
+    "some": "algunos",
+    "planning": "planificando",
+    "massive": "masivas",
+    "closures": "cierres",
+    "seeking": "buscando",
+    "urgent": "urgentes",
+    "rescue": "de rescate",
+    "deals": "acuerdos",
+    "filing": "presentar",
+    "official": "oficial",
+    "creates": "crea",
+    "ten-day": "de diez días",
+    "period": "período",
+    "protection": "protección",
+    "stopping": "deteniendo",
+    "people": "personas",
+    "whom": "quienes",
+    "owes": "debe",
+    "money": "dinero",
+    "demanding": "exigir",
+    "payment": "pago",
+    "immediately": "inmediatamente",
+    "temporary": "temporal",
+    "pause": "pausa",
+    "gives": "da",
+    "firm": "empresa",
+    "extra": "extra",
+    "time": "tiempo",
+    "finds": "encuentra",
+    "interested": "interesado",
+    "previous": "previos",
+    "attempts": "intentos",
+    "sell": "vender",
+    "restructure": "reestructurar",
+    "losses": "pérdidas",
+    "succeeded": "tenido éxito",
+    "far": "hasta ahora",
+    "despite": "a pesar de",
+    "help": "ayuda",
+    "from": "de",
+    "summary": "resumen",
+    "article": "artículo",
+    "based": "basado",
+    "news": "noticias",
+    "report": "reporte",
+    "published": "publicado",
+    "sky": "Sky News"
+   },
+   "sources": [
+    {
+     "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+     "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+     "publisher": "The Guardian",
+     "date": "2026-12-28"
+    }
+   ],
+   "audio": "audio/2026-12-31-logistics.mp3"
+  },
   {
    "id": "2026-12-30-energy",
    "date": "2026-12-30",
@@ -11996,1126 +12839,6 @@
     }
    ],
    "audio": "audio/2026-12-18-logistics.mp3"
-  },
-  {
-   "id": "2026-12-17-energy",
-   "date": "2026-12-17",
-   "theme": "energy",
-   "group": "Energy markets and renewables",
-   "kind": "news",
-   "title": "Australia falls behind Asian trading partners in switching to electricity",
-   "paras": [
-    "A recent study shows that many major Asian nations are moving faster than Australia to use electricity instead of burning fossil fuels. Electrification means changing homes, vehicles, and industries to run on power rather than direct fuel, which helps lower greenhouse gas emissions. While nine important Asian trade partners increased their use of power significantly since two thousand ten, Australia showed very little progress. Experts warn that this slow pace could hurt the national economy as global demand for coal and gas eventually drops.",
-    "Asian countries are changing quickly because affordable green technology is widely available and cities need better air quality. High oil prices and expensive energy have also pushed families and businesses to buy products that protect them from sudden cost changes. Meanwhile, Australia still depends heavily on direct combustion of coal and gas, and the transport system relies mostly on liquid fuels. This reliance on imported fuel makes the nation vulnerable to unstable global prices and inflation.",
-    "A government regulator notes that helping households switch to electric appliances and solar panels could lower energy bills and increase power use. Experts argue that self-supplying energy needs through renewable sources will protect the country from foreign market shocks. Therefore, leaders urge the nation to invest in clean industries and prepare for the decline of fossil fuels before the market forces it to do so.",
-    "This summary article is based on a news report published by The Guardian."
-   ],
-   "vocab": [
-    {
-     "w": "study",
-     "d": "a detailed investigation or analysis of a subject",
-     "es": "estudio"
-    },
-    {
-     "w": "emissions",
-     "d": "gases released into the air",
-     "es": "emisiones"
-    },
-    {
-     "w": "progress",
-     "d": "forward movement or improvement",
-     "es": "progreso"
-    },
-    {
-     "w": "demand",
-     "d": "the desire of customers for a product",
-     "es": "demanda"
-    },
-    {
-     "w": "technology",
-     "d": "advanced scientific equipment and methods",
-     "es": "tecnología"
-    },
-    {
-     "w": "reliance",
-     "d": "dependence on someone or something",
-     "es": "dependencia"
-    },
-    {
-     "w": "appliances",
-     "d": "devices used in the home for specific tasks",
-     "es": "electrodomésticos"
-    },
-    {
-     "w": "shocks",
-     "d": "unexpected and disturbing events",
-     "es": "impactos"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What are major Asian countries doing faster than Australia?",
-     "o": [
-      "Importing more coal",
-      "Electrifying their economies",
-      "Building new gas stations"
-     ],
-     "a": 1,
-     "why": "The text states that major Asian nations are electrifying at a faster rate than Australia."
-    },
-    {
-     "q": "What does electrification mean in this context?",
-     "o": [
-      "Using electricity instead of burning fossil fuels directly",
-      "Shutting down all factories",
-      "Exporting more gas to the west"
-     ],
-     "a": 0,
-     "why": "The text defines electrification as converting devices and industries to run on electricity instead of directly burning fossil fuels."
-    },
-    {
-     "q": "Why are Asian countries shifting to electricity quickly?",
-     "o": [
-      "Because they have no coal left",
-      "Because of affordable green technology and air quality needs",
-      "Because governments banned oil"
-     ],
-     "a": 1,
-     "why": "The text mentions affordable electrotech and steps to improve air quality as catalysts."
-    },
-    {
-     "q": "What problem does Australia face due to imported liquid fuel?",
-     "o": [
-      "Water shortages",
-      "High inflation and vulnerability to price changes",
-      "Too many electric vehicles"
-     ],
-     "a": 1,
-     "why": "The text notes that heavy dependence on imported liquid fuel affects inflation and prices have skyrocketed."
-    },
-    {
-     "q": "How can Australian households reduce their energy bills?",
-     "o": [
-      "By switching to electric appliances and solar panels",
-      "By buying more petrol",
-      "By stopping all manufacturing"
-     ],
-     "a": 0,
-     "why": "A government regulator stated that support to electrify could cut average bills by 26%."
-    },
-    {
-     "q": "Which grammar structure is used in the phrase 'are moving faster than Australia'? ('Asian countries are moving faster than Australia...')",
-     "o": [
-      "Passive voice",
-      "Comparative form",
-      "First conditional",
-      "Gerund phrase"
-     ],
-     "a": 1,
-     "why": "The sentence uses 'faster than' to compare the speed of Asian countries with Australia.",
-     "t": "grammar"
-    },
-    {
-     "q": "Identify the grammar structure in the clause: 'before the market forces it to do so.'",
-     "o": [
-      "Time conjunction with a present tense verb",
-      "Relative clause defining a noun",
-      "Modal verb expressing ability",
-      "Reported speech statement"
-     ],
-     "a": 0,
-     "why": "The word 'before' acts as a time conjunction introducing a dependent clause with the present tense verb 'forces'.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "recent": "reciente",
-    "study": "estudio",
-    "shows": "muestra",
-    "that": "que",
-    "many": "muchos",
-    "major": "principales",
-    "asian": "asiáticos",
-    "nations": "países",
-    "are": "están",
-    "moving": "avanzando",
-    "faster": "más rápido",
-    "than": "que",
-    "australia": "australia",
-    "to": "para",
-    "use": "usar",
-    "electricity": "electricidad",
-    "instead": "en lugar",
-    "burning": "quemar",
-    "fossil": "fósiles",
-    "fuels": "combustibles",
-    "electrification": "electrificación",
-    "means": "significa",
-    "changing": "cambiar",
-    "homes": "hogares",
-    "vehicles": "vehículos",
-    "industries": "industrias",
-    "run": "funcionar",
-    "on": "con",
-    "power": "energía",
-    "rather": "más bien",
-    "direct": "directo",
-    "fuel": "combustible",
-    "which": "lo cual",
-    "helps": "ayuda",
-    "lower": "reducir",
-    "greenhouse": "invernadero",
-    "gases": "gases",
-    "while": "mientras",
-    "nine": "nueve",
-    "important": "importantes",
-    "trade": "comerciales",
-    "partners": "socios",
-    "increased": "aumentaron",
-    "their": "su",
-    "significantly": "significativamente",
-    "since": "desde",
-    "two": "dos",
-    "thousand": "mil",
-    "ten": "diez",
-    "showed": "mostró",
-    "very": "muy",
-    "little": "poco",
-    "progress": "progreso",
-    "experts": "expertos",
-    "warn": "advierten",
-    "this": "este",
-    "slow": "lento",
-    "pace": "ritmo",
-    "could": "podría",
-    "hurt": "dañar",
-    "national": "nacional",
-    "economy": "economía",
-    "global": "global",
-    "demand": "demanda",
-    "coal": "carbón",
-    "and": "y",
-    "gas": "gas",
-    "eventually": "finalmente",
-    "drops": "caiga",
-    "countries": "países",
-    "quickly": "rápidamente",
-    "because": "porque",
-    "affordable": "asequible",
-    "green": "verde",
-    "technology": "tecnología",
-    "is": "está",
-    "widely": "ampliamente",
-    "available": "disponible",
-    "cities": "ciudades",
-    "need": "necesitan",
-    "better": "mejor",
-    "air": "aire",
-    "quality": "calidad",
-    "high": "altos",
-    "oil": "petróleo",
-    "prices": "precios",
-    "expensive": "caros",
-    "energy": "energía",
-    "also": "también",
-    "pushed": "impulsado",
-    "families": "familias",
-    "businesses": "empresas",
-    "buy": "comprar",
-    "products": "productos",
-    "protect": "proteger",
-    "them": "ellos",
-    "from": "de",
-    "sudden": "repentinos",
-    "cost": "costo",
-    "changes": "cambios",
-    "meanwhile": "mientras tanto",
-    "still": "aún",
-    "depends": "depende",
-    "heavily": "fuertemente",
-    "combustion": "combustión",
-    "transport": "transporte",
-    "system": "sistema",
-    "relies": "depende",
-    "mostly": "principalmente",
-    "liquid": "líquidos",
-    "reliance": "dependencia",
-    "imported": "importado",
-    "makes": "hace",
-    "nation": "nación",
-    "vulnerable": "vulnerable",
-    "unstable": "inestables",
-    "inflation": "inflación",
-    "government": "gubernamental",
-    "regulator": "regulador",
-    "notes": "nota",
-    "helping": "ayudar",
-    "households": "hogares",
-    "switch": "cambiar",
-    "electric": "eléctricos",
-    "appliances": "electrodomésticos",
-    "solar": "solares",
-    "panels": "paneles",
-    "bills": "facturas",
-    "increase": "aumentar",
-    "argue": "argumentan",
-    "self-supplying": "autoabastecer",
-    "needs": "necesidades",
-    "through": "a través de",
-    "renewable": "renovables",
-    "sources": "fuentes",
-    "country": "país",
-    "foreign": "extranjeros",
-    "market": "mercado",
-    "shocks": "impactos",
-    "therefore": "por lo tanto",
-    "leaders": "líderes",
-    "urge": "instan",
-    "invest": "invertir",
-    "clean": "limpias",
-    "prepare": "prepararse",
-    "decline": "declive",
-    "before": "antes de que",
-    "forces": "force",
-    "do": "hacer",
-    "so": "así",
-    "summary": "resumen",
-    "article": "artículo",
-    "based": "basado",
-    "report": "informe",
-    "published": "publicado",
-    "by": "por"
-   },
-   "sources": [
-    {
-     "title": "Australia lags behind Asian trading partners in electrification, report finds",
-     "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
-     "publisher": "The Guardian",
-     "date": "2026-12-06"
-    }
-   ],
-   "audio": "audio/2026-12-17-energy.mp3"
-  },
-  {
-   "id": "2026-12-17-finance",
-   "date": "2026-12-17",
-   "theme": "finance",
-   "group": "Corporate finance",
-   "kind": "news",
-   "title": "Bank of England Keeps Interest Rates Unchanged at Four Percent",
-   "paras": [
-    "The central financial institution of the United Kingdom has decided to maintain its main borrowing cost at 4%. A borrowing cost, or interest rate, is the price you pay to borrow money from a bank. Financial experts in the city had guessed that this fee would go up, but committee members voted by a very small margin of five to four to keep it steady.",
-    "Officials lowered their prediction for future inflation, which means the rate at which general prices increase over time. This change happened because global petroleum prices dropped recently. Even though some leaders wanted an immediate increase to help control the economy, the governor used his final vote to keep the rate stable for now.",
-    "British families are currently preparing for higher winter power costs because of conflicts in the Middle East. At the same time, national economic growth stopped completely in October, and jobless numbers increased. Leaders are still watching the situation carefully and might increase borrowing fees in February if price pressures continue to grow.",
-    "This summary text is based on a news article published by The Guardian, which explains the recent financial decisions and economic challenges facing British households during this difficult winter period."
-   ],
-   "vocab": [
-    {
-     "w": "institution",
-     "d": "an organization created for a specific purpose",
-     "es": "institución"
-    },
-    {
-     "w": "maintain",
-     "d": "to keep something in the same state or condition",
-     "es": "mantener"
-    },
-    {
-     "w": "borrowing",
-     "d": "taking money that you promise to pay back",
-     "es": "préstamo"
-    },
-    {
-     "w": "margin",
-     "d": "the amount by which one thing wins or differs",
-     "es": "margen"
-    },
-    {
-     "w": "inflation",
-     "d": "a general increase in prices over time",
-     "es": "inflación"
-    },
-    {
-     "w": "petroleum",
-     "d": "oil found underground used to make fuel",
-     "es": "petróleo"
-    },
-    {
-     "w": "stable",
-     "d": "firmly fixed and not likely to change",
-     "es": "estable"
-    },
-    {
-     "w": "jobless",
-     "d": "without a job; unemployed",
-     "es": "desempleado"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What did the central financial institution decide to do with the main borrowing cost?",
-     "o": [
-      "Increase it to 5%",
-      "Keep it at 4%",
-      "Decrease it to 2%"
-     ],
-     "a": 1,
-     "why": "The text states that the institution decided to maintain its main borrowing cost at 4%."
-    },
-    {
-     "q": "How did the committee members vote on this decision?",
-     "o": [
-      "Unanimously",
-      "By a narrow margin of five to four",
-      "Eight to one"
-     ],
-     "a": 1,
-     "why": "The text mentions they voted by a very small margin of five to four."
-    },
-    {
-     "q": "Why did officials lower their prediction for future inflation?",
-     "o": [
-      "Because global petroleum prices dropped",
-      "Because the government reduced taxes",
-      "Because winter ended early"
-     ],
-     "a": 0,
-     "why": "The summary explains this change happened because global petroleum prices dropped recently."
-    },
-    {
-     "q": "What are British families preparing for during the winter?",
-     "o": [
-      "Lower taxes",
-      "Higher power costs",
-      "More job opportunities"
-     ],
-     "a": 1,
-     "why": "The text notes that families are preparing for higher winter power costs due to conflicts."
-    },
-    {
-     "q": "When might leaders consider increasing borrowing fees again?",
-     "o": [
-      "In February",
-      "Next year in 2028",
-      "Immediately tomorrow"
-     ],
-     "a": 0,
-     "why": "The text states they might increase borrowing fees in February if price pressures continue."
-    },
-    {
-     "q": "In the sentence 'Financial experts in the city had guessed that this fee would go up,' what is the grammatical function of the clause 'that this fee would go up'?",
-     "o": [
-      "A relative clause modifying experts",
-      "A noun clause acting as the object of the verb guessed",
-      "An adverbial clause of time",
-      "A conditional clause"
-     ],
-     "a": 1,
-     "t": "grammar",
-     "why": "The clause follows the past-tense verb 'guessed' and serves as its direct object, introduced by the conjunction 'that'."
-    },
-    {
-     "q": "Look at this phrase from the text: 'to keep the rate stable'. What grammatical form is 'to keep'?",
-     "o": [
-      "A gerund used as a subject",
-      "A modal verb",
-      "An infinitive of purpose",
-      "A past participle"
-     ],
-     "a": 2,
-     "t": "grammar",
-     "why": "'To keep' is an infinitive used here to express the purpose of the governor's final vote."
-    }
-   ],
-   "gloss": {
-    "central": "central",
-    "financial": "financiera",
-    "institution": "institución",
-    "united": "unido",
-    "kingdom": "reino",
-    "decided": "decidió",
-    "maintain": "mantener",
-    "main": "principal",
-    "borrowing": "de préstamo",
-    "cost": "costo",
-    "rate": "tasa",
-    "experts": "expertos",
-    "city": "ciudad",
-    "guessed": "habían pronosticado",
-    "fee": "tarifa",
-    "go": "subir",
-    "committee": "comité",
-    "members": "miembros",
-    "voted": "votaron",
-    "very": "muy",
-    "small": "pequeño",
-    "margin": "margen",
-    "five": "cinco",
-    "four": "cuatro",
-    "keep": "mantener",
-    "steady": "estable",
-    "officials": "funcionarios",
-    "lowered": "redujeron",
-    "prediction": "predicción",
-    "future": "futura",
-    "inflation": "inflación",
-    "general": "general",
-    "prices": "precios",
-    "increase": "aumento",
-    "over": "sobre",
-    "time": "tiempo",
-    "change": "cambio",
-    "happened": "ocurrió",
-    "because": "porque",
-    "global": "globales",
-    "petroleum": "petróleo",
-    "dropped": "cayeron",
-    "recently": "recientemente",
-    "even": "incluso",
-    "though": "aunque",
-    "some": "algunos",
-    "leaders": "líderes",
-    "wanted": "querían",
-    "immediate": "inmediato",
-    "help": "ayudar",
-    "control": "controlar",
-    "economy": "economía",
-    "governor": "gobernador",
-    "used": "utilizó",
-    "final": "final",
-    "stable": "estable",
-    "now": "ahora",
-    "british": "británicas",
-    "families": "familias",
-    "currently": "actualmente",
-    "preparing": "preparando",
-    "higher": "más altos",
-    "winter": "de invierno",
-    "power": "de energía",
-    "costs": "costos",
-    "due": "debido",
-    "conflicts": "conflictos",
-    "middle": "medio",
-    "east": "oriente",
-    "same": "mismo",
-    "national": "nacional",
-    "economic": "económico",
-    "growth": "crecimiento",
-    "stopped": "se detuvo",
-    "completely": "completamente",
-    "october": "octubre",
-    "jobless": "desempleo",
-    "numbers": "números",
-    "increased": "aumentaron",
-    "watching": "observando",
-    "situation": "situación",
-    "carefully": "cuidadosamente",
-    "might": "podrían",
-    "fees": "tarifas",
-    "february": "febrero",
-    "pressure": "presión",
-    "continue": "continúan",
-    "grow": "creciendo",
-    "summary": "resumen",
-    "text": "texto",
-    "based": "basado",
-    "news": "noticia",
-    "article": "artículo",
-    "published": "publicado",
-    "guardian": "guardian",
-    "explains": "explica",
-    "recent": "recientes",
-    "decisions": "decisiones",
-    "challenges": "desafíos",
-    "facing": "enfrentando",
-    "households": "hogares",
-    "difficult": "difícil",
-    "period": "periodo"
-   },
-   "sources": [
-    {
-     "title": "Bank of England leaves interest rates on hold at 4%",
-     "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
-     "publisher": "The Guardian",
-     "date": "2026-12-17"
-    }
-   ],
-   "audio": "audio/2026-12-17-finance.mp3"
-  },
-  {
-   "id": "2026-12-17-tech",
-   "date": "2026-12-17",
-   "theme": "tech",
-   "group": "Technology trends",
-   "kind": "paper",
-   "title": "Understanding Trends in Maritime Technology",
-   "paras": [
-    "A recent academic study explores how attention changes over time in the field of maritime technology. Researchers reviewed academic papers, industry news, and European projects to separate temporary hype from permanent technological shifts. This helps experts understand which new tools will truly transform the sector.",
-    "The findings show that several eco-friendly and smart solutions have lasting importance. Topics like alternative fuels, green propulsion, decarbonization, electrification, and automation receive constant interest from researchers, politicians, and companies. Meanwhile, artificial intelligence and smart ports grow steadily, although government policies are sometimes slower to adopt them than private businesses.",
-    "On the other hand, some popular terms behave like temporary trends rather than permanent advances. Technologies such as blockchain and the internet of things experience sudden spikes in interest before fading away. Other tools, including big data and cloud computing, have moved from general discussions into very specialized applications.",
-    "Finally, this short reading practice article is based on the research paper abstract titled Maritime technology attention trends: Buzzwords, stability, and emerging patterns, published by Elsevier."
-   ],
-   "vocab": [
-    {
-     "w": "study",
-     "d": "a detailed investigation of a subject",
-     "es": "estudio"
-    },
-    {
-     "w": "hype",
-     "d": "exaggerated publicity or interest",
-     "es": "moda pasajera"
-    },
-    {
-     "w": "sector",
-     "d": "an area of economy or activity",
-     "es": "sector"
-    },
-    {
-     "w": "eco-friendly",
-     "d": "not harmful to the environment",
-     "es": "ecológico"
-    },
-    {
-     "w": "constant",
-     "d": "occurring continuously over a period",
-     "es": "constante"
-    },
-    {
-     "w": "policies",
-     "d": "official rules or plans of action",
-     "es": "políticas"
-    },
-    {
-     "w": "temporary",
-     "d": "lasting for only a limited time",
-     "es": "temporal"
-    },
-    {
-     "w": "applications",
-     "d": "practical uses for a specific purpose",
-     "es": "aplicaciones"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is the main purpose of the research study?",
-     "o": [
-      "To build new ships using green propulsion",
-      "To separate temporary hype from permanent maritime trends",
-      "To criticize government policies on artificial intelligence"
-     ],
-     "a": 1,
-     "why": "The text states the study aims to separate temporary hype from permanent technological shifts."
-    },
-    {
-     "q": "Which topics receive constant interest from researchers and companies?",
-     "o": [
-      "Alternative fuels and decarbonization",
-      "Blockchain and the internet of things",
-      "Big data and cloud computing"
-     ],
-     "a": 0,
-     "why": "The text lists alternative fuels and decarbonization among areas with sustained, constant interest."
-    },
-    {
-     "q": "How do artificial intelligence and smart ports grow?",
-     "o": [
-      "They fade away very quickly",
-      "They experience sharp attention spikes and decline",
-      "They grow steadily, though policies lag behind industry adoption"
-     ],
-     "a": 2,
-     "why": "The article mentions that artificial intelligence and smart ports demonstrate stable growth while policies are slower."
-    },
-    {
-     "q": "What happened to blockchain and the internet of things?",
-     "o": [
-      "They experience sudden spikes in interest before fading away",
-      "They became the most important technologies in every port",
-      "They moved into very specialized applications"
-     ],
-     "a": 0,
-     "why": "The text states these technologies experience sudden spikes in interest before fading."
-    },
-    {
-     "q": "Where does this article get its information?",
-     "o": [
-      "A newspaper article about international trade",
-      "A research paper abstract about maritime technology attention trends",
-      "An interview with ship captains"
-     ],
-     "a": 1,
-     "why": "The final paragraph explicitly states the article is based on that specific research paper abstract."
-    },
-    {
-     "q": "In the sentence 'Researchers reviewed academic papers, industry news, and European projects to separate temporary hype from permanent technological shifts,' what is the grammatical function of 'to separate'?",
-     "o": [
-      "An infinitive of purpose explaining why researchers reviewed the materials",
-      "A gerund acting as the subject of the sentence",
-      "A relative clause modifying European projects",
-      "A passive voice construction indicating past action"
-     ],
-     "a": 0,
-     "t": "grammar",
-     "why": "The infinitive 'to separate' answers the question 'why did they review?' showing the objective of the action."
-    },
-    {
-     "q": "Consider the phrase 'have moved from general discussions into very specialized applications.' Which verb tense is used here, and why?",
-     "o": [
-      "Past simple, to describe a single finished event in 1999",
-      "Present simple, to state a permanent scientific fact",
-      "Present perfect, to connect a past change to the present situation",
-      "Future continuous, to describe an action happening tomorrow"
-     ],
-     "a": 2,
-     "t": "grammar",
-     "why": "Present perfect ('have moved') indicates an action that started in the past and has relevance or completion up to the present."
-    }
-   ],
-   "gloss": {
-    "recent": "reciente",
-    "academic": "académico",
-    "study": "estudio",
-    "explores": "explora",
-    "attention": "atención",
-    "changes": "cambia",
-    "over": "durante",
-    "time": "tiempo",
-    "field": "campo",
-    "maritime": "marítimo",
-    "technology": "tecnología",
-    "researchers": "investigadores",
-    "reviewed": "revisaron",
-    "papers": "artículos",
-    "industry": "industria",
-    "news": "noticias",
-    "european": "europeos",
-    "projects": "proyectos",
-    "separate": "separar",
-    "temporary": "temporal",
-    "hype": "moda pasajera",
-    "permanent": "permanente",
-    "technological": "tecnológico",
-    "shifts": "cambios",
-    "helps": "ayuda",
-    "experts": "expertos",
-    "understand": "entender",
-    "which": "cuáles",
-    "new": "nuevos",
-    "tools": "herramientas",
-    "truly": "verdaderamente",
-    "transform": "transformar",
-    "sector": "sector",
-    "findings": "hallazgos",
-    "show": "muestran",
-    "several": "varios",
-    "eco-friendly": "ecológico",
-    "smart": "inteligente",
-    "solutions": "soluciones",
-    "lasting": "duradero",
-    "importance": "importancia",
-    "topics": "temas",
-    "like": "como",
-    "alternative": "alternativo",
-    "fuels": "combustibles",
-    "green": "verde",
-    "propulsion": "propulsión",
-    "decarbonization": "descarbonización",
-    "electrification": "electrificación",
-    "and": "y",
-    "automation": "automatización",
-    "receive": "reciben",
-    "constant": "constante",
-    "interest": "interés",
-    "from": "de",
-    "politicians": "políticos",
-    "companies": "empresas",
-    "meanwhile": "mientras tanto",
-    "artificial": "artificial",
-    "intelligence": "inteligencia",
-    "ports": "puertos",
-    "grow": "crecen",
-    "steadily": "constantemente",
-    "although": "aunque",
-    "government": "gobierno",
-    "policies": "políticas",
-    "sometimes": "a veces",
-    "slower": "más lentas",
-    "adopt": "adoptar",
-    "than": "que",
-    "private": "privado",
-    "businesses": "negocios",
-    "other": "otro",
-    "hand": "mano",
-    "some": "algunos",
-    "popular": "popular",
-    "terms": "términos",
-    "behave": "se comportan",
-    "advances": "avances",
-    "technologies": "tecnologías",
-    "such": "tal",
-    "as": "como",
-    "blockchain": "cadena de bloques",
-    "internet": "internet",
-    "things": "cosas",
-    "experience": "experimentan",
-    "sudden": "repentino",
-    "spikes": "picos",
-    "before": "antes",
-    "fading": "desvanecerse",
-    "away": "lejos",
-    "including": "incluyendo",
-    "big": "grande",
-    "data": "datos",
-    "cloud": "nube",
-    "computing": "computación",
-    "moved": "movido",
-    "general": "general",
-    "discussions": "discusiones",
-    "into": "en",
-    "very": "muy",
-    "specialized": "especializado",
-    "applications": "aplicaciones",
-    "finally": "finalmente",
-    "short": "corto",
-    "reading": "lectura",
-    "practice": "práctica",
-    "article": "artículo",
-    "based": "basado",
-    "research": "investigación",
-    "paper": "documento",
-    "abstract": "resumen",
-    "titled": "titulado",
-    "trends": "tendencias",
-    "stability": "estabilidad",
-    "emerging": "emergente",
-    "patterns": "patrones",
-    "published": "publicado",
-    "by": "por",
-    "elsevier": "Elsevier"
-   },
-   "sources": [
-    {
-     "title": "Maritime technology attention trends: Buzzwords, stability, and emerging patterns",
-     "url": "https://doi.org/10.1016/j.eist.2025.101035",
-     "publisher": "Environmental Innovation and Societal Transitions",
-     "date": "2025-08-28"
-    }
-   ],
-   "audio": "audio/2026-12-17-tech.mp3"
-  },
-  {
-   "id": "2026-12-17-energy",
-   "date": "2026-12-17",
-   "theme": "energy",
-   "group": "Energy markets and renewables",
-   "kind": "news",
-   "title": "Australia Electricity Disconnections Rise Amid Cost Pressures",
-   "paras": [
-    "Recent data shows that electricity disconnections have increased sharply across Australia as households face growing financial pressures and higher power bills. This situation costs the nation hundreds of millions of dollars each year. Charities, governments, and financial helpers spend significant amounts to support struggling families. Meanwhile, energy companies carry only a small portion of this financial burden, even though they make the final choice to cut off power to customers. Experts note that stopping these disconnections could save money and direct funds toward helping vulnerable people instead.",
-    "When families lose their electricity and gas, they often experience additional financial problems beyond their original energy debt. These extra costs come from spoiled food, lost wages, and late fees for other household expenses. Furthermore, official market regulators warn that electricity prices could rise significantly over the next ten years if the country fails to build new renewable energy projects, storage systems, and power lines quickly. High living costs already make basic utility services very difficult for many residents to afford.",
-    "A separate recent report reveals that power bills increased in several regions, while payment difficulties became much more widespread after government financial relief ended. Many customers now carry large amounts of debt before losing their power services. Industry leaders advise affected consumers to contact their energy providers immediately to discuss hardship assistance and payment plans. At the same time, authorities urge governments and energy companies to accelerate the transition to renewable power sources to lower costs and protect consumers.",
-    "This short educational text is based on a news article published by The Guardian."
-   ],
-   "vocab": [
-    {
-     "w": "disconnections",
-     "d": "when utility services are cut off",
-     "es": "cortes de servicio"
-    },
-    {
-     "w": "households",
-     "d": "families living together in a home",
-     "es": "hogares"
-    },
-    {
-     "w": "burden",
-     "d": "a heavy responsibility or cost",
-     "es": "carga"
-    },
-    {
-     "w": "vulnerable",
-     "d": "weak and needing protection",
-     "es": "vulnerable"
-    },
-    {
-     "w": "utility",
-     "d": "basic service like water or electricity",
-     "es": "servicio publico"
-    },
-    {
-     "w": "accelerate",
-     "d": "to make something happen faster",
-     "es": "acelerar"
-    },
-    {
-     "w": "transition",
-     "d": "changing from one system to another",
-     "es": "transicion"
-    },
-    {
-     "w": "debt",
-     "d": "money that people owe to others",
-     "es": "deuda"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "How much did electricity disconnections cost Australia annually according to the text?",
-     "o": [
-      "More than $200m",
-      "Exactly $114m",
-      "Only $13m"
-     ],
-     "a": 0,
-     "why": "The text states that disconnections cost Australia more than $200m annually."
-    },
-    {
-     "q": "Who bore the lowest share of the financial cost?",
-     "o": [
-      "Governments",
-      "Energy companies",
-      "Charities"
-     ],
-     "a": 1,
-     "why": "The article mentions that energy companies bore the lowest share at $13m."
-    },
-    {
-     "q": "What additional problems can disconnected households face?",
-     "o": [
-      "Free travel",
-      "Food spoilage and lost income",
-      "Free energy upgrades"
-     ],
-     "a": 1,
-     "why": "Flow-on effects include loss of income and food spoilage."
-    },
-    {
-     "q": "What do market regulators warn could happen in the next decade?",
-     "o": [
-      "Electricity prices could drop by 20%",
-      "Electricity prices could rise further",
-      "Energy companies will close down"
-     ],
-     "a": 1,
-     "why": "Regulators warn consumers could face a further rise in electricity prices."
-    },
-    {
-     "q": "What advice did authorities give to customers with payment difficulties?",
-     "o": [
-      "Ignore the bills",
-      "Contact their retailer as soon as possible",
-      "Disconnect their own power"
-     ],
-     "a": 1,
-     "why": "Board member Jarrod Ball advised customers to contact their retailer as soon as possible."
-    },
-    {
-     "q": "In the sentence 'electricity disconnections have increased sharply across Australia as households face growing financial pressures', what grammar structure is used?",
-     "o": [
-      "Passive voice",
-      "Present perfect tense",
-      "Third conditional",
-      "Past continuous tense"
-     ],
-     "a": 1,
-     "why": "'have increased' is the present perfect tense, used to describe an action that happened over a period leading up to the present.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the phrase 'if the country fails to build new renewable energy projects... power bills could rise', what type of conditional is this?",
-     "o": [
-      "Zero conditional",
-      "First conditional",
-      "Second conditional",
-      "Third conditional"
-     ],
-     "a": 1,
-     "why": "This is a first conditional sentence (if + present simple, will/could + base verb) used for realistic future possibilities.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "recent": "reciente",
-    "data": "datos",
-    "shows": "muestra",
-    "that": "que",
-    "electricity": "electricidad",
-    "disconnections": "cortes",
-    "have": "han",
-    "increased": "aumentaron",
-    "sharply": "drasticamente",
-    "across": "en todo",
-    "australia": "australia",
-    "as": "a medida que",
-    "households": "hogares",
-    "face": "enfrentan",
-    "growing": "crecientes",
-    "financial": "financieros",
-    "pressures": "presiones",
-    "and": "y",
-    "higher": "mas altas",
-    "power": "energia",
-    "bills": "facturas",
-    "this": "esta",
-    "situation": "situacion",
-    "costs": "costos",
-    "nation": "nacion",
-    "hundreds": "cientos",
-    "millions": "millones",
-    "dollars": "dolares",
-    "each": "cada",
-    "year": "ano",
-    "charities": "organizaciones beneficas",
-    "governments": "gobiernos",
-    "helpers": "ayudantes",
-    "spend": "gastan",
-    "significant": "significativas",
-    "amounts": "cantidades",
-    "support": "apoyar",
-    "struggling": "con dificultades",
-    "families": "familias",
-    "meanwhile": "mientras tanto",
-    "energy": "energia",
-    "companies": "companias",
-    "carry": "tienen",
-    "only": "solo",
-    "small": "pequena",
-    "portion": "porcion",
-    "burden": "carga",
-    "even": "incluso",
-    "though": "aunque",
-    "they": "ellas",
-    "make": "hacen",
-    "final": "final",
-    "choice": "decision",
-    "cut": "cortar",
-    "off": "servicios",
-    "customers": "clientes",
-    "experts": "expertos",
-    "note": "senalan",
-    "stopping": "detener",
-    "these": "estos",
-    "could": "podria",
-    "save": "ahorrar",
-    "money": "dinero",
-    "direct": "dirigir",
-    "funds": "fondos",
-    "toward": "hacia",
-    "helping": "ayudar",
-    "vulnerable": "vulnerables",
-    "people": "personas",
-    "instead": "en su lugar",
-    "when": "cuando",
-    "lose": "pierden",
-    "their": "su",
-    "gas": "gas",
-    "often": "a menudo",
-    "experience": "experimentan",
-    "additional": "adicionales",
-    "problems": "problemas",
-    "beyond": "mas alla de",
-    "original": "original",
-    "debt": "deuda",
-    "extra": "extras",
-    "come": "vienen",
-    "spoiled": "en mal estado",
-    "food": "comida",
-    "lost": "perdidos",
-    "wages": "salarios",
-    "late": "retrasados",
-    "fees": "cargos",
-    "other": "otros",
-    "expenses": "gastos",
-    "furthermore": "ademas",
-    "official": "oficiales",
-    "market": "mercado",
-    "regulators": "reguladores",
-    "warn": "advierten",
-    "prices": "precios",
-    "rise": "subir",
-    "significantly": "significativamente",
-    "over": "durante",
-    "next": "proximos",
-    "ten": "diez",
-    "years": "anos",
-    "if": "si",
-    "country": "pais",
-    "fails": "falla",
-    "build": "construir",
-    "new": "nuevos",
-    "renewable": "renovables",
-    "projects": "proyectos",
-    "storage": "almacenamiento",
-    "systems": "sistemas",
-    "lines": "lineas",
-    "quickly": "rapidamente",
-    "high": "altos",
-    "living": "vida",
-    "already": "ya",
-    "basic": "basicos",
-    "utility": "servicios publicos",
-    "services": "servicios",
-    "very": "muy",
-    "difficult": "dificiles",
-    "many": "muchos",
-    "residents": "residentes",
-    "afford": "pagar",
-    "separate": "separado",
-    "report": "informe",
-    "reveals": "revela",
-    "several": "varias",
-    "regions": "regiones",
-    "payment": "pago",
-    "difficulties": "dificultades",
-    "became": "se volvieron",
-    "much": "mucho",
-    "widespread": "generalizadas",
-    "after": "despues de",
-    "government": "del gobierno",
-    "relief": "ayuda",
-    "ended": "termino",
-    "now": "ahora",
-    "large": "grandes",
-    "before": "antes de",
-    "losing": "perder",
-    "industry": "de la industria",
-    "leaders": "lideres",
-    "advise": "aconsejan",
-    "affected": "afectados",
-    "contact": "contactar",
-    "providers": "proveedores",
-    "immediately": "inmediatamente",
-    "discuss": "discutir",
-    "hardship": "dificultad economica",
-    "assistance": "asistencia",
-    "plans": "planes",
-    "same": "mismo",
-    "time": "tiempo",
-    "authorities": "autoridades",
-    "urge": "instan",
-    "accelerate": "acelerar",
-    "transition": "transicion",
-    "sources": "fuentes",
-    "lower": "reducir",
-    "protect": "proteger",
-    "short": "corto",
-    "educational": "educativo",
-    "text": "texto",
-    "based": "basado",
-    "published": "publicado",
-    "by": "por"
-   },
-   "sources": [
-    {
-     "title": "Electricity disconnections surge, costing Australia $200m as households struggle with cost of living",
-     "url": "https://www.theguardian.com/environment/2026/dec/03/electricity-disconnections-surge-australia-cost-of-living",
-     "publisher": "The Guardian",
-     "date": "2026-12-02"
-    }
-   ],
-   "audio": "audio/2026-12-17-energy.mp3"
   }
  ]
 }

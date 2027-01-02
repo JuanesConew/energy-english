@@ -1,6 +1,693 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "articles": [
+  {
+   "id": "2027-01-02-soft",
+   "date": "2027-01-02",
+   "theme": "soft",
+   "group": "Interpersonal skills",
+   "kind": "paper",
+   "title": "Emotional Intelligence and Productivity at Work",
+   "paras": [
+    "Emotional intelligence has become very important for productivity in modern offices. Traditional measures of work performance usually look only at technical skills and smart thinking. Emotional intelligence means the ability to understand and control feelings at work.",
+    "This study looks at how emotional intelligence improves daily work. It helps people communicate better and manage disagreements. It also makes leaders more effective and builds stronger teams among workers.",
+    "Another key benefit is stress resilience, which means the ability to recover from difficult situations. Companies can use special strategies to train workers in these skills to achieve better results.",
+    "This article is based on this research paper abstract and was published by The Role of Emotional Intelligence in Enhancing Workplace Productivity."
+   ],
+   "vocab": [
+    {
+     "w": "productivity",
+     "d": "the rate at which goods or services are produced",
+     "es": "productividad"
+    },
+    {
+     "w": "contemporary",
+     "d": "belonging to the present time",
+     "es": "contemporáneo"
+    },
+    {
+     "w": "metrics",
+     "d": "standards of measurement",
+     "es": "métricas"
+    },
+    {
+     "w": "capacity",
+     "d": "the ability to do something",
+     "es": "capacidad"
+    },
+    {
+     "w": "fostering",
+     "d": "encouraging or promoting development",
+     "es": "fomentando"
+    },
+    {
+     "w": "resilience",
+     "d": "the capacity to recover quickly from difficulties",
+     "es": "resiliencia"
+    },
+    {
+     "w": "strategies",
+     "d": "plans designed to achieve a long-term aim",
+     "es": "estrategias"
+    },
+    {
+     "w": "competencies",
+     "d": "skills and knowledge required",
+     "es": "competencias"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What do traditional measures of work performance focus on?",
+     "o": [
+      "Emotional intelligence",
+      "Technical skills and smart thinking",
+      "Stress resilience"
+     ],
+     "a": 1,
+     "why": "The text states that traditional metrics focus on technical skills and cognitive abilities."
+    },
+    {
+     "q": "What does emotional intelligence help workers manage?",
+     "o": [
+      "Computer software",
+      "Disagreements and conflicts",
+      "Company budgets"
+     ],
+     "a": 1,
+     "why": "The article mentions that emotional intelligence helps people manage disagreements."
+    },
+    {
+     "q": "What does stress resilience mean according to the text?",
+     "o": [
+      "Avoiding all work stress",
+      "Working longer hours",
+      "Recovering from difficult situations"
+     ],
+     "a": 2,
+     "why": "The text defines stress resilience as the ability to recover from difficult situations."
+    },
+    {
+     "q": "How can companies improve these emotional skills in workers?",
+     "o": [
+      "By using special training strategies",
+      "By ignoring personal feelings",
+      "By hiring only technical experts"
+     ],
+     "a": 0,
+     "why": "Companies can use special strategies to train workers in these skills."
+    },
+    {
+     "q": "What is the final paragraph about?",
+     "o": [
+      "A history of office technology",
+      "The origin of this article and its publisher",
+      "Future salary increases"
+     ],
+     "a": 1,
+     "why": "The last paragraph says the article is based on the research paper abstract and names the publisher."
+    },
+    {
+     "q": "In the sentence 'Emotional intelligence has become very important...', what is the grammatical function of 'has become'?",
+     "o": [
+      "Present simple",
+      "Present perfect tense",
+      "Past continuous",
+      "Future simple"
+     ],
+     "a": 1,
+     "why": "'Has become' uses 'has' plus a past participle, which forms the present perfect tense.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the phrase '...how emotional intelligence improves daily work', what type of clause follows 'how'?",
+     "o": [
+      "A relative clause",
+      "An indirect question clause",
+      "A conditional clause",
+      "A reduced relative clause"
+     ],
+     "a": 1,
+     "why": "'How emotional intelligence improves daily work' functions as a noun clause acting as the object of 'looks at'.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "emotional": "emocional",
+    "intelligence": "inteligencia",
+    "become": "convertido",
+    "very": "muy",
+    "important": "importante",
+    "productivity": "productividad",
+    "modern": "modernas",
+    "offices": "oficinas",
+    "traditional": "tradicionales",
+    "measures": "medidas",
+    "work": "trabajo",
+    "performance": "rendimiento",
+    "usually": "usualmente",
+    "look": "miran",
+    "only": "solo",
+    "technical": "técnicas",
+    "skills": "habilidades",
+    "smart": "inteligente",
+    "thinking": "pensamiento",
+    "means": "significa",
+    "ability": "capacidad",
+    "understand": "entender",
+    "control": "controlar",
+    "feelings": "sentimientos",
+    "study": "estudio",
+    "looks": "analiza",
+    "improves": "mejora",
+    "daily": "diario",
+    "helps": "ayuda",
+    "people": "personas",
+    "communicate": "comunicarse",
+    "better": "mejor",
+    "manage": "gestionar",
+    "disagreements": "desacuerdos",
+    "makes": "hace",
+    "leaders": "líderes",
+    "more": "más",
+    "effective": "efectivos",
+    "builds": "construye",
+    "stronger": "más fuertes",
+    "teams": "equipos",
+    "among": "entre",
+    "workers": "trabajadores",
+    "another": "otro",
+    "key": "clave",
+    "benefit": "beneficio",
+    "stress": "estrés",
+    "resilience": "resiliencia",
+    "which": "el cual",
+    "recover": "recuperarse",
+    "difficult": "difíciles",
+    "situations": "situaciones",
+    "companies": "empresas",
+    "use": "usar",
+    "special": "especiales",
+    "strategies": "estrategias",
+    "train": "entrenar",
+    "achieve": "lograr",
+    "results": "resultados",
+    "article": "artículo",
+    "based": "basado",
+    "research": "investigación",
+    "paper": "documento",
+    "abstract": "resumen",
+    "published": "publicado",
+    "role": "papel",
+    "enhancing": "potenciando"
+   },
+   "sources": [
+    {
+     "title": "The Role of Emotional Intelligence in Enhancing Workplace Productivity",
+     "url": "https://ijlapt.strjournals.com/index.php/ijlapt/article/view/160",
+     "publisher": "International Journal of Linguistics Applied Psychology and Technology (IJLAPT)",
+     "date": "2025-12-30"
+    }
+   ],
+   "audio": "audio/2027-01-02-soft.mp3"
+  },
+  {
+   "id": "2027-01-02-energy",
+   "date": "2027-01-02",
+   "theme": "energy",
+   "group": "Energy markets and renewables",
+   "kind": "paper",
+   "title": "China and Global Renewable Energy Markets",
+   "paras": [
+    "A recent academic study explores how green leadership influences economic growth and environmental health across five major nations. The researchers focus primarily on China, alongside the United States, Germany, India, and Brazil, examining data gathered between the years 2010 and 2023.",
+    "The methodology relies on quantitative analysis of secondary information collected from trusted global institutions such as the World Bank. To study these relationships, the authors apply various statistical tests, including fixed effects regression and Granger causality tests, ensuring a thorough examination of the numerical data.",
+    "The results show that investing in green energy connects positively with gross domestic product, which means it supports economic expansion. However, the immediate effect on reducing pollution remains small, indicating that environmental benefits take a longer time to appear clearly.",
+    "In summary, this informative article is based on this research paper abstract and name the publisher or journal, highlighting the complex relationship between modern economic progress and sustainable energy development."
+   ],
+   "vocab": [
+    {
+     "w": "study",
+     "d": "a detailed investigation of a subject",
+     "es": "estudio"
+    },
+    {
+     "w": "growth",
+     "d": "the process of increasing in amount",
+     "es": "crecimiento"
+    },
+    {
+     "w": "nation",
+     "d": "a large country with its own government",
+     "es": "nación"
+    },
+    {
+     "w": "data",
+     "d": "facts and statistics collected for analysis",
+     "es": "datos"
+    },
+    {
+     "w": "methodology",
+     "d": "a system of methods used in a research",
+     "es": "metodología"
+    },
+    {
+     "w": "investment",
+     "d": "the action of putting money into financial plans",
+     "es": "inversión"
+    },
+    {
+     "w": "pollution",
+     "d": "the presence of harmful substances in nature",
+     "es": "contaminación"
+    },
+    {
+     "w": "development",
+     "d": "the process of developing or being developed",
+     "es": "desarrollo"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which countries are evaluated in the research?",
+     "o": [
+      "Five major economies including China",
+      "Only China and the United States",
+      "European countries exclusively"
+     ],
+     "a": 0,
+     "why": "The text states that five major economies, including China, Germany, India, Brazil, and the United States, are evaluated."
+    },
+    {
+     "q": "What time period does the data cover?",
+     "o": [
+      "2000 to 2010",
+      "2010 to 2023",
+      "1990 to 2020"
+     ],
+     "a": 1,
+     "why": "The study examines data gathered between the years 2010 and 2023."
+    },
+    {
+     "q": "Where did the researchers get their information?",
+     "o": [
+      "Private company surveys",
+      "Trusted global institutions like the World Bank",
+      "Direct laboratory experiments"
+     ],
+     "a": 1,
+     "why": "The methodology relies on information collected from trusted global institutions such as the World Bank."
+    },
+    {
+     "q": "What is the short-term impact of green energy on pollution?",
+     "o": [
+      "It remains small",
+      "It completely stops emissions",
+      "It increases pollution rapidly"
+     ],
+     "a": 0,
+     "why": "The results show that the immediate effect on reducing pollution remains small."
+    },
+    {
+     "q": "How does green energy investment relate to GDP?",
+     "o": [
+      "It connects negatively",
+      "It has no connection",
+      "It connects positively"
+     ],
+     "a": 2,
+     "why": "Investing in green energy connects positively with gross domestic product."
+    },
+    {
+     "q": "In the sentence 'A recent academic study explores how green leadership influences economic growth...', what is the grammatical function of 'how green leadership influences economic growth'?",
+     "o": [
+      "A noun clause acting as the direct object of 'explores'",
+      "An adjective clause modifying 'study'",
+      "An adverbial clause of time",
+      "A relative clause describing leadership"
+     ],
+     "a": 0,
+     "why": "The phrase 'how green leadership influences economic growth' functions as a noun clause acting as the object of the verb 'explores'.",
+     "t": "grammar"
+    },
+    {
+     "q": "In the sentence 'The methodology relies on quantitative analysis of secondary information collected from trusted global institutions...', what is the grammatical role of 'collected from trusted global institutions'?",
+     "o": [
+      "A main verb phrase",
+      "A reduced relative clause modifying 'information'",
+      "An independent clause",
+      "A gerund phrase"
+     ],
+     "a": 1,
+     "why": "The past participle phrase 'collected from...' acts as a reduced relative clause (which was collected from) modifying the noun 'information'.",
+     "t": "grammar"
+    }
+   ],
+   "gloss": {
+    "recent": "reciente",
+    "academic": "académico",
+    "study": "estudiar",
+    "explores": "explora",
+    "green": "ecológico",
+    "leadership": "liderazgo",
+    "influences": "influye",
+    "economic": "económico",
+    "growth": "crecimiento",
+    "environmental": "ambiental",
+    "health": "salud",
+    "across": "a través de",
+    "five": "cinco",
+    "major": "principales",
+    "nations": "naciones",
+    "researchers": "investigadores",
+    "focus": "se centran",
+    "primarily": "principalmente",
+    "china": "China",
+    "alongside": "junto con",
+    "united": "Unidos",
+    "states": "Estados",
+    "germany": "Alemania",
+    "india": "India",
+    "brazil": "Brasil",
+    "examining": "examinando",
+    "data": "datos",
+    "gathered": "recopilados",
+    "between": "entre",
+    "years": "años",
+    "methodology": "metodología",
+    "relies": "se basa",
+    "quantitative": "cuantitativo",
+    "analysis": "análisis",
+    "secondary": "secundaria",
+    "information": "información",
+    "collected": "recolectada",
+    "trusted": "confiables",
+    "global": "globales",
+    "institutions": "instituciones",
+    "such": "como",
+    "world": "Mundo",
+    "bank": "Banco",
+    "these": "estas",
+    "relationships": "relaciones",
+    "authors": "autores",
+    "apply": "aplican",
+    "various": "varias",
+    "statistical": "estadísticas",
+    "tests": "pruebas",
+    "including": "incluyendo",
+    "fixed": "fijos",
+    "effects": "efectos",
+    "regression": "regresión",
+    "granger": "Granger",
+    "causality": "causalidad",
+    "ensuring": "garantizando",
+    "thorough": "minuciosa",
+    "examination": "examen",
+    "numerical": "numéricos",
+    "results": "resultados",
+    "show": "muestran",
+    "investing": "invertir",
+    "energy": "energía",
+    "connects": "conecta",
+    "positively": "positivamente",
+    "gross": "bruto",
+    "domestic": "interno",
+    "product": "producto",
+    "means": "significa",
+    "supports": "apoya",
+    "expansion": "expansión",
+    "however": "sin embargo",
+    "immediate": "inmediato",
+    "effect": "efecto",
+    "reducing": "reducir",
+    "pollution": "contaminación",
+    "remains": "permanece",
+    "small": "pequeño",
+    "indicating": "indicando",
+    "benefits": "beneficios",
+    "take": "toman",
+    "longer": "más",
+    "time": "tiempo",
+    "appear": "aparecer",
+    "clearly": "claramente",
+    "summary": "resumen",
+    "informative": "informativo",
+    "article": "artículo",
+    "based": "basado",
+    "research": "investigación",
+    "paper": "documento",
+    "abstract": "resumen",
+    "name": "nombre",
+    "publisher": "editorial",
+    "journal": "revista",
+    "highlighting": "destacando",
+    "complex": "compleja",
+    "modern": "moderno",
+    "progress": "progreso",
+    "sustainable": "sostenible"
+   },
+   "sources": [
+    {
+     "title": "Green Leadership in the Global Economy: China's Role in Shaping Renewable Energy Markets and Sustainable Development",
+     "url": "https://doi.org/10.17233/sosyoekonomi.2026.02.07",
+     "publisher": "Sosyoekonomi",
+     "date": "2026-04-28"
+    }
+   ],
+   "audio": "audio/2027-01-02-energy.mp3"
+  },
+  {
+   "id": "2027-01-02-finance",
+   "date": "2027-01-02",
+   "theme": "finance",
+   "group": "Corporate finance",
+   "kind": "paper",
+   "title": "How Risk Perceptions Change Corporate Financing Decisions",
+   "paras": [
+    "Companies often change their financial choices based on how the market views risk. When people feel safe about the economy, businesses alter their financial structures to match this appetite for danger. They use more debt because investors value risk exposure positively during calm periods.",
+    "On the other hand, the situation looks very different when market danger feels high. Firms decide to reduce their debt levels to protect themselves from low market values. Higher exposure to risk causes drops in company valuation when fear is present.",
+    "Market reactions also change depending on these general feelings about danger. Bond announcements bring better initial gains when perceived risks remain low. However, long-term profits usually decrease for companies that carry too much debt over time.",
+    "This text summarizes ideas from a research paper about financial behavior. The abstract was originally published by the Journal of Finance."
+   ],
+   "vocab": [
+    {
+     "w": "perceptions",
+     "d": "the way people notice and interpret things",
+     "es": "percepciones"
+    },
+    {
+     "w": "financing",
+     "d": "the way money is provided for a business",
+     "es": "financiamiento"
+    },
+    {
+     "w": "behavior",
+     "d": "the way a person or business acts",
+     "es": "comportamiento"
+    },
+    {
+     "w": "structures",
+     "d": "the way something is organized",
+     "es": "estructuras"
+    },
+    {
+     "w": "appetite",
+     "d": "a strong desire for something",
+     "es": "apetito"
+    },
+    {
+     "w": "leveraged",
+     "d": "using borrowed money for investments",
+     "es": "endeudado"
+    },
+    {
+     "w": "valuations",
+     "d": "the estimated worth of a company",
+     "es": "valoraciones"
+    },
+    {
+     "w": "announcements",
+     "d": "public statements about a plan",
+     "es": "anuncios"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What do companies do when perceived market risks are low?",
+     "o": [
+      "They use more debt.",
+      "They stop issuing bonds.",
+      "They reduce their size."
+     ],
+     "a": 0,
+     "why": "The text states that firms choose more leveraged structures when perceived risks are low."
+    },
+    {
+     "q": "Why do firms reduce their debt when risks feel high?",
+     "o": [
+      "To avoid undervaluation.",
+      "To pay fewer taxes.",
+      "To please new managers."
+     ],
+     "a": 0,
+     "why": "The article explains they deleverage to avoid undervaluation associated with risk exposure."
+    },
+    {
+     "q": "How do bond announcements perform during low-risk periods?",
+     "o": [
+      "They bring better initial gains.",
+      "They fail completely.",
+      "They have no effect."
+     ],
+     "a": 0,
+     "why": "The text notes that bond issue announcements tend to bring higher returns in low-risk periods."
+    },
+    {
+     "q": "What happens to long-term profits for highly indebted firms?",
+     "o": [
+      "They usually decrease.",
+      "They double rapidly.",
+      "They remain constant."
+     ],
+     "a": 0,
+     "why": "Long-term returns tend to decline with high leverage."
+    },
+    {
+     "q": "Where does this article's information come from?",
+     "o": [
+      "A research paper abstract.",
+      "A financial news blog.",
+      "A government census."
+     ],
+     "a": 0,
+     "why": "The final paragraph explicitly states the article is based on a research paper abstract."
+    },
+    {
+     "q": "In the sentence 'Companies often change their financial choices based on how the market views risk', what is the grammatical role of 'based on'?",
+     "o": [
+      "A participle phrase functioning as a prepositional link.",
+      "A modal verb phrase expressing obligation.",
+      "A relative clause modifying choices.",
+      "An adverbial clause of time."
+     ],
+     "a": 0,
+     "t": "grammar",
+     "why": "'Based on' acts as a prepositional phrase derived from a participle to show the foundation or cause."
+    },
+    {
+     "q": "In the sentence 'Firms decide to reduce their debt levels...', what is the grammar form of 'to reduce'?",
+     "o": [
+      "A gerund acting as the subject.",
+      "A full infinitive acting as the direct object.",
+      "A relative pronoun clause.",
+      "A past participle adjective."
+     ],
+     "a": 1,
+     "t": "grammar",
+     "why": "The verb 'decide' is followed by the full infinitive 'to reduce' to show what the firms decide."
+    }
+   ],
+   "gloss": {
+    "companies": "empresas",
+    "often": "a menudo",
+    "change": "cambian",
+    "their": "sus",
+    "financial": "financieras",
+    "choices": "elecciones",
+    "based": "basado",
+    "how": "cómo",
+    "market": "mercado",
+    "views": "ve",
+    "risk": "riesgo",
+    "when": "cuando",
+    "people": "personas",
+    "feel": "sienten",
+    "safe": "seguras",
+    "about": "sobre",
+    "economy": "economía",
+    "businesses": "negocios",
+    "alter": "alteran",
+    "structures": "estructuras",
+    "match": "coincidir",
+    "this": "este",
+    "appetite": "apetito",
+    "danger": "peligro",
+    "they": "ellos",
+    "use": "usan",
+    "more": "más",
+    "debt": "deuda",
+    "because": "porque",
+    "investors": "inversionistas",
+    "value": "valoran",
+    "exposure": "exposición",
+    "positively": "positivamente",
+    "during": "durante",
+    "calm": "tranquilos",
+    "periods": "periodos",
+    "other": "otro",
+    "hand": "mano",
+    "situation": "situación",
+    "looks": "luce",
+    "very": "muy",
+    "different": "diferente",
+    "feels": "se siente",
+    "high": "alto",
+    "firms": "firmas",
+    "decide": "deciden",
+    "reduce": "reducir",
+    "levels": "niveles",
+    "protect": "protegerse",
+    "from": "de",
+    "low": "bajo",
+    "values": "valores",
+    "higher": "mayor",
+    "causes": "causa",
+    "drops": "caídas",
+    "company": "empresa",
+    "valuation": "valoración",
+    "fear": "miedo",
+    "present": "presente",
+    "reactions": "reacciones",
+    "also": "también",
+    "depending": "dependiendo",
+    "general": "general",
+    "feelings": "sentimientos",
+    "bond": "bono",
+    "announcements": "anuncios",
+    "bring": "traen",
+    "better": "mejores",
+    "initial": "iniciales",
+    "gains": "ganancias",
+    "remain": "permanecen",
+    "however": "sin embargo",
+    "long-term": "largo plazo",
+    "profits": "ganancias",
+    "usually": "usualmente",
+    "decrease": "disminuyen",
+    "carry": "llevan",
+    "too": "demasiado",
+    "over": "sobre",
+    "time": "tiempo",
+    "text": "texto",
+    "summarizes": "resume",
+    "ideas": "ideas",
+    "research": "investigación",
+    "paper": "documento",
+    "behavior": "comportamiento",
+    "abstract": "resumen",
+    "originally": "originalmente",
+    "published": "publicado",
+    "journal": "revista"
+   },
+   "sources": [
+    {
+     "title": "Risk Perceptions and Corporate Financing Behavior",
+     "url": "https://doi.org/10.1111/fima.70040",
+     "publisher": "Financial Management",
+     "date": "2026-03-30"
+    }
+   ],
+   "audio": "audio/2027-01-02-finance.mp3"
+  },
   {
    "id": "2027-01-01-tech",
    "date": "2027-01-01",
@@ -12108,733 +12795,6 @@
     }
    ],
    "audio": "audio/2026-12-20-finance.mp3"
-  },
-  {
-   "id": "2026-12-19-energy",
-   "date": "2026-12-19",
-   "theme": "energy",
-   "group": "Energy markets and renewables",
-   "kind": "news",
-   "title": "UK Ten-Year Climate Plan Raises Questions and Hopes",
-   "paras": [
-    "The government has introduced a ten-year strategy to lower energy bills, build efficient council houses, and support renewable energy. Prime Minister Andy Burnham announced plans to switch energy sources from fossil fuels to electricity. Under this system, excess electricity from windfarms will be sold cheaply to local homes and businesses instead of being wasted when the power grid lacks capacity. Funding for affordable green housing will come from redirected funds originally meant for carbon capture and storage, a technology that collects and stores carbon emissions underground.",
-    "Despite positive steps, environmental groups and experts warn that crucial climate decisions are missing from the document. The strategy fails to address major issues like the Rosebank oilfield development, potential airport expansion, and electric vehicle sales targets. Critics also argue that the plan ignores the accelerating impact of global heating. It assumes the next decade will remain stable, ignoring warnings about extreme weather threatening health, infrastructure, and food security.",
-    "Furthermore, researchers note that the official advisory committee on climate change was not consulted. Important topics like protecting nature and preparing for severe heatwaves lack clear funding or detailed strategies. While the plan mentions lowering costs and supporting green jobs, experts emphasize that building true resilience against climate change is essential for future economic stability.",
-    "This summary article is based on a news report published by The Guardian."
-   ],
-   "vocab": [
-    {
-     "w": "strategy",
-     "d": "a detailed plan for achieving success",
-     "es": "estrategia"
-    },
-    {
-     "w": "excess",
-     "d": "more than what is needed",
-     "es": "exceso"
-    },
-    {
-     "w": "capacity",
-     "d": "the maximum amount that can be contained or produced",
-     "es": "capacidad"
-    },
-    {
-     "w": "affordable",
-     "d": "reasonably priced",
-     "es": "accesible"
-    },
-    {
-     "w": "emissions",
-     "d": "gas discharged into the atmosphere",
-     "es": "emisiones"
-    },
-    {
-     "w": "development",
-     "d": "the process of building or creating something new",
-     "es": "desarrollo"
-    },
-    {
-     "w": "resilience",
-     "d": "the ability to recover quickly from difficulties",
-     "es": "resistencia"
-    },
-    {
-     "w": "stability",
-     "d": "the state of being stable and not changing or falling apart",
-     "es": "estabilidad"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is one goal of the new ten-year plan?",
-     "o": [
-      "To increase fossil fuel usage",
-      "To lower energy bills",
-      "To expand international trade"
-     ],
-     "a": 1,
-     "why": "The text states that the plan aims to lower energy bills and build efficient council houses."
-    },
-    {
-     "q": "Where does the funding for green council houses come from?",
-     "o": [
-      "Higher taxes on ordinary citizens",
-      "International climate funds",
-      "Redirected funds from carbon capture and storage"
-     ],
-     "a": 2,
-     "why": "The article explains that funding for these houses will come from funds previously pledged to carbon capture and storage."
-    },
-    {
-     "q": "What do critics say the plan ignores?",
-     "o": [
-      "The accelerating impact of global heating",
-      "The price of electricity",
-      "The need for windfarms"
-     ],
-     "a": 0,
-     "why": "Critics argue the plan ignores the accelerating impact of global heating and extreme weather."
-    },
-    {
-     "q": "Which advisory group was reportedly not consulted on the plan?",
-     "o": [
-      "The World Health Organization",
-      "The Climate Change Committee",
-      "The United Nations"
-     ],
-     "a": 1,
-     "why": "The article notes that the official advisory committee on climate change was not consulted."
-    },
-    {
-     "q": "Which publisher originally released the news article this summary is based on?",
-     "o": [
-      "The Guardian",
-      "BBC News",
-      "The Times"
-     ],
-     "a": 0,
-     "why": "The final paragraph states that the article is based on a news report published by The Guardian."
-    },
-    {
-     "q": "Identify the passive structure in the sentence: \"Under this system, excess electricity from windfarms will be sold cheaply to local homes...\"",
-     "o": [
-      "will be sold",
-      "excess electricity",
-      "to local homes",
-      "from windfarms"
-     ],
-     "a": 0,
-     "why": "The phrase 'will be sold' uses the modal verb 'will' followed by 'be' and a past participle, forming the future passive voice.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the sentence \"...experts emphasize that building true resilience against climate change is essential...\", what grammatical role does the phrase \"building true resilience\" play?",
-     "o": [
-      "A relative clause modifying experts",
-      "A gerund phrase acting as the subject of the clause",
-      "An infinitive phrase indicating purpose",
-      "A conditional clause expressing doubt"
-     ],
-     "a": 1,
-     "why": "The -ing form 'building' starts a gerund phrase that functions as the subject of the verb 'is'.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "government": "gobierno",
-    "introduced": "introdujo",
-    "ten-year": "de diez años",
-    "strategy": "estrategia",
-    "lower": "reducir",
-    "energy": "energía",
-    "bills": "facturas",
-    "build": "construir",
-    "efficient": "eficiente",
-    "council": "municipal",
-    "houses": "viviendas",
-    "support": "apoyar",
-    "renewable": "renovable",
-    "prime": "primer",
-    "minister": "ministro",
-    "andy": "andy",
-    "burnham": "burnham",
-    "announced": "anunció",
-    "plans": "planes",
-    "switch": "cambiar",
-    "sources": "fuentes",
-    "fossil": "fósiles",
-    "fuels": "combustibles",
-    "electricity": "electricidad",
-    "system": "sistema",
-    "excess": "exceso",
-    "windfarms": "parques eólicos",
-    "sold": "vendidos",
-    "cheaply": "baratamente",
-    "local": "locales",
-    "homes": "hogares",
-    "businesses": "empresas",
-    "instead": "en su lugar",
-    "wasted": "desperdiciada",
-    "when": "cuando",
-    "power": "energía",
-    "grid": "red",
-    "lacks": "carece",
-    "capacity": "capacidad",
-    "funding": "financiación",
-    "affordable": "asequible",
-    "green": "verde",
-    "housing": "vivienda",
-    "come": "provendrán",
-    "redirected": "redirigidos",
-    "originally": "originalmente",
-    "meant": "destinados",
-    "carbon": "carbono",
-    "capture": "captura",
-    "storage": "almacenamiento",
-    "technology": "tecnología",
-    "collects": "recolecta",
-    "stores": "almacena",
-    "emissions": "emisiones",
-    "underground": "subterráneo",
-    "despite": "a pesar de",
-    "positive": "positivos",
-    "steps": "pasos",
-    "environmental": "ambientales",
-    "groups": "grupos",
-    "experts": "expertos",
-    "warn": "advierten",
-    "crucial": "cruciales",
-    "climate": "climáticos",
-    "decisions": "decisiones",
-    "missing": "ausentes",
-    "document": "documento",
-    "fails": "falla",
-    "address": "abordar",
-    "major": "principales",
-    "issues": "problemas",
-    "rosebank": "rosebank",
-    "oilfield": "yacimiento petrolífero",
-    "development": "desarrollo",
-    "potential": "potencial",
-    "airport": "aeropuerto",
-    "expansion": "expansión",
-    "electric": "eléctricos",
-    "vehicle": "vehículo",
-    "sales": "ventas",
-    "targets": "objetivos",
-    "critics": "críticos",
-    "argue": "argumentan",
-    "ignores": "ignora",
-    "accelerating": "acelerado",
-    "impact": "impacto",
-    "global": "global",
-    "heating": "calentamiento",
-    "assumes": "asume",
-    "decade": "década",
-    "remain": "permanecer",
-    "stable": "estable",
-    "ignoring": "ignorando",
-    "warnings": "advertencias",
-    "severe": "severo",
-    "weather": "clima",
-    "threatening": "amenazando",
-    "health": "salud",
-    "infrastructure": "infraestructura",
-    "food": "alimentaria",
-    "security": "seguridad",
-    "furthermore": "además",
-    "note": "señalan",
-    "official": "oficial",
-    "advisory": "asesor",
-    "committee": "comité",
-    "consulted": "consultado",
-    "important": "importantes",
-    "topics": "temas",
-    "protecting": "proteger",
-    "nature": "naturaleza",
-    "preparing": "preparar",
-    "heatwaves": "olas de calor",
-    "lack": "carecen",
-    "clear": "claros",
-    "detailed": "detallados",
-    "mentions": "menciona",
-    "jobs": "empleos",
-    "emphasize": "enfatizan",
-    "building": "construir",
-    "true": "verdadera",
-    "resilience": "resiliencia",
-    "essential": "esencial",
-    "future": "futura",
-    "economic": "económica",
-    "summary": "resumen",
-    "article": "artículo",
-    "based": "basado",
-    "news": "noticia",
-    "report": "informe",
-    "published": "publicado",
-    "guardian": "guardian"
-   },
-   "sources": [
-    {
-     "title": "Plenty to cheer for climate in 10-year plan but key questions left unanswered",
-     "url": "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
-     "publisher": "The Guardian",
-     "date": "2026-12-18"
-    }
-   ],
-   "audio": "audio/2026-12-19-energy.mp3"
-  },
-  {
-   "id": "2026-12-19-finance",
-   "date": "2026-12-19",
-   "theme": "finance",
-   "group": "Corporate finance",
-   "kind": "news",
-   "title": "UK House Prices and Incomes Expected to Align",
-   "paras": [
-    "Property values in the United Kingdom will likely reach a twenty-five-year low compared to salaries by the end of next year. According to property researchers, the relationship between home costs and earnings should drop significantly over the coming years.",
-    "Although salaries are growing faster than property values, high borrowing expenses and expensive utility bills continue to limit people from buying new homes. Central bank officials note that overall inflation remains a concern, which keeps interest rates elevated.",
-    "Property experts suggest that upcoming years will focus mainly on helping more citizens move rather than seeing rapid property value increases. Markets in the northern regions show stronger growth, while southern areas experience modest price drops and more available homes.",
-    "This summary is based on a news article published by The Guardian."
-   ],
-   "vocab": [
-    {
-     "w": "property",
-     "d": "a building or land owned by someone",
-     "es": "propiedad"
-    },
-    {
-     "w": "salaries",
-     "d": "fixed regular payments earned for work",
-     "es": "salarios"
-    },
-    {
-     "w": "borrowing",
-     "d": "taking and using money that must be returned",
-     "es": "préstamo"
-    },
-    {
-     "w": "expenses",
-     "d": "the costs required for something",
-     "es": "gastos"
-    },
-    {
-     "w": "utility",
-     "d": "public services like gas and electricity",
-     "es": "servicios públicos"
-    },
-    {
-     "w": "inflation",
-     "d": "a general increase in prices over time",
-     "es": "inflación"
-    },
-    {
-     "w": "citizens",
-     "d": "inhabitants of a particular place",
-     "es": "ciudadanos"
-    },
-    {
-     "w": "regions",
-     "d": "particular areas or parts of a country",
-     "es": "regiones"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is expected to happen to the relationship between home costs and salaries?",
-     "o": [
-      "It will reach a twenty-five-year low.",
-      "It will increase rapidly.",
-      "It will remain completely unchanged."
-     ],
-     "a": 0,
-     "why": "The text states that property values will reach a twenty-five-year low compared to salaries."
-    },
-    {
-     "q": "Why do high utility bills and borrowing costs affect home buyers?",
-     "o": [
-      "They make buying new homes easier.",
-      "They limit people from purchasing properties.",
-      "They eliminate all inflation."
-     ],
-     "a": 1,
-     "why": "The text explains that these expenses continue to limit people from buying new homes."
-    },
-    {
-     "q": "What will upcoming years focus on according to property experts?",
-     "o": [
-      "Rapid property value increases",
-      "Helping more citizens move",
-      "Stopping all property sales"
-     ],
-     "a": 1,
-     "why": "Experts suggest the focus will be on helping more citizens move rather than rapid price increases."
-    },
-    {
-     "q": "Which areas show stronger property growth in the UK?",
-     "o": [
-      "Northern regions",
-      "Southern areas",
-      "Central London only"
-     ],
-     "a": 0,
-     "why": "The text notes that markets in the northern regions show stronger growth."
-    },
-    {
-     "q": "Which publisher is this article based upon?",
-     "o": [
-      "The Guardian",
-      "Zoopla",
-      "Miller Metcalfe"
-     ],
-     "a": 0,
-     "why": "The final paragraph explicitly states the article is based on a news article published by The Guardian."
-    },
-    {
-     "q": "In the sentence \"Property values in the United Kingdom will likely reach a twenty-five-year low compared to salaries by the end of next year,\" what is the grammatical function of \"will likely reach\"?",
-     "o": [
-      "A passive voice construction indicating past action",
-      "A modal verb phrase expressing future probability",
-      "A conditional clause showing an unreal situation",
-      "A gerund phrase acting as a subject"
-     ],
-     "a": 1,
-     "why": "The phrase uses the modal verb \"will\" combined with the adverb \"likely\" to express a probable future event.",
-     "t": "grammar"
-    },
-    {
-     "q": "In the phrase \"helping more citizens move,\" what is the grammatical form of \"move\"?",
-     "o": [
-      "A bare infinitive following the verb helping",
-      "A past participle describing citizens",
-      "A gerund acting as the main verb",
-      "A finite verb in the present tense"
-     ],
-     "a": 0,
-     "why": "Verbs like help can be followed by a bare infinitive (an infinitive without 'to'), in this case 'move'.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "property": "propiedades",
-    "values": "valores",
-    "united": "unido",
-    "kingdom": "reino",
-    "will": "futuro",
-    "likely": "probablemente",
-    "reach": "alcanzar",
-    "twenty-five-year": "de veinticinco años",
-    "low": "bajo",
-    "compared": "comparado",
-    "salaries": "salarios",
-    "end": "final",
-    "next": "próximo",
-    "year": "año",
-    "according": "según",
-    "researchers": "investigadores",
-    "relationship": "relación",
-    "between": "entre",
-    "home": "casa",
-    "costs": "costos",
-    "earnings": "ganancias",
-    "should": "debería",
-    "drop": "caer",
-    "significantly": "significativamente",
-    "over": "durante",
-    "coming": "próximos",
-    "years": "años",
-    "although": "aunque",
-    "growing": "creciendo",
-    "faster": "más rápido",
-    "high": "altos",
-    "borrowing": "préstamo",
-    "expenses": "gastos",
-    "expensive": "caros",
-    "utility": "servicios",
-    "bills": "facturas",
-    "continue": "continúan",
-    "limit": "limitar",
-    "people": "personas",
-    "buying": "comprar",
-    "new": "nuevos",
-    "homes": "hogares",
-    "central": "central",
-    "bank": "banco",
-    "officials": "funcionarios",
-    "note": "señalan",
-    "overall": "general",
-    "inflation": "inflación",
-    "remains": "permanece",
-    "concern": "preocupación",
-    "which": "lo cual",
-    "keeps": "mantiene",
-    "interest": "interés",
-    "rates": "tasas",
-    "elevated": "elevadas",
-    "experts": "expertos",
-    "suggest": "sugieren",
-    "upcoming": "próximos",
-    "focus": "enfocar",
-    "mainly": "principalmente",
-    "helping": "ayudar",
-    "more": "más",
-    "citizens": "ciudadanos",
-    "move": "mudarse",
-    "rather": "en lugar",
-    "seeing": "ver",
-    "rapid": "rápido",
-    "increase": "incremento",
-    "markets": "mercados",
-    "northern": "del norte",
-    "regions": "regiones",
-    "show": "muestran",
-    "stronger": "más fuerte",
-    "growth": "crecimiento",
-    "while": "mientras",
-    "southern": "del sur",
-    "areas": "áreas",
-    "experience": "experimentan",
-    "modest": "modesto",
-    "price": "precio",
-    "drops": "caídas",
-    "available": "disponibles",
-    "summary": "resumen",
-    "based": "basado",
-    "news": "noticia",
-    "article": "artículo",
-    "published": "publicado",
-    "guardian": "el guardián"
-   },
-   "sources": [
-    {
-     "title": "UK house prices forecast to hit 25-year low relative to incomes ",
-     "url": "https://www.theguardian.com/money/2026/nov/30/uk-house-prices-forecast-to-hit-25-year-low-relative-to-incomes",
-     "publisher": "The Guardian",
-     "date": "2026-11-30"
-    }
-   ],
-   "audio": "audio/2026-12-19-finance.mp3"
-  },
-  {
-   "id": "2026-12-19-logistics",
-   "date": "2026-12-19",
-   "theme": "logistics",
-   "group": "Logistics trends",
-   "kind": "paper",
-   "title": "A Bibliometric Review of Green Logistics and Sustainability",
-   "paras": [
-    "Green logistics is now a vital part of sustainable supply chain management. This field focuses on reducing environmental damage while improving operational efficiency through new technologies.",
-    "A recent academic study analyzed publications released between 2015 and August 2026. Using strict screening methods, researchers evaluated 374 peer-reviewed papers to understand publication trends and key research themes.",
-    "The findings show significant growth in studies about the circular economy and green logistics. Newer papers often discuss advanced tools like artificial intelligence, blockchain, electric vehicles, and optimization methods. However, the study also notes missing elements, such as social sustainability, real-data validation, and standardized measurement.",
-    "This article is based on a research paper abstract published by ScienceDirect."
-   ],
-   "vocab": [
-    {
-     "w": "logistics",
-     "d": "the organization of moving goods and services",
-     "es": "logística"
-    },
-    {
-     "w": "sustainable",
-     "d": "causing little or no damage to the environment",
-     "es": "sostenible"
-    },
-    {
-     "w": "efficiency",
-     "d": "good use of time and energy without waste",
-     "es": "eficiencia"
-    },
-    {
-     "w": "screening",
-     "d": "a careful evaluation or checking process",
-     "es": "selección"
-    },
-    {
-     "w": "findings",
-     "d": "the results or conclusions of research",
-     "es": "hallazgos"
-    },
-    {
-     "w": "advanced",
-     "d": "modern and newly developed",
-     "es": "avanzado"
-    },
-    {
-     "w": "validation",
-     "d": "proving that something is true or correct",
-     "es": "validación"
-    },
-    {
-     "w": "publisher",
-     "d": "a company that prepares and issues books or journals",
-     "es": "editorial"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "What is green logistics a vital part of?",
-     "o": [
-      "Sustainable supply chain management",
-      "Traditional manufacturing processes",
-      "Retail store management"
-     ],
-     "a": 0,
-     "why": "The text states that green logistics is a vital part of sustainable supply chain management."
-    },
-    {
-     "q": "How many peer-reviewed papers were kept for the final analysis?",
-     "o": [
-      "861 papers",
-      "374 papers",
-      "2015 papers"
-     ],
-     "a": 1,
-     "why": "The text mentions that 374 peer-reviewed papers were kept for analysis."
-    },
-    {
-     "q": "Which time period does the study cover?",
-     "o": [
-      "2000 to 2015",
-      "2015 to August 2026",
-      "August 2026 to present"
-     ],
-     "a": 1,
-     "why": "The study analyzed publications released between 2015 and August 2026."
-    },
-    {
-     "q": "What do newer papers frequently discuss?",
-     "o": [
-      "Advanced tools like artificial intelligence and blockchain",
-      "Only traditional paper documents",
-      "Outdated delivery methods"
-     ],
-     "a": 0,
-     "why": "The text notes that newer papers discuss advanced tools like artificial intelligence and blockchain."
-    },
-    {
-     "q": "What missing element does the study point out?",
-     "o": [
-      "Too many computers",
-      "Social sustainability and real-data validation",
-      "An excess of workers"
-     ],
-     "a": 1,
-     "why": "The text states that missing elements include social sustainability and real-data validation."
-    },
-    {
-     "q": "In the sentence 'Green logistics is now a vital part of sustainable supply chain management,' what is the grammatical function of the phrase 'is now'?",
-     "o": [
-      "Passive voice structure",
-      "Simple present tense linking verb and adverb",
-      "Conditional clause",
-      "Gerund phrase"
-     ],
-     "a": 1,
-     "why": "'Is' is a simple present linking verb, and 'now' is an adverb of time showing the current state.",
-     "t": "grammar"
-    },
-    {
-     "q": "Consider the sentence: 'Using strict screening methods, researchers evaluated 374 peer-reviewed papers...' What does the opening phrase 'Using strict screening methods' function as?",
-     "o": [
-      "A relative clause",
-      "A modal verb phrase",
-      "A participial phrase acting as an adverbial modifier",
-      "A passive infinitive"
-     ],
-     "a": 2,
-     "why": "The phrase starts with a present participle ('using') and modifies the main clause by explaining how the action was performed.",
-     "t": "grammar"
-    }
-   ],
-   "gloss": {
-    "green": "verde",
-    "logistics": "logística",
-    "now": "ahora",
-    "vital": "vital",
-    "part": "parte",
-    "sustainable": "sostenible",
-    "supply": "suministro",
-    "chain": "cadena",
-    "management": "gestión",
-    "field": "campo",
-    "focuses": "se enfoca",
-    "reducing": "reduciendo",
-    "environmental": "ambiental",
-    "damage": "daño",
-    "while": "mientras",
-    "improving": "mejorando",
-    "operational": "operativa",
-    "efficiency": "eficiencia",
-    "through": "a través de",
-    "new": "nuevas",
-    "technologies": "tecnologías",
-    "recent": "reciente",
-    "academic": "académico",
-    "study": "estudio",
-    "analyzed": "analizó",
-    "publications": "publicaciones",
-    "released": "publicadas",
-    "between": "entre",
-    "august": "agosto",
-    "using": "usando",
-    "strict": "estrictos",
-    "screening": "selección",
-    "methods": "métodos",
-    "researchers": "investigadores",
-    "evaluated": "evaluaron",
-    "peer-reviewed": "revisados por pares",
-    "papers": "artículos",
-    "kept": "mantenidos",
-    "understand": "entender",
-    "publication": "publicación",
-    "trends": "tendencias",
-    "key": "clave",
-    "themes": "temas",
-    "findings": "hallazgos",
-    "show": "muestran",
-    "significant": "significativo",
-    "growth": "crecimiento",
-    "studies": "estudios",
-    "circular": "circular",
-    "economy": "economía",
-    "newer": "más recientes",
-    "often": "a menudo",
-    "discuss": "discuten",
-    "advanced": "avanzadas",
-    "tools": "herramientas",
-    "like": "como",
-    "artificial": "artificial",
-    "intelligence": "inteligencia",
-    "blockchain": "cadena de bloques",
-    "electric": "eléctricos",
-    "vehicles": "vehículos",
-    "optimization": "optimización",
-    "however": "sin embargo",
-    "notes": "nota",
-    "missing": "faltantes",
-    "elements": "elementos",
-    "such": "tales como",
-    "social": "social",
-    "real-data": "de datos reales",
-    "validation": "validación",
-    "standardized": "estandarizada",
-    "measurement": "medición",
-    "article": "artículo",
-    "based": "basado",
-    "research": "de investigación",
-    "abstract": "resumen",
-    "published": "publicado",
-    "sciencedirect": "sciencedirect"
-   },
-   "sources": [
-    {
-     "title": "A Bibliometric Review of Sustainable Supply Chain Management: Green Logistics",
-     "url": "https://doi.org/10.55041/ijsrem67910",
-     "publisher": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
-     "date": "2026-10-01"
-    }
-   ],
-   "audio": "audio/2026-12-19-logistics.mp3"
   }
  ]
 }
